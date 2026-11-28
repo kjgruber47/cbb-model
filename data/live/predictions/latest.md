@@ -12,6 +12,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-28 | Sat 12:00 PM | Siena | Seton Hall | +21.0 | +14.5 | +17.5 | +6.5 | yes |
 | 11-28 | Sat 6:00 PM | VMI | Richmond | +20.3 | +14.5 | +16.5 | +5.8 | yes |
 | 11-28 | Sat 1:30 PM | Lehigh | Pepperdine (N) | +4.8 | +10.5 | +9.5 | -5.7 | yes |
+| 11-29 | Sun 4:00 PM | Queens University | Houston | +34.5 | +39.5 | +39.5 | -5.0 | yes |
 | 11-28 | Sat 2:00 PM | North Florida | Columbia | +17.2 | +12.5 | +16.5 | +4.7 | yes |
 | 11-28 | Sat 12:00 PM | Princeton | St. Thomas (N) | +2.1 | -2.5 | +2.5 | +4.6 | yes |
 | 11-28 | Sat 7:00 PM | Bethune-Cookman | San Francisco | +4.9 | +9.5 | +9.5 | -4.6 | yes |
@@ -22,7 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-28 | Sat 6:00 PM | Bucknell | Pennsylvania | +17.1 | +13.5 | +16.5 | +3.6 | yes |
 | 11-28 | Sat 5:00 PM | Weber State | Cal State Fullerton | +13.9 | +10.5 | +12.5 | +3.4 | yes |
 | 11-28 | Sat 12:00 PM | Elon | NC State | +22.9 | +19.5 | +22.5 | +3.4 | yes |
-| 11-28 | Sat 2:00 PM | Troy | Chattanooga | +2.1 | +5.5 | +3.5 | -3.4 | yes |
 
 ## Top 25 by rating
 
