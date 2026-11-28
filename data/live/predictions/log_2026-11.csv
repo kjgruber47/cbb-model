@@ -14465,3 +14465,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-11-28T21:08:55Z,401917549,2026-11-28,Northern Colorado,San Diego,False,12.91,148.79,14.50,145.50,13.50,146.50,DraftKings,2026-11-28T21:07:56Z
 2026-11-28T21:08:55Z,401920197,2026-11-28,Saint Joseph's,Monmouth,False,0.03,142.56,-4.50,146.50,-1.50,146.50,DraftKings,2026-11-28T21:07:56Z
 2026-11-28T22:08:55Z,401920197,2026-11-28,Saint Joseph's,Monmouth,False,0.03,142.56,-4.50,147.50,-1.50,146.50,DraftKings,2026-11-28T22:07:56Z
+2026-11-28T22:38:53Z,401921186,2026-11-28,Bucknell,Pennsylvania,False,17.06,151.67,13.50,146.50,16.50,151.50,DraftKings,2026-11-28T22:37:56Z
+2026-11-28T22:38:53Z,401911381,2026-11-28,Morehead State,Charleston Southern,True,5.89,148.22,3.50,150.50,3.50,149.50,DraftKings,2026-11-28T22:37:56Z
