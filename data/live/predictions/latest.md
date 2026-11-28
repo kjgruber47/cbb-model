@@ -18,11 +18,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-28 | Sat 7:00 PM | Bethune-Cookman | San Francisco | +4.9 | +9.5 | +9.5 | -4.6 | yes |
 | 11-28 | Sat 7:00 PM | Saint Joseph's | Monmouth | +0.0 | -4.5 | -1.5 | +4.5 | yes |
 | 11-28 | Sat 4:00 PM | UMass Lowell | American University | +7.5 | +3.5 | +9.5 | +4.0 | yes |
+| 11-29 | Sun 1:00 PM | Memphis | Dayton (N) | -10.4 | -6.5 | -6.5 | -3.9 | yes |
 | 11-28 | Sat 5:00 PM | Weber State | Cal State Fullerton | +13.9 | +10.5 | +12.5 | +3.4 | yes |
 | 11-28 | Sat 7:00 PM | Morehead State | Charleston Southern (N) | +5.9 | +2.5 | +3.5 | +3.4 | yes |
 | 11-28 | Sat 12:00 PM | Elon | NC State | +22.9 | +19.5 | +22.5 | +3.4 | yes |
 | 11-28 | Sat 2:00 PM | Troy | Chattanooga | +2.1 | +5.5 | +3.5 | -3.4 | yes |
-| 11-28 | Sat 7:00 PM | Rider | Army | +9.6 | +6.5 | +8.5 | +3.1 | yes |
 
 ## Top 25 by rating
 
