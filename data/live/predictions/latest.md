@@ -8,11 +8,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11-28 | Sat 1:30 PM | Lehigh | Pepperdine (N) | +4.8 | +10.5 | +9.5 | -5.7 | yes |
-| 11-28 | Sat 6:00 PM | VMI | Richmond | +20.3 | +15.5 | +16.5 | +4.8 | yes |
+| 11-28 | Sat 6:00 PM | VMI | Richmond | +20.3 | +14.5 | +16.5 | +5.8 | yes |
+| 11-28 | Sat 7:00 PM | Bethune-Cookman | San Francisco | +4.9 | +10.5 | +9.5 | -5.6 | yes |
+| 11-28 | Sat 1:30 PM | Lehigh | Pepperdine (N) | +4.8 | +9.5 | +9.5 | -4.7 | yes |
 | 11-28 | Sat 2:00 PM | Marist | George Mason | +15.9 | +20.5 | +19.5 | -4.6 | yes |
-| 11-28 | Sat 7:00 PM | Bethune-Cookman | San Francisco | +4.9 | +9.5 | +9.5 | -4.6 | yes |
 | 11-28 | Sat 12:00 PM | Siena | Seton Hall | +21.0 | +17.5 | +17.5 | +3.5 | yes |
+| 11-28 | Sat 5:00 PM | Weber State | Cal State Fullerton | +13.9 | +10.5 | +12.5 | +3.4 | yes |
 | 11-28 | Sat 7:00 PM | Morehead State | Charleston Southern (N) | +5.9 | +2.5 | +3.5 | +3.4 | yes |
 | 11-28 | Sat 6:00 PM | Drake | North Dakota State (N) | -2.4 | -5.5 | -5.5 | +3.1 | yes |
 | 11-28 | Sat 6:00 PM | South Alabama | South Dakota State (N) | +4.5 | +1.5 | +1.5 | +3.0 | yes |
@@ -22,7 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-28 | Sat 7:00 PM | Portland State | Southern Illinois | +4.6 | +7.5 | +7.5 | -2.9 | yes |
 | 11-28 | Sat 1:00 PM | Hampton | Radford (N) | +4.3 | +1.5 | +1.5 | +2.8 | yes |
 | 11-28 | Sat 1:00 PM | Alcorn State | Georgia Tech | +24.7 | +27.5 | +25.5 | -2.8 | yes |
-| 11-28 | Sat 2:00 PM | Central Connecticut | Navy (N) | +1.3 | -1.5 | +1.5 | +2.8 | yes |
 
 ## Top 25 by rating
 
