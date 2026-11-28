@@ -8,7 +8,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11-28 | Sat 3:30 PM | Buffalo | Towson (N) | +4.2 | -4.5 | +4.5 | +8.7 | yes |
 | 11-28 | Sat 2:00 PM | Marist | George Mason | +15.9 | +22.5 | +19.5 | -6.6 | yes |
 | 11-28 | Sat 12:00 PM | Siena | Seton Hall | +21.0 | +14.5 | +17.5 | +6.5 | yes |
 | 11-28 | Sat 6:00 PM | VMI | Richmond | +20.3 | +14.5 | +16.5 | +5.8 | yes |
@@ -23,6 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-28 | Sat 5:00 PM | Weber State | Cal State Fullerton | +13.9 | +10.5 | +12.5 | +3.4 | yes |
 | 11-28 | Sat 7:00 PM | Morehead State | Charleston Southern (N) | +5.9 | +2.5 | +3.5 | +3.4 | yes |
 | 11-28 | Sat 12:00 PM | Elon | NC State | +22.9 | +19.5 | +22.5 | +3.4 | yes |
+| 11-28 | Sat 2:00 PM | Troy | Chattanooga | +2.1 | +5.5 | +3.5 | -3.4 | yes |
 
 ## Top 25 by rating
 
