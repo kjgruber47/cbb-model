@@ -13,15 +13,15 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-28 | Sat 1:30 PM | Lehigh | Pepperdine (N) | +4.8 | +10.5 | +9.5 | -5.7 | yes |
 | 11-28 | Sat 2:00 PM | Marist | George Mason | +15.9 | +21.5 | +19.5 | -5.6 | yes |
 | 11-28 | Sat 12:00 PM | Siena | Seton Hall | +21.0 | +15.5 | +17.5 | +5.5 | yes |
+| 11-28 | Sat 2:00 PM | North Florida | Columbia | +17.2 | +12.5 | +16.5 | +4.7 | yes |
 | 11-28 | Sat 7:00 PM | Bethune-Cookman | San Francisco | +4.9 | +9.5 | +9.5 | -4.6 | yes |
 | 11-28 | Sat 7:00 PM | Saint Joseph's | Monmouth | +0.0 | -4.5 | -1.5 | +4.5 | yes |
-| 11-28 | Sat 7:00 PM | Morehead State | Charleston Southern (N) | +5.9 | +1.5 | +3.5 | +4.4 | yes |
-| 11-28 | Sat 4:00 PM | UMass Lowell | American University | +7.5 | +3.5 | +9.5 | +4.0 | yes |
-| 11-28 | Sat 2:00 PM | North Florida | Columbia | +17.2 | +13.5 | +16.5 | +3.7 | yes |
+| 11-28 | Sat 2:00 PM | East Texas A&M | Marshall | +10.5 | +6.5 | +9.5 | +4.0 | yes |
 | 11-28 | Sat 5:00 PM | Weber State | Cal State Fullerton | +13.9 | +10.5 | +12.5 | +3.4 | yes |
+| 11-28 | Sat 7:00 PM | Morehead State | Charleston Southern (N) | +5.9 | +2.5 | +3.5 | +3.4 | yes |
+| 11-28 | Sat 12:00 PM | Elon | NC State | +22.9 | +19.5 | +22.5 | +3.4 | yes |
 | 11-28 | Sat 2:00 PM | Troy | Chattanooga | +2.1 | +5.5 | +3.5 | -3.4 | yes |
-| 11-28 | Sat 3:00 PM | Northern Illinois | Eastern Illinois | -8.3 | -11.5 | -10.5 | +3.2 | yes |
-| 11-28 | Sat 2:00 PM | East Texas A&M | Marshall | +10.5 | +7.5 | +9.5 | +3.0 | yes |
+| 11-28 | Sat 4:00 PM | UMass Lowell | American University | +7.5 | +4.5 | +9.5 | +3.0 | yes |
 | 11-28 | Sat 6:00 PM | South Alabama | South Dakota State (N) | +4.5 | +1.5 | +1.5 | +3.0 | yes |
 
 ## Top 25 by rating
