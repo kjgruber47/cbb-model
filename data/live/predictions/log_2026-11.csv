@@ -14675,3 +14675,6 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-11-29T05:11:50Z,401906775,2026-12-01,Duke,Florida,False,4.11,154.05,,,,,,
 2026-11-29T05:11:50Z,401917555,2026-12-01,Hawai'i,San Diego,False,7.36,148.06,,,,,,
 2026-11-29T05:11:50Z,401917554,2026-12-01,Hofstra,Saint Mary's,False,22.89,141.68,,,,,,
+2026-11-29T05:41:50Z,401924898,2026-11-29,Utah State,New Mexico,False,-7.49,166.54,-1.50,163.50,-4.50,162.50,Draft Kings,2026-11-29T05:41:12Z
+2026-11-29T05:41:50Z,401921098,2026-11-29,Rice,Arkansas State,False,4.21,164.24,6.50,169.50,5.50,169.50,Draft Kings,2026-11-29T05:41:12Z
+2026-11-29T05:41:50Z,401919043,2026-11-29,Tennessee State,Oklahoma State,False,27.45,167.41,23.50,172.50,24.50,172.50,Draft Kings,2026-11-29T05:41:12Z

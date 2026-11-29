@@ -9,17 +9,17 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11-29 | Sun 3:00 PM | West Florida | Florida State (N) | +18.1 | +27.5 | +28.5 | -9.4 | yes |
+| 11-29 | Sun 2:00 PM | Utah State | New Mexico | -7.5 | -1.5 | -4.5 | -6.0 | yes |
 | 11-29 | Sun 2:00 PM | IU Indianapolis | Tulsa | +17.7 | +12.5 | +14.5 | +5.2 | yes |
 | 11-29 | Sun 3:00 PM | Maryland Eastern Shore | Longwood | +9.4 | +14.5 | +14.5 | -5.1 | yes |
-| 11-29 | Sun 2:00 PM | Utah State | New Mexico | -7.5 | -2.5 | -4.5 | -5.0 | yes |
 | 11-29 | Sun 7:30 PM | Norfolk State | Washington | +27.2 | +22.5 | +22.5 | +4.7 | yes |
+| 11-29 | Sun 3:00 PM | Tennessee State | Oklahoma State | +27.5 | +23.5 | +24.5 | +4.0 | yes |
 | 11-29 | Sun 1:00 PM | Memphis | Dayton (N) | -10.4 | -6.5 | -6.5 | -3.9 | yes |
 | 11-29 | Sun 4:00 PM | Tarleton State | Texas Southern | -3.2 | -6.5 | -6.5 | +3.3 | yes |
 | 11-29 | Sun 2:00 PM | New Hampshire | Holy Cross | -1.3 | -4.5 | -4.5 | +3.2 | yes |
 | 11-29 | Sun 4:00 PM | UTSA | SIU Edwardsville | +1.7 | -1.5 | +1.5 | +3.2 | yes |
 | 11-29 | Sun 4:00 PM | William & Mary | James Madison | +9.7 | +6.5 | +6.5 | +3.2 | yes |
 | 11-29 | Sun 2:00 PM | Davidson | Florida Atlantic | -4.6 | -1.5 | -2.5 | -3.1 | yes |
-| 11-29 | Sun 3:00 PM | Tennessee State | Oklahoma State | +27.5 | +24.5 | +24.5 | +3.0 | yes |
 | 11-29 | Sun 4:00 PM | Portland | Stanford | +14.7 | +17.5 | +16.5 | -2.8 | yes |
 | 11-29 | Sun 6:00 PM | South Dakota State | Fresno State (N) | -0.1 | +2.5 | +2.5 | -2.6 | yes |
 | 11-29 | Sun 4:00 PM | Hampton | American University | +11.0 | +8.5 | +9.5 | +2.5 | yes |
