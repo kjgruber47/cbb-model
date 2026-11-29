@@ -14,15 +14,15 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-29 | Sun 3:00 PM | Maryland Eastern Shore | Longwood | +9.7 | +14.5 | +14.5 | -4.8 | yes |
 | 11-29 | Sun 7:30 PM | Norfolk State | Washington | +27.2 | +22.5 | +22.5 | +4.7 | yes |
 | 11-29 | Sun 4:00 PM | William & Mary | James Madison | +9.6 | +5.5 | +6.5 | +4.1 | yes |
+| 11-29 | Sun 2:00 PM | IU Indianapolis | Tulsa | +17.6 | +13.5 | +14.5 | +4.1 | yes |
 | 11-29 | Sun 4:00 PM | Hampton | American University | +11.6 | +7.5 | +9.5 | +4.1 | yes |
 | 11-29 | Sun 3:00 PM | Tennessee State | Oklahoma State | +27.3 | +23.5 | +24.5 | +3.8 | yes |
 | 11-29 | Sun 2:00 PM | West Georgia | South Carolina Upstate | +1.9 | -1.5 | +1.5 | +3.4 | yes |
+| 11-29 | Sun 5:00 PM | Florida Gulf Coast | LSU New Orleans | -0.1 | -3.5 | -1.5 | +3.4 | yes |
 | 11-29 | Sun 1:00 PM | Dartmouth | App State | +11.9 | +8.5 | +11.5 | +3.4 | yes |
 | 11-29 | Sun 5:30 PM | Lipscomb | Ohio State | +22.1 | +25.5 | +25.5 | -3.4 | yes |
 | 11-29 | Sun 12:00 PM | Merrimack | Colgate (N) | +1.8 | -1.5 | +3.5 | +3.3 | yes |
 | 11-29 | Sun 1:00 PM | Loyola Chicago | Massachusetts | +0.6 | -2.5 | -1.5 | +3.1 | yes |
-| 11-29 | Sun 2:00 PM | IU Indianapolis | Tulsa | +17.6 | +14.5 | +14.5 | +3.1 | yes |
-| 11-29 | Sun 2:00 PM | NJIT | Sacred Heart | +9.5 | +6.5 | +9.5 | +3.0 | yes |
 
 ## Top 25 by rating
 
