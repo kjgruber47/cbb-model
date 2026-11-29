@@ -8,7 +8,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11-29 | Sun 3:00 PM | West Florida | Florida State (N) | +18.0 | +26.5 | +28.5 | -8.5 | yes |
+| 11-29 | Sun 3:00 PM | West Florida | Florida State (N) | +18.0 | +25.5 | +28.5 | -7.5 | yes |
 | 11-29 | Sun 2:00 PM | Utah State | New Mexico | -7.4 | -1.5 | -4.5 | -5.9 | yes |
 | 11-29 | Sun 1:00 PM | Memphis | Dayton (N) | -10.6 | -5.5 | -6.5 | -5.1 | yes |
 | 11-29 | Sun 3:00 PM | Maryland Eastern Shore | Longwood | +9.7 | +14.5 | +14.5 | -4.8 | yes |
