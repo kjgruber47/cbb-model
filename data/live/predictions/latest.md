@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-30 | Mon 7:30 PM | Southeast Missouri State | Wichita State | +24.1 | +20.5 | +19.5 | +3.6 | yes |
 | 11-30 | Mon 6:30 PM | Rider | UConn | +39.9 | +43.5 | +43.5 | -3.6 | yes |
 | 11-29 | Sun 2:00 PM | West Georgia | South Carolina Upstate | +1.9 | -1.5 | +1.5 | +3.4 | yes |
-| 11-30 | Mon 9:00 PM | Montana | Arizona State | +19.1 | +22.5 | +23.5 | -3.4 | yes |
-| 11-29 | Sun 12:00 PM | Merrimack | Colgate (N) | +1.8 | -1.5 | +3.5 | +3.3 | yes |
+| 11-30 | Mon 8:00 PM | Chicago State | Evansville | +10.9 | +7.5 | +7.5 | +3.4 | yes |
+| 11-29 | Sun 5:00 PM | Florida Gulf Coast | LSU New Orleans | -0.1 | -3.5 | -1.5 | +3.4 | yes |
 
 ## Top 25 by rating
 
