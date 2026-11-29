@@ -13,13 +13,13 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-28 | Sat 12:00 PM | Siena | Seton Hall | +21.0 | +14.5 | +17.5 | +6.5 | yes |
 | 11-28 | Sat 6:00 PM | VMI | Richmond | +20.3 | +14.5 | +16.5 | +5.8 | yes |
 | 11-28 | Sat 1:30 PM | Lehigh | Pepperdine (N) | +4.8 | +10.5 | +9.5 | -5.7 | yes |
-| 11-29 | Sun 3:00 PM | Maryland Eastern Shore | Longwood | +9.4 | +14.5 | +14.5 | -5.1 | yes |
 | 11-29 | Sun 2:00 PM | Utah State | New Mexico | -7.5 | -2.5 | -4.5 | -5.0 | yes |
 | 11-28 | Sat 2:00 PM | North Florida | Columbia | +17.2 | +12.5 | +16.5 | +4.7 | yes |
 | 11-29 | Sun 7:30 PM | Norfolk State | Washington | +27.2 | +22.5 | +22.5 | +4.7 | yes |
 | 11-28 | Sat 7:00 PM | Bethune-Cookman | San Francisco | +4.9 | +9.5 | +9.5 | -4.6 | yes |
 | 11-28 | Sat 7:00 PM | Saint Joseph's | Monmouth | +0.0 | -4.5 | -1.5 | +4.5 | yes |
 | 11-29 | Sun 2:00 PM | IU Indianapolis | Tulsa | +17.7 | +13.5 | +14.5 | +4.2 | yes |
+| 11-29 | Sun 3:00 PM | Maryland Eastern Shore | Longwood | +9.4 | +13.5 | +14.5 | -4.1 | yes |
 | 11-28 | Sat 4:00 PM | UMass Lowell | American University | +7.5 | +3.5 | +9.5 | +4.0 | yes |
 | 11-29 | Sun 1:00 PM | Memphis | Dayton (N) | -10.4 | -6.5 | -6.5 | -3.9 | yes |
 | 11-28 | Sat 6:00 PM | Bucknell | Pennsylvania | +17.1 | +13.5 | +16.5 | +3.6 | yes |
