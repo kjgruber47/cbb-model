@@ -15111,3 +15111,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-11-29T23:16:48Z,401911280,2026-11-30,Binghamton,Fairleigh Dickinson,False,1.95,135.62,3.50,136.50,1.50,136.50,DraftKings,2026-11-29T23:15:54Z
 2026-11-29T23:16:48Z,401927383,2026-11-30,Washington State,Murray State,False,10.07,156.36,11.50,155.50,9.50,156.50,DraftKings,2026-11-29T23:15:54Z
 2026-11-29T23:16:48Z,401924954,2026-11-30,Western Illinois,Houston Christian,False,11.91,139.64,14.50,136.50,14.50,135.50,DraftKings,2026-11-29T23:15:54Z
+2026-11-29T23:46:48Z,401911280,2026-11-30,Binghamton,Fairleigh Dickinson,False,1.95,135.62,2.50,136.50,1.50,136.50,DraftKings,2026-11-29T23:45:54Z
+2026-11-29T23:46:48Z,401924954,2026-11-30,Western Illinois,Houston Christian,False,11.91,139.64,13.50,135.50,14.50,135.50,DraftKings,2026-11-29T23:45:54Z
