@@ -10,9 +10,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11-29 | Sun 2:00 PM | Utah State | New Mexico | -7.4 | +2.5 | -4.5 | -9.9 | yes |
 | 11-29 | Sun 3:00 PM | West Florida | Florida State (N) | +18.0 | +24.5 | +28.5 | -6.5 | yes |
-| 11-30 | Mon 8:00 PM | Montana State | South Dakota | -10.3 | -4.5 | -4.5 | -5.8 | yes |
 | 11-29 | Sun 1:00 PM | Memphis | Dayton (N) | -10.6 | -5.5 | -6.5 | -5.1 | yes |
 | 11-29 | Sun 3:00 PM | Maryland Eastern Shore | Longwood | +9.7 | +14.5 | +14.5 | -4.8 | yes |
+| 11-30 | Mon 8:00 PM | Montana State | South Dakota | -10.3 | -5.5 | -4.5 | -4.8 | yes |
 | 11-29 | Sun 7:30 PM | Norfolk State | Washington | +27.2 | +22.5 | +22.5 | +4.7 | yes |
 | 11-30 | Mon 7:30 PM | Southeast Missouri State | Wichita State | +24.1 | +19.5 | +19.5 | +4.6 | yes |
 | 11-30 | Mon 9:00 PM | Montana | Arizona State | +19.1 | +23.5 | +23.5 | -4.4 | yes |
