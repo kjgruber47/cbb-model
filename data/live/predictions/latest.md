@@ -16,13 +16,13 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-29 | Sun 3:00 PM | Tennessee State | Oklahoma State | +27.3 | +23.5 | +24.5 | +3.8 | yes |
 | 11-29 | Sun 7:30 PM | Norfolk State | Washington | +27.2 | +23.5 | +22.5 | +3.7 | yes |
 | 11-29 | Sun 4:00 PM | North Dakota State | Boise State (N) | +14.0 | +10.5 | +9.5 | +3.5 | yes |
+| 11-29 | Sun 1:00 PM | Dartmouth | App State | +11.9 | +8.5 | +11.5 | +3.4 | yes |
 | 11-29 | Sun 2:00 PM | New Hampshire | Holy Cross | -1.3 | -4.5 | -4.5 | +3.2 | yes |
 | 11-29 | Sun 4:00 PM | William & Mary | James Madison | +9.6 | +6.5 | +6.5 | +3.1 | yes |
 | 11-29 | Sun 4:00 PM | Tarleton State | Texas Southern | -3.4 | -6.5 | -6.5 | +3.1 | yes |
 | 11-29 | Sun 4:00 PM | Hampton | American University | +11.6 | +8.5 | +9.5 | +3.1 | yes |
 | 11-29 | Sun 2:00 PM | Davidson | Florida Atlantic | -4.5 | -1.5 | -2.5 | -3.0 | yes |
 | 11-29 | Sun 1:00 PM | Radford | UMass Lowell (N) | -1.1 | +1.5 | +2.5 | -2.6 | yes |
-| 11-29 | Sun 1:00 PM | Dartmouth | App State | +11.9 | +9.5 | +11.5 | +2.4 | yes |
 
 ## Top 25 by rating
 
