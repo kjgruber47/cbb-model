@@ -8,7 +8,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11-29 | Sun 3:00 PM | West Florida | Florida State (N) | +18.1 | +28.5 | +28.5 | -10.4 | yes |
+| 11-29 | Sun 3:00 PM | West Florida | Florida State (N) | +18.1 | +27.5 | +28.5 | -9.4 | yes |
 | 11-28 | Sat 2:00 PM | Marist | George Mason | +15.9 | +22.5 | +19.5 | -6.6 | yes |
 | 11-28 | Sat 12:00 PM | Siena | Seton Hall | +21.0 | +14.5 | +17.5 | +6.5 | yes |
 | 11-28 | Sat 6:00 PM | VMI | Richmond | +20.3 | +14.5 | +16.5 | +5.8 | yes |
