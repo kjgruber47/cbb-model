@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-29 | Sun 4:00 PM | Tarleton State | Texas Southern | -3.4 | -6.5 | -6.5 | +3.1 | yes |
 | 11-29 | Sun 4:00 PM | Hampton | American University | +11.6 | +8.5 | +9.5 | +3.1 | yes |
 | 11-29 | Sun 2:00 PM | Davidson | Florida Atlantic | -4.5 | -1.5 | -2.5 | -3.0 | yes |
-| 11-29 | Sun 1:00 PM | Radford | UMass Lowell (N) | -1.1 | +1.5 | +2.5 | -2.6 | yes |
+| 11-29 | Sun 4:00 PM | UTSA | SIU Edwardsville | +1.4 | -1.5 | +1.5 | +2.9 | yes |
 
 ## Top 25 by rating
 
