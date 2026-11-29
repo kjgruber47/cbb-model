@@ -8,11 +8,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11-29 | Sun 3:00 PM | West Florida | Florida State (N) | +18.0 | +27.5 | +28.5 | -9.5 | yes |
+| 11-29 | Sun 3:00 PM | West Florida | Florida State (N) | +18.0 | +26.5 | +28.5 | -8.5 | yes |
 | 11-29 | Sun 2:00 PM | Utah State | New Mexico | -7.4 | -1.5 | -4.5 | -5.9 | yes |
+| 11-29 | Sun 1:00 PM | Memphis | Dayton (N) | -10.6 | -5.5 | -6.5 | -5.1 | yes |
 | 11-29 | Sun 3:00 PM | Maryland Eastern Shore | Longwood | +9.7 | +14.5 | +14.5 | -4.8 | yes |
-| 11-29 | Sun 1:00 PM | Memphis | Dayton (N) | -10.6 | -6.5 | -6.5 | -4.1 | yes |
-| 11-29 | Sun 2:00 PM | IU Indianapolis | Tulsa | +17.6 | +13.5 | +14.5 | +4.1 | yes |
 | 11-29 | Sun 3:00 PM | Tennessee State | Oklahoma State | +27.3 | +23.5 | +24.5 | +3.8 | yes |
 | 11-29 | Sun 7:30 PM | Norfolk State | Washington | +27.2 | +23.5 | +22.5 | +3.7 | yes |
 | 11-29 | Sun 4:00 PM | North Dakota State | Boise State (N) | +14.0 | +10.5 | +9.5 | +3.5 | yes |
@@ -20,6 +19,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-29 | Sun 2:00 PM | New Hampshire | Holy Cross | -1.3 | -4.5 | -4.5 | +3.2 | yes |
 | 11-29 | Sun 4:00 PM | William & Mary | James Madison | +9.6 | +6.5 | +6.5 | +3.1 | yes |
 | 11-29 | Sun 4:00 PM | Tarleton State | Texas Southern | -3.4 | -6.5 | -6.5 | +3.1 | yes |
+| 11-29 | Sun 2:00 PM | IU Indianapolis | Tulsa | +17.6 | +14.5 | +14.5 | +3.1 | yes |
 | 11-29 | Sun 4:00 PM | Hampton | American University | +11.6 | +8.5 | +9.5 | +3.1 | yes |
 | 11-29 | Sun 2:00 PM | Davidson | Florida Atlantic | -4.5 | -1.5 | -2.5 | -3.0 | yes |
 | 11-29 | Sun 4:00 PM | UTSA | SIU Edwardsville | +1.4 | -1.5 | +1.5 | +2.9 | yes |
