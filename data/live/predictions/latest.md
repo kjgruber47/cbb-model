@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-29 | Sun 4:00 PM | William & Mary | James Madison | +9.7 | +6.5 | +6.5 | +3.2 | yes |
 | 11-29 | Sun 2:00 PM | Davidson | Florida Atlantic | -4.6 | -1.5 | -2.5 | -3.1 | yes |
 | 11-29 | Sun 4:00 PM | Portland | Stanford | +14.7 | +17.5 | +16.5 | -2.8 | yes |
-| 11-29 | Sun 6:00 PM | South Dakota State | Fresno State (N) | -0.1 | +2.5 | +2.5 | -2.6 | yes |
 | 11-29 | Sun 4:00 PM | Hampton | American University | +11.0 | +8.5 | +9.5 | +2.5 | yes |
+| 11-29 | Sun 5:30 PM | Lipscomb | Ohio State | +22.1 | +24.5 | +25.5 | -2.4 | yes |
 
 ## Top 25 by rating
 
