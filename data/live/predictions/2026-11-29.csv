@@ -1,7 +1,7 @@
 date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id
 2026-11-29,Sun 12:00 PM,Niagara,Maine,True,4.16,3.50,2.50,0.66,1.66,134.62,136.50,135.50,-1.88,67.14,0.65,0.60,9,7,True,Draft Kings,2026-11-29T13:42:41Z,401923306,311,315
 2026-11-29,Sun 12:00 PM,Merrimack,Colgate,True,1.79,1.50,3.50,0.29,-1.71,131.89,128.50,129.50,3.39,62.25,0.56,0.52,6,7,True,Draft Kings,2026-11-29T13:42:41Z,401920776,2142,2771
-2026-11-29,Sun 1:00 PM,Memphis,Dayton,True,-10.62,-5.50,-6.50,-5.12,-4.12,157.90,153.50,154.50,4.40,70.31,0.17,0.30,7,7,True,Draft Kings,2026-11-29T14:12:41Z,401911189,2168,235
+2026-11-29,Sun 1:00 PM,Memphis,Dayton,True,-10.62,-5.50,-6.50,-5.12,-4.12,157.90,152.50,154.50,5.40,70.31,0.17,0.30,7,7,True,Draft Kings,2026-11-29T14:14:21Z,401911189,2168,235
 2026-11-29,Sun 1:00 PM,Loyola Chicago,Massachusetts,False,0.61,-1.50,-1.50,2.11,2.11,141.50,144.50,145.50,-3.00,69.70,0.52,0.47,5,7,True,Draft Kings,2026-11-29T12:42:40Z,401927392,113,2350
 2026-11-29,Sun 1:00 PM,Radford,UMass Lowell,True,-1.05,1.50,2.50,-2.55,-3.55,140.88,140.50,139.50,0.38,69.70,0.46,,7,7,True,Draft Kings,2026-11-29T13:42:41Z,401921415,2349,2515
 2026-11-29,Sun 1:00 PM,Dartmouth,App State,False,11.87,8.50,11.50,3.37,0.37,137.73,138.50,138.50,-0.77,65.40,0.86,0.80,7,5,True,Draft Kings,2026-11-29T13:12:41Z,401920238,2026,159
@@ -27,7 +27,7 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-11-29,Sun 3:00 PM,Eastern Washington,Wyoming,False,12.73,13.50,13.50,-0.77,-0.77,149.96,150.50,148.50,-0.54,68.39,0.88,0.88,6,6,True,Draft Kings,2026-11-29T14:12:41Z,401920722,2751,331
 2026-11-29,Sun 3:00 PM,Tennessee State,Oklahoma State,False,27.33,23.50,24.50,3.83,2.83,167.57,170.50,172.50,-2.93,76.46,0.99,0.95,7,3,True,Draft Kings,2026-11-29T14:12:41Z,401919043,197,2634
 2026-11-29,Sun 3:30 PM,South Florida,Saint Louis,True,6.41,5.50,3.50,0.91,2.91,168.36,166.50,165.50,1.86,75.70,0.72,0.66,7,7,True,Draft Kings,2026-11-29T14:12:41Z,401911255,139,58
-2026-11-29,Sun 4:00 PM,Queens University,Houston,False,34.63,36.50,39.50,-1.87,-4.87,164.23,153.50,161.50,10.73,69.18,1.00,,7,7,True,Draft Kings,2026-11-29T14:12:41Z,401922232,248,2511
+2026-11-29,Sun 4:00 PM,Queens University,Houston,False,34.63,36.50,39.50,-1.87,-4.87,164.23,154.50,161.50,9.73,69.18,1.00,,7,7,True,Draft Kings,2026-11-29T14:14:21Z,401922232,248,2511
 2026-11-29,Sun 4:00 PM,Tarleton State,Texas Southern,False,-3.37,-6.50,-6.50,3.13,3.13,155.81,151.50,155.50,4.31,73.56,0.38,0.29,6,5,True,Draft Kings,2026-11-29T14:12:41Z,401929368,2640,2627
 2026-11-29,Sun 4:00 PM,Grambling,Southern Miss,False,8.14,8.50,8.50,-0.36,-0.36,154.47,152.50,151.50,1.97,71.69,0.77,0.77,7,5,True,Draft Kings,2026-11-29T14:12:41Z,401928390,2572,2755
 2026-11-29,Sun 4:00 PM,UTSA,SIU Edwardsville,False,1.44,-1.50,1.50,2.94,-0.06,142.92,143.50,143.50,-0.58,67.90,0.55,0.50,5,7,True,Draft Kings,2026-11-29T14:12:41Z,401926145,2565,2636
