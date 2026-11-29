@@ -1,4 +1,4 @@
-# Predictions for Saturday, November 28, 2026
+# Predictions for Sunday, November 29, 2026
 
 Ratings fit on 1191 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -9,20 +9,20 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11-29 | Sun 3:00 PM | West Florida | Florida State (N) | +18.1 | +27.5 | +28.5 | -9.4 | yes |
-| 11-28 | Sat 2:00 PM | Marist | George Mason | +15.9 | +22.5 | +19.5 | -6.6 | yes |
-| 11-28 | Sat 12:00 PM | Siena | Seton Hall | +21.0 | +14.5 | +17.5 | +6.5 | yes |
-| 11-28 | Sat 6:00 PM | VMI | Richmond | +20.3 | +14.5 | +16.5 | +5.8 | yes |
-| 11-28 | Sat 1:30 PM | Lehigh | Pepperdine (N) | +4.8 | +10.5 | +9.5 | -5.7 | yes |
 | 11-29 | Sun 2:00 PM | IU Indianapolis | Tulsa | +17.7 | +12.5 | +14.5 | +5.2 | yes |
 | 11-29 | Sun 3:00 PM | Maryland Eastern Shore | Longwood | +9.4 | +14.5 | +14.5 | -5.1 | yes |
 | 11-29 | Sun 2:00 PM | Utah State | New Mexico | -7.5 | -2.5 | -4.5 | -5.0 | yes |
-| 11-28 | Sat 2:00 PM | North Florida | Columbia | +17.2 | +12.5 | +16.5 | +4.7 | yes |
 | 11-29 | Sun 7:30 PM | Norfolk State | Washington | +27.2 | +22.5 | +22.5 | +4.7 | yes |
-| 11-28 | Sat 7:00 PM | Bethune-Cookman | San Francisco | +4.9 | +9.5 | +9.5 | -4.6 | yes |
-| 11-28 | Sat 7:00 PM | Saint Joseph's | Monmouth | +0.0 | -4.5 | -1.5 | +4.5 | yes |
-| 11-28 | Sat 4:00 PM | UMass Lowell | American University | +7.5 | +3.5 | +9.5 | +4.0 | yes |
 | 11-29 | Sun 1:00 PM | Memphis | Dayton (N) | -10.4 | -6.5 | -6.5 | -3.9 | yes |
-| 11-28 | Sat 6:00 PM | Bucknell | Pennsylvania | +17.1 | +13.5 | +16.5 | +3.6 | yes |
+| 11-29 | Sun 4:00 PM | Tarleton State | Texas Southern | -3.2 | -6.5 | -6.5 | +3.3 | yes |
+| 11-29 | Sun 2:00 PM | New Hampshire | Holy Cross | -1.3 | -4.5 | -4.5 | +3.2 | yes |
+| 11-29 | Sun 4:00 PM | UTSA | SIU Edwardsville | +1.7 | -1.5 | +1.5 | +3.2 | yes |
+| 11-29 | Sun 4:00 PM | William & Mary | James Madison | +9.7 | +6.5 | +6.5 | +3.2 | yes |
+| 11-29 | Sun 2:00 PM | Davidson | Florida Atlantic | -4.6 | -1.5 | -2.5 | -3.1 | yes |
+| 11-29 | Sun 3:00 PM | Tennessee State | Oklahoma State | +27.5 | +24.5 | +24.5 | +3.0 | yes |
+| 11-29 | Sun 4:00 PM | Portland | Stanford | +14.7 | +17.5 | +16.5 | -2.8 | yes |
+| 11-29 | Sun 6:00 PM | South Dakota State | Fresno State (N) | -0.1 | +2.5 | +2.5 | -2.6 | yes |
+| 11-29 | Sun 4:00 PM | Hampton | American University | +11.0 | +8.5 | +9.5 | +2.5 | yes |
 
 ## Top 25 by rating
 
