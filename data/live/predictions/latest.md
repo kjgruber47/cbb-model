@@ -12,8 +12,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-30 | Mon 6:30 PM | Rider | UConn | +39.9 | +44.5 | +43.5 | -4.6 | yes |
 | 11-30 | Mon 7:30 PM | Southeast Missouri State | Wichita State | +24.1 | +20.5 | +19.5 | +3.6 | yes |
 | 11-30 | Mon 9:00 PM | Montana | Arizona State | +19.0 | +22.5 | +23.5 | -3.5 | yes |
+| 11-30 | Mon 8:00 PM | Chicago State | Evansville | +10.7 | +7.5 | +7.5 | +3.2 | yes |
 | 11-30 | Mon 8:00 PM | Lindenwood | Missouri State | +9.9 | +7.5 | +9.5 | +2.4 | yes |
-| 11-30 | Mon 8:00 PM | Chicago State | Evansville | +10.7 | +8.5 | +7.5 | +2.2 | yes |
 | 11-30 | Mon 8:00 PM | Western Illinois | Houston Christian | +11.8 | +13.5 | +14.5 | -1.7 | yes |
 | 11-30 | Mon 7:00 PM | Florida A&M | Kennesaw State | +23.9 | +25.5 | +24.5 | -1.6 | yes |
 | 11-30 | Mon 7:00 PM | Binghamton | Fairleigh Dickinson | +1.9 | +3.5 | +1.5 | -1.6 | yes |
