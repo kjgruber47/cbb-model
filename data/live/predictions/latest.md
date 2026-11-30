@@ -10,7 +10,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-01 | Tue 7:30 PM | Arkansas | North Carolina | +5.4 | -1.5 | +1.5 | +6.9 | yes |
 | 11-30 | Mon 8:00 PM | Montana State | South Dakota | -10.3 | -5.5 | -4.5 | -4.8 | yes |
-| 11-30 | Mon 6:30 PM | Rider | UConn | +39.9 | +44.5 | +43.5 | -4.6 | yes |
 | 12-01 | Tue 7:00 PM | Florida State | Tennessee | +11.0 | +6.5 | +6.5 | +4.5 |  |
 | 12-01 | Tue 7:00 PM | Iowa | Purdue | -3.0 | +1.5 | +1.5 | -4.5 | yes |
 | 12-01 | Tue 9:00 PM | Denver | Air Force | -2.7 | +1.5 | +1.5 | -4.2 | yes |
@@ -19,10 +18,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-30 | Mon 9:00 PM | Montana | Arizona State | +19.0 | +22.5 | +23.5 | -3.5 | yes |
 | 11-30 | Mon 8:00 PM | Chicago State | Evansville | +10.7 | +7.5 | +7.5 | +3.2 | yes |
 | 12-01 | Tue 9:00 PM | Wisconsin | Northwestern | -3.4 | -6.5 | -6.5 | +3.1 | yes |
+| 12-01 | Tue 7:00 PM | Brown | Rhode Island | +16.3 | +13.5 | +14.5 | +2.8 | yes |
 | 12-01 | Tue 5:00 PM | Boston College | Georgia | +7.8 | +10.5 | +10.5 | -2.7 |  |
+| 11-30 | Mon 6:30 PM | Rider | UConn | +39.9 | +42.5 | +43.5 | -2.6 | yes |
 | 12-01 | Tue 7:00 PM | South Carolina | NC State | +11.0 | +8.5 | +8.5 | +2.5 | yes |
 | 12-01 | Tue 10:00 PM | Oregon | UCLA | +10.0 | +12.5 | +11.5 | -2.5 | yes |
-| 12-01 | Tue 7:00 PM | Little Rock | Jacksonville State | +5.9 | +3.5 | +3.5 | +2.4 | yes |
 
 ## Top 25 by rating
 
