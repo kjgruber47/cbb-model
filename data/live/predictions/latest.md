@@ -14,10 +14,14 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-30 | Mon 9:00 PM | Montana | Arizona State | +19.0 | +22.5 | +23.5 | -3.5 | yes |
 | 11-30 | Mon 8:00 PM | Chicago State | Evansville | +10.7 | +7.5 | +7.5 | +3.2 | yes |
 | 11-30 | Mon 8:00 PM | Lindenwood | Missouri State | +9.9 | +7.5 | +9.5 | +2.4 | yes |
+| 12-01 | Tue 9:00 PM | Texas | Louisville | +6.5 | +4.5 | +4.5 | +2.0 |  |
 | 11-30 | Mon 8:00 PM | Western Illinois | Houston Christian | +11.8 | +13.5 | +14.5 | -1.7 | yes |
 | 11-30 | Mon 7:00 PM | Binghamton | Fairleigh Dickinson | +1.9 | +3.5 | +1.5 | -1.6 | yes |
+| 12-01 | Tue 7:00 PM | Pittsburgh | Missouri | +6.9 | +5.5 | +5.5 | +1.4 |  |
+| 12-01 | Tue 9:00 PM | Ole Miss | Virginia Tech | -2.2 | -1.5 | -1.5 | -0.7 | yes |
 | 11-30 | Mon 7:00 PM | Florida A&M | Kennesaw State | +23.9 | +24.5 | +24.5 | -0.6 | yes |
 | 11-30 | Mon 8:00 PM | Washington State | Murray State | +10.1 | +10.5 | +9.5 | -0.4 | yes |
+| 12-01 | Tue 9:30 PM | Duke | Florida | +4.2 | +4.5 | +3.5 | -0.3 | yes |
 
 ## Top 25 by rating
 
