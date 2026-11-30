@@ -1,14 +1,14 @@
 date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id
 2026-11-30,Mon 6:30 PM,Rider,UConn,False,39.89,44.50,43.50,-4.61,-3.61,138.76,138.50,138.50,0.26,64.97,1.00,,6,8,True,DraftKings,2026-11-30T13:21:13Z,401920687,41,2520
-2026-11-30,Mon 7:00 PM,Florida A&M,Kennesaw State,False,23.86,26.50,24.50,-2.64,-0.64,154.23,155.50,154.50,-1.27,75.42,0.98,,6,6,True,DraftKings,2026-11-30T13:21:13Z,401926789,338,50
+2026-11-30,Mon 7:00 PM,Florida A&M,Kennesaw State,False,23.86,25.50,24.50,-1.64,-0.64,154.23,155.50,154.50,-1.27,75.42,0.98,,6,6,True,DraftKings,2026-11-30T13:51:13Z,401926789,338,50
 2026-11-30,Mon 7:00 PM,Binghamton,Fairleigh Dickinson,False,1.91,3.50,1.50,-1.59,0.41,135.39,136.50,136.50,-1.11,63.05,0.57,0.58,6,7,True,DraftKings,2026-11-30T12:51:13Z,401911280,161,2066
-2026-11-30,Mon 7:30 PM,Southeast Missouri State,Wichita State,False,24.14,20.50,19.50,3.64,4.64,152.28,150.50,149.50,1.78,70.41,0.99,0.95,7,6,True,DraftKings,2026-11-30T13:21:13Z,401919034,2724,2546
+2026-11-30,Mon 7:30 PM,Southeast Missouri State,Wichita State,False,24.14,20.50,19.50,3.64,4.64,152.28,150.50,149.50,1.78,70.41,0.99,0.94,7,6,True,DraftKings,2026-11-30T13:51:13Z,401919034,2724,2546
 2026-11-30,Mon 8:00 PM,Lindenwood,Missouri State,False,9.87,7.50,9.50,2.37,0.37,141.89,140.50,141.50,1.39,69.53,0.82,0.75,3,6,True,DraftKings,2026-11-30T13:21:13Z,401928625,2623,2815
 2026-11-30,Mon 8:00 PM,Washington State,Murray State,False,10.12,10.50,9.50,-0.38,0.62,156.53,156.50,156.50,0.03,72.35,0.82,0.81,7,7,True,DraftKings,2026-11-30T13:21:13Z,401927383,93,265
-2026-11-30,Mon 8:00 PM,Montana State,South Dakota,False,-10.32,-4.50,-4.50,-5.82,-5.82,148.56,146.50,146.50,2.06,68.59,0.17,0.36,7,6,True,DraftKings,2026-11-30T12:21:14Z,401925881,233,147
+2026-11-30,Mon 8:00 PM,Montana State,South Dakota,False,-10.32,-5.50,-4.50,-4.82,-5.82,148.56,147.50,146.50,1.06,68.59,0.17,0.36,7,6,True,DraftKings,2026-11-30T13:51:13Z,401925881,233,147
 2026-11-30,Mon 8:00 PM,Western Illinois,Houston Christian,False,11.81,13.50,14.50,-1.69,-2.69,139.57,135.50,135.50,4.07,66.93,0.86,,4,8,True,DraftKings,2026-11-30T01:17:39Z,401924954,2277,2710
-2026-11-30,Mon 8:00 PM,Chicago State,Evansville,False,10.71,8.50,7.50,2.21,3.21,140.04,132.50,132.50,7.54,64.79,0.83,0.77,6,9,True,DraftKings,2026-11-30T13:21:13Z,401919737,339,2130
-2026-11-30,Mon 9:00 PM,Montana,Arizona State,False,18.98,23.50,23.50,-4.52,-4.52,147.33,141.50,140.50,5.83,68.23,0.96,0.95,7,4,True,DraftKings,2026-11-30T13:21:13Z,401921735,9,149
+2026-11-30,Mon 8:00 PM,Chicago State,Evansville,False,10.71,8.50,7.50,2.21,3.21,140.04,132.50,132.50,7.54,64.79,0.83,0.77,6,9,True,DraftKings,2026-11-30T13:51:13Z,401919737,339,2130
+2026-11-30,Mon 9:00 PM,Montana,Arizona State,False,18.98,22.50,23.50,-3.52,-4.52,147.33,141.50,140.50,5.83,68.23,0.96,0.95,7,4,True,DraftKings,2026-11-30T13:51:13Z,401921735,9,149
 2026-12-01,Tue 10:00 PM,Oregon,UCLA,False,9.98,,,,,150.11,,,,66.72,0.82,,8,7,True,,,401921875,26,2483
 2026-12-01,Tue 10:00 PM,Norfolk State,Seattle U,False,19.33,,,,,142.85,,,,67.43,0.96,,8,7,True,,,401917553,2547,2450
 2026-12-01,Tue 11:00 AM,Southern Indiana,West Georgia,False,0.66,,,,,145.66,,,,72.31,0.52,,6,7,True,,,401917906,2698,88
