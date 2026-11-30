@@ -8,7 +8,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11-30 | Mon 8:00 PM | Montana State | South Dakota | -10.3 | -4.5 | -4.5 | -5.8 | yes |
+| 11-30 | Mon 8:00 PM | Montana State | South Dakota | -10.3 | -5.5 | -4.5 | -4.8 | yes |
 | 11-30 | Mon 6:30 PM | Rider | UConn | +39.9 | +44.5 | +43.5 | -4.6 | yes |
 | 11-30 | Mon 7:30 PM | Southeast Missouri State | Wichita State | +24.1 | +20.5 | +19.5 | +3.6 | yes |
 | 11-30 | Mon 9:00 PM | Montana | Arizona State | +19.0 | +22.5 | +23.5 | -3.5 | yes |
