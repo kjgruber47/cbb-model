@@ -1,0 +1,128 @@
+date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id
+2026-11-30,Mon 6:30 PM,Rider,UConn,False,39.94,44.50,43.50,-4.56,-3.56,138.81,137.50,138.50,1.31,65.04,1.00,,6,8,True,DraftKings,2026-11-30T05:17:38Z,401920687,41,2520
+2026-11-30,Mon 7:00 PM,Florida A&M,Kennesaw State,False,23.75,25.50,24.50,-1.75,-0.75,154.42,156.50,154.50,-2.08,75.44,0.98,,6,6,True,DraftKings,2026-11-30T03:47:39Z,401926789,338,50
+2026-11-30,Mon 7:00 PM,Binghamton,Fairleigh Dickinson,False,1.95,3.50,1.50,-1.55,0.45,135.62,137.50,136.50,-1.88,63.05,0.57,0.58,6,7,True,DraftKings,2026-11-30T02:17:39Z,401911280,161,2066
+2026-11-30,Mon 7:30 PM,Southeast Missouri State,Wichita State,False,24.08,19.50,19.50,4.58,4.58,152.13,150.50,149.50,1.63,70.44,0.99,0.94,7,6,True,DraftKings,2026-11-30T04:17:38Z,401919034,2724,2546
+2026-11-30,Mon 8:00 PM,Lindenwood,Missouri State,False,9.94,7.50,9.50,2.44,0.44,141.60,140.50,141.50,1.10,69.53,0.82,0.75,3,6,True,DraftKings,2026-11-29T22:45:54Z,401928625,2623,2815
+2026-11-30,Mon 8:00 PM,Washington State,Murray State,False,10.07,10.50,9.50,-0.43,0.57,156.36,156.50,156.50,-0.14,72.27,0.82,0.84,7,7,True,DraftKings,2026-11-30T04:17:38Z,401927383,93,265
+2026-11-30,Mon 8:00 PM,Montana State,South Dakota,False,-10.27,-4.50,-4.50,-5.77,-5.77,148.35,146.50,146.50,1.85,68.59,0.18,0.37,7,6,True,DraftKings,2026-11-30T04:17:38Z,401925881,233,147
+2026-11-30,Mon 8:00 PM,Western Illinois,Houston Christian,False,11.91,13.50,14.50,-1.59,-2.59,139.64,135.50,135.50,4.14,66.93,0.86,,4,8,True,DraftKings,2026-11-30T01:17:39Z,401924954,2277,2710
+2026-11-30,Mon 8:00 PM,Chicago State,Evansville,False,10.90,7.50,7.50,3.40,3.40,140.04,132.50,132.50,7.54,64.81,0.84,0.76,6,9,True,DraftKings,2026-11-30T02:47:38Z,401919737,339,2130
+2026-11-30,Mon 9:00 PM,Montana,Arizona State,False,19.13,23.50,23.50,-4.37,-4.37,147.46,142.50,140.50,4.96,68.25,0.96,0.95,7,4,True,DraftKings,2026-11-30T00:47:39Z,401921735,9,149
+2026-12-01,Tue 10:00 PM,Oregon,UCLA,False,9.74,,,,,149.93,,,,66.69,0.81,,8,7,True,,,401921875,26,2483
+2026-12-01,Tue 10:00 PM,Norfolk State,Seattle U,False,20.82,,,,,144.39,,,,67.62,0.97,,8,6,True,,,401917553,2547,2450
+2026-12-01,Tue 11:00 AM,Southern Indiana,West Georgia,False,1.21,,,,,144.97,,,,71.85,0.54,,5,7,True,,,401917906,2698,88
+2026-12-01,Tue 5:00 PM,Boston College,Georgia,False,7.79,,,,,151.64,,,,67.47,0.76,,8,8,False,,,401906785,61,103
+2026-12-01,Tue 6:00 PM,UNC Greensboro,VMI,False,0.31,,,,,152.18,,,,69.24,0.51,,8,6,True,,,401911819,2678,2430
+2026-12-01,Tue 6:30 PM,Columbia,St. John's,False,24.59,,,,,153.62,,,,71.24,0.99,,8,7,True,,,401920683,2599,171
+2026-12-01,Tue 6:30 PM,Villanova,Temple,False,-10.71,,,,,145.28,,,,66.83,0.17,,7,8,True,,,401921778,218,222
+2026-12-01,Tue 7:00 PM,Florida State,Tennessee,False,11.11,,,,,148.41,,,,70.49,0.84,,8,7,True,,,401906854,2633,52
+2026-12-01,Tue 7:00 PM,Mercer,Georgia State,False,2.56,,,,,154.81,,,,69.89,0.59,,7,7,True,,,401929390,2247,2382
+2026-12-01,Tue 7:00 PM,Drexel,Old Dominion,False,5.59,,,,,135.96,,,,63.93,0.69,,7,7,True,,,401926822,295,2182
+2026-12-01,Tue 7:00 PM,Little Rock,Jacksonville State,False,5.98,,,,,148.88,,,,66.01,0.71,,8,6,True,,,401926784,55,2031
+2026-12-01,Tue 7:00 PM,Furman,Troy,False,-1.53,,,,,144.28,,,,65.60,0.44,,8,7,True,,,401926114,2653,231
+2026-12-01,Tue 7:00 PM,Virginia Lynchburg,East Tennessee State,False,57.43,,,,,165.53,,,,76.54,1.00,,6,8,True,,,401926107,2193,3229
+2026-12-01,Tue 7:00 PM,Wofford,La Salle,False,5.53,,,,,157.75,,,,69.25,0.69,,7,7,True,,,401925814,2325,2747
+2026-12-01,Tue 7:00 PM,Iowa,Purdue,False,-3.00,,,,,132.99,,,,59.26,0.39,,8,7,True,,,401921874,2509,2294
+2026-12-01,Tue 7:00 PM,Alabama A&M,Chattanooga,False,10.58,,,,,146.95,,,,66.48,0.83,,7,5,True,,,401920978,236,2010
+2026-12-01,Tue 7:00 PM,Jacksonville,UCF,False,19.78,,,,,151.81,,,,67.81,0.96,,8,6,True,,,401920880,2116,294
+2026-12-01,Tue 7:00 PM,Mercyhurst,West Virginia,False,28.44,,,,,131.45,,,,62.45,1.00,,7,7,True,,,401919830,277,2385
+2026-12-01,Tue 7:00 PM,South Carolina,NC State,False,10.98,,,,,149.46,,,,67.24,0.84,,8,7,True,,,401918962,152,2579
+2026-12-01,Tue 7:00 PM,Auburn,Clemson,False,-2.49,,,,,149.82,,,,66.52,0.41,,8,7,True,,,401918077,228,2
+2026-12-01,Tue 7:00 PM,UAlbany,Penn State,False,22.62,,,,,148.95,,,,68.78,0.98,,8,8,False,,,401917178,213,399
+2026-12-01,Tue 7:00 PM,The Citadel,Charleston Southern,False,3.89,,,,,148.05,,,,69.82,0.64,,8,7,True,,,401911382,2127,2643
+2026-12-01,Tue 7:00 PM,Brown,Rhode Island,False,16.39,,,,,139.72,,,,66.65,0.93,,7,8,True,,,401911313,227,225
+2026-12-01,Tue 7:00 PM,Richmond,East Carolina,False,-4.21,,,,,150.75,,,,69.83,0.35,,7,8,True,,,401911243,151,257
+2026-12-01,Tue 7:00 PM,SE Louisiana,George Washington,False,22.56,,,,,145.60,,,,68.92,0.98,,7,7,True,,,401911213,45,2545
+2026-12-01,Tue 7:00 PM,Boston University,Fordham,False,9.22,,,,,142.56,,,,66.46,0.80,,8,7,True,,,401911203,2230,104
+2026-12-01,Tue 7:00 PM,Pittsburgh,Missouri,False,6.90,,,,,149.77,,,,68.43,0.73,,8,8,False,,,401909710,142,221
+2026-12-01,Tue 7:00 PM,Stonehill,Providence,False,29.33,,,,,142.75,,,,69.36,1.00,,8,6,True,,,401909537,2507,284
+2026-12-01,Tue 7:30 PM,New Haven,Delaware State,False,-0.63,,,,,125.61,,,,63.58,0.48,,6,6,True,,,401927343,2169,2441
+2026-12-01,Tue 7:30 PM,Tennessee Tech,Middle Tennessee,False,-0.93,,,,,161.67,,,,72.62,0.47,,7,7,True,,,401926219,2393,2635
+2026-12-01,Tue 7:30 PM,Belmont,Western Kentucky,False,8.23,,,,,152.83,,,,71.67,0.77,,6,6,True,,,401920762,98,2057
+2026-12-01,Tue 7:30 PM,Arkansas,North Carolina,False,5.14,,,,,152.32,,,,70.53,0.68,,7,7,True,,,401912712,153,8
+2026-12-01,Tue 7:30 PM,Wagner,Marquette,False,29.19,,,,,132.83,,,,66.67,1.00,,8,5,True,,,401909528,269,2681
+2026-12-01,Tue 8:00 PM,Northern Iowa,Kansas,False,27.74,,,,,154.45,,,,70.50,0.99,,8,8,False,,,401909790,2305,2460
+2026-12-01,Tue 8:00 PM,Rutgers,Indiana,False,9.21,,,,,158.24,,,,68.77,0.80,,8,7,True,,,401921873,84,164
+2026-12-01,Tue 8:00 PM,Mississippi Valley State,Michigan,False,38.90,,,,,158.53,,,,72.43,1.00,,8,6,True,,,401925734,130,2400
+2026-12-01,Tue 8:00 PM,Alcorn State,Iowa State,False,44.81,,,,,146.67,,,,71.74,1.00,,7,9,True,,,401925689,66,2016
+2026-12-01,Tue 8:00 PM,Stephen F. Austin,SMU,False,12.51,,,,,152.85,,,,70.58,0.87,,8,5,True,,,401918973,2567,2617
+2026-12-01,Tue 8:00 PM,Pepperdine,Abilene Christian,False,-1.06,,,,,157.22,,,,68.86,0.46,,5,6,True,,,401917969,2000,2492
+2026-12-01,Tue 8:00 PM,North Alabama,DePaul,False,25.68,,,,,137.55,,,,66.31,0.99,,7,4,True,,,401909507,305,2453
+2026-12-01,Tue 8:00 PM,Oral Roberts,Creighton,False,24.58,,,,,153.11,,,,70.44,0.99,,9,6,True,,,401909496,156,198
+2026-12-01,Tue 9:00 PM,Texas,Louisville,False,6.68,,,,,163.40,,,,71.33,0.73,,8,8,False,,,401906870,97,251
+2026-12-01,Tue 9:00 PM,LSU New Orleans,Arizona,False,35.78,,,,,158.31,,,,73.11,1.00,,8,4,True,,,401909744,12,2443
+2026-12-01,Tue 9:00 PM,Wake Forest,LSU,False,9.34,,,,,150.57,,,,70.39,0.80,,8,8,False,,,401909731,99,154
+2026-12-01,Tue 9:00 PM,UT Arlington,Colorado State,False,12.10,,,,,147.68,,,,68.74,0.86,,8,6,True,,,401929177,36,250
+2026-12-01,Tue 9:00 PM,Wisconsin,Northwestern,False,-3.39,,,,,139.71,,,,65.80,0.38,,8,7,True,,,401921876,77,275
+2026-12-01,Tue 9:00 PM,Ole Miss,Virginia Tech,False,-2.24,,,,,149.49,,,,68.98,0.42,,8,7,True,,,401920383,259,145
+2026-12-01,Tue 9:00 PM,Portland,UC Davis,False,3.93,,,,,148.80,,,,70.79,0.64,,7,6,True,,,401911525,302,2501
+2026-12-01,Tue 9:00 PM,Denver,Air Force,False,-2.44,,,,,155.13,,,,71.20,0.41,,7,6,True,,,401911339,2005,2172
+2026-12-01,Tue 9:00 PM,UTEP,Colorado,False,9.27,,,,,140.67,,,,67.64,0.80,,7,7,True,,,401909764,38,2638
+2026-12-01,Tue 9:00 PM,Syracuse,Oklahoma,False,3.52,,,,,150.32,,,,67.62,0.63,,7,7,True,,,401906808,201,183
+2026-12-01,Tue 9:30 PM,Duke,Florida,False,4.29,,,,,154.38,,,,70.03,0.65,,8,7,True,,,401906775,57,150
+2026-12-01,Tue 9:30 PM,Hawai'i,San Diego,False,7.61,,,,,147.91,,,,69.10,0.76,,7,5,True,,,401917555,301,62
+2026-12-01,Tue 9:30 PM,Hofstra,Saint Mary's,False,23.81,,,,,141.25,,,,64.82,0.98,,8,6,True,,,401917554,2608,2275
+2026-12-02,Wed 10:00 PM,UNLV,San Francisco,False,-3.53,,,,,153.40,,,,71.01,0.37,,8,8,False,,,401921066,2539,2439
+2026-12-02,Wed 10:00 PM,Fresno State,Santa Clara,False,13.19,,,,,160.87,,,,72.42,0.88,,9,6,True,,,401917556,2541,278
+2026-12-02,Wed 10:00 PM,Pacific,Nevada,False,12.58,,,,,140.47,,,,65.65,0.87,,7,7,True,,,401911460,2440,279
+2026-12-02,Wed 10:30 PM,Washington,USC,False,11.55,,,,,154.36,,,,70.75,0.85,,8,6,True,,,401921879,30,264
+2026-12-02,Wed 11:00 AM,UMBC,Army,False,3.63,,,,,143.23,,,,69.16,0.63,,8,8,False,,,401912233,349,2378
+2026-12-02,Wed 12:00 PM,Jackson State,Memphis,False,29.11,,,,,159.21,,,,73.27,1.00,,7,7,True,,,401918989,235,2296
+2026-12-02,Wed 6:00 PM,Harvard,New Hampshire,False,-3.04,,,,,127.36,,,,65.23,0.39,,7,7,True,,,401920359,160,108
+2026-12-02,Wed 6:30 PM,Minnesota,Michigan State,False,7.80,,,,,138.13,,,,64.17,0.76,,7,8,True,,,401921877,127,135
+2026-12-02,Wed 6:30 PM,Maryland Eastern Shore,Stony Brook,False,12.75,,,,,129.26,,,,63.19,0.88,,5,7,True,,,401925842,2619,2379
+2026-12-02,Wed 6:30 PM,Robert Morris,IU Indianapolis,False,1.91,,,,,150.29,,,,69.61,0.57,,6,7,True,,,401919205,85,2523
+2026-12-02,Wed 6:30 PM,Massachusetts,Eastern Michigan,False,2.86,,,,,137.50,,,,66.76,0.60,,6,5,True,,,401911037,2199,113
+2026-12-02,Wed 6:30 PM,UMass Lowell,Georgetown,False,16.39,,,,,146.97,,,,68.86,0.93,,8,7,True,,,401909518,46,2349
+2026-12-02,Wed 7:00 PM,UT Martin,Eastern Kentucky,False,-3.13,,,,,141.80,,,,67.27,0.39,,5,6,True,,,401926735,2198,2630
+2026-12-02,Wed 7:00 PM,SIU Edwardsville,Indiana State,False,5.85,,,,,139.20,,,,66.94,0.70,,6,5,True,,,401926146,282,2565
+2026-12-02,Wed 7:00 PM,Winthrop,South Carolina State,False,-3.00,,,,,160.81,,,,75.40,0.39,,7,7,True,,,401925711,2569,2737
+2026-12-02,Wed 7:00 PM,Saint Peter's,Manhattan,False,4.18,,,,,128.12,,,,64.48,0.65,,8,7,True,,,401924780,2363,2612
+2026-12-02,Wed 7:00 PM,Florida Atlantic,Florida International,False,0.84,,,,,166.23,,,,74.87,0.53,,6,5,True,,,401923264,2229,2226
+2026-12-02,Wed 7:00 PM,Valparaiso,UIC,False,5.28,,,,,139.65,,,,65.49,0.68,,6,6,True,,,401922510,82,2674
+2026-12-02,Wed 7:00 PM,Coastal Carolina,Queens University,False,6.81,,,,,161.08,,,,71.39,0.73,,7,8,True,,,401922233,2511,324
+2026-12-02,Wed 7:00 PM,Monmouth,Cincinnati,False,27.00,,,,,144.16,,,,68.88,0.99,,8,7,True,,,401921749,2132,2405
+2026-12-02,Wed 7:00 PM,Loyola Maryland,Dayton,False,19.34,,,,,141.68,,,,67.02,0.96,,7,6,True,,,401921268,2168,2352
+2026-12-02,Wed 7:00 PM,Georgia Southern,South Carolina Upstate,False,-4.44,,,,,151.43,,,,70.96,0.34,,7,9,True,,,401921032,2908,290
+2026-12-02,Wed 7:00 PM,Bucknell,Delaware,False,9.74,,,,,137.27,,,,65.06,0.81,,6,9,True,,,401920907,48,2083
+2026-12-02,Wed 7:00 PM,Navy,NJIT,False,-2.89,,,,,131.26,,,,65.34,0.40,,9,8,False,,,401920870,2885,2426
+2026-12-02,Wed 7:00 PM,UNC Wilmington,Marshall,False,2.16,,,,,155.24,,,,71.00,0.58,,8,7,True,,,401920860,276,350
+2026-12-02,Wed 7:00 PM,Holy Cross,Northeastern,False,13.40,,,,,151.93,,,,71.39,0.89,,8,7,True,,,401920748,111,107
+2026-12-02,Wed 7:00 PM,Campbell,Longwood,False,-2.29,,,,,155.44,,,,70.10,0.42,,6,7,True,,,401920743,2344,2097
+2026-12-02,Wed 7:00 PM,Dartmouth,Davidson,False,19.57,,,,,138.30,,,,66.38,0.96,,7,5,True,,,401920239,2166,159
+2026-12-02,Wed 7:00 PM,George Mason,High Point,False,5.95,,,,,141.46,,,,67.26,0.71,,8,8,False,,,401920078,2272,2244
+2026-12-02,Wed 7:00 PM,Cornell,Long Island University,False,-2.28,,,,,156.12,,,,72.99,0.42,,8,6,True,,,401919810,112358,172
+2026-12-02,Wed 7:00 PM,Youngstown State,Cleveland State,False,-1.79,,,,,148.36,,,,68.37,0.44,,6,7,True,,,401919204,325,2754
+2026-12-02,Wed 7:00 PM,Detroit Mercy,Purdue Fort Wayne,False,11.95,,,,,157.90,,,,70.12,0.86,,6,7,True,,,401919203,2870,2174
+2026-12-02,Wed 7:00 PM,Northern Kentucky,Oakland,False,6.33,,,,,156.25,,,,70.28,0.72,,9,7,True,,,401919202,2473,94
+2026-12-02,Wed 7:00 PM,West Florida,South Florida,False,18.01,,,,,157.28,,,,71.59,0.95,,7,6,True,,,401918997,58,2697
+2026-12-02,Wed 7:00 PM,UL Monroe,Lamar,False,15.57,,,,,154.56,,,,71.63,0.92,,4,7,True,,,401917985,2320,2433
+2026-12-02,Wed 7:00 PM,American University,Maryland,False,14.65,,,,,146.85,,,,67.95,0.91,,8,7,True,,,401912216,120,44
+2026-12-02,Wed 7:00 PM,Toledo,Ohio,False,3.37,,,,,155.08,,,,71.25,0.62,,6,7,True,,,401911038,195,2649
+2026-12-02,Wed 7:00 PM,Buffalo,Western Michigan,False,9.32,,,,,145.69,,,,66.60,0.80,,5,5,True,,,401911036,2711,2084
+2026-12-02,Wed 7:00 PM,Bowling Green,Kent State,False,2.61,,,,,153.48,,,,68.47,0.59,,5,7,True,,,401911035,2309,189
+2026-12-02,Wed 7:00 PM,Central Michigan,Miami (OH),False,15.06,,,,,160.09,,,,70.97,0.91,,5,6,True,,,401911034,193,2117
+2026-12-02,Wed 7:00 PM,Ball State,Akron,False,12.41,,,,,135.69,,,,64.83,0.87,,6,5,True,,,401911033,2006,2050
+2026-12-02,Wed 7:00 PM,Texas Southern,Xavier,False,31.08,,,,,156.82,,,,75.99,1.00,,8,6,True,,,401909546,2752,2640
+2026-12-02,Wed 7:00 PM,Presbyterian,Butler,False,18.79,,,,,153.86,,,,68.44,0.96,,8,6,True,,,401902283,2086,2506
+2026-12-02,Wed 7:15 PM,Kentucky,Virginia,False,11.08,,,,,155.09,,,,68.50,0.84,,9,7,True,,,401920430,258,96
+2026-12-02,Wed 7:15 PM,Vanderbilt,Notre Dame,False,-8.11,,,,,154.31,,,,69.34,0.23,,9,8,False,,,401921647,87,238
+2026-12-02,Wed 7:30 PM,Samford,UAB,False,5.72,,,,,155.96,,,,69.74,0.70,,7,5,True,,,401919022,5,2535
+2026-12-02,Wed 7:45 PM,Bellarmine,Morehead State,False,-1.58,,,,,143.18,,,,61.90,0.44,,7,9,True,,,401920966,2413,91
+2026-12-02,Wed 8:00 PM,Central Arkansas,Houston,False,27.72,,,,,145.51,,,,67.26,0.99,,7,6,True,,,401917921,248,2110
+2026-12-02,Wed 8:00 PM,Louisiana Tech,Texas State,False,13.95,,,,,140.00,,,,65.69,0.90,,8,7,True,,,401928469,326,2348
+2026-12-02,Wed 8:00 PM,Illinois State,Eastern Illinois,False,-17.97,,,,,146.42,,,,65.57,0.05,,7,6,True,,,401926070,2197,2287
+2026-12-02,Wed 8:00 PM,Charleston,Charlotte,False,4.88,,,,,149.36,,,,68.20,0.67,,7,5,True,,,401925822,2429,232
+2026-12-02,Wed 8:00 PM,Houston Christian,Louisiana,False,-1.01,,,,,132.63,,,,64.24,0.46,,5,4,True,,,401924955,309,2277
+2026-12-02,Wed 8:00 PM,UNC Asheville,Lipscomb,False,8.55,,,,,155.93,,,,70.59,0.78,,8,8,False,,,401920710,288,2427
+2026-12-02,Wed 8:00 PM,Chicago State,Murray State,False,26.03,,,,,152.14,,,,70.54,0.99,,7,9,True,,,401919738,93,2130
+2026-12-02,Wed 8:00 PM,Grand Canyon,Oklahoma State,False,4.38,,,,,167.85,,,,75.40,0.65,,7,6,True,,,401911401,197,2253
+2026-12-02,Wed 8:00 PM,Arkansas-Pine Bluff,Saint Louis,False,45.46,,,,,160.57,,,,75.12,1.00,,7,8,True,,,401911256,139,2029
+2026-12-02,Wed 8:30 PM,Ohio State,Nebraska,False,9.84,,,,,151.53,,,,68.11,0.81,,7,7,True,,,401921878,158,194
+2026-12-02,Wed 8:30 PM,Tulane,Southern Miss,False,4.73,,,,,153.01,,,,70.65,0.67,,7,7,True,,,401919008,2572,2655
+2026-12-02,Wed 9:00 PM,California,Utah,False,-5.43,,,,,139.22,,,,66.50,0.31,,6,7,True,,,401918058,254,25
+2026-12-02,Wed 9:00 PM,Austin Peay,Wyoming,False,13.02,,,,,146.21,,,,68.53,0.88,,6,4,True,,,401917955,2751,2046
+2026-12-02,Wed 9:15 PM,Alabama,Miami,False,10.21,,,,,167.33,,,,75.83,0.82,,9,8,False,,,401906763,2390,333
+2026-12-02,Wed 9:15 PM,Stanford,Texas A&M,False,13.84,,,,,153.78,,,,71.39,0.90,,8,8,False,,,401920811,245,24
+2026-12-02,Wed 9:15 PM,Georgia Tech,Mississippi State,False,16.84,,,,,158.88,,,,73.73,0.94,,8,8,False,,,401906795,344,59
