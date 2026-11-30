@@ -64208,3 +64208,9 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-11-30T05:17:38Z,401920687,2026-11-30,2026-11-30T23:30Z,STATUS_SCHEDULED,False,41,UConn Huskies,2520,Rider Broncs,0,0,scoreboard,100,DraftKings,current,-44.5,137.5,,,,,,,CONN -44.5
 2026-11-30T05:17:38Z,401920687,2026-11-30,2026-11-30T23:30Z,STATUS_SCHEDULED,False,41,UConn Huskies,2520,Rider Broncs,0,0,scoreboard,100,DraftKings,close,-44.5,137.5,,,-108.0,-111.0,-117.0,-104.0,CONN -44.5
 2026-11-30T05:17:38Z,401920687,2026-11-30,2026-11-30T23:30Z,STATUS_SCHEDULED,False,41,UConn Huskies,2520,Rider Broncs,0,0,core,100,DraftKings,current,-44.5,137.5,,,-108.0,-111.0,-117.0,-104.0,CONN -44.5
+2026-11-30T05:49:16Z,401920687,2026-11-30,2026-11-30T23:30Z,STATUS_SCHEDULED,False,41,UConn Huskies,2520,Rider Broncs,0,0,scoreboard,100,DraftKings,current,-44.5,138.5,,,,,,,CONN -44.5
+2026-11-30T05:49:16Z,401920687,2026-11-30,2026-11-30T23:30Z,STATUS_SCHEDULED,False,41,UConn Huskies,2520,Rider Broncs,0,0,scoreboard,100,DraftKings,close,-44.5,138.5,,,-108.0,-111.0,-108.0,-111.0,CONN -44.5
+2026-11-30T05:49:16Z,401920687,2026-11-30,2026-11-30T23:30Z,STATUS_SCHEDULED,False,41,UConn Huskies,2520,Rider Broncs,0,0,core,100,DraftKings,current,-44.5,138.5,,,-108.0,-111.0,-108.0,-111.0,CONN -44.5
+2026-11-30T05:49:16Z,401919737,2026-11-30,2026-12-01T01:00Z,STATUS_SCHEDULED,False,339,Evansville Purple Aces,2130,Chicago State Cougars,0,0,scoreboard,100,DraftKings,current,-8.5,132.5,,,,,,,EVAN -8.5
+2026-11-30T05:49:16Z,401919737,2026-11-30,2026-12-01T01:00Z,STATUS_SCHEDULED,False,339,Evansville Purple Aces,2130,Chicago State Cougars,0,0,scoreboard,100,DraftKings,close,-8.5,132.5,-355.0,280.0,-104.0,-117.0,-109.0,-111.0,EVAN -8.5
+2026-11-30T05:49:16Z,401919737,2026-11-30,2026-12-01T01:00Z,STATUS_SCHEDULED,False,339,Evansville Purple Aces,2130,Chicago State Cougars,0,0,core,100,DraftKings,current,-8.5,132.5,-355,280,-104.0,-117.0,-109.0,-111.0,EVAN -8.5
