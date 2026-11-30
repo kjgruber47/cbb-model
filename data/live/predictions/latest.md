@@ -9,15 +9,15 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11-30 | Mon 8:00 PM | Montana State | South Dakota | -10.3 | -4.5 | -4.5 | -5.8 | yes |
+| 11-30 | Mon 6:30 PM | Rider | UConn | +39.9 | +45.5 | +43.5 | -5.6 | yes |
 | 11-30 | Mon 7:30 PM | Southeast Missouri State | Wichita State | +24.1 | +19.5 | +19.5 | +4.6 | yes |
-| 11-30 | Mon 6:30 PM | Rider | UConn | +39.9 | +44.5 | +43.5 | -4.6 | yes |
 | 11-30 | Mon 9:00 PM | Montana | Arizona State | +19.1 | +23.5 | +23.5 | -4.4 | yes |
 | 11-30 | Mon 7:00 PM | Florida A&M | Kennesaw State | +23.7 | +26.5 | +24.5 | -2.8 | yes |
 | 11-30 | Mon 8:00 PM | Lindenwood | Missouri State | +9.9 | +7.5 | +9.5 | +2.4 | yes |
 | 11-30 | Mon 8:00 PM | Chicago State | Evansville | +10.9 | +8.5 | +7.5 | +2.4 | yes |
 | 11-30 | Mon 8:00 PM | Western Illinois | Houston Christian | +11.9 | +13.5 | +14.5 | -1.6 | yes |
 | 11-30 | Mon 7:00 PM | Binghamton | Fairleigh Dickinson | +2.0 | +3.5 | +1.5 | -1.5 | yes |
-| 11-30 | Mon 8:00 PM | Washington State | Murray State | +10.1 | +9.5 | +9.5 | +0.6 | yes |
+| 11-30 | Mon 8:00 PM | Washington State | Murray State | +10.1 | +10.5 | +9.5 | -0.4 | yes |
 
 ## Top 25 by rating
 
