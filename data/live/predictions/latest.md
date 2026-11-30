@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-29 | Sun 3:00 PM | Maryland Eastern Shore | Longwood | +9.7 | +13.5 | +14.5 | -3.8 | yes |
 | 11-30 | Mon 6:30 PM | Rider | UConn | +39.9 | +43.5 | +43.5 | -3.6 | yes |
 | 11-29 | Sun 2:00 PM | West Georgia | South Carolina Upstate | +1.9 | -1.5 | +1.5 | +3.4 | yes |
-| 11-29 | Sun 5:00 PM | Florida Gulf Coast | LSU New Orleans | -0.1 | -3.5 | -1.5 | +3.4 | yes |
+| 11-30 | Mon 8:00 PM | Chicago State | Evansville | +10.9 | +7.5 | +7.5 | +3.4 | yes |
 
 ## Top 25 by rating
 
