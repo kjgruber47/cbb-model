@@ -15116,3 +15116,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-11-30T00:16:49Z,401925830,2026-11-29,North Texas,Drake,True,-1.73,144.68,-1.50,141.50,1.50,140.50,DraftKings,2026-11-29T23:45:54Z
 2026-11-30T00:16:49Z,401911280,2026-11-30,Binghamton,Fairleigh Dickinson,False,1.95,135.62,2.50,137.50,1.50,136.50,DraftKings,2026-11-30T00:15:54Z
 2026-11-30T00:48:19Z,401926789,2026-11-30,Florida A&M,Kennesaw State,False,23.75,154.42,24.50,152.50,24.50,154.50,DraftKings,2026-11-30T00:47:39Z
+2026-11-30T01:18:19Z,401919034,2026-11-30,Southeast Missouri State,Wichita State,False,24.08,152.13,19.50,150.50,19.50,149.50,DraftKings,2026-11-30T01:17:39Z
+2026-11-30T01:18:19Z,401927383,2026-11-30,Washington State,Murray State,False,10.07,156.36,10.50,156.50,9.50,156.50,DraftKings,2026-11-30T01:17:39Z
