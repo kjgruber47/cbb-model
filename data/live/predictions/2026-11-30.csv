@@ -1,7 +1,7 @@
 date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id
 2026-11-30,Mon 6:30 PM,Rider,UConn,False,39.94,44.50,43.50,-4.56,-3.56,138.81,138.50,138.50,0.31,65.04,1.00,,6,8,True,DraftKings,2026-11-30T07:19:16Z,401920687,41,2520
 2026-11-30,Mon 7:00 PM,Florida A&M,Kennesaw State,False,23.75,25.50,24.50,-1.75,-0.75,154.42,156.50,154.50,-2.08,75.44,0.98,,6,6,True,DraftKings,2026-11-30T06:49:16Z,401926789,338,50
-2026-11-30,Mon 7:00 PM,Binghamton,Fairleigh Dickinson,False,1.95,3.50,1.50,-1.55,0.45,135.62,137.50,136.50,-1.88,63.05,0.57,0.58,6,7,True,DraftKings,2026-11-30T02:17:39Z,401911280,161,2066
+2026-11-30,Mon 7:00 PM,Binghamton,Fairleigh Dickinson,False,1.95,3.50,1.50,-1.55,0.45,135.62,136.50,136.50,-0.88,63.05,0.57,0.58,6,7,True,DraftKings,2026-11-30T08:49:15Z,401911280,161,2066
 2026-11-30,Mon 7:30 PM,Southeast Missouri State,Wichita State,False,24.08,19.50,19.50,4.58,4.58,152.13,150.50,149.50,1.63,70.44,0.99,0.94,7,6,True,DraftKings,2026-11-30T04:17:38Z,401919034,2724,2546
 2026-11-30,Mon 8:00 PM,Lindenwood,Missouri State,False,9.94,7.50,9.50,2.44,0.44,141.60,140.50,141.50,1.10,69.53,0.82,0.75,3,6,True,DraftKings,2026-11-29T22:45:54Z,401928625,2623,2815
 2026-11-30,Mon 8:00 PM,Washington State,Murray State,False,10.07,10.50,9.50,-0.43,0.57,156.36,156.50,156.50,-0.14,72.27,0.82,0.84,7,7,True,DraftKings,2026-11-30T04:17:38Z,401927383,93,265
