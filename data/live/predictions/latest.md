@@ -9,11 +9,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-01 | Tue 7:30 PM | Arkansas | North Carolina | +5.4 | -1.5 | +1.5 | +6.9 | yes |
-| 12-01 | Tue 6:30 PM | Columbia | St. John's | +24.5 | +29.5 | +29.5 | -5.0 | yes |
 | 11-30 | Mon 8:00 PM | Montana State | South Dakota | -10.3 | -5.5 | -4.5 | -4.8 | yes |
 | 11-30 | Mon 6:30 PM | Rider | UConn | +39.9 | +44.5 | +43.5 | -4.6 | yes |
 | 12-01 | Tue 7:00 PM | Florida State | Tennessee | +11.0 | +6.5 | +6.5 | +4.5 |  |
 | 12-01 | Tue 7:00 PM | Iowa | Purdue | -3.0 | +1.5 | +1.5 | -4.5 | yes |
+| 12-01 | Tue 6:30 PM | Columbia | St. John's | +24.5 | +28.5 | +29.5 | -4.0 | yes |
 | 11-30 | Mon 7:30 PM | Southeast Missouri State | Wichita State | +24.1 | +20.5 | +19.5 | +3.6 | yes |
 | 11-30 | Mon 9:00 PM | Montana | Arizona State | +19.0 | +22.5 | +23.5 | -3.5 | yes |
 | 11-30 | Mon 8:00 PM | Chicago State | Evansville | +10.7 | +7.5 | +7.5 | +3.2 | yes |
