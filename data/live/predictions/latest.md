@@ -8,17 +8,17 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-01 | Tue 9:00 PM | Denver | Air Force | -2.7 | +2.5 | +1.5 | -5.2 | yes |
 | 11-30 | Mon 8:00 PM | Montana State | South Dakota | -10.3 | -5.5 | -4.5 | -4.8 | yes |
 | 12-01 | Tue 7:00 PM | Florida State | Tennessee | +11.0 | +6.5 | +6.5 | +4.5 |  |
 | 12-01 | Tue 7:00 PM | Iowa | Purdue | -3.0 | +1.5 | +1.5 | -4.5 | yes |
 | 12-01 | Tue 8:00 PM | Pepperdine | Abilene Christian | -1.1 | -5.5 | -5.5 | +4.4 | yes |
+| 12-01 | Tue 9:00 PM | Denver | Air Force | -2.7 | +1.5 | +1.5 | -4.2 | yes |
 | 12-01 | Tue 6:30 PM | Columbia | St. John's | +24.5 | +28.5 | +29.5 | -4.0 | yes |
 | 12-01 | Tue 7:30 PM | Arkansas | North Carolina | +5.4 | +1.5 | +1.5 | +3.9 | yes |
 | 12-01 | Tue 7:00 PM | Brown | Rhode Island | +16.3 | +12.5 | +14.5 | +3.8 | yes |
 | 11-30 | Mon 7:30 PM | Southeast Missouri State | Wichita State | +24.1 | +20.5 | +19.5 | +3.6 | yes |
-| 12-01 | Tue 9:00 PM | UT Arlington | Colorado State | +12.2 | +15.5 | +12.5 | -3.3 | yes |
 | 12-01 | Tue 6:00 PM | UNC Greensboro | VMI | +0.3 | +3.5 | +3.5 | -3.2 | yes |
+| 11-30 | Mon 8:00 PM | Chicago State | Evansville | +10.7 | +7.5 | +7.5 | +3.2 | yes |
 | 12-01 | Tue 9:00 PM | Wisconsin | Northwestern | -3.4 | -6.5 | -6.5 | +3.1 | yes |
 | 12-01 | Tue 5:00 PM | Boston College | Georgia | +7.8 | +10.5 | +10.5 | -2.7 |  |
 | 11-30 | Mon 6:30 PM | Rider | UConn | +39.9 | +42.5 | +43.5 | -2.6 | yes |
