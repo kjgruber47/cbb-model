@@ -1,5 +1,5 @@
-last_run_utc: 2026-11-30T23:25:35Z
+last_run_utc: 2026-11-30T23:55:36Z
 snapshot: ok
-prediction: FAILED: KeyError: "None of [Index(['game_id', 'season', 'season_type', 'game_date', 'game_date_time',\n       'team_id', 'team_location', 'team_home_away', 'team_score', 'fgm',\n       'fga', 'fg3m', 'fg3a', 
-loop_snapshots_ok: 7
+prediction: ok
+loop_snapshots_ok: 8
 loop_failures: 0
