@@ -13,14 +13,14 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 11-30 | Mon 8:00 PM | Montana State | South Dakota | -10.3 | -4.5 | -4.5 | -5.8 | yes |
 | 11-29 | Sun 7:30 PM | Norfolk State | Washington | +27.2 | +21.5 | +22.5 | +5.7 | yes |
 | 11-29 | Sun 1:00 PM | Memphis | Dayton (N) | -10.6 | -5.5 | -6.5 | -5.1 | yes |
-| 11-30 | Mon 7:30 PM | Southeast Missouri State | Wichita State | +24.1 | +19.5 | +19.5 | +4.6 | yes |
+| 11-30 | Mon 6:30 PM | Rider | UConn | +39.9 | +44.5 | +43.5 | -4.6 | yes |
 | 11-30 | Mon 9:00 PM | Montana | Arizona State | +19.1 | +23.5 | +23.5 | -4.4 | yes |
 | 11-29 | Sun 1:00 PM | Dartmouth | App State | +11.9 | +7.5 | +11.5 | +4.4 | yes |
 | 11-29 | Sun 4:00 PM | William & Mary | James Madison | +9.6 | +5.5 | +6.5 | +4.1 | yes |
 | 11-29 | Sun 4:00 PM | Hampton | American University | +11.6 | +7.5 | +9.5 | +4.1 | yes |
 | 11-29 | Sun 3:00 PM | Tennessee State | Oklahoma State | +27.3 | +23.5 | +24.5 | +3.8 | yes |
 | 11-29 | Sun 3:00 PM | Maryland Eastern Shore | Longwood | +9.7 | +13.5 | +14.5 | -3.8 | yes |
-| 11-30 | Mon 6:30 PM | Rider | UConn | +39.9 | +43.5 | +43.5 | -3.6 | yes |
+| 11-30 | Mon 7:30 PM | Southeast Missouri State | Wichita State | +24.1 | +20.5 | +19.5 | +3.6 | yes |
 | 11-29 | Sun 2:00 PM | West Georgia | South Carolina Upstate | +1.9 | -1.5 | +1.5 | +3.4 | yes |
 | 11-30 | Mon 8:00 PM | Chicago State | Evansville | +10.9 | +7.5 | +7.5 | +3.4 | yes |
 
