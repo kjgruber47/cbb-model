@@ -3,11 +3,11 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-11-30,Mon 7:00 PM,Florida A&M,Kennesaw State,False,23.86,24.50,24.50,-0.64,-0.64,154.23,155.50,154.50,-1.27,75.42,0.98,0.96,6,6,True,Draft Kings,2026-11-30T17:22:34Z,401926789,338,50
 2026-11-30,Mon 7:00 PM,Binghamton,Fairleigh Dickinson,False,1.91,3.50,1.50,-1.59,0.41,135.39,137.50,136.50,-2.11,63.05,0.57,0.59,6,7,True,Draft Kings,2026-11-30T17:22:34Z,401911280,161,2066
 2026-11-30,Mon 7:30 PM,Southeast Missouri State,Wichita State,False,24.14,20.50,19.50,3.64,4.64,152.28,151.50,149.50,0.78,70.41,0.99,0.94,7,6,True,Draft Kings,2026-11-30T16:52:34Z,401919034,2724,2546
-2026-11-30,Mon 8:00 PM,Lindenwood,Missouri State,False,9.87,7.50,9.50,2.37,0.37,141.89,140.50,141.50,1.39,69.53,0.82,0.75,3,6,True,Draft Kings,2026-11-30T15:22:34Z,401928625,2623,2815
+2026-11-30,Mon 8:00 PM,Lindenwood,Missouri State,False,9.87,8.50,9.50,1.37,0.37,141.89,140.50,141.50,1.39,69.53,0.82,0.76,3,6,True,Draft Kings,2026-11-30T18:52:34Z,401928625,2623,2815
 2026-11-30,Mon 8:00 PM,Washington State,Murray State,False,10.12,10.50,9.50,-0.38,0.62,156.53,158.50,156.50,-1.97,72.35,0.82,0.81,7,7,True,Draft Kings,2026-11-30T18:22:34Z,401927383,93,265
-2026-11-30,Mon 8:00 PM,Montana State,South Dakota,False,-10.32,-5.50,-4.50,-4.82,-5.82,148.56,146.50,146.50,2.06,68.59,0.17,0.34,7,6,True,Draft Kings,2026-11-30T17:52:34Z,401925881,233,147
+2026-11-30,Mon 8:00 PM,Montana State,South Dakota,False,-10.32,-5.50,-4.50,-4.82,-5.82,148.56,146.50,146.50,2.06,68.59,0.17,0.34,7,6,True,Draft Kings,2026-11-30T18:52:34Z,401925881,233,147
 2026-11-30,Mon 8:00 PM,Western Illinois,Houston Christian,False,11.81,13.50,14.50,-1.69,-2.69,139.57,136.50,135.50,3.07,66.93,0.86,0.88,4,8,True,Draft Kings,2026-11-30T17:52:34Z,401924954,2277,2710
-2026-11-30,Mon 8:00 PM,Chicago State,Evansville,False,10.71,7.50,7.50,3.21,3.21,140.04,133.50,132.50,6.54,64.79,0.83,0.75,6,9,True,Draft Kings,2026-11-30T15:22:34Z,401919737,339,2130
+2026-11-30,Mon 8:00 PM,Chicago State,Evansville,False,10.71,7.50,7.50,3.21,3.21,140.04,133.50,132.50,6.54,64.79,0.83,0.75,6,9,True,Draft Kings,2026-11-30T18:52:34Z,401919737,339,2130
 2026-11-30,Mon 9:00 PM,Montana,Arizona State,False,18.98,22.50,23.50,-3.52,-4.52,147.33,141.50,140.50,5.83,68.23,0.96,0.95,7,4,True,Draft Kings,2026-11-30T17:22:34Z,401921735,9,149
 2026-12-01,Tue 10:00 PM,Oregon,UCLA,False,9.98,,,,,150.11,,,,66.72,0.82,,8,7,True,,,401921875,26,2483
 2026-12-01,Tue 10:00 PM,Norfolk State,Seattle U,False,19.33,,,,,142.85,,,,67.43,0.96,,8,7,True,,,401917553,2547,2450
@@ -35,12 +35,12 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-01,Tue 7:00 PM,Richmond,East Carolina,False,-4.13,,,,,150.76,,,,69.79,0.35,,7,8,True,,,401911243,151,257
 2026-12-01,Tue 7:00 PM,SE Louisiana,George Washington,False,22.45,,,,,145.65,,,,68.92,0.98,,7,7,True,,,401911213,45,2545
 2026-12-01,Tue 7:00 PM,Boston University,Fordham,False,9.12,,,,,142.49,,,,66.49,0.80,,8,7,True,,,401911203,2230,104
-2026-12-01,Tue 7:00 PM,Pittsburgh,Missouri,False,6.91,5.50,5.50,1.41,1.41,149.83,151.50,151.50,-1.67,68.48,0.74,,8,8,False,Draft Kings,2026-11-30T18:22:34Z,401909710,142,221
+2026-12-01,Tue 7:00 PM,Pittsburgh,Missouri,False,6.91,5.50,5.50,1.41,1.41,149.83,151.50,151.50,-1.67,68.48,0.74,,8,8,False,Draft Kings,2026-11-30T18:52:34Z,401909710,142,221
 2026-12-01,Tue 7:00 PM,Stonehill,Providence,False,29.22,,,,,142.19,,,,69.27,1.00,,8,6,True,,,401909537,2507,284
 2026-12-01,Tue 7:30 PM,New Haven,Delaware State,False,-0.54,,,,,125.40,,,,63.50,0.48,,6,6,True,,,401927343,2169,2441
 2026-12-01,Tue 7:30 PM,Tennessee Tech,Middle Tennessee,False,-0.90,,,,,161.63,,,,72.57,0.47,,7,7,True,,,401926219,2393,2635
 2026-12-01,Tue 7:30 PM,Belmont,Western Kentucky,False,8.37,,,,,152.86,,,,71.68,0.78,,6,6,True,,,401920762,98,2057
-2026-12-01,Tue 7:30 PM,Arkansas,North Carolina,False,5.36,,,,,152.32,,,,70.54,0.69,,7,7,True,,,401912712,153,8
+2026-12-01,Tue 7:30 PM,Arkansas,North Carolina,False,5.36,1.50,1.50,3.86,3.86,152.32,152.50,152.50,-0.18,70.54,0.69,,7,7,True,Draft Kings,2026-11-30T18:52:34Z,401912712,153,8
 2026-12-01,Tue 7:30 PM,Wagner,Marquette,False,29.21,,,,,132.88,,,,66.68,1.00,,8,5,True,,,401909528,269,2681
 2026-12-01,Tue 8:00 PM,Northern Iowa,Kansas,False,27.86,,,,,154.45,,,,70.51,0.99,,8,8,False,,,401909790,2305,2460
 2026-12-01,Tue 8:00 PM,Rutgers,Indiana,False,9.17,,,,,157.63,,,,68.77,0.80,,8,7,True,,,401921873,84,164
@@ -50,7 +50,7 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-01,Tue 8:00 PM,Pepperdine,Abilene Christian,False,-1.10,,,,,157.21,,,,68.89,0.46,,5,6,True,,,401917969,2000,2492
 2026-12-01,Tue 8:00 PM,North Alabama,DePaul,False,25.62,,,,,137.41,,,,66.26,0.99,,7,4,True,,,401909507,305,2453
 2026-12-01,Tue 8:00 PM,Oral Roberts,Creighton,False,24.48,,,,,153.17,,,,70.46,0.99,,9,6,True,,,401909496,156,198
-2026-12-01,Tue 9:00 PM,Texas,Louisville,False,6.52,4.50,4.50,2.02,2.02,163.54,162.50,162.50,1.04,71.25,0.72,,8,8,False,Draft Kings,2026-11-30T18:22:34Z,401906870,97,251
+2026-12-01,Tue 9:00 PM,Texas,Louisville,False,6.52,4.50,4.50,2.02,2.02,163.54,162.50,162.50,1.04,71.25,0.72,,8,8,False,Draft Kings,2026-11-30T18:52:34Z,401906870,97,251
 2026-12-01,Tue 9:00 PM,LSU New Orleans,Arizona,False,36.62,,,,,161.64,,,,73.19,1.00,,8,5,True,,,401909744,12,2443
 2026-12-01,Tue 9:00 PM,Wake Forest,LSU,False,9.24,,,,,150.39,,,,70.39,0.80,,8,8,False,,,401909731,99,154
 2026-12-01,Tue 9:00 PM,UT Arlington,Colorado State,False,12.16,,,,,147.81,,,,68.71,0.87,,8,6,True,,,401929177,36,250
