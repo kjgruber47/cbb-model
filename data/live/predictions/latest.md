@@ -20,9 +20,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-01 | Tue 6:00 PM | UNC Greensboro | VMI | +0.3 | +3.5 | +3.5 | -3.2 | yes |
 | 11-30 | Mon 8:00 PM | Chicago State | Evansville | +10.7 | +7.5 | +7.5 | +3.2 | yes |
 | 12-01 | Tue 9:00 PM | Wisconsin | Northwestern | -3.4 | -6.5 | -6.5 | +3.1 | yes |
-| 12-01 | Tue 5:00 PM | Boston College | Georgia | +7.8 | +10.5 | +10.5 | -2.7 |  |
 | 11-30 | Mon 6:30 PM | Rider | UConn | +39.9 | +42.5 | +43.5 | -2.6 | yes |
 | 12-01 | Tue 7:00 PM | South Carolina | NC State | +11.0 | +8.5 | +8.5 | +2.5 | yes |
+| 12-01 | Tue 10:00 PM | Oregon | UCLA | +10.0 | +12.5 | +11.5 | -2.5 | yes |
 
 ## Top 25 by rating
 
