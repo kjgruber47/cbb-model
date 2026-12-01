@@ -14,15 +14,15 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-02 | Wed 8:00 PM | Central Arkansas | Houston | +27.8 | +33.5 | +33.5 | -5.7 | yes |
 | 12-01 | Tue 7:00 PM | Florida State | Tennessee | +11.0 | +5.5 | +6.5 | +5.5 |  |
 | 12-01 | Tue 7:00 PM | Iowa | Purdue | -3.0 | +2.5 | +1.5 | -5.5 | yes |
-| 12-02 | Wed 7:00 PM | Dartmouth | Davidson | +19.0 | +13.5 | +13.5 | +5.5 | yes |
 | 12-01 | Tue 7:00 PM | UAlbany | Penn State | +22.4 | +17.5 | +21.5 | +4.9 |  |
+| 12-02 | Wed 10:00 PM | UNLV | San Francisco | -3.4 | +1.5 | +1.5 | -4.9 |  |
+| 12-02 | Wed 7:00 PM | Dartmouth | Davidson | +19.0 | +14.5 | +13.5 | +4.5 | yes |
+| 12-02 | Wed 7:00 PM | UNC Wilmington | Marshall | +2.0 | -2.5 | -2.5 | +4.5 | yes |
 | 12-01 | Tue 7:30 PM | Wagner | Marquette | +29.1 | +33.5 | +37.5 | -4.4 | yes |
 | 12-01 | Tue 7:00 PM | SE Louisiana | George Washington | +22.5 | +18.5 | +20.5 | +4.0 | yes |
 | 12-01 | Tue 9:00 PM | Ole Miss | Virginia Tech | -2.3 | +1.5 | -1.5 | -3.8 | yes |
 | 12-02 | Wed 9:15 PM | Alabama | Miami | +10.2 | +6.5 | +6.5 | +3.7 |  |
 | 12-02 | Wed 6:30 PM | Robert Morris | IU Indianapolis | +1.0 | +4.5 | +4.5 | -3.5 | yes |
-| 12-01 | Tue 8:00 PM | Pepperdine | Abilene Christian | -1.1 | -4.5 | -5.5 | +3.4 | yes |
-| 12-02 | Wed 9:15 PM | Georgia Tech | Mississippi State | +16.8 | +13.5 | +14.5 | +3.3 |  |
 
 ## Top 25 by rating
 
