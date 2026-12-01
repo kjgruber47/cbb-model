@@ -9,20 +9,20 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-01 | Tue 7:30 PM | Wagner | Marquette | +29.1 | +36.5 | +37.5 | -7.4 | yes |
+| 12-01 | Tue 9:00 PM | Denver | Air Force | -2.7 | +4.5 | +1.5 | -7.2 | yes |
 | 12-01 | Tue 7:30 PM | Arkansas | North Carolina | +5.4 | -1.5 | +1.5 | +6.9 | yes |
-| 12-01 | Tue 9:00 PM | Denver | Air Force | -2.7 | +3.5 | +1.5 | -6.2 | yes |
 | 12-01 | Tue 7:00 PM | Florida State | Tennessee | +11.0 | +5.5 | +6.5 | +5.5 |  |
 | 12-01 | Tue 7:00 PM | Brown | Rhode Island | +16.3 | +11.5 | +14.5 | +4.8 | yes |
 | 12-01 | Tue 7:00 PM | Iowa | Purdue | -3.0 | +1.5 | +1.5 | -4.5 | yes |
-| 12-01 | Tue 8:00 PM | Pepperdine | Abilene Christian | -1.1 | -5.5 | -5.5 | +4.4 | yes |
+| 12-01 | Tue 7:00 PM | SE Louisiana | George Washington | +22.5 | +18.5 | +20.5 | +4.0 | yes |
 | 12-01 | Tue 9:00 PM | Ole Miss | Virginia Tech | -2.3 | +1.5 | -1.5 | -3.8 | yes |
+| 12-01 | Tue 8:00 PM | Pepperdine | Abilene Christian | -1.1 | -4.5 | -5.5 | +3.4 | yes |
+| 12-01 | Tue 9:30 PM | Hawai'i | San Diego | +7.7 | +4.5 | +6.5 | +3.2 | yes |
 | 12-01 | Tue 9:00 PM | Wisconsin | Northwestern | -3.4 | -6.5 | -6.5 | +3.1 | yes |
 | 12-01 | Tue 6:30 PM | Columbia | St. John's | +24.5 | +27.5 | +29.5 | -3.0 | yes |
-| 12-01 | Tue 7:00 PM | UAlbany | Penn State | +22.4 | +19.5 | +21.5 | +2.9 |  |
+| 12-01 | Tue 11:00 AM | Southern Indiana | West Georgia | +0.7 | +3.5 | +3.5 | -2.8 | yes |
 | 12-01 | Tue 8:00 PM | Northern Iowa | Kansas | +27.8 | +30.5 | +33.5 | -2.7 |  |
 | 12-01 | Tue 7:00 PM | South Carolina | NC State | +11.0 | +8.5 | +8.5 | +2.5 | yes |
-| 12-01 | Tue 7:00 PM | Little Rock | Jacksonville State | +5.9 | +3.5 | +3.5 | +2.4 | yes |
-| 12-01 | Tue 8:00 PM | Mississippi Valley State | Michigan | +39.1 | +41.5 | +44.5 | -2.4 | yes |
 
 ## Top 25 by rating
 
