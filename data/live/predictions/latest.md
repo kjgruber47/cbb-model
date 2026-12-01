@@ -16,13 +16,13 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-01 | Tue 7:00 PM | Iowa | Purdue | -3.0 | +1.5 | +1.5 | -4.5 | yes |
 | 12-01 | Tue 9:00 PM | Ole Miss | Virginia Tech | -2.3 | +1.5 | -1.5 | -3.8 | yes |
 | 12-01 | Tue 8:00 PM | Pepperdine | Abilene Christian | -1.1 | -4.5 | -5.5 | +3.4 | yes |
+| 12-01 | Tue 9:00 PM | Wisconsin | Northwestern | -3.4 | -6.5 | -6.5 | +3.1 | yes |
 | 12-01 | Tue 6:30 PM | Columbia | St. John's | +24.5 | +27.5 | +29.5 | -3.0 | yes |
 | 12-01 | Tue 8:00 PM | Northern Iowa | Kansas | +27.8 | +30.5 | +33.5 | -2.7 |  |
 | 12-01 | Tue 7:00 PM | South Carolina | NC State | +11.0 | +8.5 | +8.5 | +2.5 | yes |
 | 12-01 | Tue 7:00 PM | Little Rock | Jacksonville State | +5.9 | +3.5 | +3.5 | +2.4 | yes |
 | 12-01 | Tue 8:00 PM | Mississippi Valley State | Michigan | +39.1 | +41.5 | +44.5 | -2.4 | yes |
 | 12-01 | Tue 8:00 PM | Rutgers | Indiana | +9.2 | +11.5 | +11.5 | -2.3 | yes |
-| 12-01 | Tue 7:00 PM | Stonehill | Providence | +29.2 | +31.5 | +32.5 | -2.3 | yes |
 
 ## Top 25 by rating
 
