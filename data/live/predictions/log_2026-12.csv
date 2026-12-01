@@ -433,3 +433,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-01T12:00:28Z,401917378,2026-12-03,UC Santa Barbara,Cal State Bakersfield,False,-12.80,149.97,,,,,,
 2026-12-01T12:30:28Z,401921778,2026-12-01,Villanova,Temple,False,-10.73,145.23,-8.50,146.50,-9.50,144.50,DraftKings,2026-12-01T12:29:42Z
 2026-12-01T12:30:28Z,401921876,2026-12-01,Wisconsin,Northwestern,False,-3.44,139.86,-6.50,138.50,-6.50,137.50,DraftKings,2026-12-01T12:29:42Z
+2026-12-01T13:00:29Z,401929177,2026-12-01,UT Arlington,Colorado State,False,12.18,147.76,13.50,152.50,12.50,153.50,DraftKings,2026-12-01T12:59:43Z
