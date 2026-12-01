@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-01 | Tue 7:00 PM | Little Rock | Jacksonville State | +5.9 | +3.5 | +3.5 | +2.4 | yes |
 | 12-01 | Tue 8:00 PM | Mississippi Valley State | Michigan | +39.1 | +41.5 | +44.5 | -2.4 | yes |
 | 12-01 | Tue 8:00 PM | Rutgers | Indiana | +9.2 | +11.5 | +11.5 | -2.3 | yes |
-| 12-01 | Tue 6:00 PM | UNC Greensboro | VMI | +0.3 | +2.5 | +3.5 | -2.2 | yes |
+| 12-01 | Tue 7:00 PM | Stonehill | Providence | +29.2 | +31.5 | +32.5 | -2.3 | yes |
 
 ## Top 25 by rating
 

@@ -303,3 +303,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-01T10:58:55Z,401917178,2026-12-01,UAlbany,Penn State,False,22.44,148.90,20.50,151.50,21.50,149.50,DraftKings,2026-12-01T10:58:07Z
 2026-12-01T10:58:55Z,401911203,2026-12-01,Boston University,Fordham,False,9.12,142.49,9.50,143.50,8.50,142.50,DraftKings,2026-12-01T10:58:07Z
 2026-12-01T10:58:55Z,401909537,2026-12-01,Stonehill,Providence,False,29.22,142.19,30.50,143.50,32.50,143.50,DraftKings,2026-12-01T10:58:07Z
+2026-12-01T11:28:55Z,401909537,2026-12-01,Stonehill,Providence,False,29.22,142.19,31.50,143.50,32.50,143.50,DraftKings,2026-12-01T11:28:07Z
