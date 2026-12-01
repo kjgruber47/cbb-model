@@ -8,8 +8,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-01 | Tue 9:00 PM | Denver | Air Force | -2.7 | +4.5 | +1.5 | -7.2 | yes |
 | 12-01 | Tue 7:30 PM | Arkansas | North Carolina | +5.4 | -1.5 | +1.5 | +6.9 | yes |
-| 12-01 | Tue 9:00 PM | Denver | Air Force | -2.7 | +3.5 | +1.5 | -6.2 | yes |
 | 12-01 | Tue 7:00 PM | Brown | Rhode Island | +16.3 | +10.5 | +14.5 | +5.8 | yes |
 | 12-01 | Tue 7:00 PM | Florida State | Tennessee | +11.0 | +5.5 | +6.5 | +5.5 |  |
 | 12-01 | Tue 7:30 PM | Wagner | Marquette | +29.1 | +34.5 | +37.5 | -5.4 | yes |
@@ -19,10 +19,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-01 | Tue 8:00 PM | Pepperdine | Abilene Christian | -1.1 | -4.5 | -5.5 | +3.4 | yes |
 | 12-01 | Tue 6:00 PM | UNC Greensboro | VMI | +0.3 | +3.5 | +3.5 | -3.2 | yes |
 | 12-01 | Tue 9:00 PM | Wisconsin | Northwestern | -3.4 | -6.5 | -6.5 | +3.1 | yes |
-| 12-01 | Tue 6:30 PM | Columbia | St. John's | +24.5 | +27.5 | +29.5 | -3.0 | yes |
 | 12-01 | Tue 7:00 PM | UAlbany | Penn State | +22.4 | +19.5 | +21.5 | +2.9 |  |
 | 12-01 | Tue 11:00 AM | Southern Indiana | West Georgia | +0.7 | +3.5 | +3.5 | -2.8 | yes |
 | 12-01 | Tue 7:00 PM | South Carolina | NC State | +11.0 | +8.5 | +8.5 | +2.5 | yes |
+| 12-01 | Tue 7:30 PM | Tennessee Tech | Middle Tennessee | -1.0 | -3.5 | -2.5 | +2.5 | yes |
 
 ## Top 25 by rating
 
