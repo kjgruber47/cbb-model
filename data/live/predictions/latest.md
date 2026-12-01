@@ -11,6 +11,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-01 | Tue 7:30 PM | Arkansas | North Carolina | +5.4 | -1.5 | +1.5 | +6.9 | yes |
 | 11-30 | Mon 8:00 PM | Montana State | South Dakota | -10.3 | -4.5 | -4.5 | -5.8 | yes |
 | 12-01 | Tue 7:00 PM | Florida State | Tennessee | +11.0 | +5.5 | +6.5 | +5.5 |  |
+| 12-01 | Tue 8:00 PM | Northern Iowa | Kansas | +27.9 | +32.5 | +33.5 | -4.6 |  |
 | 11-30 | Mon 7:30 PM | Southeast Missouri State | Wichita State | +24.1 | +19.5 | +19.5 | +4.6 | yes |
 | 12-01 | Tue 7:00 PM | Iowa | Purdue | -3.0 | +1.5 | +1.5 | -4.5 | yes |
 | 12-01 | Tue 8:00 PM | Pepperdine | Abilene Christian | -1.1 | -5.5 | -5.5 | +4.4 | yes |
@@ -22,7 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-01 | Tue 9:00 PM | Wisconsin | Northwestern | -3.4 | -6.5 | -6.5 | +3.1 | yes |
 | 11-30 | Mon 6:30 PM | Rider | UConn | +39.9 | +42.5 | +43.5 | -2.6 | yes |
 | 12-01 | Tue 7:00 PM | South Carolina | NC State | +11.0 | +8.5 | +8.5 | +2.5 | yes |
-| 12-01 | Tue 10:00 PM | Oregon | UCLA | +10.0 | +12.5 | +11.5 | -2.5 | yes |
 
 ## Top 25 by rating
 
