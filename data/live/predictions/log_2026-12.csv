@@ -275,3 +275,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-01T05:27:22Z,401913418,2026-12-03,Idaho State,Southern Utah,False,1.48,152.36,,,,,,
 2026-12-01T05:27:22Z,401913420,2026-12-03,Weber State,Utah Tech,False,7.84,160.03,,,,,,
 2026-12-01T05:27:22Z,401917378,2026-12-03,UC Santa Barbara,Cal State Bakersfield,False,-12.79,150.01,,,,,,
+2026-12-01T05:57:19Z,401925689,2026-12-01,Alcorn State,Iowa State,False,44.48,146.68,42.50,150.50,42.50,150.50,DraftKings,2026-12-01T05:56:11Z
+2026-12-01T05:57:19Z,401918973,2026-12-01,Stephen F. Austin,SMU,False,12.40,152.94,12.50,150.50,12.50,150.50,DraftKings,2026-12-01T05:56:11Z
