@@ -1,4 +1,4 @@
-# Predictions for Monday, November 30, 2026
+# Predictions for Tuesday, December 1, 2026
 
 Ratings fit on 1301 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -10,19 +10,19 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-01 | Tue 7:30 PM | Wagner | Marquette | +29.2 | +37.5 | +37.5 | -8.3 | yes |
 | 12-01 | Tue 7:30 PM | Arkansas | North Carolina | +5.4 | -1.5 | +1.5 | +6.9 | yes |
-| 11-30 | Mon 8:00 PM | Montana State | South Dakota | -10.3 | -4.5 | -4.5 | -5.8 | yes |
 | 12-01 | Tue 7:00 PM | Florida State | Tennessee | +11.0 | +5.5 | +6.5 | +5.5 |  |
 | 12-01 | Tue 8:00 PM | Mississippi Valley State | Michigan | +39.1 | +44.5 | +44.5 | -5.4 | yes |
 | 12-01 | Tue 9:00 PM | Denver | Air Force | -2.7 | +2.5 | +1.5 | -5.2 | yes |
 | 12-01 | Tue 7:00 PM | Brown | Rhode Island | +16.3 | +11.5 | +14.5 | +4.8 | yes |
-| 11-30 | Mon 7:30 PM | Southeast Missouri State | Wichita State | +24.1 | +19.5 | +19.5 | +4.6 | yes |
 | 12-01 | Tue 7:00 PM | Iowa | Purdue | -3.0 | +1.5 | +1.5 | -4.5 | yes |
 | 12-01 | Tue 8:00 PM | Pepperdine | Abilene Christian | -1.1 | -5.5 | -5.5 | +4.4 | yes |
 | 12-01 | Tue 9:00 PM | Ole Miss | Virginia Tech | -2.2 | +1.5 | -1.5 | -3.7 | yes |
 | 12-01 | Tue 7:00 PM | Stonehill | Providence | +29.2 | +32.5 | +32.5 | -3.3 | yes |
-| 11-30 | Mon 8:00 PM | Chicago State | Evansville | +10.7 | +7.5 | +7.5 | +3.2 | yes |
 | 12-01 | Tue 10:00 PM | Norfolk State | Seattle U | +19.3 | +22.5 | +20.5 | -3.2 | yes |
 | 12-01 | Tue 9:00 PM | Wisconsin | Northwestern | -3.4 | -6.5 | -6.5 | +3.1 | yes |
+| 12-01 | Tue 6:30 PM | Columbia | St. John's | +24.5 | +27.5 | +29.5 | -3.0 | yes |
+| 12-01 | Tue 8:00 PM | Northern Iowa | Kansas | +27.9 | +30.5 | +33.5 | -2.6 |  |
+| 12-01 | Tue 7:00 PM | South Carolina | NC State | +11.0 | +8.5 | +8.5 | +2.5 | yes |
 
 ## Top 25 by rating
 
