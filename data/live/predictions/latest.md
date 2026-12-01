@@ -14,15 +14,15 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-01 | Tue 7:00 PM | Florida State | Tennessee | +11.0 | +5.5 | +6.5 | +5.5 |  |
 | 12-01 | Tue 7:30 PM | Wagner | Marquette | +29.1 | +34.5 | +37.5 | -5.4 | yes |
 | 12-01 | Tue 7:00 PM | Iowa | Purdue | -3.0 | +1.5 | +1.5 | -4.5 | yes |
+| 12-01 | Tue 7:00 PM | SE Louisiana | George Washington | +22.5 | +18.5 | +20.5 | +4.0 | yes |
 | 12-01 | Tue 7:00 PM | UAlbany | Penn State | +22.4 | +18.5 | +21.5 | +3.9 |  |
 | 12-01 | Tue 9:00 PM | Ole Miss | Virginia Tech | -2.3 | +1.5 | -1.5 | -3.8 | yes |
+| 12-02 | Wed 9:15 PM | Alabama | Miami | +10.2 | +6.5 | +6.5 | +3.7 |  |
 | 12-01 | Tue 8:00 PM | Pepperdine | Abilene Christian | -1.1 | -4.5 | -5.5 | +3.4 | yes |
-| 12-01 | Tue 6:00 PM | UNC Greensboro | VMI | +0.3 | +3.5 | +3.5 | -3.2 | yes |
-| 12-01 | Tue 7:00 PM | SE Louisiana | George Washington | +22.5 | +19.5 | +20.5 | +3.0 | yes |
 | 12-01 | Tue 6:30 PM | Columbia | St. John's | +24.5 | +27.5 | +29.5 | -3.0 | yes |
 | 12-01 | Tue 11:00 AM | Southern Indiana | West Georgia | +0.7 | +3.5 | +3.5 | -2.8 | yes |
+| 12-02 | Wed 6:30 PM | Minnesota | Michigan State | +7.8 | +10.5 | +10.5 | -2.7 | yes |
 | 12-01 | Tue 7:00 PM | South Carolina | NC State | +11.0 | +8.5 | +8.5 | +2.5 | yes |
-| 12-01 | Tue 7:30 PM | Tennessee Tech | Middle Tennessee | -1.0 | -3.5 | -2.5 | +2.5 | yes |
 
 ## Top 25 by rating
 
