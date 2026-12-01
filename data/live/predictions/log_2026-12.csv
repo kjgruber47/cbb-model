@@ -614,3 +614,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-01T21:32:11Z,401919008,2026-12-02,Tulane,Southern Miss,False,2.84,152.16,2.50,152.50,2.50,152.50,Draft Kings,2026-12-01T21:31:24Z
 2026-12-01T21:32:11Z,401917955,2026-12-02,Austin Peay,Wyoming,False,15.33,145.17,14.50,146.50,14.50,146.50,Draft Kings,2026-12-01T21:31:24Z
 2026-12-01T21:32:11Z,401920811,2026-12-02,Stanford,Texas A&M,False,13.43,153.67,11.50,153.50,12.50,151.50,Draft Kings,2026-12-01T21:31:24Z
+2026-12-01T21:34:09Z,401926219,2026-12-01,Tennessee Tech,Middle Tennessee,False,-0.97,161.37,-2.50,164.50,-2.50,165.50,Draft Kings,2026-12-01T21:33:07Z
