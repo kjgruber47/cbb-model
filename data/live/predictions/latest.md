@@ -18,11 +18,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-02 | Wed 8:00 PM | Louisiana Tech | Texas State | +14.0 | +9.5 | +12.5 | +4.5 | yes |
 | 12-02 | Wed 7:00 PM | Bucknell | Delaware | +9.8 | +5.5 | +7.5 | +4.3 | yes |
 | 12-02 | Wed 7:00 PM | American University | Maryland | +14.3 | +18.5 | +19.5 | -4.2 |  |
-| 12-02 | Wed 7:00 PM | Texas Southern | Xavier | +32.5 | +36.5 | +36.5 | -4.0 | yes |
+| 12-03 | Thu 10:00 PM | Cal Poly | Cal State Northridge | +1.8 | +5.5 | +5.5 | -3.7 | yes |
 | 12-02 | Wed 7:00 PM | Cornell | Long Island University | -2.1 | +1.5 | -1.5 | -3.6 | yes |
 | 12-02 | Wed 9:15 PM | Georgia Tech | Mississippi State | +17.1 | +13.5 | +14.5 | +3.6 |  |
 | 12-02 | Wed 7:15 PM | Vanderbilt | Notre Dame | -8.0 | -4.5 | -7.5 | -3.5 |  |
-| 12-02 | Wed 7:00 PM | Youngstown State | Cleveland State | -1.7 | +1.5 | +1.5 | -3.2 | yes |
+| 12-03 | Thu 9:00 PM | Weber State | Utah Tech | +7.8 | +4.5 | +4.5 | +3.3 | yes |
 
 ## Top 25 by rating
 
