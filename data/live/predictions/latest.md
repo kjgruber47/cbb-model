@@ -14,15 +14,15 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-02 | Wed 7:00 PM | UNC Wilmington | Marshall | +2.0 | -3.5 | -2.5 | +5.5 | yes |
 | 12-02 | Wed 8:00 PM | Central Arkansas | Houston | +27.8 | +32.5 | +33.5 | -4.7 | yes |
 | 12-02 | Wed 7:00 PM | Dartmouth | Davidson | +19.0 | +14.5 | +13.5 | +4.5 | yes |
+| 12-02 | Wed 7:00 PM | American University | Maryland | +14.2 | +18.5 | +19.5 | -4.3 |  |
 | 12-02 | Wed 7:00 PM | Texas Southern | Xavier | +32.6 | +36.5 | +36.5 | -3.9 | yes |
 | 12-02 | Wed 9:15 PM | Alabama | Miami | +10.2 | +6.5 | +6.5 | +3.7 |  |
-| 12-02 | Wed 7:15 PM | Kentucky | Virginia | +11.0 | +14.5 | +13.5 | -3.5 | yes |
-| 12-02 | Wed 7:00 PM | American University | Maryland | +14.2 | +17.5 | +19.5 | -3.3 |  |
 | 12-02 | Wed 9:15 PM | Georgia Tech | Mississippi State | +16.8 | +13.5 | +14.5 | +3.3 |  |
 | 12-02 | Wed 7:00 PM | Youngstown State | Cleveland State | -1.8 | +1.5 | +1.5 | -3.3 | yes |
 | 12-02 | Wed 8:00 PM | Chicago State | Murray State | +25.3 | +28.5 | +28.5 | -3.2 |  |
 | 12-02 | Wed 7:00 PM | Bucknell | Delaware | +9.7 | +6.5 | +7.5 | +3.2 | yes |
 | 12-02 | Wed 7:00 PM | Coastal Carolina | Queens University | +6.5 | +3.5 | +3.5 | +3.0 |  |
+| 12-02 | Wed 6:30 PM | UMass Lowell | Georgetown | +16.7 | +19.5 | +20.5 | -2.8 |  |
 
 ## Top 25 by rating
 
