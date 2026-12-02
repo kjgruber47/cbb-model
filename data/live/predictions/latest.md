@@ -9,8 +9,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-02 | Wed 9:00 PM | California | Utah | -5.6 | +1.5 | -1.5 | -7.1 | yes |
-| 12-02 | Wed 6:30 PM | Maryland Eastern Shore | Stony Brook | +13.4 | +19.5 | +20.5 | -6.1 | yes |
 | 12-02 | Wed 7:00 PM | UNC Wilmington | Marshall | +2.0 | -3.5 | -2.5 | +5.5 | yes |
+| 12-02 | Wed 6:30 PM | Maryland Eastern Shore | Stony Brook | +13.4 | +18.5 | +20.5 | -5.1 | yes |
 | 12-02 | Wed 10:00 PM | UNLV | San Francisco | -3.4 | +1.5 | +1.5 | -4.9 |  |
 | 12-02 | Wed 8:00 PM | Central Arkansas | Houston | +27.8 | +32.5 | +33.5 | -4.7 | yes |
 | 12-02 | Wed 7:00 PM | Dartmouth | Davidson | +19.0 | +14.5 | +13.5 | +4.5 | yes |
@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-02 | Wed 7:00 PM | Youngstown State | Cleveland State | -1.8 | +1.5 | +1.5 | -3.3 | yes |
 | 12-02 | Wed 7:00 PM | Bucknell | Delaware | +9.7 | +6.5 | +7.5 | +3.2 | yes |
 | 12-02 | Wed 8:00 PM | Arkansas-Pine Bluff | Saint Louis | +44.7 | +41.5 | +44.5 | +3.2 |  |
-| 12-02 | Wed 7:00 PM | Coastal Carolina | Queens University | +6.5 | +3.5 | +3.5 | +3.0 |  |
 | 12-02 | Wed 6:30 PM | UMass Lowell | Georgetown | +16.7 | +19.5 | +20.5 | -2.8 |  |
+| 12-02 | Wed 8:00 PM | Houston Christian | Louisiana | -1.2 | +1.5 | +1.5 | -2.7 | yes |
 
 ## Top 25 by rating
 

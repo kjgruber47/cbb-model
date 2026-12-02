@@ -915,3 +915,6 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-02T11:07:20Z,401919204,2026-12-02,Youngstown State,Cleveland State,False,-1.79,148.14,1.50,145.50,1.50,146.50,Draft Kings,2026-12-02T11:06:27Z
 2026-12-02T11:07:20Z,401920710,2026-12-02,UNC Asheville,Lipscomb,False,8.79,155.95,6.50,157.50,8.50,160.50,Draft Kings,2026-12-02T11:06:27Z
 2026-12-02T11:07:20Z,401911256,2026-12-02,Arkansas-Pine Bluff,Saint Louis,False,44.69,160.70,41.50,163.50,44.50,163.50,Draft Kings,2026-12-02T11:06:27Z
+2026-12-02T11:37:20Z,401920359,2026-12-02,Harvard,New Hampshire,False,-2.88,127.30,-3.50,131.50,-4.50,132.50,Draft Kings,2026-12-02T11:36:27Z
+2026-12-02T11:37:20Z,401925842,2026-12-02,Maryland Eastern Shore,Stony Brook,False,13.38,130.55,18.50,130.50,20.50,129.50,Draft Kings,2026-12-02T11:36:27Z
+2026-12-02T11:37:20Z,401922233,2026-12-02,Coastal Carolina,Queens University,False,6.49,160.53,4.50,158.50,3.50,155.50,Draft Kings,2026-12-02T11:36:27Z
