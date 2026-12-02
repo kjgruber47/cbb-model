@@ -9,7 +9,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-02 | Wed 9:00 PM | California | Utah | -5.5 | +1.5 | -1.5 | -7.0 | yes |
-| 12-02 | Wed 10:00 PM | UNLV | San Francisco | -3.5 | +1.5 | +1.5 | -5.0 |  |
 | 12-02 | Wed 7:00 PM | Navy | NJIT | -2.4 | +2.5 | -1.5 | -4.9 |  |
 | 12-02 | Wed 7:00 PM | Dartmouth | Davidson | +19.1 | +14.5 | +13.5 | +4.6 | yes |
 | 12-02 | Wed 7:00 PM | UNC Wilmington | Marshall | +2.0 | -2.5 | -2.5 | +4.5 | yes |
@@ -23,6 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-03 | Thu 10:00 PM | Cal Poly | Cal State Northridge | +1.8 | +5.5 | +5.5 | -3.7 | yes |
 | 12-02 | Wed 7:00 PM | Cornell | Long Island University | -2.1 | +1.5 | -1.5 | -3.6 | yes |
 | 12-02 | Wed 9:15 PM | Georgia Tech | Mississippi State | +17.1 | +13.5 | +14.5 | +3.6 |  |
+| 12-02 | Wed 7:15 PM | Vanderbilt | Notre Dame | -8.0 | -4.5 | -7.5 | -3.5 |  |
 
 ## Top 25 by rating
 
