@@ -10,8 +10,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-02 | Wed 9:00 PM | California | Utah | -5.6 | +1.5 | -1.5 | -7.1 | yes |
 | 12-02 | Wed 6:30 PM | Maryland Eastern Shore | Stony Brook | +13.4 | +19.5 | +20.5 | -6.1 | yes |
-| 12-02 | Wed 10:00 PM | UNLV | San Francisco | -3.4 | +2.5 | +1.5 | -5.9 |  |
 | 12-02 | Wed 7:00 PM | UNC Wilmington | Marshall | +2.0 | -3.5 | -2.5 | +5.5 | yes |
+| 12-02 | Wed 10:00 PM | UNLV | San Francisco | -3.4 | +1.5 | +1.5 | -4.9 |  |
 | 12-02 | Wed 8:00 PM | Central Arkansas | Houston | +27.8 | +32.5 | +33.5 | -4.7 | yes |
 | 12-02 | Wed 7:00 PM | Dartmouth | Davidson | +19.0 | +14.5 | +13.5 | +4.5 | yes |
 | 12-02 | Wed 7:00 PM | American University | Maryland | +14.2 | +18.5 | +19.5 | -4.3 |  |
