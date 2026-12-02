@@ -1,4 +1,4 @@
-# Predictions for Tuesday, December 1, 2026
+# Predictions for Wednesday, December 2, 2026
 
 Ratings fit on 1310 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -9,20 +9,20 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-02 | Wed 9:00 PM | California | Utah | -5.6 | +1.5 | -1.5 | -7.1 | yes |
-| 12-01 | Tue 7:30 PM | Arkansas | North Carolina | +5.4 | -1.5 | +1.5 | +6.9 | yes |
-| 12-01 | Tue 9:00 PM | Denver | Air Force | -2.7 | +3.5 | +1.5 | -6.2 | yes |
 | 12-02 | Wed 6:30 PM | Maryland Eastern Shore | Stony Brook | +13.4 | +19.5 | +20.5 | -6.1 | yes |
 | 12-02 | Wed 10:00 PM | UNLV | San Francisco | -3.4 | +2.5 | +1.5 | -5.9 |  |
-| 12-01 | Tue 7:00 PM | Brown | Rhode Island | +16.3 | +10.5 | +14.5 | +5.8 | yes |
-| 12-01 | Tue 7:00 PM | Florida State | Tennessee | +11.0 | +5.5 | +6.5 | +5.5 |  |
-| 12-01 | Tue 7:00 PM | Iowa | Purdue | -3.0 | +2.5 | +1.5 | -5.5 | yes |
 | 12-02 | Wed 7:00 PM | UNC Wilmington | Marshall | +2.0 | -3.5 | -2.5 | +5.5 | yes |
 | 12-02 | Wed 8:00 PM | Central Arkansas | Houston | +27.8 | +32.5 | +33.5 | -4.7 | yes |
 | 12-02 | Wed 7:00 PM | Dartmouth | Davidson | +19.0 | +14.5 | +13.5 | +4.5 | yes |
-| 12-01 | Tue 7:30 PM | Wagner | Marquette | +29.1 | +33.5 | +37.5 | -4.4 | yes |
 | 12-02 | Wed 7:00 PM | Texas Southern | Xavier | +32.6 | +36.5 | +36.5 | -3.9 | yes |
-| 12-01 | Tue 7:00 PM | UAlbany | Penn State | +22.4 | +18.5 | +21.5 | +3.9 |  |
-| 12-01 | Tue 9:00 PM | Ole Miss | Virginia Tech | -2.3 | +1.5 | -1.5 | -3.8 | yes |
+| 12-02 | Wed 9:15 PM | Alabama | Miami | +10.2 | +6.5 | +6.5 | +3.7 |  |
+| 12-02 | Wed 7:15 PM | Kentucky | Virginia | +11.0 | +14.5 | +13.5 | -3.5 | yes |
+| 12-02 | Wed 7:00 PM | American University | Maryland | +14.2 | +17.5 | +19.5 | -3.3 |  |
+| 12-02 | Wed 9:15 PM | Georgia Tech | Mississippi State | +16.8 | +13.5 | +14.5 | +3.3 |  |
+| 12-02 | Wed 7:00 PM | Youngstown State | Cleveland State | -1.8 | +1.5 | +1.5 | -3.3 | yes |
+| 12-02 | Wed 8:00 PM | Chicago State | Murray State | +25.3 | +28.5 | +28.5 | -3.2 |  |
+| 12-02 | Wed 7:00 PM | Bucknell | Delaware | +9.7 | +6.5 | +7.5 | +3.2 | yes |
+| 12-02 | Wed 7:00 PM | Coastal Carolina | Queens University | +6.5 | +3.5 | +3.5 | +3.0 |  |
 
 ## Top 25 by rating
 
