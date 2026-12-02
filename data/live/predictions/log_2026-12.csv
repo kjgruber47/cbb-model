@@ -1028,3 +1028,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-02T12:37:19Z,401923264,2026-12-02,Florida Atlantic,Florida International,False,0.87,165.97,1.50,164.50,1.50,168.50,Draft Kings,2026-12-02T12:36:26Z
 2026-12-02T12:37:19Z,401919204,2026-12-02,Youngstown State,Cleveland State,False,-1.70,148.14,1.50,146.50,1.50,146.50,Draft Kings,2026-12-02T12:36:26Z
 2026-12-02T12:37:19Z,401920811,2026-12-02,Stanford,Texas A&M,False,13.28,153.76,11.50,155.50,12.50,151.50,Draft Kings,2026-12-02T12:36:26Z
+2026-12-02T12:38:52Z,401926735,2026-12-02,UT Martin,Eastern Kentucky,False,-3.05,141.77,-3.50,145.50,-4.50,148.50,DraftKings,2026-12-02T12:37:59Z
