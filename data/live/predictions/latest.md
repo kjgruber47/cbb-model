@@ -8,21 +8,21 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-02 | Wed 9:00 PM | California | Utah | -5.5 | +1.5 | -1.5 | -7.0 | yes |
+| 12-02 | Wed 7:00 PM | Dartmouth | Davidson | +19.1 | +13.5 | +13.5 | +5.6 | yes |
 | 12-02 | Wed 7:00 PM | UNC Wilmington | Marshall | +2.0 | -3.5 | -2.5 | +5.5 | yes |
 | 12-02 | Wed 6:30 PM | Maryland Eastern Shore | Stony Brook | +13.3 | +18.5 | +20.5 | -5.2 | yes |
 | 12-02 | Wed 10:00 PM | UNLV | San Francisco | -3.5 | +1.5 | +1.5 | -5.0 |  |
 | 12-02 | Wed 8:00 PM | Central Arkansas | Houston | +27.8 | +32.5 | +33.5 | -4.7 | yes |
-| 12-02 | Wed 7:00 PM | Dartmouth | Davidson | +19.1 | +14.5 | +13.5 | +4.6 | yes |
-| 12-02 | Wed 9:15 PM | Alabama | Miami | +10.0 | +5.5 | +6.5 | +4.5 |  |
 | 12-02 | Wed 7:00 PM | American University | Maryland | +14.3 | +18.5 | +19.5 | -4.2 |  |
-| 12-02 | Wed 9:00 PM | California | Utah | -5.5 | -1.5 | -1.5 | -4.0 | yes |
 | 12-02 | Wed 7:00 PM | Texas Southern | Xavier | +32.5 | +36.5 | +36.5 | -4.0 | yes |
 | 12-02 | Wed 9:15 PM | Georgia Tech | Mississippi State | +17.1 | +13.5 | +14.5 | +3.6 |  |
+| 12-02 | Wed 9:15 PM | Alabama | Miami | +10.0 | +6.5 | +6.5 | +3.5 |  |
 | 12-02 | Wed 8:00 PM | Louisiana Tech | Texas State | +14.0 | +10.5 | +12.5 | +3.5 | yes |
 | 12-02 | Wed 7:00 PM | Bucknell | Delaware | +9.8 | +6.5 | +7.5 | +3.3 | yes |
 | 12-02 | Wed 7:00 PM | Youngstown State | Cleveland State | -1.7 | +1.5 | +1.5 | -3.2 | yes |
-| 12-02 | Wed 8:00 PM | Arkansas-Pine Bluff | Saint Louis | +44.6 | +41.5 | +44.5 | +3.1 |  |
 | 12-02 | Wed 6:00 PM | Harvard | New Hampshire | -2.8 | -5.5 | -4.5 | +2.7 | yes |
+| 12-02 | Wed 8:00 PM | Houston Christian | Louisiana | -1.2 | +1.5 | +1.5 | -2.7 | yes |
 
 ## Top 25 by rating
 
