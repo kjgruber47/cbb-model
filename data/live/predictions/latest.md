@@ -8,10 +8,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-02 | Wed 6:30 PM | Maryland Eastern Shore | Stony Brook | +13.4 | +20.5 | +20.5 | -7.1 | yes |
 | 12-02 | Wed 9:00 PM | California | Utah | -5.6 | +1.5 | -1.5 | -7.1 | yes |
 | 12-01 | Tue 7:30 PM | Arkansas | North Carolina | +5.4 | -1.5 | +1.5 | +6.9 | yes |
 | 12-01 | Tue 9:00 PM | Denver | Air Force | -2.7 | +3.5 | +1.5 | -6.2 | yes |
+| 12-02 | Wed 6:30 PM | Maryland Eastern Shore | Stony Brook | +13.4 | +19.5 | +20.5 | -6.1 | yes |
 | 12-01 | Tue 7:00 PM | Brown | Rhode Island | +16.3 | +10.5 | +14.5 | +5.8 | yes |
 | 12-02 | Wed 8:00 PM | Central Arkansas | Houston | +27.8 | +33.5 | +33.5 | -5.7 | yes |
 | 12-01 | Tue 7:00 PM | Florida State | Tennessee | +11.0 | +5.5 | +6.5 | +5.5 |  |
