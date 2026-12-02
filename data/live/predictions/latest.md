@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-02 | Wed 7:00 PM | Bucknell | Delaware | +9.8 | +6.5 | +7.5 | +3.3 | yes |
 | 12-02 | Wed 7:00 PM | Youngstown State | Cleveland State | -1.7 | +1.5 | +1.5 | -3.2 | yes |
 | 12-02 | Wed 8:00 PM | Arkansas-Pine Bluff | Saint Louis | +44.6 | +41.5 | +44.5 | +3.1 |  |
-| 12-02 | Wed 6:30 PM | UMass Lowell | Georgetown | +16.8 | +19.5 | +20.5 | -2.7 |  |
+| 12-02 | Wed 6:00 PM | Harvard | New Hampshire | -2.8 | -5.5 | -4.5 | +2.7 | yes |
 
 ## Top 25 by rating
 
