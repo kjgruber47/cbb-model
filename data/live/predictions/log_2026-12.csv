@@ -1024,3 +1024,7 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-02T12:07:19Z,401925832,2026-12-04,Bradley,North Texas,False,9.63,128.89,,,,,,
 2026-12-02T12:07:19Z,401921099,2026-12-04,Sam Houston,Rice,False,-3.06,156.41,,,,,,
 2026-12-02T12:07:19Z,401925899,2026-12-04,Florida A&M,Norfolk State,True,3.07,143.76,,,,,,
+2026-12-02T12:37:19Z,401921066,2026-12-02,UNLV,San Francisco,False,-3.51,154.00,1.50,151.50,1.50,151.50,Draft Kings,2026-12-02T12:36:26Z
+2026-12-02T12:37:19Z,401923264,2026-12-02,Florida Atlantic,Florida International,False,0.87,165.97,1.50,164.50,1.50,168.50,Draft Kings,2026-12-02T12:36:26Z
+2026-12-02T12:37:19Z,401919204,2026-12-02,Youngstown State,Cleveland State,False,-1.70,148.14,1.50,146.50,1.50,146.50,Draft Kings,2026-12-02T12:36:26Z
+2026-12-02T12:37:19Z,401920811,2026-12-02,Stanford,Texas A&M,False,13.28,153.76,11.50,155.50,12.50,151.50,Draft Kings,2026-12-02T12:36:26Z
