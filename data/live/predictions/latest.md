@@ -9,14 +9,14 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-02 | Wed 9:00 PM | California | Utah | -5.5 | +1.5 | -1.5 | -7.0 | yes |
-| 12-02 | Wed 8:00 PM | Central Arkansas | Houston | +27.8 | +32.5 | +33.5 | -4.7 | yes |
+| 12-02 | Wed 8:00 PM | Louisiana Tech | Texas State | +14.0 | +8.5 | +12.5 | +5.5 | yes |
 | 12-02 | Wed 7:00 PM | Dartmouth | Davidson | +19.1 | +14.5 | +13.5 | +4.6 | yes |
 | 12-02 | Wed 7:00 PM | UNC Wilmington | Marshall | +2.0 | -2.5 | -2.5 | +4.5 | yes |
 | 12-02 | Wed 9:15 PM | Alabama | Miami | +10.0 | +5.5 | +6.5 | +4.5 |  |
-| 12-02 | Wed 8:00 PM | Louisiana Tech | Texas State | +14.0 | +9.5 | +12.5 | +4.5 | yes |
 | 12-02 | Wed 7:00 PM | American University | Maryland | +14.3 | +18.5 | +19.5 | -4.2 |  |
 | 12-02 | Wed 7:00 PM | Texas Southern | Xavier | +32.5 | +36.5 | +36.5 | -4.0 | yes |
 | 12-02 | Wed 7:00 PM | Navy | NJIT | -2.4 | +1.5 | -1.5 | -3.9 |  |
+| 12-02 | Wed 8:00 PM | Central Arkansas | Houston | +27.8 | +31.5 | +33.5 | -3.7 | yes |
 | 12-03 | Thu 10:00 PM | Cal Poly | Cal State Northridge | +1.8 | +5.5 | +5.5 | -3.7 | yes |
 | 12-02 | Wed 6:00 PM | Harvard | New Hampshire | -2.8 | -6.5 | -4.5 | +3.7 | yes |
 | 12-02 | Wed 8:00 PM | Houston Christian | Louisiana | -1.2 | +2.5 | +1.5 | -3.7 | yes |
