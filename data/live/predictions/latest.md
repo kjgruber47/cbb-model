@@ -1,4 +1,4 @@
-# Predictions for Wednesday, December 2, 2026
+# Predictions for Thursday, December 3, 2026
 
 Ratings fit on 1363 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -8,21 +8,21 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-02 | Wed 8:00 PM | Louisiana Tech | Texas State | +14.0 | +8.5 | +12.5 | +5.5 | yes |
-| 12-02 | Wed 7:00 PM | Dartmouth | Davidson | +19.1 | +14.5 | +13.5 | +4.6 | yes |
-| 12-02 | Wed 7:00 PM | UNC Wilmington | Marshall | +2.0 | -2.5 | -2.5 | +4.5 | yes |
-| 12-02 | Wed 9:15 PM | Alabama | Miami | +10.0 | +5.5 | +6.5 | +4.5 |  |
+| 12-05 | Sat 3:00 PM | Washington | Utah | -3.6 | +3.5 | +2.5 | -7.1 | yes |
 | 12-03 | Thu 7:00 PM | Coppin State | VCU | +28.2 | +32.5 | +32.5 | -4.3 | yes |
-| 12-02 | Wed 7:00 PM | American University | Maryland | +14.3 | +18.5 | +19.5 | -4.2 |  |
-| 12-02 | Wed 9:00 PM | California | Utah | -5.5 | -1.5 | -1.5 | -4.0 | yes |
 | 12-03 | Thu 8:00 PM | Missouri State | Arkansas State | +6.5 | +10.5 | +9.5 | -4.0 | yes |
-| 12-02 | Wed 7:00 PM | Texas Southern | Xavier | +32.5 | +36.5 | +36.5 | -4.0 | yes |
-| 12-02 | Wed 7:00 PM | Navy | NJIT | -2.4 | +1.5 | -1.5 | -3.9 |  |
-| 12-02 | Wed 8:00 PM | Central Arkansas | Houston | +27.8 | +31.5 | +33.5 | -3.7 | yes |
-| 12-02 | Wed 6:00 PM | Harvard | New Hampshire | -2.8 | -6.5 | -4.5 | +3.7 | yes |
-| 12-02 | Wed 8:00 PM | Houston Christian | Louisiana | -1.2 | +2.5 | +1.5 | -3.7 | yes |
-| 12-02 | Wed 7:00 PM | Cornell | Long Island University | -2.1 | +1.5 | -1.5 | -3.6 | yes |
-| 12-02 | Wed 8:30 PM | Ohio State | Nebraska | +9.9 | +6.5 | +8.5 | +3.4 | yes |
+| 12-03 | Thu 8:00 PM | Wright State | Milwaukee | -6.4 | -3.5 | -4.5 | -2.9 | yes |
+| 12-03 | Thu 6:00 PM | Western Illinois | Indiana | +34.7 | +37.5 | +35.5 | -2.8 |  |
+| 12-03 | Thu 10:00 PM | Cal Poly | Cal State Northridge | +1.8 | +4.5 | +5.5 | -2.7 | yes |
+| 12-03 | Thu 9:00 PM | Weber State | Utah Tech | +7.8 | +5.5 | +4.5 | +2.3 | yes |
+| 12-03 | Thu 9:30 PM | UC Santa Barbara | Cal State Bakersfield | -12.8 | -10.5 | -10.5 | -2.3 | yes |
+| 12-03 | Thu 10:00 PM | Sacramento State | Cal State Fullerton | +8.6 | +6.5 | +7.5 | +2.1 | yes |
+| 12-03 | Thu 8:00 PM | UC Davis | North Dakota State | +2.8 | +4.5 | +4.5 | -1.7 |  |
+| 12-03 | Thu 7:00 PM | South Dakota | North Florida | +3.0 | +1.5 | +1.5 | +1.5 | yes |
+| 12-03 | Thu 10:00 PM | Utah Valley | Long Beach State | -5.0 | -6.5 | -5.5 | +1.5 | yes |
+| 12-03 | Thu 10:30 PM | California Baptist | UC San Diego | +11.2 | +12.5 | +13.5 | -1.3 | yes |
+| 12-03 | Thu 8:30 PM | Idaho State | Southern Utah | +1.5 | +2.5 | +3.5 | -1.0 | yes |
+| 12-03 | Thu 7:00 PM | Binghamton | Le Moyne | +3.4 | +2.5 | +3.5 | +0.9 |  |
 
 ## Top 25 by rating
 
