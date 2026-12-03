@@ -14,11 +14,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-03 | Thu 8:00 PM | Wright State | Milwaukee | -6.4 | -3.5 | -4.5 | -2.9 | yes |
 | 12-03 | Thu 6:00 PM | Western Illinois | Indiana | +34.7 | +37.5 | +35.5 | -2.8 |  |
 | 12-03 | Thu 10:00 PM | Cal Poly | Cal State Northridge | +1.8 | +4.5 | +5.5 | -2.7 | yes |
+| 12-03 | Thu 8:00 PM | UC Davis | North Dakota State | +2.8 | +5.5 | +4.5 | -2.7 |  |
 | 12-03 | Thu 9:00 PM | Weber State | Utah Tech | +7.8 | +5.5 | +4.5 | +2.3 | yes |
 | 12-03 | Thu 7:00 PM | Coppin State | VCU | +28.2 | +30.5 | +32.5 | -2.3 | yes |
 | 12-03 | Thu 10:00 PM | Sacramento State | Cal State Fullerton | +8.6 | +6.5 | +7.5 | +2.1 | yes |
 | 12-04 | Fri 7:00 PM | UConn | Illinois (N) | +7.6 | +5.5 | +5.5 | +2.1 | yes |
-| 12-03 | Thu 8:00 PM | UC Davis | North Dakota State | +2.8 | +4.5 | +4.5 | -1.7 |  |
 | 12-03 | Thu 8:00 PM | Montana | Northern Arizona | +3.2 | +1.5 | +2.5 | +1.7 | yes |
 | 12-03 | Thu 7:00 PM | South Dakota | North Florida | +3.0 | +1.5 | +1.5 | +1.5 | yes |
 | 12-03 | Thu 10:00 PM | Utah Valley | Long Beach State | -5.0 | -6.5 | -5.5 | +1.5 | yes |
