@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-03 | Thu 8:00 PM | Montana | Northern Arizona | +3.2 | +1.5 | +2.5 | +1.7 | yes |
 | 12-03 | Thu 7:00 PM | South Dakota | North Florida | +3.0 | +1.5 | +1.5 | +1.5 | yes |
 | 12-03 | Thu 10:00 PM | Utah Valley | Long Beach State | -5.0 | -6.5 | -5.5 | +1.5 | yes |
-| 12-03 | Thu 10:00 PM | UC Riverside | UC Irvine | +10.8 | +9.5 | +11.5 | +1.3 | yes |
+| 12-03 | Thu 10:30 PM | California Baptist | UC San Diego | +11.2 | +12.5 | +13.5 | -1.3 | yes |
 
 ## Top 25 by rating
 
