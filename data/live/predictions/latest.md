@@ -12,6 +12,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-02 | Wed 7:00 PM | Dartmouth | Davidson | +19.1 | +14.5 | +13.5 | +4.6 | yes |
 | 12-02 | Wed 7:00 PM | UNC Wilmington | Marshall | +2.0 | -2.5 | -2.5 | +4.5 | yes |
 | 12-02 | Wed 9:15 PM | Alabama | Miami | +10.0 | +5.5 | +6.5 | +4.5 |  |
+| 12-03 | Thu 7:00 PM | Coppin State | VCU | +28.2 | +32.5 | +32.5 | -4.3 | yes |
 | 12-02 | Wed 7:00 PM | American University | Maryland | +14.3 | +18.5 | +19.5 | -4.2 |  |
 | 12-02 | Wed 9:00 PM | California | Utah | -5.5 | -1.5 | -1.5 | -4.0 | yes |
 | 12-02 | Wed 7:00 PM | Texas Southern | Xavier | +32.5 | +36.5 | +36.5 | -4.0 | yes |
@@ -22,7 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-02 | Wed 8:00 PM | Houston Christian | Louisiana | -1.2 | +2.5 | +1.5 | -3.7 | yes |
 | 12-02 | Wed 7:00 PM | Cornell | Long Island University | -2.1 | +1.5 | -1.5 | -3.6 | yes |
 | 12-02 | Wed 8:30 PM | Ohio State | Nebraska | +9.9 | +6.5 | +8.5 | +3.4 | yes |
-| 12-02 | Wed 7:00 PM | Bucknell | Delaware | +9.8 | +6.5 | +7.5 | +3.3 | yes |
 
 ## Top 25 by rating
 
