@@ -17,12 +17,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-03 | Thu 9:00 PM | Weber State | Utah Tech | +7.8 | +5.5 | +4.5 | +2.3 | yes |
 | 12-03 | Thu 9:30 PM | UC Santa Barbara | Cal State Bakersfield | -12.8 | -10.5 | -10.5 | -2.3 | yes |
 | 12-03 | Thu 10:00 PM | Sacramento State | Cal State Fullerton | +8.6 | +6.5 | +7.5 | +2.1 | yes |
+| 12-03 | Thu 7:00 PM | Binghamton | Le Moyne | +3.4 | +1.5 | +3.5 | +1.9 |  |
 | 12-03 | Thu 8:00 PM | UC Davis | North Dakota State | +2.8 | +4.5 | +4.5 | -1.7 |  |
 | 12-03 | Thu 7:00 PM | South Dakota | North Florida | +3.0 | +1.5 | +1.5 | +1.5 | yes |
 | 12-03 | Thu 10:00 PM | Utah Valley | Long Beach State | -5.0 | -6.5 | -5.5 | +1.5 | yes |
 | 12-03 | Thu 10:30 PM | California Baptist | UC San Diego | +11.2 | +12.5 | +13.5 | -1.3 | yes |
 | 12-03 | Thu 8:30 PM | Idaho State | Southern Utah | +1.5 | +2.5 | +3.5 | -1.0 | yes |
-| 12-03 | Thu 7:00 PM | Binghamton | Le Moyne | +3.4 | +2.5 | +3.5 | +0.9 |  |
 
 ## Top 25 by rating
 
