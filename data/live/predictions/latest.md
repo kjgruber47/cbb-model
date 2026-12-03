@@ -9,8 +9,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-05 | Sat 3:00 PM | Washington | Utah | -3.6 | +3.5 | +2.5 | -7.1 | yes |
-| 12-03 | Thu 9:30 PM | UC Santa Barbara | Cal State Bakersfield | -12.8 | -8.5 | -10.5 | -4.3 | yes |
 | 12-03 | Thu 8:00 PM | Missouri State | Arkansas State | +6.5 | +10.5 | +9.5 | -4.0 | yes |
+| 12-03 | Thu 9:30 PM | UC Santa Barbara | Cal State Bakersfield | -12.8 | -9.5 | -10.5 | -3.3 | yes |
 | 12-04 | Fri 7:00 PM | Sacred Heart | Marist | +6.6 | +3.5 | +3.5 | +3.1 | yes |
 | 12-04 | Fri 7:00 PM | UConn | Illinois (N) | +7.6 | +4.5 | +5.5 | +3.1 | yes |
 | 12-03 | Thu 8:00 PM | Wright State | Milwaukee | -6.4 | -3.5 | -4.5 | -2.9 | yes |
