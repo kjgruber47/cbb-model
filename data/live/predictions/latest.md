@@ -9,6 +9,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-05 | Sat 3:00 PM | Washington | Utah | -3.6 | +3.5 | +2.5 | -7.1 | yes |
+| 12-03 | Thu 7:00 PM | South Dakota | North Florida | +3.0 | -1.5 | +1.5 | +4.5 | yes |
 | 12-03 | Thu 8:00 PM | Missouri State | Arkansas State | +6.5 | +10.5 | +9.5 | -4.0 | yes |
 | 12-03 | Thu 9:30 PM | UC Santa Barbara | Cal State Bakersfield | -12.8 | -9.5 | -10.5 | -3.3 | yes |
 | 12-04 | Fri 7:00 PM | Sacred Heart | Marist | +6.6 | +3.5 | +3.5 | +3.1 | yes |
@@ -16,13 +17,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-03 | Thu 8:00 PM | Wright State | Milwaukee | -6.4 | -3.5 | -4.5 | -2.9 | yes |
 | 12-03 | Thu 6:00 PM | Western Illinois | Indiana | +34.7 | +37.5 | +35.5 | -2.8 |  |
 | 12-03 | Thu 10:00 PM | Cal Poly | Cal State Northridge | +1.8 | +4.5 | +5.5 | -2.7 | yes |
-| 12-03 | Thu 8:00 PM | UC Davis | North Dakota State | +2.8 | +5.5 | +4.5 | -2.7 |  |
 | 12-03 | Thu 7:00 PM | Coppin State | VCU | +28.2 | +30.5 | +32.5 | -2.3 | yes |
 | 12-03 | Thu 10:00 PM | Sacramento State | Cal State Fullerton | +8.6 | +6.5 | +7.5 | +2.1 | yes |
 | 12-04 | Fri 7:00 PM | Harvard | Duke | +30.7 | +32.5 | +32.5 | -1.8 | yes |
+| 12-03 | Thu 8:00 PM | UC Davis | North Dakota State | +2.8 | +4.5 | +4.5 | -1.7 |  |
 | 12-03 | Thu 8:00 PM | Montana | Northern Arizona | +3.2 | +1.5 | +2.5 | +1.7 | yes |
-| 12-04 | Fri 8:00 PM | Sam Houston | Rice | -3.1 | -1.5 | -1.5 | -1.6 | yes |
-| 12-03 | Thu 7:00 PM | South Dakota | North Florida | +3.0 | +1.5 | +1.5 | +1.5 | yes |
+| 12-03 | Thu 6:00 PM | Princeton | Vermont | -1.9 | -3.5 | -1.5 | +1.6 |  |
 
 ## Top 25 by rating
 
