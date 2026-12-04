@@ -18,11 +18,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-05 | Sat 8:00 PM | Purdue | Iowa State | +9.1 | +6.5 | +6.5 | +2.6 |  |
 | 12-04 | Fri 10:00 PM | Hawai'i | Loyola Marymount | +5.9 | +3.5 | +5.5 | +2.4 | yes |
 | 12-04 | Fri 7:00 PM | Wagner | High Point | +24.3 | +26.5 | +27.5 | -2.2 | yes |
-| 12-04 | Fri 7:00 PM | Manhattan | Fairfield | +9.3 | +7.5 | +8.5 | +1.8 | yes |
-| 12-04 | Fri 6:00 PM | Columbia | New Haven | -7.8 | -9.5 | -8.5 | +1.7 | yes |
 | 12-05 | Sat 12:00 PM | Arizona | St. John's | +4.1 | +2.5 | +3.5 | +1.6 |  |
 | 12-04 | Fri 8:00 PM | Bradley | North Texas | +9.9 | +8.5 | +9.5 | +1.4 | yes |
 | 12-04 | Fri 8:00 PM | Sam Houston | Rice | -2.8 | -1.5 | -1.5 | -1.3 | yes |
+| 12-04 | Fri 7:00 PM | Lafayette | Fairleigh Dickinson | -0.4 | -1.5 | -1.5 | +1.1 | yes |
+| 12-05 | Sat 1:00 PM | Nebraska | Creighton | -0.4 | -1.5 | -1.5 | +1.1 |  |
 
 ## Top 25 by rating
 
