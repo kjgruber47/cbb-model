@@ -9,20 +9,20 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-05 | Sat 3:00 PM | Washington | Utah | -4.0 | +3.5 | +2.5 | -7.5 | yes |
+| 12-04 | Fri 8:30 PM | Florida A&M | Norfolk State (N) | +3.3 | +8.5 | +5.5 | -5.2 | yes |
+| 12-04 | Fri 7:00 PM | Sacred Heart | Marist | +6.5 | +2.5 | +3.5 | +4.0 | yes |
 | 12-04 | Fri 7:00 PM | Wagner | High Point | +24.3 | +27.5 | +27.5 | -3.2 | yes |
-| 12-04 | Fri 8:30 PM | Florida A&M | Norfolk State (N) | +3.3 | +6.5 | +5.5 | -3.2 | yes |
-| 12-04 | Fri 7:00 PM | Sacred Heart | Marist | +6.5 | +3.5 | +3.5 | +3.0 | yes |
+| 12-04 | Fri 7:00 PM | UConn | Illinois (N) | +7.5 | +4.5 | +5.5 | +3.0 | yes |
 | 12-04 | Fri 7:00 PM | Kansas State | Seton Hall | +11.5 | +8.5 | +10.5 | +3.0 |  |
 | 12-05 | Sat 11:30 PM | Gonzaga | UCLA (N) | -1.2 | +1.5 | +1.5 | -2.7 | yes |
 | 12-05 | Sat 8:00 PM | Purdue | Iowa State | +9.1 | +6.5 | +6.5 | +2.6 |  |
 | 12-04 | Fri 10:00 PM | Hawai'i | Loyola Marymount | +5.9 | +3.5 | +5.5 | +2.4 | yes |
-| 12-04 | Fri 7:00 PM | UConn | Illinois (N) | +7.5 | +5.5 | +5.5 | +2.0 | yes |
+| 12-04 | Fri 7:00 PM | Rider | Canisius | +4.5 | +2.5 | +3.5 | +2.0 |  |
 | 12-04 | Fri 7:00 PM | Manhattan | Fairfield | +9.3 | +7.5 | +8.5 | +1.8 | yes |
 | 12-04 | Fri 7:00 PM | Harvard | Duke | +30.9 | +32.5 | +32.5 | -1.6 |  |
 | 12-04 | Fri 5:00 PM | Grambling | Tennessee State (N) | +4.9 | +6.5 | +7.5 | -1.6 | yes |
 | 12-04 | Fri 8:00 PM | Bradley | North Texas | +9.9 | +8.5 | +9.5 | +1.4 | yes |
 | 12-04 | Fri 8:00 PM | Sam Houston | Rice | -2.8 | -1.5 | -1.5 | -1.3 | yes |
-| 12-04 | Fri 7:00 PM | Lafayette | Fairleigh Dickinson | -0.4 | -1.5 | -1.5 | +1.1 | yes |
 
 ## Top 25 by rating
 
