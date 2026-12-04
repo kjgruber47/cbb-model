@@ -8152,3 +8152,4 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-04T14:52:45Z,401909745,2026-12-05,2026-12-05T17:00Z,STATUS_SCHEDULED,False,2599,St. John's Red Storm,12,Arizona Wildcats,0,0,scoreboard,100,DraftKings,current,-2.5,166.5,,,,,,,SJU -2.5
 2026-12-04T14:52:45Z,401909745,2026-12-05,2026-12-05T17:00Z,STATUS_SCHEDULED,False,2599,St. John's Red Storm,12,Arizona Wildcats,0,0,scoreboard,100,DraftKings,close,-2.5,166.5,-155.0,130.0,-117.0,-103.0,-112.0,-108.0,SJU -2.5
 2026-12-04T14:52:45Z,401909745,2026-12-05,2026-12-05T17:00Z,STATUS_SCHEDULED,False,2599,St. John's Red Storm,12,Arizona Wildcats,0,0,core,100,DraftKings,current,-2.5,166.5,-155,130,-117.0,-103.0,-112.0,-108.0,SJU -2.5
+2026-12-04T14:54:24Z,401920925,2026-12-04,2026-12-04T23:30Z,STATUS_SCHEDULED,False,315,Niagara Purple Eagles,116,Mount St. Mary's Mountaineers,0,0,core,100,DraftKings,current,-1.5,144.5,-135,114,-117.0,-103.0,-108.0,-112.0,NIA -1.5
