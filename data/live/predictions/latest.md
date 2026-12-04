@@ -9,12 +9,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-05 | Sat 3:00 PM | Washington | Utah | -3.6 | +3.5 | +2.5 | -7.1 | yes |
-| 12-04 | Fri 7:00 PM | Wagner | High Point | +23.5 | +27.5 | +27.5 | -4.0 | yes |
+| 12-04 | Fri 7:00 PM | Wagner | High Point | +23.5 | +29.5 | +27.5 | -6.0 | yes |
 | 12-03 | Thu 8:00 PM | Missouri State | Arkansas State | +6.5 | +10.5 | +9.5 | -4.0 | yes |
 | 12-04 | Fri 8:30 PM | Florida A&M | Norfolk State (N) | +3.1 | +6.5 | +5.5 | -3.4 | yes |
 | 12-03 | Thu 9:30 PM | UC Santa Barbara | Cal State Bakersfield | -12.8 | -9.5 | -10.5 | -3.3 | yes |
 | 12-04 | Fri 7:00 PM | Sacred Heart | Marist | +6.6 | +3.5 | +3.5 | +3.1 | yes |
-| 12-04 | Fri 7:00 PM | UConn | Illinois (N) | +7.6 | +4.5 | +5.5 | +3.1 | yes |
 | 12-04 | Fri 5:00 PM | Grambling | Tennessee State (N) | +4.6 | +7.5 | +7.5 | -2.9 | yes |
 | 12-03 | Thu 8:00 PM | Wright State | Milwaukee | -6.4 | -3.5 | -4.5 | -2.9 | yes |
 | 12-05 | Sat 11:30 PM | Gonzaga | UCLA (N) | -1.3 | +1.5 | +1.5 | -2.8 | yes |
@@ -23,6 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-03 | Thu 10:00 PM | UC Riverside | UC Irvine | +10.8 | +8.5 | +11.5 | +2.3 | yes |
 | 12-03 | Thu 7:00 PM | Coppin State | VCU | +28.2 | +30.5 | +32.5 | -2.3 | yes |
 | 12-03 | Thu 10:00 PM | Sacramento State | Cal State Fullerton | +8.6 | +6.5 | +7.5 | +2.1 | yes |
+| 12-04 | Fri 7:00 PM | UConn | Illinois (N) | +7.6 | +5.5 | +5.5 | +2.1 | yes |
 
 ## Top 25 by rating
 
