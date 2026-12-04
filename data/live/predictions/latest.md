@@ -1,6 +1,6 @@
 # Predictions for Friday, December 4, 2026
 
-Ratings fit on 1363 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
+Ratings fit on 1451 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
 Early-season numbers (either team under 8 games) lean on the preseason ratings (last season's, adjusted for roster changes). Treat them with caution.
 
@@ -8,48 +8,48 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-05 | Sat 3:00 PM | Washington | Utah | -3.6 | +3.5 | +2.5 | -7.1 | yes |
-| 12-04 | Fri 7:00 PM | Wagner | High Point | +23.5 | +27.5 | +27.5 | -4.0 | yes |
-| 12-04 | Fri 8:30 PM | Florida A&M | Norfolk State (N) | +3.1 | +6.5 | +5.5 | -3.4 | yes |
-| 12-04 | Fri 7:00 PM | Sacred Heart | Marist | +6.6 | +3.5 | +3.5 | +3.1 | yes |
-| 12-04 | Fri 7:00 PM | Kansas State | Seton Hall | +11.4 | +8.5 | +10.5 | +2.9 |  |
-| 12-04 | Fri 5:00 PM | Grambling | Tennessee State (N) | +4.6 | +7.5 | +7.5 | -2.9 | yes |
-| 12-05 | Sat 11:30 PM | Gonzaga | UCLA (N) | -1.3 | +1.5 | +1.5 | -2.8 | yes |
-| 12-05 | Sat 8:00 PM | Purdue | Iowa State | +8.9 | +6.5 | +6.5 | +2.4 |  |
-| 12-04 | Fri 7:00 PM | UConn | Illinois (N) | +7.6 | +5.5 | +5.5 | +2.1 | yes |
-| 12-04 | Fri 7:00 PM | Harvard | Duke | +30.7 | +32.5 | +32.5 | -1.8 | yes |
-| 12-04 | Fri 8:00 PM | Sam Houston | Rice | -3.1 | -1.5 | -1.5 | -1.6 | yes |
+| 12-05 | Sat 3:00 PM | Washington | Utah | -4.0 | +3.5 | +2.5 | -7.5 | yes |
+| 12-04 | Fri 7:00 PM | Wagner | High Point | +24.3 | +27.5 | +27.5 | -3.2 | yes |
+| 12-04 | Fri 8:30 PM | Florida A&M | Norfolk State (N) | +3.3 | +6.5 | +5.5 | -3.2 | yes |
+| 12-04 | Fri 7:00 PM | Sacred Heart | Marist | +6.5 | +3.5 | +3.5 | +3.0 | yes |
+| 12-04 | Fri 7:00 PM | Kansas State | Seton Hall | +11.5 | +8.5 | +10.5 | +3.0 |  |
+| 12-05 | Sat 11:30 PM | Gonzaga | UCLA (N) | -1.2 | +1.5 | +1.5 | -2.7 | yes |
+| 12-05 | Sat 8:00 PM | Purdue | Iowa State | +9.1 | +6.5 | +6.5 | +2.6 |  |
+| 12-04 | Fri 5:00 PM | Grambling | Tennessee State (N) | +4.9 | +7.5 | +7.5 | -2.6 | yes |
+| 12-04 | Fri 7:00 PM | UConn | Illinois (N) | +7.5 | +5.5 | +5.5 | +2.0 | yes |
+| 12-04 | Fri 7:00 PM | Manhattan | Fairfield | +9.3 | +7.5 | +8.5 | +1.8 | yes |
+| 12-04 | Fri 7:00 PM | Harvard | Duke | +30.9 | +32.5 | +32.5 | -1.6 |  |
 | 12-04 | Fri 10:00 PM | Hawai'i | Loyola Marymount | +5.9 | +4.5 | +5.5 | +1.4 | yes |
-| 12-04 | Fri 7:00 PM | Manhattan | Fairfield | +8.8 | +7.5 | +8.5 | +1.3 | yes |
-| 12-04 | Fri 8:00 PM | Bradley | North Texas | +9.6 | +8.5 | +9.5 | +1.1 | yes |
-| 12-04 | Fri 7:00 PM | Lafayette | Fairleigh Dickinson | -0.5 | -1.5 | -1.5 | +1.0 | yes |
+| 12-04 | Fri 8:00 PM | Bradley | North Texas | +9.9 | +8.5 | +9.5 | +1.4 | yes |
+| 12-04 | Fri 8:00 PM | Sam Houston | Rice | -2.8 | -1.5 | -1.5 | -1.3 | yes |
+| 12-04 | Fri 7:00 PM | Lafayette | Fairleigh Dickinson | -0.4 | -1.5 | -1.5 | +1.1 | yes |
 
 ## Top 25 by rating
 
 | Rank | Team | Net | Off | Def | Tempo | Games |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Illinois | +38.8 | +27.3 | +11.5 | 71.6 | 8 |
-| 2 | Houston | +33.6 | +19.2 | +14.4 | 65.8 | 8 |
-| 3 | Duke | +30.2 | +14.0 | +16.2 | 69.1 | 8 |
-| 4 | Vanderbilt | +28.9 | +15.6 | +13.2 | 68.9 | 8 |
-| 5 | Florida | +28.4 | +19.1 | +9.2 | 67.1 | 9 |
-| 6 | Texas Tech | +28.1 | +11.2 | +16.9 | 65.9 | 8 |
-| 7 | UConn | +28.0 | +15.8 | +12.2 | 65.6 | 7 |
-| 8 | St. John's | +26.2 | +15.3 | +10.9 | 71.2 | 9 |
-| 9 | Miami | +26.1 | +12.1 | +14.0 | 69.9 | 9 |
-| 10 | Arizona | +25.8 | +16.6 | +9.2 | 70.6 | 9 |
+| 1 | Illinois | +38.7 | +27.2 | +11.5 | 71.7 | 8 |
+| 2 | Houston | +34.8 | +18.9 | +15.9 | 65.5 | 9 |
+| 3 | Duke | +29.8 | +14.0 | +15.8 | 69.1 | 8 |
+| 4 | Vanderbilt | +29.7 | +16.6 | +13.1 | 68.5 | 9 |
+| 5 | Florida | +28.4 | +19.2 | +9.2 | 67.2 | 9 |
+| 6 | Texas Tech | +28.1 | +11.3 | +16.8 | 65.9 | 8 |
+| 7 | UConn | +28.1 | +15.8 | +12.3 | 65.6 | 7 |
+| 8 | Miami | +27.7 | +12.7 | +15.0 | 70.1 | 10 |
+| 9 | St. John's | +26.3 | +15.4 | +10.9 | 71.2 | 9 |
+| 10 | Kansas | +25.9 | +12.9 | +13.1 | 70.3 | 9 |
 | 11 | Gonzaga | +25.7 | +15.6 | +10.1 | 69.0 | 7 |
-| 12 | Kansas | +25.7 | +12.6 | +13.1 | 70.2 | 9 |
-| 13 | Louisville | +24.8 | +17.0 | +7.8 | 68.8 | 9 |
-| 14 | Nebraska | +24.4 | +14.1 | +10.3 | 67.3 | 7 |
-| 15 | Texas | +24.0 | +14.0 | +10.0 | 69.5 | 9 |
-| 16 | Virginia | +24.0 | +16.0 | +8.0 | 67.8 | 9 |
-| 17 | UCLA | +23.9 | +14.0 | +9.9 | 67.0 | 9 |
-| 18 | Iowa | +23.6 | +15.6 | +8.0 | 62.2 | 8 |
-| 19 | Utah State | +23.4 | +16.6 | +6.8 | 69.2 | 8 |
-| 20 | Cincinnati | +23.4 | +12.9 | +10.5 | 67.5 | 8 |
-| 21 | Iowa State | +23.1 | +8.5 | +14.6 | 68.0 | 8 |
-| 22 | Tennessee | +23.0 | +8.4 | +14.6 | 67.0 | 9 |
-| 23 | Ole Miss | +22.7 | +8.0 | +14.7 | 68.4 | 8 |
-| 24 | Michigan State | +22.3 | +12.5 | +9.8 | 67.2 | 7 |
+| 12 | Arizona | +25.6 | +16.5 | +9.1 | 70.6 | 9 |
+| 13 | Louisville | +24.8 | +17.2 | +7.5 | 68.8 | 9 |
+| 14 | UCLA | +24.0 | +13.9 | +10.1 | 67.1 | 9 |
+| 15 | Texas | +23.8 | +13.9 | +9.9 | 69.4 | 9 |
+| 16 | Iowa | +23.5 | +15.6 | +7.9 | 62.3 | 8 |
+| 17 | Utah State | +23.3 | +16.7 | +6.6 | 69.2 | 8 |
+| 18 | Cincinnati | +23.2 | +12.0 | +11.2 | 67.4 | 9 |
+| 19 | Tennessee | +23.1 | +8.3 | +14.8 | 66.9 | 9 |
+| 20 | Iowa State | +23.0 | +8.5 | +14.5 | 68.0 | 8 |
+| 21 | Michigan State | +23.0 | +13.1 | +10.0 | 67.5 | 8 |
+| 22 | Ole Miss | +22.6 | +8.0 | +14.6 | 68.4 | 8 |
+| 23 | Virginia | +22.6 | +15.3 | +7.3 | 67.6 | 10 |
+| 24 | Nebraska | +22.4 | +14.1 | +8.4 | 67.1 | 8 |
 | 25 | West Virginia | +21.1 | +10.5 | +10.6 | 65.5 | 8 |
