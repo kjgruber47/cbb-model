@@ -14,15 +14,15 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-05 | Sat 2:00 PM | La Salle | Drexel | +4.0 | -1.5 | -1.5 | +5.5 |  |
 | 12-05 | Sat 1:00 PM | Northern Kentucky | Detroit Mercy | -0.1 | -4.5 | -4.5 | +4.4 |  |
 | 12-04 | Fri 8:30 PM | Florida A&M | Norfolk State (N) | +3.3 | +7.5 | +5.5 | -4.2 | yes |
-| 12-05 | Sat 4:00 PM | USC | Oregon | -1.4 | -5.5 | -4.5 | +4.1 |  |
+| 12-05 | Sat 6:00 PM | Kent State | Toledo | +7.6 | +3.5 | +3.5 | +4.1 | yes |
 | 12-05 | Sat 2:00 PM | Hofstra | LSU | +20.4 | +24.5 | +24.5 | -4.1 |  |
 | 12-04 | Fri 7:00 PM | Sacred Heart | Marist | +6.5 | +2.5 | +3.5 | +4.0 | yes |
 | 12-04 | Fri 7:00 PM | Kansas State | Seton Hall | +11.5 | +7.5 | +10.5 | +4.0 |  |
 | 12-04 | Fri 5:00 PM | Grambling | Tennessee State (N) | +4.9 | +8.5 | +7.5 | -3.6 | yes |
+| 12-05 | Sat 4:00 PM | Denver | SIU Edwardsville | -2.0 | +1.5 | +1.5 | -3.5 | yes |
 | 12-05 | Sat 5:15 PM | UAB | Troy | +2.0 | -1.5 | -1.5 | +3.5 |  |
-| 12-04 | Fri 10:00 PM | Hawai'i | Loyola Marymount | +5.9 | +2.5 | +5.5 | +3.4 | yes |
-| 12-05 | Sat 2:00 PM | Cleveland State | Purdue Fort Wayne | +8.7 | +5.5 | +5.5 | +3.2 | yes |
-| 12-04 | Fri 7:00 PM | UConn | Illinois (N) | +7.5 | +4.5 | +5.5 | +3.0 | yes |
+| 12-05 | Sat 4:30 PM | Temple | Pennsylvania (N) | +1.9 | -1.5 | -1.5 | +3.4 |  |
+| 12-05 | Sat 12:00 PM | Providence | Rhode Island | -3.2 | -6.5 | -5.5 | +3.3 |  |
 
 ## Top 25 by rating
 
