@@ -19,10 +19,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-03 | Thu 10:00 PM | UC Riverside | UC Irvine | +10.8 | +8.5 | +11.5 | +2.3 | yes |
 | 12-03 | Thu 7:00 PM | Coppin State | VCU | +28.2 | +30.5 | +32.5 | -2.3 | yes |
 | 12-03 | Thu 10:00 PM | Sacramento State | Cal State Fullerton | +8.6 | +6.5 | +7.5 | +2.1 | yes |
+| 12-04 | Fri 7:00 PM | Kansas State | Seton Hall | +11.4 | +9.5 | +10.5 | +1.9 |  |
 | 12-04 | Fri 7:00 PM | Harvard | Duke | +30.7 | +32.5 | +32.5 | -1.8 | yes |
 | 12-03 | Thu 10:00 PM | Cal Poly | Cal State Northridge | +1.8 | +3.5 | +5.5 | -1.7 | yes |
 | 12-03 | Thu 8:00 PM | UC Davis | North Dakota State | +2.8 | +4.5 | +4.5 | -1.7 |  |
-| 12-03 | Thu 8:00 PM | Montana | Northern Arizona | +3.2 | +1.5 | +2.5 | +1.7 | yes |
 
 ## Top 25 by rating
 
