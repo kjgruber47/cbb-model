@@ -1,5 +1,5 @@
 date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id
-2026-12-04,Fri 10:00 PM,Hawai'i,Loyola Marymount,False,5.93,2.50,5.50,3.43,0.43,146.12,144.50,143.50,1.62,69.38,0.71,0.57,8,6,True,DraftKings,2026-12-04T18:24:24Z,401917557,2351,62
+2026-12-04,Fri 10:00 PM,Hawai'i,Loyola Marymount,False,5.93,2.50,5.50,3.43,0.43,146.12,144.50,143.50,1.62,69.38,0.71,0.58,8,6,True,DraftKings,2026-12-04T19:54:24Z,401917557,2351,62
 2026-12-04,Fri 5:00 PM,Grambling,Tennessee State,True,4.92,7.50,7.50,-2.58,-2.58,153.46,154.50,149.50,-1.04,73.07,0.67,0.74,4,7,True,DraftKings,2026-12-04T17:24:24Z,401911708,2634,2755
 2026-12-04,Fri 6:00 PM,Columbia,New Haven,False,-7.84,-8.50,-8.50,0.66,0.66,128.15,129.50,133.50,-1.35,63.86,0.24,0.22,7,8,True,DraftKings,2026-12-04T16:24:24Z,401924706,2441,171
 2026-12-04,Fri 6:00 PM,Brown,Bryant,False,3.28,2.50,2.50,0.78,0.78,133.33,136.50,135.50,-3.17,66.00,0.62,0.55,8,9,False,DraftKings,2026-12-04T18:24:24Z,401911314,2803,225
