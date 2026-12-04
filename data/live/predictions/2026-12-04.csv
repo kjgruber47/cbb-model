@@ -1,8 +1,8 @@
 date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id
 2026-12-04,Fri 10:00 PM,Hawai'i,Loyola Marymount,False,5.88,4.50,5.50,1.38,0.38,146.25,145.50,143.50,0.75,69.47,0.70,0.61,8,6,True,DraftKings,2026-12-04T05:51:13Z,401917557,2351,62
-2026-12-04,Fri 5:00 PM,Grambling,Tennessee State,True,4.56,7.50,7.50,-2.94,-2.94,152.89,153.50,149.50,-0.61,72.87,0.66,0.72,4,6,True,DraftKings,2026-12-04T03:19:34Z,401911708,2634,2755
-2026-12-04,Fri 6:00 PM,Columbia,New Haven,False,-7.77,-8.50,-8.50,0.73,0.73,128.02,133.50,133.50,-5.48,63.83,0.24,0.23,7,8,True,DraftKings,2026-12-04T04:49:34Z,401924706,2441,171
-2026-12-04,Fri 6:00 PM,Brown,Bryant,False,3.19,2.50,2.50,0.69,0.69,133.22,137.50,135.50,-4.28,65.98,0.61,0.56,8,9,False,DraftKings,2026-12-04T03:49:34Z,401911314,2803,225
+2026-12-04,Fri 5:00 PM,Grambling,Tennessee State,True,4.56,7.50,7.50,-2.94,-2.94,152.89,153.50,149.50,-0.61,72.87,0.66,0.72,4,6,True,DraftKings,2026-12-04T07:51:13Z,401911708,2634,2755
+2026-12-04,Fri 6:00 PM,Columbia,New Haven,False,-7.77,-8.50,-8.50,0.73,0.73,128.02,130.50,133.50,-2.48,63.83,0.24,0.23,7,8,True,DraftKings,2026-12-04T07:51:13Z,401924706,2441,171
+2026-12-04,Fri 6:00 PM,Brown,Bryant,False,3.19,2.50,2.50,0.69,0.69,133.22,137.50,135.50,-4.28,65.98,0.61,0.56,8,9,False,DraftKings,2026-12-04T07:51:13Z,401911314,2803,225
 2026-12-04,Fri 6:30 PM,Mount St. Mary's,Niagara,False,2.16,2.50,2.50,-0.34,-0.34,142.48,144.50,143.50,-2.02,68.58,0.58,0.55,8,7,True,DraftKings,2026-12-04T03:49:34Z,401920925,315,116
 2026-12-04,Fri 7:00 PM,UConn,Illinois,True,7.61,5.50,5.50,2.11,2.11,162.30,162.50,160.50,-0.20,70.32,0.76,0.68,8,7,True,DraftKings,2026-12-04T07:21:13Z,401913532,356,41
 2026-12-04,Fri 7:00 PM,Harvard,Duke,False,30.70,32.50,32.50,-1.80,-1.80,139.89,140.50,141.50,-0.61,66.56,1.00,,8,7,True,DraftKings,2026-12-04T04:19:34Z,401909569,150,108
