@@ -19,10 +19,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-05 | Sat 11:30 PM | Gonzaga | UCLA (N) | -1.3 | +1.5 | +1.5 | -2.8 | yes |
 | 12-03 | Thu 6:00 PM | Western Illinois | Indiana | +34.7 | +37.5 | +35.5 | -2.8 |  |
 | 12-03 | Thu 8:00 PM | Idaho | Northern Colorado | -1.0 | +1.5 | +1.5 | -2.5 | yes |
+| 12-05 | Sat 8:00 PM | Purdue | Iowa State | +8.9 | +6.5 | +6.5 | +2.4 |  |
 | 12-03 | Thu 7:00 PM | Coppin State | VCU | +28.2 | +30.5 | +32.5 | -2.3 | yes |
 | 12-03 | Thu 10:00 PM | Sacramento State | Cal State Fullerton | +8.6 | +6.5 | +7.5 | +2.1 | yes |
 | 12-04 | Fri 7:00 PM | UConn | Illinois (N) | +7.6 | +5.5 | +5.5 | +2.1 | yes |
-| 12-04 | Fri 7:00 PM | Kansas State | Seton Hall | +11.4 | +9.5 | +10.5 | +1.9 |  |
 
 ## Top 25 by rating
 
