@@ -15,7 +15,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-05 | Sat 2:00 PM | Hofstra | LSU | +20.4 | +25.5 | +24.5 | -5.1 |  |
 | 12-05 | Sat 6:00 PM | Kent State | Toledo | +7.6 | +2.5 | +3.5 | +5.1 | yes |
 | 12-05 | Sat 2:00 PM | Western Michigan | Bowling Green | -3.4 | +1.5 | -2.5 | -4.9 | yes |
-| 12-05 | Sat 4:45 PM | Temple | Pennsylvania (N) | +1.9 | -2.5 | -1.5 | +4.4 |  |
 | 12-05 | Sat 5:15 PM | UAB | Troy | +1.9 | -2.5 | -1.5 | +4.4 |  |
 | 12-05 | Sat 1:00 PM | Northern Kentucky | Detroit Mercy | -0.1 | -4.5 | -4.5 | +4.4 |  |
 | 12-05 | Sat 2:00 PM | Oakland | IU Indianapolis | +2.6 | -1.5 | +1.5 | +4.1 |  |
@@ -23,6 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-05 | Sat 2:00 PM | Radford | East Carolina | -1.3 | +2.5 | +3.5 | -3.8 |  |
 | 12-05 | Sat 8:00 PM | Florida Gulf Coast | Pepperdine | +4.8 | +8.5 | +9.5 | -3.7 | yes |
 | 12-05 | Sat 4:00 PM | Denver | SIU Edwardsville | -2.1 | +1.5 | +1.5 | -3.6 | yes |
+| 12-05 | Sat 4:45 PM | Temple | Pennsylvania (N) | +1.9 | -1.5 | -1.5 | +3.4 |  |
 
 ## Top 25 by rating
 
