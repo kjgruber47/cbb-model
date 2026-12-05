@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-05 | Sat 1:00 PM | Youngstown State | Robert Morris | +2.7 | -1.5 | +1.5 | +4.2 |  |
 | 12-05 | Sat 2:00 PM | Hofstra | LSU | +20.4 | +24.5 | +24.5 | -4.1 |  |
 | 12-05 | Sat 2:00 PM | Cleveland State | Purdue Fort Wayne | +8.6 | +4.5 | +5.5 | +4.1 | yes |
-| 12-06 | Sun 4:00 PM | Mississippi Valley State | North Texas | +20.4 | +24.5 | +24.5 | -4.1 | yes |
 | 12-06 | Sun 4:00 PM | Longwood | James Madison | +13.6 | +9.5 | +9.5 | +4.1 |  |
+| 12-06 | Sun 2:00 PM | Louisiana | Tulane | +8.5 | +4.5 | +5.5 | +4.0 | yes |
 
 ## Top 25 by rating
 
