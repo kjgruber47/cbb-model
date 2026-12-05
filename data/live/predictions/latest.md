@@ -12,17 +12,17 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-05 | Sat 4:00 PM | Oral Roberts | Arkansas (N) | +18.0 | +23.5 | +23.5 | -5.5 | yes |
 | 12-05 | Sat 3:00 PM | Washington | Utah | -4.0 | +1.5 | +2.5 | -5.5 | yes |
 | 12-05 | Sat 2:00 PM | La Salle | Drexel | +4.0 | -1.5 | -1.5 | +5.5 |  |
-| 12-05 | Sat 6:00 PM | Kent State | Toledo | +7.6 | +2.5 | +3.5 | +5.1 | yes |
+| 12-04 | Fri 8:30 PM | Florida A&M | Norfolk State (N) | +3.3 | +8.5 | +5.5 | -5.2 | yes |
 | 12-05 | Sat 2:00 PM | Hofstra | LSU | +20.4 | +25.5 | +24.5 | -5.1 |  |
 | 12-04 | Fri 7:00 PM | Kansas State | Seton Hall | +11.5 | +6.5 | +10.5 | +5.0 |  |
+| 12-05 | Sat 7:30 PM | Saint Joseph's | Villanova | +14.4 | +9.5 | +9.5 | +4.9 | yes |
 | 12-05 | Sat 1:00 PM | Northern Kentucky | Detroit Mercy | -0.1 | -4.5 | -4.5 | +4.4 |  |
-| 12-04 | Fri 8:30 PM | Florida A&M | Norfolk State (N) | +3.3 | +7.5 | +5.5 | -4.2 | yes |
-| 12-05 | Sat 4:00 PM | USC | Oregon | -1.4 | -5.5 | -4.5 | +4.1 |  |
+| 12-05 | Sat 6:00 PM | Kent State | Toledo | +7.6 | +3.5 | +3.5 | +4.1 | yes |
 | 12-04 | Fri 7:00 PM | Sacred Heart | Marist | +6.5 | +2.5 | +3.5 | +4.0 | yes |
-| 12-05 | Sat 7:30 PM | Saint Joseph's | Villanova | +14.4 | +10.5 | +9.5 | +3.9 | yes |
 | 12-05 | Sat 2:00 PM | Radford | East Carolina | -1.3 | +2.5 | +3.5 | -3.8 |  |
 | 12-05 | Sat 4:00 PM | Denver | SIU Edwardsville | -2.0 | +1.5 | +1.5 | -3.5 | yes |
 | 12-05 | Sat 5:15 PM | UAB | Troy | +2.0 | -1.5 | -1.5 | +3.5 |  |
+| 12-05 | Sat 4:45 PM | Temple | Pennsylvania (N) | +1.9 | -1.5 | -1.5 | +3.4 |  |
 
 ## Top 25 by rating
 
