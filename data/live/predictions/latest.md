@@ -9,7 +9,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-05 | Sat 8:00 PM | Xavier | Cincinnati | +11.2 | +4.5 | +5.5 | +6.7 |  |
-| 12-05 | Sat 4:00 PM | Oral Roberts | Arkansas (N) | +18.0 | +24.5 | +23.5 | -6.5 | yes |
+| 12-05 | Sat 4:00 PM | Oral Roberts | Arkansas (N) | +18.0 | +23.5 | +23.5 | -5.5 | yes |
 | 12-05 | Sat 3:00 PM | Washington | Utah | -4.0 | +1.5 | +2.5 | -5.5 | yes |
 | 12-05 | Sat 2:00 PM | La Salle | Drexel | +4.0 | -1.5 | -1.5 | +5.5 |  |
 | 12-05 | Sat 6:00 PM | Kent State | Toledo | +7.6 | +2.5 | +3.5 | +5.1 | yes |
