@@ -9370,3 +9370,4 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-05T00:56:01Z,401911474,2026-12-05,2026-12-06T02:00Z,STATUS_SCHEDULED,False,23,San José State Spartans,2547,Seattle U Redhawks,0,0,core,100,DraftKings,current,2.5,144.5,,,-106.0,-114.0,-116.0,-104.0,SEA -2.5
 2026-12-05T00:56:01Z,401926138,2026-12-05,2026-12-06T04:30Z,STATUS_SCHEDULED,True,26,UCLA Bruins,2250,Gonzaga Bulldogs,0,0,scoreboard,100,DraftKings,close,-1.5,151.5,-120.0,100.0,-109.0,-111.0,-112.0,-108.0,UCLA -1.5
 2026-12-05T00:56:01Z,401926138,2026-12-05,2026-12-06T04:30Z,STATUS_SCHEDULED,True,26,UCLA Bruins,2250,Gonzaga Bulldogs,0,0,core,100,DraftKings,current,-1.5,151.5,-120,100,-109.0,-111.0,-112.0,-108.0,UCLA -1.5
+2026-12-05T00:57:38Z,401921760,2026-12-05,2026-12-05T20:00Z,STATUS_SCHEDULED,False,254,Utah Utes,264,Washington Huskies,0,0,core,100,DraftKings,current,-1.5,143.5,-125,105,-109.0,-111.0,-106.0,-114.0,UTAH -1.5
