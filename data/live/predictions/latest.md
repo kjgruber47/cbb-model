@@ -8,12 +8,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-05 | Sat 7:30 PM | Saint Joseph's | Villanova | +14.6 | -9.5 | -9.5 | +24.1 | yes |
 | 12-05 | Sat 8:00 PM | Xavier | Cincinnati | +11.2 | +3.5 | +5.5 | +7.7 |  |
 | 12-05 | Sat 6:00 PM | Kent State | Toledo | +7.6 | +1.5 | +3.5 | +6.1 | yes |
 | 12-05 | Sat 3:00 PM | Washington | Utah | -4.0 | +1.5 | +2.5 | -5.5 | yes |
 | 12-05 | Sat 2:00 PM | La Salle | Drexel | +4.0 | -1.5 | -1.5 | +5.5 |  |
 | 12-05 | Sat 2:00 PM | Oakland | IU Indianapolis | +2.6 | -2.5 | +1.5 | +5.1 |  |
-| 12-05 | Sat 7:30 PM | Saint Joseph's | Villanova | +14.6 | +9.5 | +9.5 | +5.1 | yes |
 | 12-05 | Sat 2:00 PM | Western Michigan | Bowling Green | -3.4 | +1.5 | -2.5 | -4.9 | yes |
 | 12-05 | Sat 8:00 PM | Florida Gulf Coast | Pepperdine | +4.8 | +9.5 | +9.5 | -4.7 | yes |
 | 12-05 | Sat 4:00 PM | Oral Roberts | Arkansas (N) | +18.0 | +22.5 | +23.5 | -4.5 | yes |
@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-05 | Sat 5:15 PM | UAB | Troy | +1.9 | -2.5 | -1.5 | +4.4 |  |
 | 12-05 | Sat 1:00 PM | Youngstown State | Robert Morris | +2.7 | -1.5 | +1.5 | +4.2 |  |
 | 12-05 | Sat 4:00 PM | USC | Oregon | -1.4 | -5.5 | -4.5 | +4.1 |  |
+| 12-05 | Sat 2:00 PM | Hofstra | LSU | +20.4 | +24.5 | +24.5 | -4.1 |  |
 | 12-05 | Sat 2:00 PM | Cleveland State | Purdue Fort Wayne | +8.6 | +4.5 | +5.5 | +4.1 | yes |
-| 12-05 | Sat 2:00 PM | Norfolk State | Campbell | +14.4 | +10.5 | +12.5 | +3.9 |  |
 
 ## Top 25 by rating
 
