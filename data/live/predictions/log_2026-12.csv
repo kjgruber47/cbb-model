@@ -2355,3 +2355,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-05T08:30:42Z,401911039,2026-12-05,Kent State,Toledo,False,7.60,151.72,2.50,152.50,3.50,150.50,Draft Kings,2026-12-05T08:29:41Z
 2026-12-05T08:30:42Z,401929193,2026-12-05,Southern Miss,Oregon State,False,19.69,158.95,17.50,158.50,17.50,157.50,Draft Kings,2026-12-05T08:29:41Z
 2026-12-05T09:00:42Z,401913421,2026-12-05,Eastern Washington,Northern Colorado,False,-0.30,149.60,-1.50,152.50,-2.50,152.50,Draft Kings,2026-12-05T08:59:40Z
+2026-12-05T09:30:42Z,401911041,2026-12-05,Eastern Michigan,Ball State,False,-2.15,128.63,-3.50,127.50,-3.50,128.50,Draft Kings,2026-12-05T09:29:40Z
+2026-12-05T09:30:42Z,401917380,2026-12-05,Cal Poly,UC Santa Barbara,False,13.34,158.73,12.50,158.50,11.50,156.50,Draft Kings,2026-12-05T09:29:40Z
