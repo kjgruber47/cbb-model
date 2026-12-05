@@ -8,7 +8,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-05 | Sat 7:30 PM | Saint Joseph's | Villanova | +14.6 | -9.5 | -9.5 | +24.1 | yes |
+| 12-05 | Sat 7:30 PM | Saint Joseph's | Villanova | +14.6 | -10.5 | +9.5 | +25.1 | yes |
 | 12-05 | Sat 8:00 PM | Xavier | Cincinnati | +11.2 | +3.5 | +5.5 | +7.7 |  |
 | 12-05 | Sat 6:00 PM | Kent State | Toledo | +7.6 | +1.5 | +3.5 | +6.1 | yes |
 | 12-05 | Sat 3:00 PM | Washington | Utah | -4.0 | +1.5 | +2.5 | -5.5 | yes |
