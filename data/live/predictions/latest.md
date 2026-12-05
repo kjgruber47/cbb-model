@@ -17,12 +17,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-05 | Sat 2:00 PM | Hofstra | LSU | +20.4 | +25.5 | +24.5 | -5.1 |  |
 | 12-04 | Fri 7:00 PM | Kansas State | Seton Hall | +11.5 | +6.5 | +10.5 | +5.0 |  |
 | 12-05 | Sat 7:30 PM | Saint Joseph's | Villanova | +14.4 | +9.5 | +9.5 | +4.9 | yes |
-| 12-05 | Sat 2:30 PM | Southern | Fresno State | +14.3 | +9.5 | +10.5 | +4.8 | yes |
 | 12-05 | Sat 1:00 PM | Northern Kentucky | Detroit Mercy | -0.1 | -4.5 | -4.5 | +4.4 |  |
 | 12-04 | Fri 7:00 PM | Sacred Heart | Marist | +6.5 | +2.5 | +3.5 | +4.0 | yes |
 | 12-05 | Sat 2:00 PM | Radford | East Carolina | -1.3 | +2.5 | +3.5 | -3.8 |  |
 | 12-05 | Sat 8:00 PM | Florida Gulf Coast | Pepperdine | +4.9 | +8.5 | +9.5 | -3.6 | yes |
 | 12-05 | Sat 4:00 PM | Denver | SIU Edwardsville | -2.0 | +1.5 | +1.5 | -3.5 | yes |
+| 12-05 | Sat 5:15 PM | UAB | Troy | +2.0 | -1.5 | -1.5 | +3.5 |  |
 
 ## Top 25 by rating
 
