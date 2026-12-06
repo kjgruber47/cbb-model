@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-06 | Sun 4:00 PM | Murray State | Georgia Tech (N) | -11.7 | -9.5 | -8.5 | -2.2 |  |
 | 12-06 | Sun 2:00 PM | Siena | Quinnipiac | -2.4 | -4.5 | -3.5 | +2.1 |  |
 | 12-06 | Sun 4:00 PM | Arkansas-Pine Bluff | Texas A&M | +48.5 | +50.5 | +50.5 | -2.0 |  |
+| 12-06 | Sun 4:00 PM | Pacific | Stanford | +9.5 | +11.5 | +11.5 | -2.0 |  |
 | 12-06 | Sun 3:00 PM | Little Rock | Arkansas State | +12.3 | +10.5 | +10.5 | +1.8 | yes |
-| 12-06 | Sun 1:00 PM | Fairfield | Merrimack | +5.9 | +7.5 | +6.5 | -1.6 |  |
 
 ## Top 25 by rating
 
