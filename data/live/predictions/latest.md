@@ -10,19 +10,19 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-06 | Sun 4:00 PM | Longwood | James Madison | +13.7 | +9.5 | +9.5 | +4.2 |  |
 | 12-06 | Sun 2:00 PM | Southeast Missouri State | Saint Louis | +27.5 | +23.5 | +25.5 | +4.0 | yes |
-| 12-06 | Sun 4:00 PM | Mississippi Valley State | North Texas | +20.6 | +24.5 | +24.5 | -3.9 | yes |
+| 12-06 | Sun 2:00 PM | Navy | Air Force | +4.6 | +8.5 | +6.5 | -3.9 |  |
 | 12-06 | Sun 2:00 PM | Louisiana | Tulane | +8.3 | +4.5 | +5.5 | +3.8 | yes |
 | 12-06 | Sun 1:00 PM | Mount St. Mary's | Canisius | -0.9 | -4.5 | -2.5 | +3.6 |  |
 | 12-06 | Sun 1:00 PM | Le Moyne | Clemson | +23.0 | +26.5 | +22.5 | -3.5 |  |
 | 12-06 | Sun 4:00 PM | Murray State | Georgia Tech (N) | -11.7 | -8.5 | -8.5 | -3.2 |  |
 | 12-06 | Sun 3:00 PM | Butler | North Carolina | +9.7 | +6.5 | +6.5 | +3.2 |  |
 | 12-06 | Sun 7:00 PM | Tulsa | Missouri State | -8.5 | -11.5 | -10.5 | +3.0 | yes |
-| 12-06 | Sun 2:00 PM | Navy | Air Force | +4.6 | +7.5 | +6.5 | -2.9 |  |
+| 12-06 | Sun 4:00 PM | Mississippi Valley State | North Texas | +20.6 | +23.5 | +24.5 | -2.9 | yes |
 | 12-06 | Sun 1:00 PM | American University | UCF | +12.1 | +14.5 | +15.5 | -2.4 |  |
 | 12-06 | Sun 2:00 PM | Siena | Quinnipiac | -2.4 | -4.5 | -3.5 | +2.1 |  |
 | 12-06 | Sun 4:00 PM | Arkansas-Pine Bluff | Texas A&M | +48.5 | +50.5 | +50.5 | -2.0 |  |
-| 12-06 | Sun 4:00 PM | Pacific | Stanford | +9.5 | +11.5 | +11.5 | -2.0 |  |
 | 12-06 | Sun 3:00 PM | Little Rock | Arkansas State | +12.3 | +10.5 | +10.5 | +1.8 | yes |
+| 12-06 | Sun 2:00 PM | North Alabama | Charlotte | +15.7 | +17.5 | +16.5 | -1.8 | yes |
 
 ## Top 25 by rating
 
