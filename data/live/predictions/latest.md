@@ -20,9 +20,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-06 | Sun 1:00 PM | American University | UCF | +12.1 | +14.5 | +15.5 | -2.4 |  |
 | 12-06 | Sun 2:00 PM | Siena | Quinnipiac | -2.4 | -4.5 | -3.5 | +2.1 |  |
 | 12-06 | Sun 4:00 PM | Eastern Kentucky | Auburn | +29.4 | +31.5 | +28.5 | -2.1 | yes |
+| 12-07 | Mon 8:00 PM | William & Mary | Ole Miss | +26.6 | +24.5 | +24.5 | +2.1 | yes |
 | 12-06 | Sun 7:00 PM | Tulsa | Missouri State | -8.5 | -10.5 | -10.5 | +2.0 | yes |
 | 12-06 | Sun 4:00 PM | Pacific | Stanford | +9.5 | +11.5 | +11.5 | -2.0 |  |
-| 12-06 | Sun 4:00 PM | Mississippi Valley State | North Texas | +20.6 | +22.5 | +24.5 | -1.9 | yes |
 
 ## Top 25 by rating
 
