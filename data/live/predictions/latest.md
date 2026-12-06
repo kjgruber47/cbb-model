@@ -10,13 +10,13 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-06 | Sun 4:00 PM | Mississippi Valley State | North Texas | +20.4 | +26.5 | +24.5 | -6.1 | yes |
 | 12-06 | Sun 4:00 PM | Longwood | James Madison | +13.6 | +9.5 | +9.5 | +4.1 |  |
+| 12-06 | Sun 2:00 PM | Southeast Missouri State | Saint Louis | +27.5 | +23.5 | +25.5 | +4.0 | yes |
 | 12-06 | Sun 2:00 PM | Louisiana | Tulane | +8.5 | +4.5 | +5.5 | +4.0 | yes |
 | 12-06 | Sun 1:00 PM | Mount St. Mary's | Canisius | -1.0 | -4.5 | -2.5 | +3.5 |  |
 | 12-06 | Sun 1:00 PM | American University | UCF | +12.1 | +15.5 | +15.5 | -3.4 |  |
 | 12-06 | Sun 1:00 PM | Le Moyne | Clemson | +23.2 | +26.5 | +22.5 | -3.3 |  |
 | 12-06 | Sun 4:00 PM | Murray State | Georgia Tech (N) | -11.6 | -8.5 | -8.5 | -3.1 |  |
 | 12-06 | Sun 3:00 PM | Butler | North Carolina | +9.5 | +6.5 | +6.5 | +3.0 |  |
-| 12-06 | Sun 2:00 PM | Southeast Missouri State | Saint Louis | +27.5 | +24.5 | +25.5 | +3.0 | yes |
 | 12-06 | Sun 7:00 PM | Tulsa | Missouri State | -8.6 | -11.5 | -10.5 | +2.9 | yes |
 | 12-06 | Sun 2:00 PM | Sacred Heart | Saint Peter's | +1.1 | -1.5 | -1.5 | +2.6 | yes |
 | 12-06 | Sun 3:00 PM | Little Rock | Arkansas State | +12.4 | +10.5 | +10.5 | +1.9 | yes |
