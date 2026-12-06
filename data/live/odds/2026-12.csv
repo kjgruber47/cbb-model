@@ -14588,3 +14588,4 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-06T08:37:55Z,401920311,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,True,59,Georgia Tech Yellow Jackets,93,Murray State Racers,0,0,scoreboard,100,DraftKings,current,8.5,167.5,,,,,,,MUR -8.5
 2026-12-06T08:37:55Z,401920311,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,True,59,Georgia Tech Yellow Jackets,93,Murray State Racers,0,0,scoreboard,100,DraftKings,close,8.5,167.5,295.0,-375.0,-112.0,-108.0,-115.0,-105.0,MUR -8.5
 2026-12-06T08:37:55Z,401920311,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,True,59,Georgia Tech Yellow Jackets,93,Murray State Racers,0,0,core,100,DraftKings,current,8.5,167.5,295,-375,-112.0,-108.0,-115.0,-105.0,MUR -8.5
+2026-12-06T09:37:54Z,401909791,2026-12-06,2026-12-06T22:00Z,STATUS_SCHEDULED,True,142,Missouri Tigers,2305,Kansas Jayhawks,0,0,core,100,DraftKings,current,6.5,152.5,210,-258,-113.0,-107.0,-113.0,-107.0,KU -6.5
