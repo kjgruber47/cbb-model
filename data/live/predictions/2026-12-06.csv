@@ -33,7 +33,7 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-06,Sun 7:00 PM,NC State,Tennessee,True,4.13,4.50,3.50,-0.37,0.63,145.87,146.50,146.50,-0.63,67.19,0.65,0.64,9,9,False,DraftKings,2026-12-06T22:42:41Z,401906855,2633,152
 2026-12-06,Sun 7:00 PM,Tulsa,Missouri State,False,-8.46,-11.50,-10.50,3.04,2.04,141.51,141.50,141.50,0.01,67.01,0.22,0.17,4,7,True,DraftKings,2026-12-06T22:42:41Z,401925868,2623,202
 2026-12-06,Sun 8:00 PM,Vanderbilt,California,False,-10.39,-9.50,-9.50,-0.89,-0.89,149.96,151.50,150.50,-1.54,69.37,0.17,0.21,8,9,False,DraftKings,2026-12-06T20:41:00Z,401918059,25,238
-2026-12-07,Mon 7:00 PM,Indiana,Iowa,False,5.23,3.50,2.50,1.73,2.73,141.46,139.50,139.50,1.96,62.99,0.68,0.58,8,10,False,DraftKings,2026-12-06T22:11:01Z,401921882,2294,84
+2026-12-07,Mon 7:00 PM,Indiana,Iowa,False,5.23,3.50,2.50,1.73,2.73,141.46,140.50,139.50,0.96,62.99,0.68,0.58,8,10,False,DraftKings,2026-12-06T23:12:42Z,401921882,2294,84
 2026-12-07,Mon 7:00 PM,Pennsylvania,Lafayette,False,-6.34,,,,,153.70,,,,71.28,0.28,,9,9,False,,,401921188,322,219
 2026-12-07,Mon 7:00 PM,East Texas A&M,Lamar,False,11.27,,,,,151.51,,,,69.97,0.85,,6,8,True,,,401920986,2320,2837
 2026-12-07,Mon 7:00 PM,NJIT,Seton Hall,False,30.23,,,,,135.31,,,,67.08,1.00,,9,11,False,,,401920871,2550,2885
@@ -45,7 +45,7 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-07,Mon 7:30 PM,Texas A&M-Corpus Christi,LSU New Orleans,False,-4.25,,,,,148.24,,,,70.56,0.35,,7,7,True,,,401925052,2443,357
 2026-12-07,Mon 7:30 PM,Incarnate Word,McNeese,False,17.92,,,,,145.32,,,,67.01,0.95,,5,8,True,,,401924994,2377,2916
 2026-12-07,Mon 7:30 PM,Florida Gulf Coast,Loyola Marymount,False,7.64,,,,,149.00,,,,67.50,0.76,,9,8,False,,,401917562,2351,526
-2026-12-07,Mon 8:00 PM,William & Mary,Ole Miss,False,26.55,24.50,24.50,2.05,2.05,157.08,158.50,156.50,-1.42,74.13,0.99,,8,7,True,DraftKings,2026-12-06T21:41:01Z,401918458,145,2729
+2026-12-07,Mon 8:00 PM,William & Mary,Ole Miss,False,26.55,23.50,24.50,3.05,2.05,157.08,158.50,156.50,-1.42,74.13,0.99,,8,7,True,DraftKings,2026-12-06T23:12:42Z,401918458,145,2729
 2026-12-07,Mon 9:00 PM,Alabama State,Oklahoma,False,23.58,,,,,144.72,,,,67.62,0.98,,9,5,True,,,401906810,201,2011
 2026-12-08,Tue 10:00 PM,Southern Utah,Washington,False,21.76,,,,,150.47,,,,69.04,0.98,,9,8,False,,,401925924,264,253
 2026-12-08,Tue 10:00 PM,Mercer,Arizona State,False,17.11,,,,,153.67,,,,69.22,0.94,,9,9,False,,,401921736,9,2382
