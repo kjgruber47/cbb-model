@@ -1,183 +1,183 @@
 game_id,game_date,start_utc,status,neutral_site,home_id,home,away_id,away,home_score,away_score,home_location,away_location,snapshot_utc
-401925704,2026-12-05,2026-12-05T22:30Z,STATUS_HALFTIME,False,248,Houston Cougars,326,Texas State Bobcats,26,25,Houston,Texas State,2026-12-05T23:34:51Z
-401921724,2026-12-05,2026-12-05T22:00Z,STATUS_IN_PROGRESS,False,2390,Miami Hurricanes,56,Stetson Hatters,79,45,Miami,Stetson,2026-12-05T23:34:51Z
-401924914,2026-12-05,2026-12-05T21:30Z,STATUS_IN_PROGRESS,False,21,San Diego State Aztecs,2439,UNLV Rebels,81,56,San Diego State,UNLV,2026-12-05T23:34:51Z
-401923403,2026-12-05,2026-12-05T21:30Z,STATUS_FINAL,False,104,Boston University Terriers,160,New Hampshire Wildcats,80,77,Boston University,New Hampshire,2026-12-05T23:34:51Z
-401920384,2026-12-05,2026-12-05T21:30Z,STATUS_IN_PROGRESS,False,277,West Virginia Mountaineers,259,Virginia Tech Hokies,56,55,West Virginia,Virginia Tech,2026-12-05T23:34:51Z
-401929279,2026-12-05,2026-12-05T21:45Z,STATUS_IN_PROGRESS,True,219,Pennsylvania Quakers,218,Temple Owls,72,80,Pennsylvania,Temple,2026-12-05T23:34:51Z
-401924956,2026-12-05,2026-12-05T22:00Z,STATUS_IN_PROGRESS,False,2377,McNeese Cowboys,2277,Houston Christian Huskies,65,53,McNeese,Houston Christian,2026-12-05T23:34:51Z
-401920711,2026-12-05,2026-12-05T22:00Z,STATUS_IN_PROGRESS,False,288,Lipscomb Bisons,2519,Rhodes Lynx,68,52,Lipscomb,Rhodes,2026-12-05T23:34:51Z
-401917385,2026-12-05,2026-12-05T22:00Z,STATUS_IN_PROGRESS,False,2934,Cal State Bakersfield Roadrunners,2463,Cal State Northridge Matadors,40,50,Cal State Bakersfield,Cal State Northridge,2026-12-05T23:34:51Z
-401913422,2026-12-05,2026-12-05T22:00Z,STATUS_IN_PROGRESS,False,2502,Portland State Vikings,70,Idaho Vandals,71,62,Portland State,Idaho,2026-12-05T23:34:51Z
-401911824,2026-12-05,2026-12-05T22:00Z,STATUS_IN_PROGRESS,False,2635,Tennessee Tech Golden Eagles,2535,Samford Bulldogs,57,70,Tennessee Tech,Samford,2026-12-05T23:34:51Z
-401911042,2026-12-05,2026-12-05T22:00Z,STATUS_IN_PROGRESS,False,2084,Buffalo Bulls,193,Miami (OH) RedHawks,55,56,Buffalo,Miami (OH),2026-12-05T23:34:51Z
-401917956,2026-12-05,2026-12-05T22:30Z,STATUS_HALFTIME,False,2046,Austin Peay Governors,338,Kennesaw State Owls,32,41,Austin Peay,Kennesaw State,2026-12-05T23:34:51Z
-401909508,2026-12-05,2026-12-05T22:30Z,STATUS_HALFTIME,False,305,DePaul Blue Demons,2567,SMU Mustangs,19,33,DePaul,SMU,2026-12-05T23:34:51Z
-401919023,2026-12-05,2026-12-05T22:47Z,STATUS_HALFTIME,False,2653,Troy Trojans,5,UAB Blazers,32,43,Troy,UAB,2026-12-05T23:34:51Z
-401925051,2026-12-05,2026-12-05T23:00Z,STATUS_IN_PROGRESS,False,2443,LSU New Orleans Privateers,292,UT Rio Grande Valley Vaqueros,27,28,LSU New Orleans,UT Rio Grande Valley,2026-12-05T23:34:51Z
-401911709,2026-12-05,2026-12-05T23:00Z,STATUS_IN_PROGRESS,True,50,Florida A&M Rattlers,2634,Tennessee State Tigers,18,30,Florida A&M,Tennessee State,2026-12-05T23:34:51Z
-401911039,2026-12-05,2026-12-05T23:00Z,STATUS_IN_PROGRESS,False,2649,Toledo Rockets,2309,Kent State Golden Flashes,17,23,Toledo,Kent State,2026-12-05T23:34:51Z
-401909745,2026-12-05,2026-12-05T17:00Z,STATUS_FINAL,False,2599,St. John's Red Storm,12,Arizona Wildcats,64,62,St. John's,Arizona,2026-12-05T23:34:51Z
-401918951,2026-12-05,2026-12-05T17:00Z,STATUS_FINAL,True,130,Michigan Wolverines,97,Louisville Cardinals,91,74,Michigan,Louisville,2026-12-05T23:34:51Z
-401925758,2026-12-05,2026-12-05T19:30Z,STATUS_FINAL,False,127,Michigan State Spartans,2181,Drake Bulldogs,77,67,Michigan State,Drake,2026-12-05T23:34:51Z
-401921812,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,99,LSU Tigers,2275,Hofstra Pride,86,63,LSU,Hofstra,2026-12-05T23:34:51Z
-401909497,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,156,Creighton Bluejays,158,Nebraska Cornhuskers,73,78,Creighton,Nebraska,2026-12-05T23:34:51Z
-401920738,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,True,252,BYU Cougars,77,Northwestern Wildcats,91,57,BYU,Northwestern,2026-12-05T23:34:51Z
-401921880,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,2483,Oregon Ducks,30,USC Trojans,75,81,Oregon,USC,2026-12-05T23:34:51Z
-401909711,2026-12-05,2026-12-05T20:00Z,STATUS_FINAL,False,221,Pittsburgh Panthers,2627,Tarleton State Texans,70,50,Pittsburgh,Tarleton State,2026-12-05T23:34:51Z
-401909754,2026-12-05,2026-12-05T17:00Z,STATUS_FINAL,False,239,Baylor Bears,235,Memphis Tigers,90,76,Baylor,Memphis,2026-12-05T23:34:51Z
-401909700,2026-12-05,2026-12-05T17:00Z,STATUS_FINAL,False,52,Florida State Seminoles,2168,Dayton Flyers,95,81,Florida State,Dayton,2026-12-05T23:34:51Z
-401909538,2026-12-05,2026-12-05T17:00Z,STATUS_FINAL,False,227,Rhode Island Rams,2507,Providence Friars,75,71,Rhode Island,Providence,2026-12-05T23:34:51Z
-401906809,2026-12-05,2026-12-05T17:00Z,STATUS_FINAL,True,201,Oklahoma Sooners,9,Arizona State Sun Devils,54,59,Oklahoma,Arizona State,2026-12-05T23:34:51Z
-401911265,2026-12-05,2026-12-05T17:30Z,STATUS_FINAL,False,179,St. Bonaventure Bonnies,2226,Florida Atlantic Owls,77,72,St. Bonaventure,Florida Atlantic,2026-12-05T23:34:51Z
-401926797,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,2335,Liberty Flames,111180,Christendom Crusaders,91,49,Liberty,Christendom,2026-12-05T23:34:51Z
-401923308,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,311,Maine Black Bears,2619,Stony Brook Seawolves,50,65,Maine,Stony Brook,2026-12-05T23:34:51Z
-401921805,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,96,Kentucky Wildcats,2026,App State Mountaineers,76,65,Kentucky,App State,2026-12-05T23:34:51Z
-401921033,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,290,Georgia Southern Eagles,2304,Johnson C. Smith Golden Bulls,103,62,Georgia Southern,Johnson C. Smith,2026-12-05T23:34:51Z
-401919852,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,284,Stonehill Skyhawks,107,Holy Cross Crusaders,70,68,Stonehill,Holy Cross,2026-12-05T23:34:51Z
-401919213,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,2523,Robert Morris Colonials,2754,Youngstown State Penguins,59,69,Robert Morris,Youngstown State,2026-12-05T23:34:51Z
-401919210,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,2174,Detroit Mercy Titans,94,Northern Kentucky Norse,63,69,Detroit Mercy,Northern Kentucky,2026-12-05T23:34:51Z
-401911821,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,2678,VMI Keydets,2193,East Tennessee State Buccaneers,68,70,VMI,East Tennessee State,2026-12-05T23:34:51Z
-401911820,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,2717,Western Carolina Catamounts,2643,The Citadel Bulldogs,69,48,Western Carolina,The Citadel,2026-12-05T23:34:51Z
-401911397,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,2241,Gardner-Webb Runnin' Bulldogs,2511,Queens University Royals,75,86,Gardner-Webb,Queens University,2026-12-05T23:34:51Z
-401911041,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,2050,Ball State Cardinals,2199,Eastern Michigan Eagles,87,83,Ball State,Eastern Michigan,2026-12-05T23:34:51Z
-401929278,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2182,Drexel Dragons,2325,La Salle Explorers,64,74,Drexel,La Salle,2026-12-05T23:34:51Z
-401929041,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2815,Lindenwood Lions,2437,Omaha Mavericks,71,84,Lindenwood,Omaha,2026-12-05T23:34:51Z
-401927370,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,339,Evansville Purple Aces,98,Western Kentucky Hilltoppers,79,65,Evansville,Western Kentucky,2026-12-05T23:34:51Z
-401926759,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2329,Lehigh Mountain Hawks,2405,Monmouth Hawks,74,71,Lehigh,Monmouth,2026-12-05T23:34:51Z
-401922286,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2428,North Carolina Central Eagles,2908,South Carolina Upstate Spartans,53,56,North Carolina Central,South Carolina Upstate,2026-12-05T23:34:51Z
-401922255,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2697,West Florida Argonauts,3173,Pensacola Christian PENSACOLA CHRISTIAN,109,33,West Florida,Pensacola Christian,2026-12-05T23:34:51Z
-401922226,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2454,North Florida Ospreys,134752,Florida Polytechnic Phoenix,85,75,North Florida,Florida Polytechnic,2026-12-05T23:34:51Z
-401921160,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2379,Maryland Eastern Shore Hawks,2448,North Carolina A&T Aggies,41,72,Maryland Eastern Shore,North Carolina A&T,2026-12-05T23:34:51Z
-401921109,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,91,Bellarmine Knights,2197,Eastern Illinois Panthers,79,71,Bellarmine,Eastern Illinois,2026-12-05T23:34:51Z
-401921089,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2169,Delaware State Hornets,2378,UMBC Retrievers,60,64,Delaware State,UMBC,2026-12-05T23:34:51Z
-401920979,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,236,Chattanooga Mocs,2855,Brescia Bearcats,98,39,Chattanooga,Brescia,2026-12-05T23:34:51Z
-401920967,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2413,Morehead State Eagles,2506,Presbyterian Blue Hose,69,60,Morehead State,Presbyterian,2026-12-05T23:34:51Z
-401920908,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,48,Delaware Blue Hens,43,Yale Bulldogs,76,58,Delaware,Yale,2026-12-05T23:34:51Z
-401920851,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2083,Bucknell Bison,2900,St. Thomas Tommies,79,69,Bucknell,St. Thomas,2026-12-05T23:34:51Z
-401920820,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2545,SE Louisiana Lions,2916,Incarnate Word Cardinals,68,63,SE Louisiana,Incarnate Word,2026-12-05T23:34:51Z
-401920777,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2142,Colgate Raiders,172,Cornell Big Red,82,74,Colgate,Cornell,2026-12-05T23:34:51Z
-401920744,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2097,Campbell Fighting Camels,2450,Norfolk State Spartans,84,72,Campbell,Norfolk State,2026-12-05T23:34:51Z
-401919831,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2415,Morgan State Bears,2385,Mercyhurst Lakers,69,71,Morgan State,Mercyhurst,2026-12-05T23:34:51Z
-401919811,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,45,George Washington Revolutionaries,112358,Long Island University Sharks,88,57,George Washington,Long Island University,2026-12-05T23:34:51Z
-401919739,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2130,Chicago State Cougars,2287,Illinois State Redbirds,63,54,Chicago State,Illinois State,2026-12-05T23:34:51Z
-401919212,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2870,Purdue Fort Wayne Mastodons,325,Cleveland State Vikings,67,68,Purdue Fort Wayne,Cleveland State,2026-12-05T23:34:51Z
-401919211,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,85,IU Indianapolis Jaguars,2473,Oakland Golden Grizzlies,104,101,IU Indianapolis,Oakland,2026-12-05T23:34:51Z
-401919209,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2739,Green Bay Phoenix,2750,Wright State Raiders,83,75,Green Bay,Wright State,2026-12-05T23:34:51Z
-401919051,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,87,Notre Dame Fighting Irish,2628,TCU Horned Frogs,73,76,Notre Dame,TCU,2026-12-05T23:34:51Z
-401918981,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,151,East Carolina Pirates,2515,Radford Highlanders,85,79,East Carolina,Radford,2026-12-05T23:34:51Z
-401917922,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2110,Central Arkansas Bears,123410,Kansas Christian Falcons,117,52,Central Arkansas,Kansas Christian,2026-12-05T23:34:51Z
-401911944,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2433,UL Monroe Warhawks,2247,Georgia State Panthers,75,80,UL Monroe,Georgia State,2026-12-05T23:34:51Z
-401911822,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2430,UNC Greensboro Spartans,231,Furman Paladins,73,78,UNC Greensboro,Furman,2026-12-05T23:34:51Z
-401911244,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,295,Old Dominion Monarchs,257,Richmond Spiders,66,59,Old Dominion,Richmond,2026-12-05T23:34:51Z
-401911040,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,189,Bowling Green Falcons,2711,Western Michigan Broncos,84,64,Bowling Green,Western Michigan,2026-12-05T23:34:51Z
-401909529,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,269,Marquette Golden Eagles,275,Wisconsin Badgers,85,52,Marquette,Wisconsin,2026-12-05T23:34:51Z
-401924899,2026-12-05,2026-12-05T19:15Z,STATUS_FINAL,False,167,New Mexico Lobos,166,New Mexico State Aggies,72,64,New Mexico,New Mexico State,2026-12-05T23:34:51Z
-401928362,2026-12-05,2026-12-05T19:35Z,STATUS_FINAL,False,278,Fresno State Bulldogs,2582,Southern Jaguars,87,69,Fresno State,Southern,2026-12-05T23:34:51Z
-401929621,2026-12-05,2026-12-05T20:00Z,STATUS_FINAL,False,6,South Alabama Jaguars,2636,UTSA Roadrunners,75,65,South Alabama,UTSA,2026-12-05T23:34:51Z
-401925712,2026-12-05,2026-12-05T20:00Z,STATUS_FINAL,False,324,Coastal Carolina Chanticleers,2737,Winthrop Eagles,88,80,Coastal Carolina,Winthrop,2026-12-05T23:34:51Z
-401921760,2026-12-05,2026-12-05T20:00Z,STATUS_FINAL,False,254,Utah Utes,264,Washington Huskies,76,67,Utah,Washington,2026-12-05T23:34:51Z
-401920881,2026-12-05,2026-12-05T20:00Z,STATUS_FINAL,False,294,Jacksonville Dolphins,2229,Florida International Panthers,77,79,Jacksonville,Florida International,2026-12-05T23:34:51Z
-401919208,2026-12-05,2026-12-05T20:00Z,STATUS_FINAL,False,2459,Northern Illinois Huskies,270,Milwaukee Panthers,84,66,Northern Illinois,Milwaukee,2026-12-05T23:34:51Z
-401911043,2026-12-05,2026-12-05T20:00Z,STATUS_FINAL,False,2117,Central Michigan Chippewas,195,Ohio Bobcats,77,91,Central Michigan,Ohio,2026-12-05T23:34:51Z
-401917558,2026-12-05,2026-12-05T20:15Z,STATUS_FINAL,False,197,Oklahoma State Cowboys,2608,Saint Mary's Gaels,87,65,Oklahoma State,Saint Mary's,2026-12-05T23:34:51Z
-401911282,2026-12-05,2026-12-05T20:30Z,STATUS_FINAL,False,2066,Binghamton Bearcats,108820,Alfred State Pioneers,81,76,Binghamton,Alfred State,2026-12-05T23:34:51Z
-401929374,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,True,8,Arkansas Razorbacks,198,Oral Roberts Golden Eagles,80,69,Arkansas,Oral Roberts,2026-12-05T23:34:51Z
-401926147,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,2565,SIU Edwardsville Cougars,2172,Denver Pioneers,58,56,SIU Edwardsville,Denver,2026-12-05T23:34:51Z
-401925069,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,2447,Nicholls Colonels,357,Texas A&M-Corpus Christi Islanders,66,86,Nicholls,Texas A&M-Corpus Christi,2026-12-05T23:34:51Z
-401917560,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,2751,Wyoming Cowboys,301,San Diego Toreros,65,62,Wyoming,San Diego,2026-12-05T23:34:51Z
-401917382,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,3084,Utah Valley Wolverines,16,Sacramento State Hornets,86,59,Utah Valley,Sacramento State,2026-12-05T23:34:51Z
-401913421,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,2458,Northern Colorado Bears,331,Eastern Washington Eagles,82,73,Northern Colorado,Eastern Washington,2026-12-05T23:34:51Z
-401911823,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,2382,Mercer Bears,2747,Wofford Terriers,74,70,Mercer,Wofford,2026-12-05T23:34:51Z
-401911536,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,2638,UTEP Miners,155,North Dakota Fighting Hawks,75,79,UTEP,North Dakota,2026-12-05T23:34:51Z
-401922033,2026-12-05,2026-12-05T23:30Z,STATUS_SCHEDULED,False,328,Utah State Aggies,149,Montana Grizzlies,0,0,Utah State,Montana,2026-12-05T23:34:51Z
-401926865,2026-12-05,2026-12-06T00:00Z,STATUS_SCHEDULED,False,350,UNC Wilmington Seahawks,2674,Valparaiso Beacons,0,0,UNC Wilmington,Valparaiso,2026-12-05T23:34:51Z
-401925015,2026-12-05,2026-12-06T00:00Z,STATUS_SCHEDULED,False,2320,Lamar Cardinals,2466,Northwestern State Demons,0,0,Lamar,Northwestern State,2026-12-05T23:34:51Z
-401921067,2026-12-05,2026-12-06T00:00Z,STATUS_SCHEDULED,False,2539,San Francisco Dons,233,South Dakota Coyotes,0,0,San Francisco,South Dakota,2026-12-05T23:34:51Z
-401921011,2026-12-05,2026-12-06T00:00Z,STATUS_SCHEDULED,True,2184,Duquesne Dukes,140,Kansas City Roos,0,0,Duquesne,Kansas City,2026-12-05T23:34:51Z
-401920861,2026-12-05,2026-12-06T00:00Z,STATUS_SCHEDULED,False,276,Marshall Thundering Herd,2065,Bethune-Cookman Wildcats,0,0,Marshall,Bethune-Cookman,2026-12-05T23:34:51Z
-401919035,2026-12-05,2026-12-06T00:00Z,STATUS_SCHEDULED,False,2724,Wichita State Shockers,68,Boise State Broncos,0,0,Wichita State,Boise State,2026-12-05T23:34:51Z
-401917970,2026-12-05,2026-12-06T00:00Z,STATUS_SCHEDULED,False,2000,Abilene Christian Wildcats,2571,South Dakota State Jackrabbits,0,0,Abilene Christian,South Dakota State,2026-12-05T23:34:51Z
-401917381,2026-12-05,2026-12-06T00:00Z,STATUS_SCHEDULED,False,2239,Cal State Fullerton Titans,299,Long Beach State Beach,0,0,Cal State Fullerton,Long Beach State,2026-12-05T23:34:51Z
-401912234,2026-12-05,2026-12-06T00:00Z,STATUS_SCHEDULED,False,399,UAlbany Great Danes,349,Army Black Knights,0,0,UAlbany,Army,2026-12-05T23:34:51Z
-401911383,2026-12-05,2026-12-06T00:00Z,STATUS_SCHEDULED,False,2569,South Carolina State Bulldogs,2127,Charleston Southern Buccaneers,0,0,South Carolina State,Charleston Southern,2026-12-05T23:34:51Z
-401909557,2026-12-05,2026-12-06T00:00Z,STATUS_SCHEDULED,False,103,Boston College Eagles,2349,UMass Lowell River Hawks,0,0,Boston College,UMass Lowell,2026-12-05T23:34:51Z
-401929280,2026-12-05,2026-12-06T00:30Z,STATUS_SCHEDULED,True,2603,Saint Joseph's Hawks,222,Villanova Wildcats,0,0,Saint Joseph's,Villanova,2026-12-05T23:34:51Z
-401920985,2026-12-05,2026-12-06T01:00Z,STATUS_SCHEDULED,False,2617,Stephen F. Austin Lumberjacks,2837,East Texas A&M Lions,0,0,Stephen F. Austin,East Texas A&M,2026-12-05T23:34:51Z
-401920763,2026-12-05,2026-12-06T01:00Z,STATUS_SCHEDULED,False,2057,Belmont Bruins,2393,Middle Tennessee Blue Raiders,0,0,Belmont,Middle Tennessee,2026-12-05T23:34:51Z
-401917559,2026-12-05,2026-12-06T01:00Z,STATUS_SCHEDULED,False,2492,Pepperdine Waves,526,Florida Gulf Coast Eagles,0,0,Pepperdine,Florida Gulf Coast,2026-12-05T23:34:51Z
-401913424,2026-12-05,2026-12-06T01:00Z,STATUS_SCHEDULED,False,2464,Northern Arizona Lumberjacks,147,Montana State Bobcats,0,0,Northern Arizona,Montana State,2026-12-05T23:34:51Z
-401911350,2026-12-05,2026-12-06T01:00Z,STATUS_SCHEDULED,False,2253,Grand Canyon Lopes,2541,Santa Clara Broncos,0,0,Grand Canyon,Santa Clara,2026-12-05T23:34:51Z
-401909777,2026-12-05,2026-12-06T01:00Z,STATUS_SCHEDULED,False,66,Iowa State Cyclones,2509,Purdue Boilermakers,0,0,Iowa State,Purdue,2026-12-05T23:34:51Z
-401909547,2026-12-05,2026-12-06T01:00Z,STATUS_SCHEDULED,False,2132,Cincinnati Bearcats,2752,Xavier Musketeers,0,0,Cincinnati,Xavier,2026-12-05T23:34:51Z
-401929290,2026-12-05,2026-12-06T01:30Z,STATUS_SCHEDULED,True,47,Howard Bison,2261,Hampton Pirates,0,0,Howard,Hampton,2026-12-05T23:34:51Z
-401929193,2026-12-05,2026-12-06T01:30Z,STATUS_SCHEDULED,False,204,Oregon State Beavers,2572,Southern Miss Golden Eagles,0,0,Oregon State,Southern Miss,2026-12-05T23:34:51Z
-401913425,2026-12-05,2026-12-06T01:30Z,STATUS_SCHEDULED,False,253,Southern Utah Thunderbirds,2692,Weber State Wildcats,0,0,Southern Utah,Weber State,2026-12-05T23:34:51Z
-401917383,2026-12-05,2026-12-06T02:00Z,STATUS_SCHEDULED,False,27,UC Riverside Highlanders,2856,California Baptist Lancers,0,0,UC Riverside,California Baptist,2026-12-05T23:34:51Z
-401917380,2026-12-05,2026-12-06T02:00Z,STATUS_SCHEDULED,False,2540,UC Santa Barbara Gauchos,13,Cal Poly Mustangs,0,0,UC Santa Barbara,Cal Poly,2026-12-05T23:34:51Z
-401913423,2026-12-05,2026-12-06T02:00Z,STATUS_SCHEDULED,False,3101,Utah Tech Trailblazers,304,Idaho State Bengals,0,0,Utah Tech,Idaho State,2026-12-05T23:34:51Z
-401911474,2026-12-05,2026-12-06T02:00Z,STATUS_SCHEDULED,False,23,San José State Spartans,2547,Seattle U Redhawks,0,0,San José State,Seattle U,2026-12-05T23:34:51Z
-401917384,2026-12-05,2026-12-06T03:00Z,STATUS_SCHEDULED,False,300,UC Irvine Anteaters,28,UC San Diego Tritons,0,0,UC Irvine,UC San Diego,2026-12-05T23:34:51Z
-401909765,2026-12-05,2026-12-06T03:00Z,STATUS_SCHEDULED,False,38,Colorado Buffaloes,36,Colorado State Rams,0,0,Colorado,Colorado State,2026-12-05T23:34:51Z
-401926138,2026-12-05,2026-12-06T04:30Z,STATUS_SCHEDULED,True,26,UCLA Bruins,2250,Gonzaga Bulldogs,0,0,UCLA,Gonzaga,2026-12-05T23:34:51Z
-401906776,2026-12-06,2026-12-06T17:00Z,STATUS_SCHEDULED,False,57,Florida Gators,261,Vermont Catamounts,0,0,Florida,Vermont,2026-12-05T23:34:51Z
-401921881,2026-12-06,2026-12-06T17:00Z,STATUS_SCHEDULED,False,194,Ohio State Buckeyes,120,Maryland Terrapins,0,0,Ohio State,Maryland,2026-12-05T23:34:51Z
-401921822,2026-12-06,2026-12-06T17:00Z,STATUS_SCHEDULED,False,2579,South Carolina Gamecocks,2630,UT Martin Skyhawks,0,0,South Carolina,UT Martin,2026-12-05T23:34:51Z
-401924766,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,False,2771,Merrimack Warriors,2217,Fairfield Stags,0,0,Merrimack,Fairfield,2026-12-05T23:34:51Z
-401923396,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,False,282,Indiana State Sycamores,88,Southern Indiana Screaming Eagles,0,0,Indiana State,Southern Indiana,2026-12-05T23:34:51Z
-401921194,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,False,314,Iona Gaels,2368,Marist Red Foxes,0,0,Iona,Marist,2026-12-05T23:34:51Z
-401920749,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,False,111,Northeastern Huskies,163,Princeton Tigers,0,0,Northeastern,Princeton,2026-12-05T23:34:51Z
-401920282,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,False,2099,Canisius Golden Griffins,116,Mount St. Mary's Mountaineers,0,0,Canisius,Mount St. Mary's,2026-12-05T23:34:51Z
-401918078,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,False,228,Clemson Tigers,2330,Le Moyne Dolphins,0,0,Clemson,Le Moyne,2026-12-05T23:34:51Z
-401912217,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,False,2116,UCF Knights,44,American University Eagles,0,0,UCF,American University,2026-12-05T23:34:51Z
-401909732,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,True,113,Massachusetts Minutemen,154,Wake Forest Demon Deacons,0,0,Massachusetts,Wake Forest,2026-12-05T23:34:51Z
-401925823,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2429,Charlotte 49ers,2453,North Alabama Lions,0,0,Charlotte,North Alabama,2026-12-05T23:34:51Z
-401925776,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,232,Charleston Cougars,2166,Davidson Wildcats,0,0,Charleston,Davidson,2026-12-05T23:34:51Z
-401924878,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2612,Saint Peter's Peacocks,2529,Sacred Heart Pioneers,0,0,Saint Peter's,Sacred Heart,2026-12-05T23:34:51Z
-401924860,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2514,Quinnipiac Bobcats,2561,Siena Saints,0,0,Quinnipiac,Siena,2026-12-05T23:34:51Z
-401924846,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,315,Niagara Purple Eagles,2520,Rider Broncs,0,0,Niagara,Rider,2026-12-05T23:34:51Z
-401922294,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2427,UNC Asheville Bulldogs,484,Alice Lloyd Eagles,0,0,UNC Asheville,Alice Lloyd,2026-12-05T23:34:51Z
-401921144,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2210,Elon Phoenix,286,North Carolina Wesleyan Battling Bishops,0,0,Elon,North Carolina Wesleyan,2026-12-05T23:34:51Z
-401920417,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2272,High Point Panthers,108807,William Peace Pacers,0,0,High Point,William Peace,2026-12-05T23:34:51Z
-401920240,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,159,Dartmouth Big Green,274,Maine Maritime Mariners,0,0,Dartmouth,Maine Maritime,2026-12-05T23:34:51Z
-401919009,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2655,Tulane Green Wave,309,Louisiana Ragin' Cajuns,0,0,Tulane,Louisiana,2026-12-05T23:34:51Z
-401911340,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2005,Air Force Falcons,2426,Navy Midshipmen,0,0,Air Force,Navy,2026-12-05T23:34:51Z
-401911257,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,139,Saint Louis Billikens,2546,Southeast Missouri State Redhawks,0,0,Saint Louis,Southeast Missouri State,2026-12-05T23:34:51Z
-401929382,2026-12-06,2026-12-06T20:00Z,STATUS_SCHEDULED,False,2032,Arkansas State Red Wolves,2031,Little Rock Trojans,0,0,Arkansas State,Little Rock,2026-12-05T23:34:51Z
-401928860,2026-12-06,2026-12-06T20:00Z,STATUS_SCHEDULED,False,82,UIC Flames,502,Calumet St. Joseph Crimson Wave,0,0,UIC,Calumet St. Joseph,2026-12-05T23:34:51Z
-401902284,2026-12-06,2026-12-06T20:00Z,STATUS_SCHEDULED,False,153,North Carolina Tar Heels,2086,Butler Bulldogs,0,0,North Carolina,Butler,2026-12-05T23:34:51Z
-401911315,2026-12-06,2026-12-06T20:30Z,STATUS_SCHEDULED,True,2115,Central Connecticut Blue Devils,225,Brown Bears,0,0,Central Connecticut,Brown,2026-12-05T23:34:51Z
-401929364,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,False,265,Washington State Cougars,2449,North Dakota State Bison,0,0,Washington State,North Dakota State,2026-12-05T23:34:51Z
-401926785,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,False,55,Jacksonville State Gamecocks,2348,Louisiana Tech Bulldogs,0,0,Jacksonville State,Louisiana Tech,2026-12-05T23:34:51Z
-401925833,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,False,249,North Texas Mean Green,2400,Mississippi Valley State Delta Devils,0,0,North Texas,Mississippi Valley State,2026-12-05T23:34:51Z
-401922050,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,False,256,James Madison Dukes,2344,Longwood Lancers,0,0,James Madison,Longwood,2026-12-05T23:34:51Z
-401920812,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,False,245,Texas A&M Aggies,2029,Arkansas-Pine Bluff Golden Lions,0,0,Texas A&M,Arkansas-Pine Bluff,2026-12-05T23:34:51Z
-401920800,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,False,2,Auburn Tigers,2198,Eastern Kentucky Colonels,0,0,Auburn,Eastern Kentucky,2026-12-05T23:34:51Z
-401920311,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,True,59,Georgia Tech Yellow Jackets,93,Murray State Racers,0,0,Georgia Tech,Murray State,2026-12-05T23:34:51Z
-401917561,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,False,24,Stanford Cardinal,279,Pacific Tigers,0,0,Stanford,Pacific,2026-12-05T23:34:51Z
-401909791,2026-12-06,2026-12-06T22:00Z,STATUS_SCHEDULED,True,142,Missouri Tigers,2305,Kansas Jayhawks,0,0,Missouri,Kansas,2026-12-05T23:34:51Z
-401929037,2026-12-06,2026-12-06T22:00Z,STATUS_SCHEDULED,False,2441,New Haven Chargers,2380,Medgar Evers Cougars,0,0,New Haven,Medgar Evers,2026-12-05T23:34:51Z
-401917907,2026-12-06,2026-12-06T23:00Z,STATUS_SCHEDULED,False,2698,West Georgia Wolves,124721,Life University Running Eagles,0,0,West Georgia,Life University,2026-12-05T23:34:51Z
-401906855,2026-12-06,2026-12-07T00:00Z,STATUS_SCHEDULED,True,2633,Tennessee Volunteers,152,NC State Wolfpack,0,0,Tennessee,NC State,2026-12-05T23:34:51Z
-401925868,2026-12-06,2026-12-07T00:00Z,STATUS_SCHEDULED,False,2623,Missouri State Bears,202,Tulsa Golden Hurricane,0,0,Missouri State,Tulsa,2026-12-05T23:34:51Z
-401918059,2026-12-06,2026-12-07T01:00Z,STATUS_SCHEDULED,False,25,California Golden Bears,238,Vanderbilt Commodores,0,0,California,Vanderbilt,2026-12-05T23:34:51Z
-401926209,2026-12-07,2026-12-07T16:00Z,STATUS_SCHEDULED,False,2717,Western Carolina Catamounts,2896,Southern Virginia Knights,0,0,Western Carolina,Southern Virginia,2026-12-05T23:34:51Z
-401926204,2026-12-07,2026-12-07T23:00Z,STATUS_SCHEDULED,False,2678,VMI Keydets,111180,Christendom Crusaders,0,0,VMI,Christendom,2026-12-05T23:34:51Z
-401912235,2026-12-07,2026-12-07T23:00Z,STATUS_SCHEDULED,False,349,Army Black Knights,122196,York (NY) Cardinals,0,0,Army,York (NY),2026-12-05T23:34:51Z
-401921882,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2294,Iowa Hawkeyes,84,Indiana Hoosiers,0,0,Iowa,Indiana,2026-12-05T23:34:51Z
-401921188,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,322,Lafayette Leopards,219,Pennsylvania Quakers,0,0,Lafayette,Pennsylvania,2026-12-05T23:34:51Z
-401920986,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2320,Lamar Cardinals,2837,East Texas A&M Lions,0,0,Lamar,East Texas A&M,2026-12-05T23:34:51Z
-401920871,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2550,Seton Hall Pirates,2885,NJIT Highlanders,0,0,Seton Hall,NJIT,2026-12-05T23:34:51Z
-401920821,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2545,SE Louisiana Lions,2277,Houston Christian Huskies,0,0,SE Louisiana,Houston Christian,2026-12-05T23:34:51Z
-401920204,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2670,VCU Rams,2428,North Carolina Central Eagles,0,0,VCU,North Carolina Central,2026-12-05T23:34:51Z
-401919832,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2154,Coppin State Eagles,2385,Mercyhurst Lakers,0,0,Coppin State,Mercyhurst,2026-12-05T23:34:51Z
-401911384,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2127,Charleston Southern Buccaneers,2684,Warren Wilson Owls,0,0,Charleston Southern,Warren Wilson,2026-12-05T23:34:51Z
-401911205,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2230,Fordham Rams,161,Fairleigh Dickinson Knights,0,0,Fordham,Fairleigh Dickinson,2026-12-05T23:34:51Z
-401906796,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,344,Mississippi State Bulldogs,2010,Alabama A&M Bulldogs,0,0,Mississippi State,Alabama A&M,2026-12-05T23:34:51Z
-401926220,2026-12-07,2026-12-08T00:30Z,STATUS_SCHEDULED,False,2635,Tennessee Tech Golden Eagles,111922,Welch Flames,0,0,Tennessee Tech,Welch,2026-12-05T23:34:51Z
-401925052,2026-12-07,2026-12-08T00:30Z,STATUS_SCHEDULED,False,2443,LSU New Orleans Privateers,357,Texas A&M-Corpus Christi Islanders,0,0,LSU New Orleans,Texas A&M-Corpus Christi,2026-12-05T23:34:51Z
-401924994,2026-12-07,2026-12-08T00:30Z,STATUS_SCHEDULED,False,2377,McNeese Cowboys,2916,Incarnate Word Cardinals,0,0,McNeese,Incarnate Word,2026-12-05T23:34:51Z
-401917562,2026-12-07,2026-12-08T00:30Z,STATUS_SCHEDULED,False,2351,Loyola Marymount Lions,526,Florida Gulf Coast Eagles,0,0,Loyola Marymount,Florida Gulf Coast,2026-12-05T23:34:51Z
-401918458,2026-12-07,2026-12-08T01:00Z,STATUS_SCHEDULED,False,145,Ole Miss Rebels,2729,William & Mary Tribe,0,0,Ole Miss,William & Mary,2026-12-05T23:34:51Z
-401925882,2026-12-07,2026-12-08T02:00Z,STATUS_SCHEDULED,False,147,Montana State Bobcats,110418,West Coast Baptist Eagles,0,0,Montana State,West Coast Baptist,2026-12-05T23:34:51Z
-401906810,2026-12-07,2026-12-08T02:00Z,STATUS_SCHEDULED,False,201,Oklahoma Sooners,2011,Alabama State Hornets,0,0,Oklahoma,Alabama State,2026-12-05T23:34:51Z
+401925704,2026-12-05,2026-12-05T22:30Z,STATUS_IN_PROGRESS,False,248,Houston Cougars,326,Texas State Bobcats,40,32,Houston,Texas State,2026-12-06T00:04:51Z
+401920384,2026-12-05,2026-12-05T21:30Z,STATUS_FINAL,False,277,West Virginia Mountaineers,259,Virginia Tech Hokies,64,59,West Virginia,Virginia Tech,2026-12-06T00:04:51Z
+401929279,2026-12-05,2026-12-05T21:45Z,STATUS_IN_PROGRESS,True,219,Pennsylvania Quakers,218,Temple Owls,92,88,Pennsylvania,Temple,2026-12-06T00:04:51Z
+401924956,2026-12-05,2026-12-05T22:00Z,STATUS_FINAL,False,2377,McNeese Cowboys,2277,Houston Christian Huskies,92,72,McNeese,Houston Christian,2026-12-06T00:04:51Z
+401917385,2026-12-05,2026-12-05T22:00Z,STATUS_IN_PROGRESS,False,2934,Cal State Bakersfield Roadrunners,2463,Cal State Northridge Matadors,63,66,Cal State Bakersfield,Cal State Northridge,2026-12-06T00:04:51Z
+401911824,2026-12-05,2026-12-05T22:00Z,STATUS_IN_PROGRESS,False,2635,Tennessee Tech Golden Eagles,2535,Samford Bulldogs,78,80,Tennessee Tech,Samford,2026-12-06T00:04:51Z
+401911042,2026-12-05,2026-12-05T22:00Z,STATUS_IN_PROGRESS,False,2084,Buffalo Bulls,193,Miami (OH) RedHawks,72,68,Buffalo,Miami (OH),2026-12-06T00:04:51Z
+401917956,2026-12-05,2026-12-05T22:30Z,STATUS_IN_PROGRESS,False,2046,Austin Peay Governors,338,Kennesaw State Owls,40,53,Austin Peay,Kennesaw State,2026-12-06T00:04:51Z
+401909508,2026-12-05,2026-12-05T22:30Z,STATUS_IN_PROGRESS,False,305,DePaul Blue Demons,2567,SMU Mustangs,39,49,DePaul,SMU,2026-12-06T00:04:51Z
+401919023,2026-12-05,2026-12-05T22:47Z,STATUS_IN_PROGRESS,False,2653,Troy Trojans,5,UAB Blazers,49,60,Troy,UAB,2026-12-06T00:04:51Z
+401925051,2026-12-05,2026-12-05T23:00Z,STATUS_IN_PROGRESS,False,2443,LSU New Orleans Privateers,292,UT Rio Grande Valley Vaqueros,36,40,LSU New Orleans,UT Rio Grande Valley,2026-12-06T00:04:51Z
+401911709,2026-12-05,2026-12-05T23:00Z,STATUS_HALFTIME,True,50,Florida A&M Rattlers,2634,Tennessee State Tigers,29,48,Florida A&M,Tennessee State,2026-12-06T00:04:51Z
+401911039,2026-12-05,2026-12-05T23:00Z,STATUS_HALFTIME,False,2649,Toledo Rockets,2309,Kent State Golden Flashes,30,32,Toledo,Kent State,2026-12-06T00:04:51Z
+401922033,2026-12-05,2026-12-05T23:30Z,STATUS_IN_PROGRESS,False,328,Utah State Aggies,149,Montana Grizzlies,28,12,Utah State,Montana,2026-12-06T00:04:51Z
+401909745,2026-12-05,2026-12-05T17:00Z,STATUS_FINAL,False,2599,St. John's Red Storm,12,Arizona Wildcats,64,62,St. John's,Arizona,2026-12-06T00:04:51Z
+401918951,2026-12-05,2026-12-05T17:00Z,STATUS_FINAL,True,130,Michigan Wolverines,97,Louisville Cardinals,91,74,Michigan,Louisville,2026-12-06T00:04:51Z
+401925758,2026-12-05,2026-12-05T19:30Z,STATUS_FINAL,False,127,Michigan State Spartans,2181,Drake Bulldogs,77,67,Michigan State,Drake,2026-12-06T00:04:51Z
+401921812,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,99,LSU Tigers,2275,Hofstra Pride,86,63,LSU,Hofstra,2026-12-06T00:04:51Z
+401909497,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,156,Creighton Bluejays,158,Nebraska Cornhuskers,73,78,Creighton,Nebraska,2026-12-06T00:04:51Z
+401921724,2026-12-05,2026-12-05T22:00Z,STATUS_FINAL,False,2390,Miami Hurricanes,56,Stetson Hatters,102,61,Miami,Stetson,2026-12-06T00:04:51Z
+401920738,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,True,252,BYU Cougars,77,Northwestern Wildcats,91,57,BYU,Northwestern,2026-12-06T00:04:51Z
+401921880,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,2483,Oregon Ducks,30,USC Trojans,75,81,Oregon,USC,2026-12-06T00:04:51Z
+401909711,2026-12-05,2026-12-05T20:00Z,STATUS_FINAL,False,221,Pittsburgh Panthers,2627,Tarleton State Texans,70,50,Pittsburgh,Tarleton State,2026-12-06T00:04:51Z
+401909754,2026-12-05,2026-12-05T17:00Z,STATUS_FINAL,False,239,Baylor Bears,235,Memphis Tigers,90,76,Baylor,Memphis,2026-12-06T00:04:51Z
+401909700,2026-12-05,2026-12-05T17:00Z,STATUS_FINAL,False,52,Florida State Seminoles,2168,Dayton Flyers,95,81,Florida State,Dayton,2026-12-06T00:04:51Z
+401909538,2026-12-05,2026-12-05T17:00Z,STATUS_FINAL,False,227,Rhode Island Rams,2507,Providence Friars,75,71,Rhode Island,Providence,2026-12-06T00:04:51Z
+401906809,2026-12-05,2026-12-05T17:00Z,STATUS_FINAL,True,201,Oklahoma Sooners,9,Arizona State Sun Devils,54,59,Oklahoma,Arizona State,2026-12-06T00:04:51Z
+401911265,2026-12-05,2026-12-05T17:30Z,STATUS_FINAL,False,179,St. Bonaventure Bonnies,2226,Florida Atlantic Owls,77,72,St. Bonaventure,Florida Atlantic,2026-12-06T00:04:51Z
+401926797,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,2335,Liberty Flames,111180,Christendom Crusaders,91,49,Liberty,Christendom,2026-12-06T00:04:51Z
+401923308,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,311,Maine Black Bears,2619,Stony Brook Seawolves,50,65,Maine,Stony Brook,2026-12-06T00:04:51Z
+401921805,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,96,Kentucky Wildcats,2026,App State Mountaineers,76,65,Kentucky,App State,2026-12-06T00:04:51Z
+401921033,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,290,Georgia Southern Eagles,2304,Johnson C. Smith Golden Bulls,103,62,Georgia Southern,Johnson C. Smith,2026-12-06T00:04:51Z
+401919852,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,284,Stonehill Skyhawks,107,Holy Cross Crusaders,70,68,Stonehill,Holy Cross,2026-12-06T00:04:51Z
+401919213,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,2523,Robert Morris Colonials,2754,Youngstown State Penguins,59,69,Robert Morris,Youngstown State,2026-12-06T00:04:51Z
+401919210,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,2174,Detroit Mercy Titans,94,Northern Kentucky Norse,63,69,Detroit Mercy,Northern Kentucky,2026-12-06T00:04:51Z
+401911821,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,2678,VMI Keydets,2193,East Tennessee State Buccaneers,68,70,VMI,East Tennessee State,2026-12-06T00:04:51Z
+401911820,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,2717,Western Carolina Catamounts,2643,The Citadel Bulldogs,69,48,Western Carolina,The Citadel,2026-12-06T00:04:51Z
+401911397,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,2241,Gardner-Webb Runnin' Bulldogs,2511,Queens University Royals,75,86,Gardner-Webb,Queens University,2026-12-06T00:04:51Z
+401911041,2026-12-05,2026-12-05T18:00Z,STATUS_FINAL,False,2050,Ball State Cardinals,2199,Eastern Michigan Eagles,87,83,Ball State,Eastern Michigan,2026-12-06T00:04:51Z
+401929278,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2182,Drexel Dragons,2325,La Salle Explorers,64,74,Drexel,La Salle,2026-12-06T00:04:51Z
+401929041,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2815,Lindenwood Lions,2437,Omaha Mavericks,71,84,Lindenwood,Omaha,2026-12-06T00:04:51Z
+401927370,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,339,Evansville Purple Aces,98,Western Kentucky Hilltoppers,79,65,Evansville,Western Kentucky,2026-12-06T00:04:51Z
+401926759,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2329,Lehigh Mountain Hawks,2405,Monmouth Hawks,74,71,Lehigh,Monmouth,2026-12-06T00:04:51Z
+401922286,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2428,North Carolina Central Eagles,2908,South Carolina Upstate Spartans,53,56,North Carolina Central,South Carolina Upstate,2026-12-06T00:04:51Z
+401922255,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2697,West Florida Argonauts,3173,Pensacola Christian PENSACOLA CHRISTIAN,109,33,West Florida,Pensacola Christian,2026-12-06T00:04:51Z
+401922226,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2454,North Florida Ospreys,134752,Florida Polytechnic Phoenix,85,75,North Florida,Florida Polytechnic,2026-12-06T00:04:51Z
+401921160,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2379,Maryland Eastern Shore Hawks,2448,North Carolina A&T Aggies,41,72,Maryland Eastern Shore,North Carolina A&T,2026-12-06T00:04:51Z
+401921109,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,91,Bellarmine Knights,2197,Eastern Illinois Panthers,79,71,Bellarmine,Eastern Illinois,2026-12-06T00:04:51Z
+401921089,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2169,Delaware State Hornets,2378,UMBC Retrievers,60,64,Delaware State,UMBC,2026-12-06T00:04:51Z
+401920979,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,236,Chattanooga Mocs,2855,Brescia Bearcats,98,39,Chattanooga,Brescia,2026-12-06T00:04:51Z
+401920967,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2413,Morehead State Eagles,2506,Presbyterian Blue Hose,69,60,Morehead State,Presbyterian,2026-12-06T00:04:51Z
+401920908,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,48,Delaware Blue Hens,43,Yale Bulldogs,76,58,Delaware,Yale,2026-12-06T00:04:51Z
+401920851,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2083,Bucknell Bison,2900,St. Thomas Tommies,79,69,Bucknell,St. Thomas,2026-12-06T00:04:51Z
+401920820,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2545,SE Louisiana Lions,2916,Incarnate Word Cardinals,68,63,SE Louisiana,Incarnate Word,2026-12-06T00:04:51Z
+401920777,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2142,Colgate Raiders,172,Cornell Big Red,82,74,Colgate,Cornell,2026-12-06T00:04:51Z
+401920744,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2097,Campbell Fighting Camels,2450,Norfolk State Spartans,84,72,Campbell,Norfolk State,2026-12-06T00:04:51Z
+401919831,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2415,Morgan State Bears,2385,Mercyhurst Lakers,69,71,Morgan State,Mercyhurst,2026-12-06T00:04:51Z
+401919811,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,45,George Washington Revolutionaries,112358,Long Island University Sharks,88,57,George Washington,Long Island University,2026-12-06T00:04:51Z
+401919739,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2130,Chicago State Cougars,2287,Illinois State Redbirds,63,54,Chicago State,Illinois State,2026-12-06T00:04:51Z
+401919212,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2870,Purdue Fort Wayne Mastodons,325,Cleveland State Vikings,67,68,Purdue Fort Wayne,Cleveland State,2026-12-06T00:04:51Z
+401919211,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,85,IU Indianapolis Jaguars,2473,Oakland Golden Grizzlies,104,101,IU Indianapolis,Oakland,2026-12-06T00:04:51Z
+401919209,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2739,Green Bay Phoenix,2750,Wright State Raiders,83,75,Green Bay,Wright State,2026-12-06T00:04:51Z
+401919051,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,87,Notre Dame Fighting Irish,2628,TCU Horned Frogs,73,76,Notre Dame,TCU,2026-12-06T00:04:51Z
+401918981,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,151,East Carolina Pirates,2515,Radford Highlanders,85,79,East Carolina,Radford,2026-12-06T00:04:51Z
+401917922,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2110,Central Arkansas Bears,123410,Kansas Christian Falcons,117,52,Central Arkansas,Kansas Christian,2026-12-06T00:04:51Z
+401911944,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2433,UL Monroe Warhawks,2247,Georgia State Panthers,75,80,UL Monroe,Georgia State,2026-12-06T00:04:51Z
+401911822,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,2430,UNC Greensboro Spartans,231,Furman Paladins,73,78,UNC Greensboro,Furman,2026-12-06T00:04:51Z
+401911244,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,295,Old Dominion Monarchs,257,Richmond Spiders,66,59,Old Dominion,Richmond,2026-12-06T00:04:51Z
+401911040,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,189,Bowling Green Falcons,2711,Western Michigan Broncos,84,64,Bowling Green,Western Michigan,2026-12-06T00:04:51Z
+401909529,2026-12-05,2026-12-05T19:00Z,STATUS_FINAL,False,269,Marquette Golden Eagles,275,Wisconsin Badgers,85,52,Marquette,Wisconsin,2026-12-06T00:04:51Z
+401924899,2026-12-05,2026-12-05T19:15Z,STATUS_FINAL,False,167,New Mexico Lobos,166,New Mexico State Aggies,72,64,New Mexico,New Mexico State,2026-12-06T00:04:51Z
+401928362,2026-12-05,2026-12-05T19:35Z,STATUS_FINAL,False,278,Fresno State Bulldogs,2582,Southern Jaguars,87,69,Fresno State,Southern,2026-12-06T00:04:51Z
+401929621,2026-12-05,2026-12-05T20:00Z,STATUS_FINAL,False,6,South Alabama Jaguars,2636,UTSA Roadrunners,75,65,South Alabama,UTSA,2026-12-06T00:04:51Z
+401925712,2026-12-05,2026-12-05T20:00Z,STATUS_FINAL,False,324,Coastal Carolina Chanticleers,2737,Winthrop Eagles,88,80,Coastal Carolina,Winthrop,2026-12-06T00:04:51Z
+401921760,2026-12-05,2026-12-05T20:00Z,STATUS_FINAL,False,254,Utah Utes,264,Washington Huskies,76,67,Utah,Washington,2026-12-06T00:04:51Z
+401920881,2026-12-05,2026-12-05T20:00Z,STATUS_FINAL,False,294,Jacksonville Dolphins,2229,Florida International Panthers,77,79,Jacksonville,Florida International,2026-12-06T00:04:51Z
+401919208,2026-12-05,2026-12-05T20:00Z,STATUS_FINAL,False,2459,Northern Illinois Huskies,270,Milwaukee Panthers,84,66,Northern Illinois,Milwaukee,2026-12-06T00:04:51Z
+401911043,2026-12-05,2026-12-05T20:00Z,STATUS_FINAL,False,2117,Central Michigan Chippewas,195,Ohio Bobcats,77,91,Central Michigan,Ohio,2026-12-06T00:04:51Z
+401917558,2026-12-05,2026-12-05T20:15Z,STATUS_FINAL,False,197,Oklahoma State Cowboys,2608,Saint Mary's Gaels,87,65,Oklahoma State,Saint Mary's,2026-12-06T00:04:51Z
+401911282,2026-12-05,2026-12-05T20:30Z,STATUS_FINAL,False,2066,Binghamton Bearcats,108820,Alfred State Pioneers,81,76,Binghamton,Alfred State,2026-12-06T00:04:51Z
+401929374,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,True,8,Arkansas Razorbacks,198,Oral Roberts Golden Eagles,80,69,Arkansas,Oral Roberts,2026-12-06T00:04:51Z
+401926147,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,2565,SIU Edwardsville Cougars,2172,Denver Pioneers,58,56,SIU Edwardsville,Denver,2026-12-06T00:04:51Z
+401925069,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,2447,Nicholls Colonels,357,Texas A&M-Corpus Christi Islanders,66,86,Nicholls,Texas A&M-Corpus Christi,2026-12-06T00:04:51Z
+401917560,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,2751,Wyoming Cowboys,301,San Diego Toreros,65,62,Wyoming,San Diego,2026-12-06T00:04:51Z
+401917382,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,3084,Utah Valley Wolverines,16,Sacramento State Hornets,86,59,Utah Valley,Sacramento State,2026-12-06T00:04:51Z
+401913421,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,2458,Northern Colorado Bears,331,Eastern Washington Eagles,82,73,Northern Colorado,Eastern Washington,2026-12-06T00:04:51Z
+401911823,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,2382,Mercer Bears,2747,Wofford Terriers,74,70,Mercer,Wofford,2026-12-06T00:04:51Z
+401911536,2026-12-05,2026-12-05T21:00Z,STATUS_FINAL,False,2638,UTEP Miners,155,North Dakota Fighting Hawks,75,79,UTEP,North Dakota,2026-12-06T00:04:51Z
+401924914,2026-12-05,2026-12-05T21:30Z,STATUS_FINAL,False,21,San Diego State Aztecs,2439,UNLV Rebels,87,62,San Diego State,UNLV,2026-12-06T00:04:51Z
+401923403,2026-12-05,2026-12-05T21:30Z,STATUS_FINAL,False,104,Boston University Terriers,160,New Hampshire Wildcats,80,77,Boston University,New Hampshire,2026-12-06T00:04:51Z
+401920711,2026-12-05,2026-12-05T22:00Z,STATUS_FINAL,False,288,Lipscomb Bisons,2519,Rhodes Lynx,85,63,Lipscomb,Rhodes,2026-12-06T00:04:51Z
+401913422,2026-12-05,2026-12-05T22:00Z,STATUS_FINAL,False,2502,Portland State Vikings,70,Idaho Vandals,78,71,Portland State,Idaho,2026-12-06T00:04:51Z
+401926865,2026-12-05,2026-12-06T00:00Z,STATUS_SCHEDULED,False,350,UNC Wilmington Seahawks,2674,Valparaiso Beacons,0,0,UNC Wilmington,Valparaiso,2026-12-06T00:04:51Z
+401925015,2026-12-05,2026-12-06T00:00Z,STATUS_IN_PROGRESS,False,2320,Lamar Cardinals,2466,Northwestern State Demons,0,0,Lamar,Northwestern State,2026-12-06T00:04:51Z
+401921067,2026-12-05,2026-12-06T00:00Z,STATUS_IN_PROGRESS,False,2539,San Francisco Dons,233,South Dakota Coyotes,2,0,San Francisco,South Dakota,2026-12-06T00:04:51Z
+401921011,2026-12-05,2026-12-06T00:00Z,STATUS_IN_PROGRESS,True,2184,Duquesne Dukes,140,Kansas City Roos,2,5,Duquesne,Kansas City,2026-12-06T00:04:51Z
+401920861,2026-12-05,2026-12-06T00:00Z,STATUS_IN_PROGRESS,False,276,Marshall Thundering Herd,2065,Bethune-Cookman Wildcats,4,0,Marshall,Bethune-Cookman,2026-12-06T00:04:51Z
+401919035,2026-12-05,2026-12-06T00:00Z,STATUS_IN_PROGRESS,False,2724,Wichita State Shockers,68,Boise State Broncos,1,3,Wichita State,Boise State,2026-12-06T00:04:51Z
+401917970,2026-12-05,2026-12-06T00:00Z,STATUS_IN_PROGRESS,False,2000,Abilene Christian Wildcats,2571,South Dakota State Jackrabbits,2,2,Abilene Christian,South Dakota State,2026-12-06T00:04:51Z
+401917381,2026-12-05,2026-12-06T00:00Z,STATUS_IN_PROGRESS,False,2239,Cal State Fullerton Titans,299,Long Beach State Beach,0,2,Cal State Fullerton,Long Beach State,2026-12-06T00:04:51Z
+401912234,2026-12-05,2026-12-06T00:00Z,STATUS_IN_PROGRESS,False,399,UAlbany Great Danes,349,Army Black Knights,0,2,UAlbany,Army,2026-12-06T00:04:51Z
+401911383,2026-12-05,2026-12-06T00:00Z,STATUS_IN_PROGRESS,False,2569,South Carolina State Bulldogs,2127,Charleston Southern Buccaneers,2,0,South Carolina State,Charleston Southern,2026-12-06T00:04:51Z
+401909557,2026-12-05,2026-12-06T00:00Z,STATUS_SCHEDULED,False,103,Boston College Eagles,2349,UMass Lowell River Hawks,0,0,Boston College,UMass Lowell,2026-12-06T00:04:51Z
+401929280,2026-12-05,2026-12-06T00:30Z,STATUS_SCHEDULED,True,2603,Saint Joseph's Hawks,222,Villanova Wildcats,0,0,Saint Joseph's,Villanova,2026-12-06T00:04:51Z
+401920985,2026-12-05,2026-12-06T01:00Z,STATUS_SCHEDULED,False,2617,Stephen F. Austin Lumberjacks,2837,East Texas A&M Lions,0,0,Stephen F. Austin,East Texas A&M,2026-12-06T00:04:51Z
+401920763,2026-12-05,2026-12-06T01:00Z,STATUS_SCHEDULED,False,2057,Belmont Bruins,2393,Middle Tennessee Blue Raiders,0,0,Belmont,Middle Tennessee,2026-12-06T00:04:51Z
+401917559,2026-12-05,2026-12-06T01:00Z,STATUS_SCHEDULED,False,2492,Pepperdine Waves,526,Florida Gulf Coast Eagles,0,0,Pepperdine,Florida Gulf Coast,2026-12-06T00:04:51Z
+401913424,2026-12-05,2026-12-06T01:00Z,STATUS_SCHEDULED,False,2464,Northern Arizona Lumberjacks,147,Montana State Bobcats,0,0,Northern Arizona,Montana State,2026-12-06T00:04:51Z
+401911350,2026-12-05,2026-12-06T01:00Z,STATUS_SCHEDULED,False,2253,Grand Canyon Lopes,2541,Santa Clara Broncos,0,0,Grand Canyon,Santa Clara,2026-12-06T00:04:51Z
+401909777,2026-12-05,2026-12-06T01:00Z,STATUS_SCHEDULED,False,66,Iowa State Cyclones,2509,Purdue Boilermakers,0,0,Iowa State,Purdue,2026-12-06T00:04:51Z
+401909547,2026-12-05,2026-12-06T01:00Z,STATUS_SCHEDULED,False,2132,Cincinnati Bearcats,2752,Xavier Musketeers,0,0,Cincinnati,Xavier,2026-12-06T00:04:51Z
+401929290,2026-12-05,2026-12-06T01:30Z,STATUS_SCHEDULED,True,47,Howard Bison,2261,Hampton Pirates,0,0,Howard,Hampton,2026-12-06T00:04:51Z
+401929193,2026-12-05,2026-12-06T01:30Z,STATUS_SCHEDULED,False,204,Oregon State Beavers,2572,Southern Miss Golden Eagles,0,0,Oregon State,Southern Miss,2026-12-06T00:04:51Z
+401913425,2026-12-05,2026-12-06T01:30Z,STATUS_SCHEDULED,False,253,Southern Utah Thunderbirds,2692,Weber State Wildcats,0,0,Southern Utah,Weber State,2026-12-06T00:04:51Z
+401917383,2026-12-05,2026-12-06T02:00Z,STATUS_SCHEDULED,False,27,UC Riverside Highlanders,2856,California Baptist Lancers,0,0,UC Riverside,California Baptist,2026-12-06T00:04:51Z
+401917380,2026-12-05,2026-12-06T02:00Z,STATUS_SCHEDULED,False,2540,UC Santa Barbara Gauchos,13,Cal Poly Mustangs,0,0,UC Santa Barbara,Cal Poly,2026-12-06T00:04:51Z
+401913423,2026-12-05,2026-12-06T02:00Z,STATUS_SCHEDULED,False,3101,Utah Tech Trailblazers,304,Idaho State Bengals,0,0,Utah Tech,Idaho State,2026-12-06T00:04:51Z
+401911474,2026-12-05,2026-12-06T02:00Z,STATUS_SCHEDULED,False,23,San José State Spartans,2547,Seattle U Redhawks,0,0,San José State,Seattle U,2026-12-06T00:04:51Z
+401917384,2026-12-05,2026-12-06T03:00Z,STATUS_SCHEDULED,False,300,UC Irvine Anteaters,28,UC San Diego Tritons,0,0,UC Irvine,UC San Diego,2026-12-06T00:04:51Z
+401909765,2026-12-05,2026-12-06T03:00Z,STATUS_SCHEDULED,False,38,Colorado Buffaloes,36,Colorado State Rams,0,0,Colorado,Colorado State,2026-12-06T00:04:51Z
+401926138,2026-12-05,2026-12-06T04:30Z,STATUS_SCHEDULED,True,26,UCLA Bruins,2250,Gonzaga Bulldogs,0,0,UCLA,Gonzaga,2026-12-06T00:04:51Z
+401906776,2026-12-06,2026-12-06T17:00Z,STATUS_SCHEDULED,False,57,Florida Gators,261,Vermont Catamounts,0,0,Florida,Vermont,2026-12-06T00:04:51Z
+401921881,2026-12-06,2026-12-06T17:00Z,STATUS_SCHEDULED,False,194,Ohio State Buckeyes,120,Maryland Terrapins,0,0,Ohio State,Maryland,2026-12-06T00:04:51Z
+401921822,2026-12-06,2026-12-06T17:00Z,STATUS_SCHEDULED,False,2579,South Carolina Gamecocks,2630,UT Martin Skyhawks,0,0,South Carolina,UT Martin,2026-12-06T00:04:51Z
+401924766,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,False,2771,Merrimack Warriors,2217,Fairfield Stags,0,0,Merrimack,Fairfield,2026-12-06T00:04:51Z
+401923396,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,False,282,Indiana State Sycamores,88,Southern Indiana Screaming Eagles,0,0,Indiana State,Southern Indiana,2026-12-06T00:04:51Z
+401921194,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,False,314,Iona Gaels,2368,Marist Red Foxes,0,0,Iona,Marist,2026-12-06T00:04:51Z
+401920749,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,False,111,Northeastern Huskies,163,Princeton Tigers,0,0,Northeastern,Princeton,2026-12-06T00:04:51Z
+401920282,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,False,2099,Canisius Golden Griffins,116,Mount St. Mary's Mountaineers,0,0,Canisius,Mount St. Mary's,2026-12-06T00:04:51Z
+401918078,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,False,228,Clemson Tigers,2330,Le Moyne Dolphins,0,0,Clemson,Le Moyne,2026-12-06T00:04:51Z
+401912217,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,False,2116,UCF Knights,44,American University Eagles,0,0,UCF,American University,2026-12-06T00:04:51Z
+401909732,2026-12-06,2026-12-06T18:00Z,STATUS_SCHEDULED,True,113,Massachusetts Minutemen,154,Wake Forest Demon Deacons,0,0,Massachusetts,Wake Forest,2026-12-06T00:04:51Z
+401925823,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2429,Charlotte 49ers,2453,North Alabama Lions,0,0,Charlotte,North Alabama,2026-12-06T00:04:51Z
+401925776,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,232,Charleston Cougars,2166,Davidson Wildcats,0,0,Charleston,Davidson,2026-12-06T00:04:51Z
+401924878,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2612,Saint Peter's Peacocks,2529,Sacred Heart Pioneers,0,0,Saint Peter's,Sacred Heart,2026-12-06T00:04:51Z
+401924860,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2514,Quinnipiac Bobcats,2561,Siena Saints,0,0,Quinnipiac,Siena,2026-12-06T00:04:51Z
+401924846,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,315,Niagara Purple Eagles,2520,Rider Broncs,0,0,Niagara,Rider,2026-12-06T00:04:51Z
+401922294,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2427,UNC Asheville Bulldogs,484,Alice Lloyd Eagles,0,0,UNC Asheville,Alice Lloyd,2026-12-06T00:04:51Z
+401921144,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2210,Elon Phoenix,286,North Carolina Wesleyan Battling Bishops,0,0,Elon,North Carolina Wesleyan,2026-12-06T00:04:51Z
+401920417,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2272,High Point Panthers,108807,William Peace Pacers,0,0,High Point,William Peace,2026-12-06T00:04:51Z
+401920240,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,159,Dartmouth Big Green,274,Maine Maritime Mariners,0,0,Dartmouth,Maine Maritime,2026-12-06T00:04:51Z
+401919009,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2655,Tulane Green Wave,309,Louisiana Ragin' Cajuns,0,0,Tulane,Louisiana,2026-12-06T00:04:51Z
+401911340,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,2005,Air Force Falcons,2426,Navy Midshipmen,0,0,Air Force,Navy,2026-12-06T00:04:51Z
+401911257,2026-12-06,2026-12-06T19:00Z,STATUS_SCHEDULED,False,139,Saint Louis Billikens,2546,Southeast Missouri State Redhawks,0,0,Saint Louis,Southeast Missouri State,2026-12-06T00:04:51Z
+401929382,2026-12-06,2026-12-06T20:00Z,STATUS_SCHEDULED,False,2032,Arkansas State Red Wolves,2031,Little Rock Trojans,0,0,Arkansas State,Little Rock,2026-12-06T00:04:51Z
+401928860,2026-12-06,2026-12-06T20:00Z,STATUS_SCHEDULED,False,82,UIC Flames,502,Calumet St. Joseph Crimson Wave,0,0,UIC,Calumet St. Joseph,2026-12-06T00:04:51Z
+401902284,2026-12-06,2026-12-06T20:00Z,STATUS_SCHEDULED,False,153,North Carolina Tar Heels,2086,Butler Bulldogs,0,0,North Carolina,Butler,2026-12-06T00:04:51Z
+401911315,2026-12-06,2026-12-06T20:30Z,STATUS_SCHEDULED,True,2115,Central Connecticut Blue Devils,225,Brown Bears,0,0,Central Connecticut,Brown,2026-12-06T00:04:51Z
+401929364,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,False,265,Washington State Cougars,2449,North Dakota State Bison,0,0,Washington State,North Dakota State,2026-12-06T00:04:51Z
+401926785,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,False,55,Jacksonville State Gamecocks,2348,Louisiana Tech Bulldogs,0,0,Jacksonville State,Louisiana Tech,2026-12-06T00:04:51Z
+401925833,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,False,249,North Texas Mean Green,2400,Mississippi Valley State Delta Devils,0,0,North Texas,Mississippi Valley State,2026-12-06T00:04:51Z
+401922050,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,False,256,James Madison Dukes,2344,Longwood Lancers,0,0,James Madison,Longwood,2026-12-06T00:04:51Z
+401920812,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,False,245,Texas A&M Aggies,2029,Arkansas-Pine Bluff Golden Lions,0,0,Texas A&M,Arkansas-Pine Bluff,2026-12-06T00:04:51Z
+401920800,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,False,2,Auburn Tigers,2198,Eastern Kentucky Colonels,0,0,Auburn,Eastern Kentucky,2026-12-06T00:04:51Z
+401920311,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,True,59,Georgia Tech Yellow Jackets,93,Murray State Racers,0,0,Georgia Tech,Murray State,2026-12-06T00:04:51Z
+401917561,2026-12-06,2026-12-06T21:00Z,STATUS_SCHEDULED,False,24,Stanford Cardinal,279,Pacific Tigers,0,0,Stanford,Pacific,2026-12-06T00:04:51Z
+401909791,2026-12-06,2026-12-06T22:00Z,STATUS_SCHEDULED,True,142,Missouri Tigers,2305,Kansas Jayhawks,0,0,Missouri,Kansas,2026-12-06T00:04:51Z
+401929037,2026-12-06,2026-12-06T22:00Z,STATUS_SCHEDULED,False,2441,New Haven Chargers,2380,Medgar Evers Cougars,0,0,New Haven,Medgar Evers,2026-12-06T00:04:51Z
+401917907,2026-12-06,2026-12-06T23:00Z,STATUS_SCHEDULED,False,2698,West Georgia Wolves,124721,Life University Running Eagles,0,0,West Georgia,Life University,2026-12-06T00:04:51Z
+401906855,2026-12-06,2026-12-07T00:00Z,STATUS_SCHEDULED,True,2633,Tennessee Volunteers,152,NC State Wolfpack,0,0,Tennessee,NC State,2026-12-06T00:04:51Z
+401925868,2026-12-06,2026-12-07T00:00Z,STATUS_SCHEDULED,False,2623,Missouri State Bears,202,Tulsa Golden Hurricane,0,0,Missouri State,Tulsa,2026-12-06T00:04:51Z
+401918059,2026-12-06,2026-12-07T01:00Z,STATUS_SCHEDULED,False,25,California Golden Bears,238,Vanderbilt Commodores,0,0,California,Vanderbilt,2026-12-06T00:04:51Z
+401926209,2026-12-07,2026-12-07T16:00Z,STATUS_SCHEDULED,False,2717,Western Carolina Catamounts,2896,Southern Virginia Knights,0,0,Western Carolina,Southern Virginia,2026-12-06T00:04:51Z
+401926204,2026-12-07,2026-12-07T23:00Z,STATUS_SCHEDULED,False,2678,VMI Keydets,111180,Christendom Crusaders,0,0,VMI,Christendom,2026-12-06T00:04:51Z
+401912235,2026-12-07,2026-12-07T23:00Z,STATUS_SCHEDULED,False,349,Army Black Knights,122196,York (NY) Cardinals,0,0,Army,York (NY),2026-12-06T00:04:51Z
+401921882,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2294,Iowa Hawkeyes,84,Indiana Hoosiers,0,0,Iowa,Indiana,2026-12-06T00:04:51Z
+401921188,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,322,Lafayette Leopards,219,Pennsylvania Quakers,0,0,Lafayette,Pennsylvania,2026-12-06T00:04:51Z
+401920986,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2320,Lamar Cardinals,2837,East Texas A&M Lions,0,0,Lamar,East Texas A&M,2026-12-06T00:04:51Z
+401920871,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2550,Seton Hall Pirates,2885,NJIT Highlanders,0,0,Seton Hall,NJIT,2026-12-06T00:04:51Z
+401920821,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2545,SE Louisiana Lions,2277,Houston Christian Huskies,0,0,SE Louisiana,Houston Christian,2026-12-06T00:04:51Z
+401920204,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2670,VCU Rams,2428,North Carolina Central Eagles,0,0,VCU,North Carolina Central,2026-12-06T00:04:51Z
+401919832,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2154,Coppin State Eagles,2385,Mercyhurst Lakers,0,0,Coppin State,Mercyhurst,2026-12-06T00:04:51Z
+401911384,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2127,Charleston Southern Buccaneers,2684,Warren Wilson Owls,0,0,Charleston Southern,Warren Wilson,2026-12-06T00:04:51Z
+401911205,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,2230,Fordham Rams,161,Fairleigh Dickinson Knights,0,0,Fordham,Fairleigh Dickinson,2026-12-06T00:04:51Z
+401906796,2026-12-07,2026-12-08T00:00Z,STATUS_SCHEDULED,False,344,Mississippi State Bulldogs,2010,Alabama A&M Bulldogs,0,0,Mississippi State,Alabama A&M,2026-12-06T00:04:51Z
+401926220,2026-12-07,2026-12-08T00:30Z,STATUS_SCHEDULED,False,2635,Tennessee Tech Golden Eagles,111922,Welch Flames,0,0,Tennessee Tech,Welch,2026-12-06T00:04:51Z
+401925052,2026-12-07,2026-12-08T00:30Z,STATUS_SCHEDULED,False,2443,LSU New Orleans Privateers,357,Texas A&M-Corpus Christi Islanders,0,0,LSU New Orleans,Texas A&M-Corpus Christi,2026-12-06T00:04:51Z
+401924994,2026-12-07,2026-12-08T00:30Z,STATUS_SCHEDULED,False,2377,McNeese Cowboys,2916,Incarnate Word Cardinals,0,0,McNeese,Incarnate Word,2026-12-06T00:04:51Z
+401917562,2026-12-07,2026-12-08T00:30Z,STATUS_SCHEDULED,False,2351,Loyola Marymount Lions,526,Florida Gulf Coast Eagles,0,0,Loyola Marymount,Florida Gulf Coast,2026-12-06T00:04:51Z
+401918458,2026-12-07,2026-12-08T01:00Z,STATUS_SCHEDULED,False,145,Ole Miss Rebels,2729,William & Mary Tribe,0,0,Ole Miss,William & Mary,2026-12-06T00:04:51Z
+401925882,2026-12-07,2026-12-08T02:00Z,STATUS_SCHEDULED,False,147,Montana State Bobcats,110418,West Coast Baptist Eagles,0,0,Montana State,West Coast Baptist,2026-12-06T00:04:51Z
+401906810,2026-12-07,2026-12-08T02:00Z,STATUS_SCHEDULED,False,201,Oklahoma Sooners,2011,Alabama State Hornets,0,0,Oklahoma,Alabama State,2026-12-06T00:04:51Z
