@@ -15,9 +15,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-06 | Sun 1:00 PM | Le Moyne | Clemson | +23.0 | +26.5 | +22.5 | -3.5 |  |
 | 12-06 | Sun 3:00 PM | Butler | North Carolina | +9.7 | +6.5 | +6.5 | +3.2 |  |
 | 12-06 | Sun 2:00 PM | Louisiana | Tulane | +8.3 | +5.5 | +5.5 | +2.8 | yes |
+| 12-07 | Mon 7:00 PM | Indiana | Iowa | +5.2 | +2.5 | +2.5 | +2.7 |  |
 | 12-06 | Sun 2:00 PM | Sacred Heart | Saint Peter's | +1.2 | -1.5 | -1.5 | +2.7 | yes |
 | 12-06 | Sun 1:00 PM | American University | UCF | +12.1 | +14.5 | +15.5 | -2.4 |  |
-| 12-06 | Sun 4:00 PM | Murray State | Georgia Tech (N) | -11.7 | -9.5 | -8.5 | -2.2 |  |
 | 12-06 | Sun 2:00 PM | Siena | Quinnipiac | -2.4 | -4.5 | -3.5 | +2.1 |  |
 | 12-06 | Sun 4:00 PM | Eastern Kentucky | Auburn | +29.4 | +31.5 | +28.5 | -2.1 | yes |
 | 12-06 | Sun 7:00 PM | Tulsa | Missouri State | -8.5 | -10.5 | -10.5 | +2.0 | yes |
