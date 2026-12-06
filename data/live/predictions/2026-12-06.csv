@@ -2,7 +2,7 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-06,Sun 12:00 PM,Vermont,Florida,False,30.69,32.50,34.50,-1.81,-3.81,150.56,139.50,145.50,11.06,64.00,1.00,,9,10,False,DraftKings,2026-12-06T04:06:37Z,401906776,57,261
 2026-12-06,Sun 12:00 PM,Maryland,Ohio State,False,8.92,7.50,7.50,1.42,1.42,156.08,154.50,155.50,1.58,69.11,0.79,0.74,9,9,False,DraftKings,2026-12-06T10:37:55Z,401921881,194,120
 2026-12-06,Sun 12:00 PM,UT Martin,South Carolina,False,13.62,14.50,13.50,-0.88,0.12,137.43,138.50,137.50,-1.07,64.00,0.89,0.90,8,7,True,DraftKings,2026-12-06T07:37:55Z,401921822,2579,2630
-2026-12-06,Sun 1:00 PM,Fairfield,Merrimack,False,5.78,7.50,6.50,-1.72,-0.72,128.56,129.50,128.50,-0.94,63.16,0.70,0.71,9,8,False,DraftKings,2026-12-06T05:06:37Z,401924766,2771,2217
+2026-12-06,Sun 1:00 PM,Fairfield,Merrimack,False,5.78,6.50,6.50,-0.72,-0.72,128.56,129.50,128.50,-0.94,63.16,0.70,0.70,9,8,False,DraftKings,2026-12-06T11:37:54Z,401924766,2771,2217
 2026-12-06,Sun 1:00 PM,Southern Indiana,Indiana State,False,10.51,10.50,10.50,0.01,0.01,141.40,142.50,143.50,-1.10,69.52,0.83,0.82,7,8,True,DraftKings,2026-12-06T02:36:37Z,401923396,282,88
 2026-12-06,Sun 1:00 PM,Marist,Iona,False,4.79,4.50,4.50,0.29,0.29,127.38,127.50,127.50,-0.12,64.75,0.67,0.66,10,8,False,DraftKings,2026-12-06T04:06:37Z,401921194,314,2368
 2026-12-06,Sun 1:00 PM,Princeton,Northeastern,False,-0.27,-1.50,-1.50,1.23,1.23,148.46,147.50,144.50,0.96,68.23,0.49,0.49,9,9,False,DraftKings,2026-12-06T03:36:38Z,401920749,111,163
@@ -23,9 +23,9 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-06,Sun 3:30 PM,Brown,Central Connecticut,True,-4.29,-4.50,-5.50,0.21,1.21,131.77,131.50,130.50,0.27,63.84,0.35,0.33,7,10,True,DraftKings,2026-12-06T11:07:55Z,401911315,2115,225
 2026-12-06,Sun 4:00 PM,North Dakota State,Washington State,False,10.88,10.50,10.50,0.38,0.38,151.90,148.50,150.50,3.40,66.52,0.84,0.83,9,10,False,DraftKings,2026-12-06T08:37:55Z,401929364,265,2449
 2026-12-06,Sun 4:00 PM,Louisiana Tech,Jacksonville State,False,2.88,2.50,2.50,0.38,0.38,134.93,133.50,133.50,1.43,64.21,0.60,0.55,9,8,False,DraftKings,2026-12-06T08:37:55Z,401926785,55,2348
-2026-12-06,Sun 4:00 PM,Mississippi Valley State,North Texas,False,20.42,26.50,24.50,-6.08,-4.08,139.61,143.50,143.50,-3.89,67.00,0.97,0.97,8,7,True,DraftKings,2026-12-06T04:06:37Z,401925833,249,2400
+2026-12-06,Sun 4:00 PM,Mississippi Valley State,North Texas,False,20.42,26.50,24.50,-6.08,-4.08,139.61,142.50,143.50,-2.89,67.00,0.97,0.97,8,7,True,DraftKings,2026-12-06T11:37:54Z,401925833,249,2400
 2026-12-06,Sun 4:00 PM,Longwood,James Madison,False,13.57,9.50,9.50,4.07,4.07,152.91,157.50,154.50,-4.59,69.93,0.89,0.80,9,8,False,DraftKings,2026-12-06T03:36:38Z,401922050,256,2344
-2026-12-06,Sun 4:00 PM,Arkansas-Pine Bluff,Texas A&M,False,48.27,47.50,50.50,0.77,-2.23,163.35,167.50,168.50,-4.15,76.99,1.00,,9,9,False,DraftKings,2026-12-06T11:07:55Z,401920812,245,2029
+2026-12-06,Sun 4:00 PM,Arkansas-Pine Bluff,Texas A&M,False,48.27,47.50,50.50,0.77,-2.23,163.35,167.50,168.50,-4.15,77.00,1.00,,9,9,False,DraftKings,2026-12-06T11:07:55Z,401920812,245,2029
 2026-12-06,Sun 4:00 PM,Eastern Kentucky,Auburn,False,29.48,30.50,28.50,-1.02,0.98,147.88,152.50,152.50,-4.62,69.33,1.00,0.98,8,6,True,DraftKings,2026-12-06T04:06:37Z,401920800,2,2198
 2026-12-06,Sun 4:00 PM,Murray State,Georgia Tech,True,-11.55,-8.50,-8.50,-3.05,-3.05,165.71,167.50,167.50,-1.79,78.94,0.15,0.24,9,9,False,DraftKings,2026-12-06T08:37:55Z,401920311,59,93
 2026-12-06,Sun 4:00 PM,Pacific,Stanford,False,9.69,11.50,11.50,-1.81,-1.81,134.58,133.50,133.50,1.08,63.87,0.81,0.84,10,8,False,DraftKings,2026-12-06T04:06:37Z,401917561,24,279
@@ -46,14 +46,14 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-07,Mon 7:30 PM,Incarnate Word,McNeese,False,17.27,,,,,144.19,,,,67.11,0.94,,4,7,True,,,401924994,2377,2916
 2026-12-07,Mon 7:30 PM,Florida Gulf Coast,Loyola Marymount,False,7.27,,,,,149.67,,,,67.66,0.75,,9,7,True,,,401917562,2351,526
 2026-12-07,Mon 8:00 PM,William & Mary,Ole Miss,False,26.84,,,,,156.99,,,,74.22,0.99,,8,7,True,,,401918458,145,2729
-2026-12-07,Mon 9:00 PM,Alabama State,Oklahoma,False,24.11,,,,,146.73,,,,67.95,0.99,,8,5,True,,,401906810,201,2011
+2026-12-07,Mon 9:00 PM,Alabama State,Oklahoma,False,24.11,,,,,146.73,,,,67.94,0.99,,8,5,True,,,401906810,201,2011
 2026-12-08,Tue 10:00 PM,Southern Utah,Washington,False,22.09,,,,,150.92,,,,68.90,0.98,,8,7,True,,,401925924,264,253
 2026-12-08,Tue 10:00 PM,Mercer,Arizona State,False,16.65,,,,,157.14,,,,69.65,0.93,,8,8,False,,,401921736,9,2382
-2026-12-08,Tue 10:00 PM,Long Beach State,San José State,False,8.44,,,,,151.17,,,,66.69,0.78,,8,8,False,,,401911475,23,299
-2026-12-08,Tue 6:00 PM,Bucknell,UMBC,False,6.17,,,,,144.18,,,,69.26,0.71,,9,10,False,,,401921090,2378,2083
+2026-12-08,Tue 10:00 PM,Long Beach State,San José State,False,8.44,,,,,151.17,,,,66.68,0.78,,8,8,False,,,401911475,23,299
+2026-12-08,Tue 6:00 PM,Bucknell,UMBC,False,6.17,,,,,144.17,,,,69.26,0.71,,9,10,False,,,401921090,2378,2083
 2026-12-08,Tue 6:30 PM,Alabama,Houston,True,13.70,,,,,161.34,,,,71.78,0.89,,9,9,False,,,401906764,248,333
 2026-12-08,Tue 6:30 PM,Wagner,St. John's,False,36.52,,,,,144.67,,,,69.77,1.00,,9,7,True,,,401920684,2599,2681
-2026-12-08,Tue 6:30 PM,Denver,Kansas City,False,-1.87,,,,,148.22,,,,68.12,0.43,,8,7,True,,,401921012,140,2172
+2026-12-08,Tue 6:30 PM,Denver,Kansas City,False,-1.87,,,,,148.22,,,,68.11,0.43,,8,7,True,,,401921012,140,2172
 2026-12-08,Tue 7:00 PM,Bethune-Cookman,Virginia,False,25.68,,,,,156.86,,,,69.44,0.99,,10,7,True,,,401920431,258,2065
 2026-12-08,Tue 7:00 PM,Illinois,Minnesota,False,-14.37,,,,,157.24,,,,69.03,0.10,,9,9,False,,,401921883,135,356
 2026-12-08,Tue 7:00 PM,Mississippi Valley State,UConn,False,38.74,,,,,143.06,,,,66.27,1.00,,8,7,True,,,401920688,41,2400
@@ -65,7 +65,7 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-08,Tue 7:00 PM,Loyola Maryland,Manhattan,False,6.62,,,,,143.13,,,,68.46,0.73,,10,7,True,,,401921269,2363,2352
 2026-12-08,Tue 7:00 PM,Boston University,Saint Joseph's,False,8.99,,,,,143.67,,,,68.96,0.79,,7,8,True,,,401920198,2603,104
 2026-12-08,Tue 7:00 PM,Morgan State,George Mason,False,28.20,,,,,135.63,,,,68.03,0.99,,9,8,False,,,401920079,2244,2415
-2026-12-08,Tue 7:00 PM,Long Island University,Notre Dame,False,24.04,,,,,151.16,,,,69.31,0.99,,10,9,False,,,401919812,87,112358
+2026-12-08,Tue 7:00 PM,Long Island University,Notre Dame,False,24.04,,,,,151.15,,,,69.32,0.99,,10,9,False,,,401919812,87,112358
 2026-12-08,Tue 7:00 PM,Belmont,UAB,False,0.83,,,,,151.49,,,,68.51,0.53,,8,7,True,,,401919024,5,2057
 2026-12-08,Tue 7:00 PM,Hampton,Wake Forest,False,22.20,,,,,138.44,,,,65.81,0.98,,9,7,True,,,401909733,154,2261
 2026-12-08,Tue 7:00 PM,Colgate,Syracuse,False,14.05,,,,,144.31,,,,67.44,0.90,,8,7,True,,,401909721,183,2142
@@ -76,7 +76,7 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-08,Tue 8:00 PM,Jackson State,Texas,False,36.80,,,,,151.52,,,,72.67,1.00,,9,8,False,,,401906871,251,2296
 2026-12-08,Tue 8:00 PM,Nebraska,Penn State,False,-9.21,,,,,153.41,,,,68.53,0.20,,9,8,False,,,401921884,213,158
 2026-12-08,Tue 8:00 PM,Green Bay,Bradley,False,1.27,,,,,132.96,,,,64.66,0.55,,8,8,False,,,401927359,71,2739
-2026-12-08,Tue 8:00 PM,Milwaukee,South Dakota State,False,5.64,,,,,150.72,,,,67.67,0.70,,7,8,True,,,401926870,2571,270
+2026-12-08,Tue 8:00 PM,Milwaukee,South Dakota State,False,5.64,,,,,150.72,,,,67.66,0.70,,7,8,True,,,401926870,2571,270
 2026-12-08,Tue 8:00 PM,UT Rio Grande Valley,Texas State,False,13.85,,,,,145.37,,,,65.35,0.90,,10,6,True,,,401925110,326,292
 2026-12-08,Tue 8:00 PM,Alabama State,TCU,False,30.14,,,,,152.67,,,,69.82,1.00,,8,5,True,,,401919052,2628,2011
 2026-12-08,Tue 8:00 PM,UTSA,SMU,False,22.07,,,,,162.03,,,,73.15,0.98,,9,8,False,,,401918974,2567,2636
@@ -89,4 +89,4 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-08,Tue 9:00 PM,Northwestern State,Grand Canyon,False,25.87,,,,,146.16,,,,68.96,0.99,,8,6,True,,,401911351,2253,2466
 2026-12-08,Tue 9:00 PM,IU Indianapolis,Kansas State,False,17.93,,,,,161.25,,,,74.44,0.95,,9,8,False,,,401909802,2306,85
 2026-12-08,Tue 9:00 PM,Maine,DePaul,False,27.88,,,,,134.89,,,,67.30,0.99,,8,10,False,,,401909509,305,311
-2026-12-08,Tue 9:30 PM,USC,San Diego,False,-13.37,,,,,154.46,,,,70.70,0.11,,8,9,False,,,401917563,301,30
+2026-12-08,Tue 9:30 PM,USC,San Diego,False,-13.37,,,,,154.46,,,,70.69,0.11,,8,9,False,,,401917563,301,30

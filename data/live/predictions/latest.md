@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-06 | Sun 3:00 PM | Little Rock | Arkansas State | +12.4 | +10.5 | +10.5 | +1.9 | yes |
 | 12-06 | Sun 12:00 PM | Vermont | Florida | +30.7 | +32.5 | +34.5 | -1.8 |  |
 | 12-06 | Sun 4:00 PM | Pacific | Stanford | +9.7 | +11.5 | +11.5 | -1.8 |  |
-| 12-06 | Sun 1:00 PM | Fairfield | Merrimack | +5.8 | +7.5 | +6.5 | -1.7 |  |
+| 12-06 | Sun 7:00 PM | NC State | Tennessee (N) | +3.9 | +5.5 | +3.5 | -1.6 |  |
 
 ## Top 25 by rating
 
