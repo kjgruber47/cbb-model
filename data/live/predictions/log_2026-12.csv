@@ -3110,3 +3110,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-06T05:37:13Z,401925868,2026-12-06,Tulsa,Missouri State,False,-8.62,141.57,-11.50,141.50,-10.50,141.50,DraftKings,2026-12-06T05:36:37Z
 2026-12-06T06:07:14Z,401929382,2026-12-06,Little Rock,Arkansas State,False,12.41,167.57,10.50,170.50,10.50,170.50,DraftKings,2026-12-06T06:06:38Z
 2026-12-06T06:07:14Z,401911315,2026-12-06,Brown,Central Connecticut,True,-4.29,131.77,-4.50,130.50,-5.50,130.50,DraftKings,2026-12-06T06:06:38Z
+2026-12-06T06:37:14Z,401924860,2026-12-06,Siena,Quinnipiac,False,-2.05,160.67,-3.50,164.50,-3.50,161.50,DraftKings,2026-12-06T06:36:38Z
+2026-12-06T06:37:14Z,401911257,2026-12-06,Southeast Missouri State,Saint Louis,False,27.49,165.88,24.50,161.50,25.50,161.50,DraftKings,2026-12-06T06:36:38Z
