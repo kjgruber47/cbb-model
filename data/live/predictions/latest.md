@@ -18,9 +18,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-07 | Mon 7:00 PM | Houston Christian | SE Louisiana | -0.1 | -1.5 | -1.5 | +1.4 | yes |
 | 12-07 | Mon 9:00 PM | Alabama State | Oklahoma | +23.5 | +24.5 | +25.5 | -1.0 | yes |
 | 12-07 | Mon 7:30 PM | Texas A&M-Corpus Christi | LSU New Orleans | -4.3 | -3.5 | -2.5 | -0.8 | yes |
+| 12-07 | Mon 7:00 PM | East Texas A&M | Lamar | +11.3 | +10.5 | +12.5 | +0.8 | yes |
 | 12-07 | Mon 7:00 PM | North Carolina Central | VCU | +30.1 | +29.5 | +32.5 | +0.6 |  |
 | 12-07 | Mon 7:30 PM | Incarnate Word | McNeese | +17.9 | +17.5 | +19.5 | +0.4 | yes |
-| 12-07 | Mon 7:00 PM | East Texas A&M | Lamar | +11.3 | +11.5 | +12.5 | -0.2 | yes |
 | 12-07 | Mon 7:30 PM | Florida Gulf Coast | Loyola Marymount | +7.6 | +7.5 | +9.5 | +0.1 |  |
 
 ## Top 25 by rating
