@@ -8,10 +8,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-07 | Mon 8:00 PM | William & Mary | Ole Miss | +26.6 | +21.5 | +24.5 | +5.1 | yes |
 | 12-06 | Sun 2:00 PM | Southeast Missouri State | Saint Louis | +27.5 | +22.5 | +25.5 | +5.0 | yes |
 | 12-06 | Sun 1:00 PM | Mount St. Mary's | Canisius | -0.9 | -5.5 | -2.5 | +4.6 |  |
 | 12-06 | Sun 4:00 PM | Longwood | James Madison | +13.7 | +9.5 | +9.5 | +4.2 |  |
-| 12-07 | Mon 8:00 PM | William & Mary | Ole Miss | +26.6 | +22.5 | +24.5 | +4.1 | yes |
 | 12-06 | Sun 2:00 PM | Navy | Air Force | +4.6 | +8.5 | +6.5 | -3.9 |  |
 | 12-06 | Sun 1:00 PM | Le Moyne | Clemson | +23.0 | +26.5 | +22.5 | -3.5 |  |
 | 12-06 | Sun 3:00 PM | Butler | North Carolina | +9.7 | +6.5 | +6.5 | +3.2 |  |
