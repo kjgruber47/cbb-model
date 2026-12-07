@@ -3418,3 +3418,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-07T07:14:56Z,401917562,2026-12-07,Florida Gulf Coast,Loyola Marymount,False,7.64,149.00,7.50,145.50,9.50,143.50,DraftKings,2026-12-07T07:14:08Z
 2026-12-07T07:44:56Z,401920204,2026-12-07,North Carolina Central,VCU,False,30.14,142.96,31.50,140.50,32.50,143.50,DraftKings,2026-12-07T07:44:08Z
 2026-12-07T07:44:56Z,401911205,2026-12-07,Fairleigh Dickinson,Fordham,False,15.93,136.76,15.50,139.50,14.50,140.50,DraftKings,2026-12-07T07:44:08Z
+2026-12-07T09:16:33Z,401920821,2026-12-07,Houston Christian,SE Louisiana,False,-0.19,143.70,-2.50,139.50,-1.50,138.50,DraftKings,2026-12-07T09:15:39Z
+2026-12-07T09:16:33Z,401919832,2026-12-07,Mercyhurst,Coppin State,False,0.39,129.62,-1.50,129.50,-3.50,133.50,DraftKings,2026-12-07T09:15:39Z
