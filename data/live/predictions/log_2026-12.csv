@@ -3516,3 +3516,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-07T12:16:34Z,401920300,2026-12-09,Cal State Northridge,Fresno State,False,4.36,167.35,,,,,,
 2026-12-07T12:16:34Z,401909558,2026-12-09,Northeastern,Boston College,False,14.44,145.66,,,,,,
 2026-12-07T12:16:34Z,401926120,2026-12-09,Prairie View A&M,Pepperdine,False,11.58,148.99,,,,,,
+2026-12-07T12:46:34Z,401920821,2026-12-07,Houston Christian,SE Louisiana,False,-0.13,143.55,-1.50,139.50,-1.50,138.50,DraftKings,2026-12-07T12:45:39Z
+2026-12-07T12:46:34Z,401906810,2026-12-07,Alabama State,Oklahoma,False,23.54,144.63,25.50,141.50,25.50,139.50,DraftKings,2026-12-07T12:45:39Z

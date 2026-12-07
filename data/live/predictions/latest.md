@@ -12,11 +12,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-07 | Mon 7:00 PM | Alabama A&M | Mississippi State | +22.0 | +26.5 | +25.5 | -4.5 | yes |
 | 12-07 | Mon 7:00 PM | NJIT | Seton Hall | +30.4 | +26.5 | +25.5 | +3.9 |  |
 | 12-07 | Mon 7:00 PM | Indiana | Iowa | +5.2 | +2.5 | +2.5 | +2.7 |  |
-| 12-07 | Mon 7:00 PM | Houston Christian | SE Louisiana | -0.1 | -2.5 | -1.5 | +2.4 | yes |
 | 12-07 | Mon 9:00 PM | Alabama State | Oklahoma | +23.5 | +25.5 | +25.5 | -2.0 | yes |
 | 12-07 | Mon 7:00 PM | Mercyhurst | Coppin State | +0.5 | -1.5 | -3.5 | +2.0 |  |
 | 12-07 | Mon 7:00 PM | Pennsylvania | Lafayette | -6.3 | -4.5 | -4.5 | -1.8 |  |
 | 12-07 | Mon 7:00 PM | North Carolina Central | VCU | +30.1 | +31.5 | +32.5 | -1.4 |  |
+| 12-07 | Mon 7:00 PM | Houston Christian | SE Louisiana | -0.1 | -1.5 | -1.5 | +1.4 | yes |
 | 12-07 | Mon 7:30 PM | Texas A&M-Corpus Christi | LSU New Orleans | -4.3 | -3.5 | -2.5 | -0.8 | yes |
 | 12-07 | Mon 7:00 PM | Fairleigh Dickinson | Fordham | +16.0 | +15.5 | +14.5 | +0.5 |  |
 | 12-07 | Mon 7:30 PM | Incarnate Word | McNeese | +17.9 | +17.5 | +19.5 | +0.4 | yes |
