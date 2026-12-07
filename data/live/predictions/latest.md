@@ -8,16 +8,16 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-07 | Mon 7:00 PM | NJIT | Seton Hall | +30.4 | +23.5 | +25.5 | +6.9 |  |
 | 12-07 | Mon 8:00 PM | William & Mary | Ole Miss | +26.6 | +21.5 | +24.5 | +5.1 | yes |
-| 12-07 | Mon 7:00 PM | NJIT | Seton Hall | +30.4 | +25.5 | +25.5 | +4.9 |  |
 | 12-07 | Mon 7:00 PM | Indiana | Iowa | +5.2 | +1.5 | +2.5 | +3.7 |  |
 | 12-07 | Mon 7:00 PM | Alabama A&M | Mississippi State | +22.0 | +25.5 | +25.5 | -3.5 | yes |
-| 12-07 | Mon 7:00 PM | Mercyhurst | Coppin State | +0.5 | -2.5 | -3.5 | +3.0 |  |
-| 12-07 | Mon 7:00 PM | Pennsylvania | Lafayette | -6.3 | -4.5 | -4.5 | -1.8 |  |
+| 12-07 | Mon 7:00 PM | Mercyhurst | Coppin State | +0.5 | -1.5 | -3.5 | +2.0 |  |
 | 12-07 | Mon 7:00 PM | Fairleigh Dickinson | Fordham | +16.0 | +17.5 | +14.5 | -1.5 |  |
 | 12-07 | Mon 7:00 PM | Houston Christian | SE Louisiana | -0.1 | -1.5 | -1.5 | +1.4 | yes |
 | 12-07 | Mon 9:00 PM | Alabama State | Oklahoma | +23.5 | +24.5 | +25.5 | -1.0 | yes |
 | 12-07 | Mon 7:30 PM | Texas A&M-Corpus Christi | LSU New Orleans | -4.3 | -3.5 | -2.5 | -0.8 | yes |
+| 12-07 | Mon 7:00 PM | Pennsylvania | Lafayette | -6.3 | -5.5 | -4.5 | -0.8 |  |
 | 12-07 | Mon 7:00 PM | East Texas A&M | Lamar | +11.3 | +10.5 | +12.5 | +0.8 | yes |
 | 12-07 | Mon 7:00 PM | North Carolina Central | VCU | +30.1 | +30.5 | +32.5 | -0.4 |  |
 | 12-07 | Mon 7:30 PM | Incarnate Word | McNeese | +17.9 | +17.5 | +19.5 | +0.4 | yes |
