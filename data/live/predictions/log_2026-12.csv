@@ -3366,3 +3366,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-07T03:44:53Z,401919832,2026-12-07,Mercyhurst,Coppin State,False,0.39,129.62,-3.50,131.50,-3.50,133.50,DraftKings,2026-12-07T03:44:08Z
 2026-12-07T03:44:53Z,401925052,2026-12-07,Texas A&M-Corpus Christi,LSU New Orleans,False,-4.25,148.24,-3.50,146.50,-2.50,147.50,DraftKings,2026-12-07T03:44:08Z
 2026-12-07T04:14:51Z,401919832,2026-12-07,Mercyhurst,Coppin State,False,0.39,129.62,-2.50,131.50,-3.50,133.50,DraftKings,2026-12-07T04:14:07Z
+2026-12-07T04:44:51Z,401921882,2026-12-07,Indiana,Iowa,False,5.23,141.46,3.50,139.50,2.50,139.50,DraftKings,2026-12-07T04:44:07Z
+2026-12-07T04:44:51Z,401921188,2026-12-07,Pennsylvania,Lafayette,False,-6.34,153.70,-3.50,151.50,-4.50,150.50,DraftKings,2026-12-07T04:44:07Z

@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-07 | Mon 7:00 PM | Mercyhurst | Coppin State | +0.4 | -2.5 | -3.5 | +2.9 |  |
 | 12-07 | Mon 7:00 PM | Pennsylvania | Lafayette | -6.3 | -3.5 | -4.5 | -2.8 |  |
 | 12-06 | Sun 2:00 PM | Louisiana | Tulane | +8.3 | +5.5 | +5.5 | +2.8 | yes |
-| 12-07 | Mon 7:00 PM | Indiana | Iowa | +5.2 | +2.5 | +2.5 | +2.7 |  |
 | 12-06 | Sun 2:00 PM | Sacred Heart | Saint Peter's | +1.2 | -1.5 | -1.5 | +2.7 | yes |
+| 12-06 | Sun 1:00 PM | American University | UCF | +12.1 | +14.5 | +15.5 | -2.4 |  |
 
 ## Top 25 by rating
 
