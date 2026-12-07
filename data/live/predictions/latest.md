@@ -1,4 +1,4 @@
-# Predictions for Sunday, December 6, 2026
+# Predictions for Monday, December 7, 2026
 
 Ratings fit on 1582 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -10,19 +10,18 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-07 | Mon 7:00 PM | NJIT | Seton Hall | +30.2 | +24.5 | +25.5 | +5.7 |  |
 | 12-07 | Mon 8:00 PM | William & Mary | Ole Miss | +26.6 | +21.5 | +24.5 | +5.1 | yes |
-| 12-06 | Sun 2:00 PM | Southeast Missouri State | Saint Louis | +27.5 | +22.5 | +25.5 | +5.0 | yes |
 | 12-07 | Mon 7:00 PM | Alabama A&M | Mississippi State | +21.8 | +26.5 | +25.5 | -4.7 | yes |
-| 12-06 | Sun 1:00 PM | Mount St. Mary's | Canisius | -0.9 | -5.5 | -2.5 | +4.6 |  |
-| 12-06 | Sun 4:00 PM | Longwood | James Madison | +13.7 | +9.5 | +9.5 | +4.2 |  |
-| 12-06 | Sun 2:00 PM | Navy | Air Force | +4.6 | +8.5 | +6.5 | -3.9 |  |
-| 12-06 | Sun 1:00 PM | Le Moyne | Clemson | +23.0 | +26.5 | +22.5 | -3.5 |  |
-| 12-06 | Sun 3:00 PM | Butler | North Carolina | +9.7 | +6.5 | +6.5 | +3.2 |  |
-| 12-06 | Sun 7:00 PM | Tulsa | Missouri State | -8.5 | -11.5 | -10.5 | +3.0 | yes |
 | 12-07 | Mon 7:00 PM | Mercyhurst | Coppin State | +0.4 | -2.5 | -3.5 | +2.9 |  |
-| 12-07 | Mon 7:00 PM | Pennsylvania | Lafayette | -6.3 | -3.5 | -4.5 | -2.8 |  |
-| 12-06 | Sun 2:00 PM | Louisiana | Tulane | +8.3 | +5.5 | +5.5 | +2.8 | yes |
-| 12-06 | Sun 2:00 PM | Sacred Heart | Saint Peter's | +1.2 | -1.5 | -1.5 | +2.7 | yes |
-| 12-06 | Sun 1:00 PM | American University | UCF | +12.1 | +14.5 | +15.5 | -2.4 |  |
+| 12-07 | Mon 9:00 PM | Alabama State | Oklahoma | +23.6 | +25.5 | +25.5 | -1.9 | yes |
+| 12-07 | Mon 7:00 PM | Pennsylvania | Lafayette | -6.3 | -4.5 | -4.5 | -1.8 |  |
+| 12-07 | Mon 7:00 PM | Indiana | Iowa | +5.2 | +3.5 | +2.5 | +1.7 |  |
+| 12-07 | Mon 7:00 PM | Fairleigh Dickinson | Fordham | +15.9 | +14.5 | +14.5 | +1.4 |  |
+| 12-07 | Mon 7:00 PM | North Carolina Central | VCU | +30.1 | +31.5 | +32.5 | -1.4 |  |
+| 12-07 | Mon 7:00 PM | Houston Christian | SE Louisiana | -0.2 | -1.5 | -1.5 | +1.3 | yes |
+| 12-07 | Mon 7:00 PM | East Texas A&M | Lamar | +11.3 | +12.5 | +12.5 | -1.2 | yes |
+| 12-07 | Mon 7:30 PM | Florida Gulf Coast | Loyola Marymount | +7.6 | +8.5 | +9.5 | -0.9 |  |
+| 12-07 | Mon 7:30 PM | Texas A&M-Corpus Christi | LSU New Orleans | -4.2 | -3.5 | -2.5 | -0.7 | yes |
+| 12-07 | Mon 7:30 PM | Incarnate Word | McNeese | +17.9 | +18.5 | +19.5 | -0.6 | yes |
 
 ## Top 25 by rating
 
