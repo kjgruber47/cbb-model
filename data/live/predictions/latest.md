@@ -12,16 +12,17 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-07 | Mon 8:00 PM | William & Mary | Ole Miss | +26.6 | +21.5 | +24.5 | +5.1 | yes |
 | 12-07 | Mon 7:00 PM | Indiana | Iowa | +5.2 | +1.5 | +2.5 | +3.7 |  |
 | 12-07 | Mon 7:00 PM | Alabama A&M | Mississippi State | +22.0 | +25.5 | +25.5 | -3.5 | yes |
-| 12-07 | Mon 7:00 PM | Mercyhurst | Coppin State | +0.5 | -1.5 | -3.5 | +2.0 |  |
-| 12-07 | Mon 7:00 PM | Fairleigh Dickinson | Fordham | +16.0 | +17.5 | +14.5 | -1.5 |  |
-| 12-07 | Mon 7:00 PM | Houston Christian | SE Louisiana | -0.1 | -1.5 | -1.5 | +1.4 | yes |
-| 12-07 | Mon 9:00 PM | Alabama State | Oklahoma | +23.5 | +24.5 | +25.5 | -1.0 | yes |
-| 12-07 | Mon 7:30 PM | Texas A&M-Corpus Christi | LSU New Orleans | -4.3 | -3.5 | -2.5 | -0.8 | yes |
-| 12-07 | Mon 7:00 PM | Pennsylvania | Lafayette | -6.3 | -5.5 | -4.5 | -0.8 |  |
-| 12-07 | Mon 7:00 PM | East Texas A&M | Lamar | +11.3 | +10.5 | +12.5 | +0.8 | yes |
-| 12-07 | Mon 7:00 PM | North Carolina Central | VCU | +30.1 | +30.5 | +32.5 | -0.4 |  |
-| 12-07 | Mon 7:30 PM | Incarnate Word | McNeese | +17.9 | +17.5 | +19.5 | +0.4 | yes |
-| 12-07 | Mon 7:30 PM | Florida Gulf Coast | Loyola Marymount | +7.6 | +7.5 | +9.5 | +0.1 |  |
+| 12-08 | Tue 10:00 PM | Mercer | Arizona State | +17.0 | +20.5 | +20.5 | -3.5 |  |
+| 12-08 | Tue 6:30 PM | Alabama | Houston (N) | +13.8 | +10.5 | +10.5 | +3.3 |  |
+| 12-08 | Tue 7:00 PM | Belmont | UAB | +1.6 | +4.5 | +5.5 | -2.9 |  |
+| 12-08 | Tue 7:00 PM | Illinois | Minnesota | -14.3 | -11.5 | -11.5 | -2.8 |  |
+| 12-08 | Tue 8:00 PM | UTSA | SMU | +23.2 | +20.5 | +20.5 | +2.7 |  |
+| 12-08 | Tue 9:00 PM | IU Indianapolis | Kansas State | +18.0 | +15.5 | +15.5 | +2.5 |  |
+| 12-08 | Tue 10:00 PM | Long Beach State | San José State | +7.0 | +9.5 | +9.5 | -2.5 |  |
+| 12-08 | Tue 9:30 PM | USC | San Diego | -12.8 | -10.5 | -10.5 | -2.3 |  |
+| 12-08 | Tue 10:00 PM | Southern Utah | Washington | +21.8 | +19.5 | +19.5 | +2.3 |  |
+| 12-08 | Tue 6:30 PM | Denver | Kansas City | -0.6 | +1.5 | +1.5 | -2.1 |  |
+| 12-08 | Tue 9:00 PM | North Dakota State | Idaho | +3.6 | +1.5 | +1.5 | +2.1 | yes |
 
 ## Top 25 by rating
 
