@@ -8,8 +8,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-07 | Mon 7:00 PM | NJIT | Seton Hall | +30.2 | +24.5 | +25.5 | +5.7 |  |
 | 12-07 | Mon 8:00 PM | William & Mary | Ole Miss | +26.6 | +21.5 | +24.5 | +5.1 | yes |
+| 12-07 | Mon 7:00 PM | NJIT | Seton Hall | +30.2 | +25.5 | +25.5 | +4.7 |  |
 | 12-07 | Mon 7:00 PM | Alabama A&M | Mississippi State | +21.8 | +26.5 | +25.5 | -4.7 | yes |
 | 12-07 | Mon 7:00 PM | Mercyhurst | Coppin State | +0.4 | -2.5 | -3.5 | +2.9 |  |
 | 12-07 | Mon 9:00 PM | Alabama State | Oklahoma | +23.6 | +25.5 | +25.5 | -1.9 | yes |
