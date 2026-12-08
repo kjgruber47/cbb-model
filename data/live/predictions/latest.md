@@ -12,7 +12,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-08 | Tue 8:00 PM | UTSA | SMU | +23.2 | +17.5 | +20.5 | +5.7 |  |
 | 12-08 | Tue 7:00 PM | Mississippi Valley State | UConn | +38.0 | +43.5 | +45.5 | -5.5 |  |
 | 12-08 | Tue 7:00 PM | UAlbany | Cornell | +15.7 | +10.5 | +10.5 | +5.2 |  |
-| 12-08 | Tue 7:00 PM | La Salle | Monmouth | +3.5 | -1.5 | +1.5 | +5.0 |  |
 | 12-08 | Tue 7:00 PM | Belmont | UAB | +1.6 | +6.5 | +5.5 | -4.9 |  |
 | 12-08 | Tue 9:00 PM | IU Indianapolis | Kansas State | +18.0 | +14.5 | +15.5 | +3.5 |  |
 | 12-08 | Tue 6:30 PM | Denver | Kansas City | -0.6 | +2.5 | +1.5 | -3.1 |  |
@@ -23,6 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-08 | Tue 7:00 PM | Fairfield | Providence | +21.1 | +23.5 | +22.5 | -2.4 |  |
 | 12-08 | Tue 9:30 PM | USC | San Diego | -12.9 | -10.5 | -10.5 | -2.4 |  |
 | 12-08 | Tue 10:00 PM | Mercer | Arizona State | +17.1 | +19.5 | +20.5 | -2.4 |  |
+| 12-08 | Tue 6:30 PM | Wagner | St. John's | +36.2 | +38.5 | +40.5 | -2.3 | yes |
 
 ## Top 25 by rating
 
