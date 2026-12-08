@@ -20,9 +20,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-08 | Tue 6:30 PM | Denver | Kansas City | -0.6 | +2.5 | +1.5 | -3.1 |  |
 | 12-08 | Tue 9:00 PM | South Dakota | Montana | +6.4 | +3.5 | +4.5 | +2.9 | yes |
 | 12-08 | Tue 7:00 PM | Evansville | Ball State | +0.8 | +3.5 | +2.5 | -2.7 | yes |
+| 12-08 | Tue 7:00 PM | Hofstra | Columbia | +7.2 | +4.5 | +6.5 | +2.7 |  |
 | 12-08 | Tue 9:00 PM | IU Indianapolis | Kansas State | +18.0 | +15.5 | +15.5 | +2.5 |  |
 | 12-08 | Tue 10:00 PM | Long Beach State | San José State | +7.0 | +9.5 | +9.5 | -2.5 |  |
-| 12-08 | Tue 10:00 PM | Mercer | Arizona State | +17.0 | +19.5 | +20.5 | -2.5 |  |
 
 ## Top 25 by rating
 
