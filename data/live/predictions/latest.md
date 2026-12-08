@@ -12,6 +12,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-07 | Mon 7:00 PM | NJIT | Seton Hall | +30.4 | +23.5 | +25.5 | +6.9 |  |
 | 12-08 | Tue 7:00 PM | Mississippi Valley State | UConn | +38.0 | +44.5 | +45.5 | -6.5 |  |
 | 12-07 | Mon 8:00 PM | William & Mary | Ole Miss | +26.6 | +21.5 | +24.5 | +5.1 | yes |
+| 12-08 | Tue 7:00 PM | La Salle | Monmouth | +3.5 | -1.5 | +1.5 | +5.0 |  |
 | 12-08 | Tue 8:00 PM | UTSA | SMU | +23.2 | +18.5 | +20.5 | +4.7 |  |
 | 12-07 | Mon 7:00 PM | Alabama A&M | Mississippi State | +22.0 | +26.5 | +25.5 | -4.5 | yes |
 | 12-08 | Tue 6:30 PM | Wagner | St. John's | +36.1 | +40.5 | +40.5 | -4.4 | yes |
@@ -22,7 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-08 | Tue 10:00 PM | Long Beach State | San José State | +7.0 | +10.5 | +9.5 | -3.5 |  |
 | 12-08 | Tue 6:30 PM | Alabama | Houston (N) | +13.8 | +10.5 | +10.5 | +3.3 |  |
 | 12-08 | Tue 6:30 PM | Denver | Kansas City | -0.6 | +2.5 | +1.5 | -3.1 |  |
-| 12-08 | Tue 9:00 PM | South Dakota | Montana | +6.4 | +3.5 | +4.5 | +2.9 | yes |
 
 ## Top 25 by rating
 
