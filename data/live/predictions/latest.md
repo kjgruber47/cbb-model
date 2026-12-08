@@ -8,9 +8,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-08 | Tue 7:00 PM | Mississippi Valley State | UConn | +38.0 | +45.5 | +45.5 | -7.5 |  |
 | 12-08 | Tue 7:00 PM | Bethune-Cookman | Virginia | +26.4 | +33.5 | +33.5 | -7.1 |  |
 | 12-07 | Mon 7:00 PM | NJIT | Seton Hall | +30.4 | +23.5 | +25.5 | +6.9 |  |
+| 12-08 | Tue 7:00 PM | Mississippi Valley State | UConn | +38.0 | +44.5 | +45.5 | -6.5 |  |
 | 12-08 | Tue 7:00 PM | UAlbany | Cornell | +15.7 | +10.5 | +10.5 | +5.2 |  |
 | 12-07 | Mon 8:00 PM | William & Mary | Ole Miss | +26.6 | +21.5 | +24.5 | +5.1 | yes |
 | 12-08 | Tue 8:00 PM | UTSA | SMU | +23.2 | +18.5 | +20.5 | +4.7 |  |
