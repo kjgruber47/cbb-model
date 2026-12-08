@@ -17204,3 +17204,5 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-08T08:21:48Z,401923318,2026-12-08,2026-12-09T00:00Z,STATUS_SCHEDULED,False,172,Cornell Big Red,399,UAlbany Great Danes,0,0,scoreboard,100,Draft Kings,current,-10.5,157.5,,,,,,,COR -10.5
 2026-12-08T08:21:48Z,401923318,2026-12-08,2026-12-09T00:00Z,STATUS_SCHEDULED,False,172,Cornell Big Red,399,UAlbany Great Danes,0,0,scoreboard,100,Draft Kings,close,-10.5,157.5,-625.0,455.0,-117.0,-103.0,-110.0,-110.0,COR -10.5
 2026-12-08T08:21:48Z,401923318,2026-12-08,2026-12-09T00:00Z,STATUS_SCHEDULED,False,172,Cornell Big Red,399,UAlbany Great Danes,0,0,core,100,Draft Kings,current,-10.5,157.5,-625,455,-117.0,-103.0,-110.0,-110.0,COR -10.5
+2026-12-08T08:51:49Z,401921885,2026-12-08,2026-12-09T02:00Z,STATUS_SCHEDULED,False,275,Wisconsin Badgers,2509,Purdue Boilermakers,0,0,scoreboard,100,Draft Kings,close,-2.5,140.5,-142.0,120.0,-108.0,-112.0,-110.0,-110.0,WIS -2.5
+2026-12-08T08:51:49Z,401921885,2026-12-08,2026-12-09T02:00Z,STATUS_SCHEDULED,False,275,Wisconsin Badgers,2509,Purdue Boilermakers,0,0,core,100,Draft Kings,current,-2.5,140.5,-142,120,-108.0,-112.0,-110.0,-110.0,WIS -2.5
