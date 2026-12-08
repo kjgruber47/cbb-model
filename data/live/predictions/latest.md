@@ -19,10 +19,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-08 | Tue 7:00 PM | Illinois | Minnesota | -14.3 | -11.5 | -11.5 | -2.8 |  |
 | 12-08 | Tue 7:00 PM | Evansville | Ball State | +0.8 | +3.5 | +2.5 | -2.7 | yes |
 | 12-08 | Tue 7:00 PM | Hofstra | Columbia | +7.2 | +4.5 | +6.5 | +2.7 |  |
+| 12-09 | Wed 6:00 PM | West Virginia | Pittsburgh (N) | -4.0 | -1.5 | -1.5 | -2.5 |  |
 | 12-08 | Tue 9:30 PM | USC | San Diego | -12.9 | -10.5 | -10.5 | -2.4 |  |
 | 12-08 | Tue 10:00 PM | Mercer | Arizona State | +17.1 | +19.5 | +20.5 | -2.4 |  |
 | 12-08 | Tue 6:30 PM | Wagner | St. John's | +36.2 | +38.5 | +40.5 | -2.3 | yes |
-| 12-08 | Tue 10:00 PM | Southern Utah | Washington | +21.7 | +19.5 | +19.5 | +2.2 |  |
 
 ## Top 25 by rating
 
