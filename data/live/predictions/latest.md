@@ -14,7 +14,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-08 | Tue 7:00 PM | UAlbany | Cornell | +15.7 | +10.5 | +10.5 | +5.2 |  |
 | 12-08 | Tue 7:00 PM | Bethune-Cookman | Virginia | +26.4 | +31.5 | +33.5 | -5.1 |  |
 | 12-08 | Tue 9:00 PM | IU Indianapolis | Kansas State | +18.0 | +14.5 | +15.5 | +3.5 |  |
-| 12-08 | Tue 6:30 PM | Wagner | St. John's | +36.2 | +39.5 | +40.5 | -3.3 | yes |
 | 12-08 | Tue 6:30 PM | Denver | Kansas City | -0.6 | +2.5 | +1.5 | -3.1 |  |
 | 12-08 | Tue 9:00 PM | Maine | DePaul | +27.5 | +30.5 | +29.5 | -3.0 |  |
 | 12-08 | Tue 7:00 PM | Illinois | Minnesota | -14.3 | -11.5 | -11.5 | -2.8 |  |
@@ -22,6 +21,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-08 | Tue 7:00 PM | Hofstra | Columbia | +7.2 | +4.5 | +6.5 | +2.7 |  |
 | 12-08 | Tue 9:30 PM | USC | San Diego | -12.9 | -10.5 | -10.5 | -2.4 |  |
 | 12-08 | Tue 10:00 PM | Mercer | Arizona State | +17.1 | +19.5 | +20.5 | -2.4 |  |
+| 12-08 | Tue 6:30 PM | Wagner | St. John's | +36.2 | +38.5 | +40.5 | -2.3 | yes |
 | 12-08 | Tue 10:00 PM | Southern Utah | Washington | +21.7 | +19.5 | +19.5 | +2.2 |  |
 
 ## Top 25 by rating
