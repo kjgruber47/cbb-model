@@ -8,21 +8,21 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-08 | Tue 7:00 PM | UAlbany | Cornell | +15.7 | +9.5 | +10.5 | +6.2 |  |
 | 12-08 | Tue 7:00 PM | Belmont | UAB | +1.6 | +7.5 | +5.5 | -5.9 |  |
 | 12-08 | Tue 8:00 PM | UTSA | SMU | +23.2 | +17.5 | +20.5 | +5.7 |  |
-| 12-08 | Tue 7:00 PM | UAlbany | Cornell | +15.7 | +10.5 | +10.5 | +5.2 |  |
 | 12-08 | Tue 7:00 PM | Bethune-Cookman | Virginia | +26.4 | +31.5 | +33.5 | -5.1 |  |
 | 12-08 | Tue 7:00 PM | La Salle | Monmouth | +3.5 | -1.5 | +1.5 | +5.0 |  |
-| 12-08 | Tue 7:00 PM | Mississippi Valley State | UConn | +38.0 | +42.5 | +45.5 | -4.5 |  |
+| 12-08 | Tue 7:00 PM | Mississippi Valley State | UConn | +38.0 | +41.5 | +45.5 | -3.5 |  |
 | 12-08 | Tue 9:00 PM | IU Indianapolis | Kansas State | +18.0 | +14.5 | +15.5 | +3.5 |  |
 | 12-09 | Wed 10:00 PM | Utah State | BYU | +1.1 | +4.5 | +4.5 | -3.4 |  |
+| 12-08 | Tue 6:30 PM | Alabama | Houston (N) | +13.7 | +10.5 | +10.5 | +3.2 |  |
 | 12-08 | Tue 6:30 PM | Denver | Kansas City | -0.6 | +2.5 | +1.5 | -3.1 |  |
 | 12-08 | Tue 9:00 PM | Maine | DePaul | +27.5 | +30.5 | +29.5 | -3.0 |  |
 | 12-08 | Tue 7:00 PM | Illinois | Minnesota | -14.3 | -11.5 | -11.5 | -2.8 |  |
 | 12-08 | Tue 7:00 PM | Evansville | Ball State | +0.8 | +3.5 | +2.5 | -2.7 | yes |
 | 12-08 | Tue 7:00 PM | Hofstra | Columbia | +7.2 | +4.5 | +6.5 | +2.7 |  |
-| 12-09 | Wed 6:00 PM | West Virginia | Pittsburgh (N) | -4.0 | -1.5 | -1.5 | -2.5 |  |
-| 12-08 | Tue 9:30 PM | USC | San Diego | -12.9 | -10.5 | -10.5 | -2.4 |  |
+| 12-08 | Tue 8:00 PM | UT Rio Grande Valley | Texas State | +14.1 | +11.5 | +12.5 | +2.6 | yes |
 
 ## Top 25 by rating
 
