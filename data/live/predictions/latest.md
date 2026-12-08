@@ -8,14 +8,14 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-08 | Tue 7:00 PM | Bethune-Cookman | Virginia | +26.4 | +32.5 | +33.5 | -6.1 |  |
 | 12-08 | Tue 7:00 PM | Mississippi Valley State | UConn | +38.0 | +43.5 | +45.5 | -5.5 |  |
 | 12-08 | Tue 7:00 PM | UAlbany | Cornell | +15.7 | +10.5 | +10.5 | +5.2 |  |
-| 12-08 | Tue 7:00 PM | Bethune-Cookman | Virginia | +26.4 | +31.5 | +33.5 | -5.1 |  |
 | 12-08 | Tue 7:00 PM | La Salle | Monmouth | +3.5 | -1.5 | +1.5 | +5.0 |  |
 | 12-08 | Tue 7:00 PM | Belmont | UAB | +1.6 | +6.5 | +5.5 | -4.9 |  |
 | 12-08 | Tue 8:00 PM | UTSA | SMU | +23.2 | +18.5 | +20.5 | +4.7 |  |
-| 12-08 | Tue 6:30 PM | Wagner | St. John's | +36.2 | +40.5 | +40.5 | -4.3 | yes |
 | 12-08 | Tue 9:00 PM | IU Indianapolis | Kansas State | +18.0 | +14.5 | +15.5 | +3.5 |  |
+| 12-08 | Tue 6:30 PM | Wagner | St. John's | +36.2 | +39.5 | +40.5 | -3.3 | yes |
 | 12-08 | Tue 6:30 PM | Denver | Kansas City | -0.6 | +2.5 | +1.5 | -3.1 |  |
 | 12-08 | Tue 9:00 PM | Maine | DePaul | +27.5 | +30.5 | +29.5 | -3.0 |  |
 | 12-08 | Tue 9:00 PM | South Dakota | Montana | +6.4 | +3.5 | +4.5 | +2.9 | yes |
