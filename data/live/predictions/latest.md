@@ -15,14 +15,14 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-09 | Wed 7:00 PM | NJIT | New Haven | +6.6 | +2.5 | +3.5 | +4.1 |  |
 | 12-09 | Wed 8:00 PM | Queens University | Baylor | +22.5 | +26.5 | +27.5 | -4.0 |  |
 | 12-09 | Wed 7:00 PM | The Citadel | Georgia Tech | +11.0 | +14.5 | +14.5 | -3.5 |  |
-| 12-09 | Wed 7:30 PM | New Hampshire | Marquette | +30.5 | +33.5 | +31.5 | -3.0 |  |
 | 12-09 | Wed 10:00 PM | New Mexico State | Saint Mary's | +20.5 | +17.5 | +19.5 | +3.0 |  |
 | 12-09 | Wed 8:30 PM | Duquesne | Robert Morris (N) | -7.6 | -10.5 | -10.5 | +2.9 |  |
 | 12-09 | Wed 7:00 PM | Purdue Fort Wayne | Xavier | +25.0 | +27.5 | +26.5 | -2.5 |  |
 | 12-09 | Wed 7:30 PM | Campbell | Davidson | +13.9 | +11.5 | +11.5 | +2.4 |  |
 | 12-09 | Wed 10:00 PM | Loyola Marymount | Nevada | +14.6 | +12.5 | +12.5 | +2.1 |  |
-| 12-09 | Wed 9:00 PM | California Baptist | Utah | +11.7 | +13.5 | +14.5 | -1.8 |  |
+| 12-09 | Wed 7:30 PM | New Hampshire | Marquette | +30.5 | +32.5 | +31.5 | -2.0 |  |
 | 12-09 | Wed 9:00 PM | Cal State Northridge | Fresno State | +4.2 | +2.5 | +2.5 | +1.7 | yes |
+| 12-09 | Wed 6:00 PM | West Virginia | Pittsburgh (N) | -4.1 | -2.5 | -1.5 | -1.6 |  |
 
 ## Top 25 by rating
 
