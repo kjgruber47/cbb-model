@@ -10,10 +10,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-08 | Tue 7:00 PM | UAlbany | Cornell | +15.7 | +9.5 | +10.5 | +6.2 |  |
 | 12-08 | Tue 8:00 PM | UTSA | SMU | +23.2 | +17.5 | +20.5 | +5.7 |  |
-| 12-09 | Wed 10:00 PM | Utah State | BYU | +1.1 | +6.5 | +4.5 | -5.4 |  |
 | 12-08 | Tue 7:00 PM | Bethune-Cookman | Virginia | +26.4 | +31.5 | +33.5 | -5.1 |  |
 | 12-08 | Tue 7:00 PM | La Salle | Monmouth | +3.5 | -1.5 | +1.5 | +5.0 |  |
 | 12-08 | Tue 7:00 PM | Belmont | UAB | +1.6 | +6.5 | +5.5 | -4.9 |  |
+| 12-09 | Wed 10:00 PM | Utah State | BYU | +1.1 | +5.5 | +4.5 | -4.4 |  |
 | 12-08 | Tue 6:30 PM | Denver | Kansas City | -0.6 | +3.5 | +1.5 | -4.1 |  |
 | 12-09 | Wed 7:00 PM | Kent State | Central Michigan | +0.1 | -3.5 | -3.5 | +3.6 | yes |
 | 12-08 | Tue 7:00 PM | Mississippi Valley State | UConn | +38.0 | +41.5 | +45.5 | -3.5 |  |
@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-09 | Wed 7:00 PM | The Citadel | Georgia Tech | +11.1 | +14.5 | +14.5 | -3.4 |  |
 | 12-08 | Tue 10:00 PM | Southern Utah | Washington | +21.7 | +18.5 | +19.5 | +3.2 |  |
 | 12-08 | Tue 7:00 PM | Illinois | Minnesota | -14.3 | -11.5 | -11.5 | -2.8 |  |
+| 12-09 | Wed 9:00 PM | California Baptist | Utah | +11.7 | +14.5 | +14.5 | -2.8 |  |
 | 12-09 | Wed 8:30 PM | Duquesne | Robert Morris (N) | -7.7 | -10.5 | -10.5 | +2.8 |  |
-| 12-08 | Tue 7:00 PM | Evansville | Ball State | +0.8 | +3.5 | +2.5 | -2.7 | yes |
 
 ## Top 25 by rating
 
