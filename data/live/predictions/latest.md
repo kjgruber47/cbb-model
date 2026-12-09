@@ -11,9 +11,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-09 | Wed 9:30 PM | Prairie View A&M | Pepperdine | +11.7 | +16.5 | +16.5 | -4.8 | yes |
 | 12-09 | Wed 7:00 PM | Kent State | Central Michigan | +0.1 | -4.5 | -3.5 | +4.6 | yes |
 | 12-09 | Wed 10:00 PM | Utah State | BYU | +1.1 | +5.5 | +4.5 | -4.4 |  |
+| 12-09 | Wed 7:00 PM | Jacksonville | South Florida | +22.8 | +18.5 | +20.5 | +4.3 |  |
 | 12-09 | Wed 8:00 PM | Queens University | Baylor | +22.8 | +26.5 | +27.5 | -3.7 |  |
 | 12-09 | Wed 7:00 PM | The Citadel | Georgia Tech | +11.1 | +14.5 | +14.5 | -3.4 |  |
-| 12-09 | Wed 7:00 PM | Jacksonville | South Florida | +22.8 | +19.5 | +20.5 | +3.3 |  |
 | 12-09 | Wed 7:30 PM | New Hampshire | Marquette | +30.5 | +33.5 | +31.5 | -3.0 |  |
 | 12-09 | Wed 7:00 PM | NJIT | New Haven | +6.5 | +3.5 | +3.5 | +3.0 |  |
 | 12-09 | Wed 10:00 PM | New Mexico State | Saint Mary's | +20.5 | +17.5 | +19.5 | +3.0 |  |
