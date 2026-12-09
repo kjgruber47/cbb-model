@@ -4225,3 +4225,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-09T05:28:46Z,401909803,2026-12-11,Wichita State,Kansas State,True,-9.42,154.58,,,,,,
 2026-12-09T05:28:46Z,401925016,2026-12-11,Lamar,Oregon State,False,13.22,161.17,,,,,,
 2026-12-09T05:28:46Z,401917566,2026-12-11,Prairie View A&M,San Diego,False,16.18,145.30,,,,,,
+2026-12-09T06:00:04Z,401909712,2026-12-09,West Virginia,Pittsburgh,True,-4.05,137.07,-2.50,135.50,-1.50,137.50,DraftKings,2026-12-09T05:59:38Z
+2026-12-09T06:00:04Z,401911045,2026-12-09,Eastern Michigan,Toledo,False,3.37,140.96,3.50,142.50,2.50,142.50,DraftKings,2026-12-09T05:59:38Z
