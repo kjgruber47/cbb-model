@@ -17,7 +17,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-09 | Wed 7:30 PM | Campbell | Davidson | +13.9 | +10.5 | +11.5 | +3.4 |  |
 | 12-09 | Wed 8:00 PM | Queens University | Baylor | +22.5 | +25.5 | +27.5 | -3.0 |  |
 | 12-09 | Wed 10:00 PM | New Mexico State | Saint Mary's | +20.5 | +17.5 | +19.5 | +3.0 |  |
-| 12-09 | Wed 9:00 PM | Incarnate Word | Gonzaga | +34.6 | +37.5 | +35.5 | -2.9 |  |
+| 12-09 | Wed 9:00 PM | Cal State Northridge | Fresno State | +4.2 | +1.5 | +2.5 | +2.7 | yes |
 | 12-09 | Wed 7:00 PM | Purdue Fort Wayne | Xavier | +25.0 | +27.5 | +26.5 | -2.5 |  |
 | 12-09 | Wed 8:00 PM | Arkansas-Pine Bluff | Murray State | +42.2 | +44.5 | +44.5 | -2.3 |  |
 | 12-09 | Wed 10:00 PM | Loyola Marymount | Nevada | +14.6 | +12.5 | +12.5 | +2.1 |  |
