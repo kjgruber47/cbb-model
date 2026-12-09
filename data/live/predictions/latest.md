@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-08 | Tue 10:00 PM | Southern Utah | Washington | +21.7 | +18.5 | +19.5 | +3.2 |  |
 | 12-08 | Tue 7:00 PM | Illinois | Minnesota | -14.3 | -11.5 | -11.5 | -2.8 |  |
 | 12-09 | Wed 9:00 PM | California Baptist | Utah | +11.7 | +14.5 | +14.5 | -2.8 |  |
-| 12-09 | Wed 8:30 PM | Duquesne | Robert Morris (N) | -7.7 | -10.5 | -10.5 | +2.8 |  |
+| 12-08 | Tue 7:00 PM | Evansville | Ball State | +0.8 | +3.5 | +2.5 | -2.7 | yes |
 
 ## Top 25 by rating
 
