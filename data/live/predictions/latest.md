@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-09 | Wed 7:00 PM | Purdue Fort Wayne | Xavier | +25.0 | +27.5 | +26.5 | -2.5 |  |
 | 12-09 | Wed 10:00 PM | Loyola Marymount | Nevada | +14.6 | +12.5 | +12.5 | +2.1 |  |
 | 12-09 | Wed 7:30 PM | New Hampshire | Marquette | +30.5 | +32.5 | +31.5 | -2.0 |  |
+| 12-09 | Wed 9:00 PM | Incarnate Word | Gonzaga | +34.6 | +36.5 | +35.5 | -1.9 |  |
 | 12-09 | Wed 8:30 PM | Duquesne | Robert Morris (N) | -7.6 | -9.5 | -10.5 | +1.9 |  |
-| 12-09 | Wed 9:00 PM | Cal State Northridge | Fresno State | +4.2 | +2.5 | +2.5 | +1.7 | yes |
 
 ## Top 25 by rating
 
