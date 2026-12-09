@@ -1,4 +1,4 @@
-# Predictions for Tuesday, December 8, 2026
+# Predictions for Wednesday, December 9, 2026
 
 Ratings fit on 1630 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -8,21 +8,21 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-08 | Tue 7:00 PM | UAlbany | Cornell | +15.7 | +9.5 | +10.5 | +6.2 |  |
-| 12-09 | Wed 9:30 PM | Prairie View A&M | Pepperdine | +11.7 | +17.5 | +16.5 | -5.8 | yes |
-| 12-08 | Tue 8:00 PM | UTSA | SMU | +23.2 | +17.5 | +20.5 | +5.7 |  |
-| 12-08 | Tue 7:00 PM | Bethune-Cookman | Virginia | +26.4 | +31.5 | +33.5 | -5.1 |  |
-| 12-08 | Tue 7:00 PM | La Salle | Monmouth | +3.5 | -1.5 | +1.5 | +5.0 |  |
-| 12-08 | Tue 7:00 PM | Belmont | UAB | +1.6 | +6.5 | +5.5 | -4.9 |  |
+| 12-09 | Wed 9:30 PM | Prairie View A&M | Pepperdine | +11.7 | +16.5 | +16.5 | -4.8 | yes |
 | 12-09 | Wed 7:00 PM | Kent State | Central Michigan | +0.1 | -4.5 | -3.5 | +4.6 | yes |
 | 12-09 | Wed 10:00 PM | Utah State | BYU | +1.1 | +5.5 | +4.5 | -4.4 |  |
-| 12-08 | Tue 6:30 PM | Denver | Kansas City | -0.6 | +3.5 | +1.5 | -4.1 |  |
 | 12-09 | Wed 10:00 PM | New Mexico State | Saint Mary's | +20.5 | +16.5 | +19.5 | +4.0 |  |
 | 12-09 | Wed 8:00 PM | Queens University | Baylor | +22.8 | +26.5 | +27.5 | -3.7 |  |
-| 12-08 | Tue 7:00 PM | Mississippi Valley State | UConn | +38.0 | +41.5 | +45.5 | -3.5 |  |
-| 12-08 | Tue 7:00 PM | Fairfield | Providence | +21.1 | +24.5 | +22.5 | -3.4 |  |
-| 12-08 | Tue 10:00 PM | Mercer | Arizona State | +17.1 | +20.5 | +20.5 | -3.4 |  |
 | 12-09 | Wed 7:00 PM | The Citadel | Georgia Tech | +11.1 | +14.5 | +14.5 | -3.4 |  |
+| 12-09 | Wed 7:00 PM | Jacksonville | South Florida | +22.8 | +19.5 | +20.5 | +3.3 |  |
+| 12-09 | Wed 7:30 PM | New Hampshire | Marquette | +30.5 | +33.5 | +31.5 | -3.0 |  |
+| 12-09 | Wed 7:00 PM | NJIT | New Haven | +6.5 | +3.5 | +3.5 | +3.0 |  |
+| 12-09 | Wed 8:30 PM | Duquesne | Robert Morris (N) | -7.7 | -10.5 | -10.5 | +2.8 |  |
+| 12-09 | Wed 7:00 PM | Purdue Fort Wayne | Xavier | +24.9 | +27.5 | +26.5 | -2.6 |  |
+| 12-09 | Wed 6:00 PM | West Virginia | Pittsburgh (N) | -4.0 | -1.5 | -1.5 | -2.5 |  |
+| 12-09 | Wed 7:30 PM | Campbell | Davidson | +14.0 | +11.5 | +11.5 | +2.5 |  |
+| 12-09 | Wed 10:00 PM | Loyola Marymount | Nevada | +14.6 | +12.5 | +12.5 | +2.1 |  |
+| 12-09 | Wed 11:00 AM | UMass Lowell | Sacred Heart | -3.6 | -1.5 | -1.5 | -2.1 |  |
 
 ## Top 25 by rating
 
