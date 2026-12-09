@@ -14,15 +14,15 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-08 | Tue 7:00 PM | La Salle | Monmouth | +3.5 | -1.5 | +1.5 | +5.0 |  |
 | 12-08 | Tue 7:00 PM | Belmont | UAB | +1.6 | +6.5 | +5.5 | -4.9 |  |
 | 12-09 | Wed 9:30 PM | Prairie View A&M | Pepperdine | +11.7 | +16.5 | +16.5 | -4.8 | yes |
-| 12-09 | Wed 8:00 PM | Queens University | Baylor | +22.8 | +27.5 | +27.5 | -4.7 |  |
 | 12-09 | Wed 7:00 PM | Kent State | Central Michigan | +0.1 | -4.5 | -3.5 | +4.6 | yes |
 | 12-09 | Wed 10:00 PM | Utah State | BYU | +1.1 | +5.5 | +4.5 | -4.4 |  |
 | 12-08 | Tue 6:30 PM | Denver | Kansas City | -0.6 | +3.5 | +1.5 | -4.1 |  |
+| 12-09 | Wed 8:00 PM | Queens University | Baylor | +22.8 | +26.5 | +27.5 | -3.7 |  |
 | 12-08 | Tue 7:00 PM | Mississippi Valley State | UConn | +38.0 | +41.5 | +45.5 | -3.5 |  |
 | 12-08 | Tue 7:00 PM | Fairfield | Providence | +21.1 | +24.5 | +22.5 | -3.4 |  |
 | 12-08 | Tue 10:00 PM | Mercer | Arizona State | +17.1 | +20.5 | +20.5 | -3.4 |  |
 | 12-09 | Wed 7:00 PM | The Citadel | Georgia Tech | +11.1 | +14.5 | +14.5 | -3.4 |  |
-| 12-08 | Tue 10:00 PM | Southern Utah | Washington | +21.7 | +18.5 | +19.5 | +3.2 |  |
+| 12-09 | Wed 7:00 PM | Jacksonville | South Florida | +22.8 | +19.5 | +20.5 | +3.3 |  |
 
 ## Top 25 by rating
 
