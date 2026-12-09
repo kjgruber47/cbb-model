@@ -4246,3 +4246,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-09T10:30:03Z,401909755,2026-12-09,Queens University,Baylor,False,22.83,167.56,26.50,164.50,27.50,164.50,DraftKings,2026-12-09T10:29:38Z
 2026-12-09T11:01:25Z,401923326,2026-12-09,UMass Lowell,Sacred Heart,False,-3.55,153.62,-2.50,149.50,-1.50,150.50,Draft Kings,2026-12-09T11:00:59Z
 2026-12-09T11:01:25Z,401921034,2026-12-09,Georgia Southern,Wofford,False,4.97,165.22,5.50,165.50,6.50,164.50,Draft Kings,2026-12-09T11:00:59Z
+2026-12-09T11:31:25Z,401909712,2026-12-09,West Virginia,Pittsburgh,True,-4.05,137.07,-2.50,136.50,-1.50,137.50,Draft Kings,2026-12-09T11:30:58Z
