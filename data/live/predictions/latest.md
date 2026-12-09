@@ -13,6 +13,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-08 | Tue 7:00 PM | Bethune-Cookman | Virginia | +26.4 | +31.5 | +33.5 | -5.1 |  |
 | 12-08 | Tue 7:00 PM | La Salle | Monmouth | +3.5 | -1.5 | +1.5 | +5.0 |  |
 | 12-08 | Tue 7:00 PM | Belmont | UAB | +1.6 | +6.5 | +5.5 | -4.9 |  |
+| 12-09 | Wed 9:30 PM | Prairie View A&M | Pepperdine | +11.7 | +16.5 | +16.5 | -4.8 | yes |
+| 12-09 | Wed 8:00 PM | Queens University | Baylor | +22.8 | +27.5 | +27.5 | -4.7 |  |
 | 12-09 | Wed 7:00 PM | Kent State | Central Michigan | +0.1 | -4.5 | -3.5 | +4.6 | yes |
 | 12-09 | Wed 10:00 PM | Utah State | BYU | +1.1 | +5.5 | +4.5 | -4.4 |  |
 | 12-08 | Tue 6:30 PM | Denver | Kansas City | -0.6 | +3.5 | +1.5 | -4.1 |  |
@@ -21,8 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-08 | Tue 10:00 PM | Mercer | Arizona State | +17.1 | +20.5 | +20.5 | -3.4 |  |
 | 12-09 | Wed 7:00 PM | The Citadel | Georgia Tech | +11.1 | +14.5 | +14.5 | -3.4 |  |
 | 12-08 | Tue 10:00 PM | Southern Utah | Washington | +21.7 | +18.5 | +19.5 | +3.2 |  |
-| 12-08 | Tue 7:00 PM | Illinois | Minnesota | -14.3 | -11.5 | -11.5 | -2.8 |  |
-| 12-09 | Wed 9:00 PM | California Baptist | Utah | +11.7 | +14.5 | +14.5 | -2.8 |  |
 
 ## Top 25 by rating
 
