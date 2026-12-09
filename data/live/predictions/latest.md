@@ -10,19 +10,19 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-09 | Wed 7:00 PM | NJIT | New Haven | +6.6 | -1.5 | +3.5 | +8.1 |  |
 | 12-09 | Wed 9:30 PM | Prairie View A&M | Pepperdine | +11.5 | +18.5 | +16.5 | -7.0 | yes |
-| 12-09 | Wed 7:00 PM | Jacksonville | South Florida | +22.8 | +17.5 | +20.5 | +5.3 |  |
 | 12-09 | Wed 7:00 PM | Kent State | Central Michigan | +0.2 | -4.5 | -3.5 | +4.7 | yes |
+| 12-09 | Wed 10:00 PM | Utah State | BYU | +1.1 | +5.5 | +4.5 | -4.4 |  |
+| 12-09 | Wed 7:00 PM | Jacksonville | South Florida | +22.8 | +18.5 | +20.5 | +4.3 |  |
 | 12-09 | Wed 7:00 PM | The Citadel | Georgia Tech | +11.0 | +14.5 | +14.5 | -3.5 |  |
-| 12-09 | Wed 10:00 PM | Utah State | BYU | +1.1 | +4.5 | +4.5 | -3.4 |  |
 | 12-10 | Thu 8:00 PM | Air Force | Austin Peay | +9.8 | +6.5 | +6.5 | +3.3 | yes |
 | 12-09 | Wed 8:00 PM | Arkansas-Pine Bluff | Murray State | +42.2 | +45.5 | +44.5 | -3.3 |  |
-| 12-09 | Wed 8:00 PM | Queens University | Baylor | +22.5 | +25.5 | +27.5 | -3.0 |  |
+| 12-09 | Wed 7:30 PM | New Hampshire | Marquette | +30.5 | +33.5 | +31.5 | -3.0 |  |
 | 12-09 | Wed 10:00 PM | New Mexico State | Saint Mary's | +20.5 | +17.5 | +19.5 | +3.0 |  |
-| 12-09 | Wed 9:00 PM | Incarnate Word | Gonzaga | +34.6 | +37.5 | +35.5 | -2.9 |  |
 | 12-09 | Wed 9:00 PM | Cal State Northridge | Fresno State | +4.2 | +1.5 | +2.5 | +2.7 | yes |
 | 12-09 | Wed 7:00 PM | Purdue Fort Wayne | Xavier | +25.0 | +27.5 | +26.5 | -2.5 |  |
 | 12-09 | Wed 7:30 PM | Campbell | Davidson | +13.9 | +11.5 | +11.5 | +2.4 |  |
-| 12-09 | Wed 10:00 PM | Loyola Marymount | Nevada | +14.6 | +12.5 | +12.5 | +2.1 |  |
+| 12-09 | Wed 6:30 PM | Michigan | Rutgers | -4.4 | -6.5 | -4.5 | +2.1 |  |
+| 12-10 | Thu 7:00 PM | Iowa State | Iowa | +0.6 | -1.5 | -1.5 | +2.1 |  |
 
 ## Top 25 by rating
 
