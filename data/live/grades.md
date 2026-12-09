@@ -2,32 +2,32 @@
 
 Model number = last logged before tip-off (opener test: first logged). Before Nov 5, 2026 the live ratings ignored this season's games (bug), so Nov 1-5 games were priced on preseason ratings alone. Break-even at -110 is 52.4%.
 
-Games graded: 1620 (2026-11-01 to 2026-12-07)
+Games graded: 1663 (2026-11-01 to 2026-12-08)
 
 ## Spreads
 
-Mean absolute error, 1620 games: model 9.88, DraftKings close 9.36, open 9.61
+Mean absolute error, 1663 games: model 9.83, DraftKings close 9.33, open 9.57
 Model minus close, average: -0.08
 
 | Disagreement | vs close | vs open | Line moved toward model |
 | --- | --- | --- | --- |
-| 0-2 pts | 443-392 (53.1%) | 427-410 (51.0%) | 315 of 603 that moved |
-| 2-4 pts | 230-259 (47.0%) | 259-241 (51.8%) | 226 of 373 that moved |
-| 4-6 pts | 87-102 (46.0%) | 103-85 (54.8%) | 95 of 140 that moved |
-| 6+ pts | 51-54 (48.6%) | 45-49 (47.9%) | 57 of 80 that moved |
-| 2+ pts | 368-415 (47.0%) | 407-375 (52.0%) | 378 of 593 that moved |
-| 4+ pts | 138-156 (46.9%) | 148-134 (52.5%) | 152 of 220 that moved |
+| 0-2 pts | 455-406 (52.8%) | 438-422 (50.9%) | 322 of 619 that moved |
+| 2-4 pts | 236-264 (47.2%) | 266-250 (51.6%) | 235 of 386 that moved |
+| 4-6 pts | 91-103 (46.9%) | 105-85 (55.3%) | 95 of 142 that moved |
+| 6+ pts | 52-54 (49.1%) | 47-49 (49.0%) | 59 of 82 that moved |
+| 2+ pts | 379-421 (47.4%) | 418-384 (52.1%) | 389 of 610 that moved |
+| 4+ pts | 143-157 (47.7%) | 152-134 (53.1%) | 154 of 224 that moved |
 
 ## Totals
 
-Mean absolute error, 1620 games: model 13.56, DraftKings close 13.08, open 13.30
-Model minus close, average: -0.68
+Mean absolute error, 1663 games: model 13.58, DraftKings close 13.09, open 13.33
+Model minus close, average: -0.65
 
 | Disagreement | vs close | vs open | Line moved toward model |
 | --- | --- | --- | --- |
-| 0-2 pts | 296-312 (48.7%) | 317-322 (49.6%) | 256 of 532 that moved |
-| 2-4 pts | 256-206 (55.4%) | 221-258 (46.1%) | 222 of 419 that moved |
-| 4-6 pts | 150-152 (49.7%) | 138-123 (52.9%) | 128 of 224 that moved |
-| 6+ pts | 126-120 (51.2%) | 120-118 (50.4%) | 106 of 199 that moved |
-| 2+ pts | 532-478 (52.7%) | 479-499 (49.0%) | 456 of 842 that moved |
-| 4+ pts | 276-272 (50.4%) | 258-241 (51.7%) | 234 of 423 that moved |
+| 0-2 pts | 302-319 (48.6%) | 327-330 (49.8%) | 264 of 549 that moved |
+| 2-4 pts | 263-209 (55.7%) | 225-267 (45.7%) | 226 of 430 that moved |
+| 4-6 pts | 154-162 (48.7%) | 143-127 (53.0%) | 131 of 233 that moved |
+| 6+ pts | 130-122 (51.6%) | 122-119 (50.6%) | 109 of 202 that moved |
+| 2+ pts | 547-493 (52.6%) | 490-513 (48.9%) | 466 of 865 that moved |
+| 4+ pts | 284-284 (50.0%) | 265-246 (51.9%) | 240 of 435 that moved |
