@@ -8,6 +8,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-12 | Sat 5:30 PM | Miami | Texas (N) | -2.9 | +1.5 | -1.5 | -4.4 |  |
 | 12-10 | Thu 7:00 PM | William & Mary | Delaware | +1.8 | -2.5 | +1.5 | +4.3 |  |
 | 12-10 | Thu 7:00 PM | Mount St. Mary's | Coppin State | +2.2 | -1.5 | -1.5 | +3.7 |  |
 | 12-12 | Sat 8:00 PM | Kansas | UConn | +2.1 | -1.5 | -1.5 | +3.6 |  |
@@ -15,12 +16,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-10 | Thu 8:00 PM | Air Force | Austin Peay | +9.8 | +7.5 | +6.5 | +2.3 | yes |
 | 12-10 | Thu 7:00 PM | Iowa State | Iowa | +0.6 | -1.5 | -1.5 | +2.1 |  |
 | 12-11 | Fri 8:00 PM | Tennessee | Purdue | -3.6 | -1.5 | -1.5 | -2.1 |  |
+| 12-10 | Thu 4:00 PM | Lamar | Portland | -0.4 | -2.5 | +1.5 | +2.1 | yes |
 | 12-10 | Thu 7:00 PM | Maryland Eastern Shore | Virginia Tech | +31.6 | +33.5 | +36.5 | -1.9 |  |
 | 12-10 | Thu 10:00 PM | SE Louisiana | California | +21.1 | +19.5 | +19.5 | +1.6 |  |
 | 12-10 | Thu 7:30 PM | Southern Miss | McNeese | +13.0 | +11.5 | +13.5 | +1.5 | yes |
-| 12-12 | Sat 5:30 PM | Miami | Texas (N) | -2.9 | -1.5 | -1.5 | -1.4 |  |
 | 12-10 | Thu 8:00 PM | Loyola Chicago | Howard | -0.2 | -1.5 | -1.5 | +1.3 |  |
-| 12-10 | Thu 4:00 PM | Lamar | Portland | -0.4 | -1.5 | +1.5 | +1.1 | yes |
 | 12-10 | Thu 9:00 PM | Cal State Fullerton | Idaho State | -0.5 | -1.5 | -2.5 | +1.0 | yes |
 | 12-12 | Sat 10:00 PM | Gonzaga | Creighton | -2.3 | -1.5 | -1.5 | -0.8 |  |
 
