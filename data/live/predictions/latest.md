@@ -14,12 +14,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-09 | Wed 7:00 PM | Jacksonville | South Florida | +22.8 | +17.5 | +20.5 | +5.3 |  |
 | 12-10 | Thu 7:00 PM | Maryland Eastern Shore | Virginia Tech | +31.5 | +36.5 | +36.5 | -5.0 |  |
 | 12-09 | Wed 7:00 PM | Kent State | Central Michigan | +0.2 | -4.5 | -3.5 | +4.7 | yes |
+| 12-10 | Thu 7:00 PM | William & Mary | Delaware | +1.8 | -2.5 | +1.5 | +4.3 |  |
 | 12-09 | Wed 8:00 PM | Arkansas-Pine Bluff | Murray State | +42.2 | +46.5 | +44.5 | -4.3 |  |
 | 12-10 | Thu 7:00 PM | Mount St. Mary's | Coppin State | +2.3 | -1.5 | -1.5 | +3.8 |  |
 | 12-09 | Wed 7:00 PM | Purdue Fort Wayne | Xavier | +25.0 | +28.5 | +26.5 | -3.5 |  |
 | 12-09 | Wed 7:00 PM | The Citadel | Georgia Tech | +11.0 | +14.5 | +14.5 | -3.5 |  |
 | 12-09 | Wed 10:00 PM | Utah State | BYU | +1.1 | +4.5 | +4.5 | -3.4 |  |
-| 12-10 | Thu 7:00 PM | William & Mary | Delaware | +1.8 | -1.5 | +1.5 | +3.3 |  |
 | 12-09 | Wed 6:30 PM | Michigan | Rutgers | -4.4 | -7.5 | -4.5 | +3.1 |  |
 | 12-09 | Wed 7:30 PM | New Hampshire | Marquette | +30.5 | +33.5 | +31.5 | -3.0 |  |
 | 12-09 | Wed 10:00 PM | New Mexico State | Saint Mary's | +20.5 | +17.5 | +19.5 | +3.0 |  |
