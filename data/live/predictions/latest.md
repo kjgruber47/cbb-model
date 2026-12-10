@@ -12,7 +12,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-12 | Sat 5:30 PM | Miami | Texas (N) | -2.9 | +1.5 | -1.5 | -4.4 |  |
 | 12-10 | Thu 7:00 PM | Mount St. Mary's | Coppin State | +2.2 | -1.5 | -1.5 | +3.7 |  |
 | 12-12 | Sat 8:00 PM | Kansas | UConn | +2.1 | -1.5 | -1.5 | +3.6 |  |
+| 12-11 | Fri 7:00 PM | UNC Greensboro | NC State | +27.9 | +24.5 | +24.5 | +3.4 |  |
 | 12-10 | Thu 7:00 PM | William & Mary | Delaware | +1.8 | -1.5 | +1.5 | +3.3 |  |
+| 12-11 | Fri 10:00 PM | Northern Iowa | UC Irvine | +8.2 | +11.5 | +11.5 | -3.3 | yes |
 | 12-10 | Thu 4:00 PM | Lamar | Portland | -0.4 | -3.5 | +1.5 | +3.1 | yes |
 | 12-11 | Fri 8:00 PM | Wyoming | Colorado State | -1.4 | +1.5 | +1.5 | -2.9 |  |
 | 12-12 | Sat 3:30 PM | St. John's | Alabama (N) | -6.9 | -4.5 | -5.5 | -2.4 |  |
@@ -20,9 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-11 | Fri 8:30 PM | Wichita State | Kansas State (N) | -9.7 | -7.5 | -7.5 | -2.2 |  |
 | 12-10 | Thu 7:00 PM | Iowa State | Iowa | +0.6 | -1.5 | -1.5 | +2.1 |  |
 | 12-11 | Fri 8:00 PM | Tennessee | Purdue | -3.6 | -1.5 | -1.5 | -2.1 |  |
-| 12-11 | Fri 8:00 PM | Grand Canyon | Memphis | +0.4 | +2.5 | +2.5 | -2.1 |  |
 | 12-10 | Thu 9:00 PM | Cal State Fullerton | Idaho State | -0.5 | +1.5 | -2.5 | -2.0 | yes |
-| 12-10 | Thu 7:00 PM | Maryland Eastern Shore | Virginia Tech | +31.6 | +33.5 | +36.5 | -1.9 |  |
 
 ## Top 25 by rating
 
