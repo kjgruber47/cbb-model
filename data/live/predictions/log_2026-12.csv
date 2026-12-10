@@ -4641,3 +4641,9 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-10T09:37:23Z,401917565,2026-12-10,Lamar,Portland,False,-0.55,155.61,-1.50,162.50,1.50,160.50,Draft Kings,2026-12-10T09:36:24Z
 2026-12-10T11:07:23Z,401924269,2026-12-10,Long Beach State,Illinois State,False,13.01,146.31,14.50,140.50,12.50,140.50,Draft Kings,2026-12-10T11:06:23Z
 2026-12-10T11:07:23Z,401918459,2026-12-10,William & Mary,Delaware,False,1.81,154.34,-2.50,154.50,1.50,153.50,Draft Kings,2026-12-10T11:06:23Z
+2026-12-10T11:37:24Z,401925034,2026-12-10,Southern Miss,McNeese,False,13.04,156.66,11.50,152.50,13.50,153.50,Draft Kings,2026-12-10T09:06:23Z
+2026-12-10T11:37:24Z,401919813,2026-12-12,Princeton,Long Island University,False,-5.61,139.71,,,,,,
+2026-12-10T11:37:24Z,401919011,2026-12-12,Rhode Island,Tulane,False,-6.35,147.53,,,,,,
+2026-12-10T11:37:24Z,401919740,2026-12-12,Chicago State,Valparaiso,False,14.25,141.99,,,,,,
+2026-12-10T11:37:24Z,401920162,2026-12-12,Cal State Fullerton,BYU,False,26.90,174.50,,,,,,
+2026-12-10T11:37:24Z,401920957,2026-12-12,Southern Illinois,Little Rock,False,-4.67,158.38,,,,,,
