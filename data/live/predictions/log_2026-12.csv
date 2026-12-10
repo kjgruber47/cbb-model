@@ -4635,3 +4635,6 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-10T05:05:44Z,401920957,2026-12-12,Southern Illinois,Little Rock,False,-4.66,158.38,,,,,,
 2026-12-10T05:05:44Z,401911476,2026-12-12,Southern Utah,San José State,False,12.11,154.93,,,,,,
 2026-12-10T05:05:44Z,401909766,2026-12-12,Central Arkansas,Colorado,False,11.40,144.89,,,,,,
+2026-12-10T09:07:23Z,401917565,2026-12-10,Lamar,Portland,False,-0.55,155.61,1.50,162.50,1.50,160.50,Draft Kings,2026-12-10T09:06:23Z
+2026-12-10T09:07:23Z,401925034,2026-12-10,Southern Miss,McNeese,False,13.03,156.66,11.50,152.50,13.50,153.50,Draft Kings,2026-12-10T09:06:23Z
+2026-12-10T09:07:23Z,401911341,2026-12-10,Air Force,Austin Peay,False,9.82,160.58,7.50,166.50,6.50,166.50,Draft Kings,2026-12-10T09:06:23Z
