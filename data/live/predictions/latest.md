@@ -8,9 +8,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-10 | Thu 7:00 PM | William & Mary | Delaware | +1.8 | -2.5 | +1.5 | +4.3 |  |
 | 12-10 | Thu 7:00 PM | Maryland Eastern Shore | Virginia Tech | +31.6 | +35.5 | +36.5 | -3.9 |  |
 | 12-10 | Thu 7:00 PM | Mount St. Mary's | Coppin State | +2.2 | -1.5 | -1.5 | +3.7 |  |
-| 12-10 | Thu 7:00 PM | William & Mary | Delaware | +1.8 | -1.5 | +1.5 | +3.3 |  |
 | 12-10 | Thu 8:00 PM | Air Force | Austin Peay | +9.8 | +7.5 | +6.5 | +2.3 | yes |
 | 12-10 | Thu 7:00 PM | Iowa State | Iowa | +0.6 | -1.5 | -1.5 | +2.1 |  |
 | 12-10 | Thu 8:00 PM | UNC Asheville | St. Thomas | +9.9 | +11.5 | +11.5 | -1.6 |  |
@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-10 | Thu 4:00 PM | Lamar | Portland | -0.4 | -1.5 | +1.5 | +1.1 | yes |
 | 12-10 | Thu 9:00 PM | Cal State Fullerton | Idaho State | -0.5 | -1.5 | -2.5 | +1.0 | yes |
 | 12-10 | Thu 8:00 PM | Nicholls | Rice | +12.3 | +11.5 | +11.5 | +0.8 |  |
+| 12-10 | Thu 10:00 PM | SE Louisiana | California | +21.1 | +20.5 | +19.5 | +0.6 |  |
 | 12-10 | Thu 7:00 PM | Long Beach State | Illinois State | +13.0 | +13.5 | +12.5 | -0.5 |  |
-| 12-10 | Thu 10:00 PM | SE Louisiana | California | +21.1 | +21.5 | +19.5 | -0.4 |  |
 
 ## Top 25 by rating
 
