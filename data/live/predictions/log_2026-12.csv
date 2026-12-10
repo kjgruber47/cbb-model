@@ -4769,3 +4769,6 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-10T12:08:58Z,401911476,2026-12-12,Southern Utah,San José State,False,12.15,155.01,,,,,,
 2026-12-10T12:08:58Z,401909766,2026-12-12,Central Arkansas,Colorado,False,11.31,144.92,,,,,,
 2026-12-10T13:08:59Z,401920385,2026-12-10,Maryland Eastern Shore,Virginia Tech,False,31.63,135.63,35.50,132.50,36.50,132.50,Draft Kings,2026-12-10T13:08:11Z
+2026-12-10T13:38:59Z,401918060,2026-12-10,SE Louisiana,California,False,21.09,145.44,21.50,143.50,19.50,143.50,Draft Kings,2026-12-10T13:38:12Z
+2026-12-10T13:38:59Z,401924269,2026-12-10,Long Beach State,Illinois State,False,12.97,146.22,13.50,140.50,12.50,140.50,Draft Kings,2026-12-10T13:38:12Z
+2026-12-10T13:38:59Z,401918459,2026-12-10,William & Mary,Delaware,False,1.83,154.41,-1.50,154.50,1.50,153.50,Draft Kings,2026-12-10T13:38:12Z
