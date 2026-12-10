@@ -78,7 +78,7 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-12,Sat 3:00 PM,Chicago State,Valparaiso,False,14.20,,,,,141.78,,,,65.80,0.90,,8,12,False,,,401919740,2674,2130
 2026-12-12,Sat 3:00 PM,UC Riverside,California,False,19.81,,,,,147.00,,,,71.59,0.96,,9,7,True,,,401918061,25,27
 2026-12-12,Sat 3:00 PM,Florida State,Texas A&M,True,6.07,,,,,172.24,,,,77.57,0.71,,10,10,False,,,401909701,245,52
-2026-12-12,Sat 3:30 PM,St. John's,Alabama,True,-6.90,-5.50,-5.50,-1.40,-1.40,172.82,172.50,172.50,0.32,77.39,0.27,0.32,10,11,False,DraftKings,2026-12-10T19:09:43Z,401906765,333,2599
+2026-12-12,Sat 3:30 PM,St. John's,Alabama,True,-6.90,-4.50,-5.50,-2.40,-1.40,172.82,172.50,172.50,0.32,77.39,0.27,0.35,10,11,False,DraftKings,2026-12-10T20:09:43Z,401906765,333,2599
 2026-12-12,Sat 3:45 PM,Washington State,UNLV,True,5.49,,,,,156.78,,,,70.68,0.69,,10,11,False,,,401924915,2439,265
 2026-12-12,Sat 4:00 PM,Louisville,Kentucky,False,-2.17,-1.50,-1.50,-0.67,-0.67,156.91,154.50,154.50,2.41,68.91,0.42,0.46,10,10,False,DraftKings,2026-12-10T19:09:43Z,401918952,96,97
 2026-12-12,Sat 4:00 PM,Indiana State,Oregon,False,22.14,,,,,149.64,,,,68.14,0.98,,9,8,False,,,401926074,2483,282
