@@ -1,4 +1,4 @@
-# Predictions for Wednesday, December 9, 2026
+# Predictions for Thursday, December 10, 2026
 
 Ratings fit on 1673 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -8,21 +8,21 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-09 | Wed 8:30 PM | Duquesne | Robert Morris (N) | -7.6 | +9.5 | +10.5 | -17.1 |  |
-| 12-09 | Wed 9:30 PM | Prairie View A&M | Pepperdine | +11.5 | +20.5 | +16.5 | -9.0 | yes |
-| 12-09 | Wed 7:00 PM | NJIT | New Haven | +6.6 | -1.5 | +3.5 | +8.1 |  |
-| 12-09 | Wed 7:00 PM | Jacksonville | South Florida | +22.8 | +17.5 | +20.5 | +5.3 |  |
 | 12-10 | Thu 7:00 PM | Maryland Eastern Shore | Virginia Tech | +31.5 | +36.5 | +36.5 | -5.0 |  |
-| 12-09 | Wed 7:00 PM | Kent State | Central Michigan | +0.2 | -4.5 | -3.5 | +4.7 | yes |
 | 12-10 | Thu 7:00 PM | William & Mary | Delaware | +1.8 | -2.5 | +1.5 | +4.3 |  |
-| 12-09 | Wed 8:00 PM | Arkansas-Pine Bluff | Murray State | +42.2 | +46.5 | +44.5 | -4.3 |  |
 | 12-10 | Thu 7:00 PM | Mount St. Mary's | Coppin State | +2.3 | -1.5 | -1.5 | +3.8 |  |
-| 12-09 | Wed 7:00 PM | Purdue Fort Wayne | Xavier | +25.0 | +28.5 | +26.5 | -3.5 |  |
-| 12-09 | Wed 7:00 PM | The Citadel | Georgia Tech | +11.0 | +14.5 | +14.5 | -3.5 |  |
-| 12-09 | Wed 10:00 PM | Utah State | BYU | +1.1 | +4.5 | +4.5 | -3.4 |  |
-| 12-09 | Wed 6:30 PM | Michigan | Rutgers | -4.4 | -7.5 | -4.5 | +3.1 |  |
-| 12-09 | Wed 7:30 PM | New Hampshire | Marquette | +30.5 | +33.5 | +31.5 | -3.0 |  |
-| 12-09 | Wed 10:00 PM | New Mexico State | Saint Mary's | +20.5 | +17.5 | +19.5 | +3.0 |  |
+| 12-10 | Thu 8:00 PM | Air Force | Austin Peay | +9.8 | +7.5 | +6.5 | +2.3 | yes |
+| 12-10 | Thu 7:00 PM | Iowa State | Iowa | +0.6 | -1.5 | -1.5 | +2.1 |  |
+| 12-10 | Thu 4:00 PM | Lamar | Portland | -0.5 | +1.5 | +1.5 | -2.0 | yes |
+| 12-10 | Thu 8:00 PM | UNC Asheville | St. Thomas | +9.9 | +11.5 | +11.5 | -1.6 |  |
+| 12-10 | Thu 7:30 PM | Southern Miss | McNeese | +13.0 | +11.5 | +13.5 | +1.5 | yes |
+| 12-10 | Thu 7:00 PM | Long Beach State | Illinois State | +13.0 | +14.5 | +12.5 | -1.5 |  |
+| 12-10 | Thu 8:00 PM | Loyola Chicago | Howard | -0.2 | -1.5 | -1.5 | +1.3 |  |
+| 12-10 | Thu 7:00 PM | Vermont | Merrimack | +5.8 | +4.5 | +3.5 | +1.3 |  |
+| 12-10 | Thu 7:00 PM | Bryant | Fordham | +13.7 | +12.5 | +13.5 | +1.2 |  |
+| 12-10 | Thu 9:00 PM | Cal State Fullerton | Idaho State | -0.6 | -1.5 | -2.5 | +0.9 | yes |
+| 12-10 | Thu 8:00 PM | Nicholls | Rice | +12.3 | +11.5 | +11.5 | +0.8 |  |
+| 12-10 | Thu 10:00 PM | SE Louisiana | California | +21.2 | +20.5 | +19.5 | +0.7 |  |
 
 ## Top 25 by rating
 
