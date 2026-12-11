@@ -20,9 +20,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-10 | Thu 10:00 PM | SE Louisiana | California | +21.1 | +18.5 | +19.5 | +2.6 |  |
 | 12-12 | Sat 3:30 PM | St. John's | Alabama (N) | -6.9 | -4.5 | -5.5 | -2.4 |  |
 | 12-10 | Thu 8:00 PM | Air Force | Austin Peay | +9.8 | +7.5 | +6.5 | +2.3 | yes |
+| 12-11 | Fri 7:00 PM | Tennessee State | Western Illinois | -10.2 | -12.5 | -11.5 | +2.3 | yes |
 | 12-10 | Thu 7:00 PM | Vermont | Merrimack | +5.7 | +3.5 | +3.5 | +2.2 |  |
 | 12-11 | Fri 10:00 PM | Montana State | San Diego State | +12.3 | +14.5 | +13.5 | -2.2 |  |
-| 12-11 | Fri 8:30 PM | Wichita State | Kansas State (N) | -9.7 | -7.5 | -7.5 | -2.2 |  |
 
 ## Top 25 by rating
 
