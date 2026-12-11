@@ -13,16 +13,16 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-11 | Fri 7:00 PM | UNC Greensboro | NC State | +27.9 | +23.5 | +24.5 | +4.4 |  |
 | 12-11 | Fri 7:00 PM | Army | Columbia | +14.6 | +10.5 | +12.5 | +4.1 |  |
 | 12-12 | Sat 12:00 PM | North Carolina | Georgetown | -2.0 | +1.5 | +1.5 | -3.5 |  |
-| 12-12 | Sat 3:30 PM | St. John's | Alabama (N) | -7.0 | -3.5 | -5.5 | -3.5 |  |
 | 12-11 | Fri 10:00 PM | Northern Iowa | UC Irvine | +8.2 | +11.5 | +11.5 | -3.3 | yes |
 | 12-12 | Sat 12:00 PM | Georgia Tech | Florida (N) | +26.7 | +23.5 | +23.5 | +3.2 |  |
 | 12-11 | Fri 8:30 PM | Wichita State | Kansas State (N) | -9.7 | -6.5 | -7.5 | -3.2 |  |
-| 12-12 | Sat 12:00 PM | Villanova | Wisconsin (N) | -1.3 | +1.5 | +1.5 | -2.8 |  |
+| 12-12 | Sat 4:00 PM | Indiana State | Oregon | +22.2 | +19.5 | +19.5 | +2.7 |  |
+| 12-12 | Sat 3:30 PM | St. John's | Alabama (N) | -7.0 | -4.5 | -5.5 | -2.5 |  |
 | 12-11 | Fri 9:30 PM | Prairie View A&M | San Diego | +16.1 | +18.5 | +16.5 | -2.4 | yes |
-| 12-12 | Sat 8:00 PM | IU Indianapolis | Loyola Chicago | +14.4 | +12.5 | +12.5 | +1.9 |  |
+| 12-12 | Sat 7:00 PM | Massachusetts | Kent State | +4.2 | +6.5 | +5.5 | -2.3 |  |
+| 12-12 | Sat 3:00 PM | Louisiana | Oral Roberts | +7.6 | +5.5 | +5.5 | +2.1 | yes |
+| 12-11 | Fri 8:00 PM | Grand Canyon | Memphis | +0.4 | +2.5 | +2.5 | -2.1 |  |
 | 12-12 | Sat 8:00 PM | Southern Illinois | Little Rock | -5.2 | -3.5 | -3.5 | -1.7 |  |
-| 12-11 | Fri 9:30 PM | Lamar | Oregon State | +14.1 | +15.5 | +13.5 | -1.4 |  |
-| 12-12 | Sat 7:00 PM | Massachusetts | Kent State | +4.2 | +5.5 | +5.5 | -1.3 |  |
 
 ## Top 25 by rating
 

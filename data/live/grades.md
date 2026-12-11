@@ -1,6 +1,28 @@
 # Paper-trading grades (DraftKings)
 
-Model number = last logged before tip-off (opener test: first logged). Before Nov 5, 2026 the live ratings ignored this season's games (bug), so Nov 1-5 games were priced on preseason ratings alone. Break-even at -110 is 52.4%.
+Before Nov 5, 2026 the live ratings ignored this season's games (bug), so Nov 1-5 games were priced on preseason ratings alone. Break-even at -110 is 52.4%.
+
+## Spread bets at the line on offer when flagged
+
+The first time the model is 4+ pts off DraftKings' then-current line, bet the model's side at that line. "Line moved our way" is closing-line value: the best early sign of a real edge, far less noisy than the record. Lines drift toward underdogs on their own (about 0.7 pts from first posting to close this season), so the favorite/underdog split matters.
+
+### Forward test of the candidate rule (games from 2026-12-12, rule fixed Dec 11)
+
+| Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |
+| --- | --- | --- | --- | --- |
+| All 4+ flags | 0 | - | - | - |
+| On the underdog (candidate rule) | 0 | - | - | - |
+| On the favorite | 0 | - | - | - |
+
+### Since the Nov 5 fix (includes the games the rule was found on)
+
+| Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |
+| --- | --- | --- | --- | --- |
+| All 4+ flags | 396 | 214-182 (54.0%) | +0.89 | 52.8% |
+| On the underdog (candidate rule) | 272 | 155-117 (57.0%) | +1.49 | 54.5% |
+| On the favorite | 124 | 59-65 (47.6%) | -0.42 | 49.0% |
+| Underdog, 2026-11 | 222 | 124-98 (55.9%) | +1.58 | 54.7% |
+| Underdog, 2026-12 | 50 | 31-19 (62.0%) | +1.12 | 53.8% |
 
 Games graded: 1716 (2026-11-01 to 2026-12-10)
 
