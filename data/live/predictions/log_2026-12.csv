@@ -5058,3 +5058,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-11T12:15:20Z,401909779,2026-12-13,North Carolina Central,Iowa State,False,39.02,134.77,,,,,,
 2026-12-11T12:15:20Z,401917571,2026-12-13,Loyola Marymount,McNeese,True,3.38,146.73,,,,,,
 2026-12-11T12:15:20Z,401921890,2026-12-13,UCLA,Washington,False,-8.82,146.44,,,,,,
+2026-12-11T12:45:18Z,401911710,2026-12-11,Tennessee State,Western Illinois,False,-10.21,144.89,-11.50,145.50,-11.50,144.50,DraftKings,2026-12-11T12:44:30Z
+2026-12-11T12:45:18Z,401906856,2026-12-11,Tennessee,Purdue,False,-3.63,133.52,-2.50,135.50,-1.50,137.50,DraftKings,2026-12-11T12:44:30Z
