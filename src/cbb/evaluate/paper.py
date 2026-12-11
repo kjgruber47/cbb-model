@@ -31,21 +31,51 @@ from cbb.paths import LIVE, RAW_ESPN
 BUCKETS = [(0, 2), (2, 4), (4, 6), (6, 99)]
 
 
-def dk_lines() -> pd.DataFrame:
-    """Pregame DraftKings open and close per game (home margin = -home spread)."""
-    o = pd.concat([pd.read_csv(f) for f in sorted((LIVE / "odds").glob("*.csv"))], ignore_index=True)
-    prov = o.provider.astype(str).str.lower().str.replace(" ", "")
-    o = o[prov.str.startswith("draftkings") & ~prov.str.contains("live")].copy()
-    o["snap"] = pd.to_datetime(o.snapshot_utc, utc=True)
-    o["start"] = pd.to_datetime(o.start_utc, utc=True)
-    o["margin"] = -pd.to_numeric(o.home_spread, errors="coerce")
-    o["total"] = pd.to_numeric(o.total, errors="coerce")
-    o = o.sort_values("snap")
+# ORIENTATION. At neutral sites ESPN sometimes swaps which team it calls "home" partway
+# through, and not everywhere at once: the odds feed's current line can flip hours before the
+# team names do, and the 'open' phase keeps the original orientation after a swap. Everything
+# here is turned into the orientation of the final schedule file (canonical home team) before
+# any comparison. Bracket placeholders ("TBD", ids -1/-2) are dropped: they are not bets.
 
-    # Close: ESPN's 'close' phase; failing that, the last 'current' seen before tip-off.
-    close = o[o.phase == "close"].groupby("game_id")[["margin", "total"]].last()
+
+def _season_of(date: pd.Series) -> pd.Series:
+    d = pd.to_datetime(date)
+    return d.dt.year + (d.dt.month >= 8).astype(int)
+
+
+def canonical(seasons) -> pd.DataFrame:
+    """Final home/away team ids and names per game, from the ESPN schedule files."""
+    frames = []
+    for s in sorted(set(int(x) for x in seasons)):
+        f = RAW_ESPN / f"mbb_schedule_{s}.csv"
+        if f.exists():
+            frames.append(pd.read_csv(f, low_memory=False, usecols=[
+                "game_id", "home_id", "away_id", "home_location", "away_location"]))
+    c = pd.concat(frames).drop_duplicates("game_id", keep="last")
+    return c.rename(columns={"home_id": "c_home", "away_id": "c_away",
+                             "home_location": "c_home_name", "away_location": "c_away_name"})
+
+
+def _dk_rows() -> pd.DataFrame:
+    """DraftKings pregame-feed rows (both spellings, no in-game 'Live Odds'), with canonical ids."""
+    from cbb.fetch.dk import dk_only, orient
+    o = dk_only(pd.concat([pd.read_csv(f) for f in sorted((LIVE / "odds").glob("*.csv"))], ignore_index=True))
+    c = canonical(_season_of(o.game_date).unique())
+    c = c[(c.c_home > 0) & (c.c_away > 0)]
+    ref = c[["game_id", "c_home", "c_away"]].rename(columns={"c_home": "ref_home", "c_away": "ref_away"})
+    return orient(o, ref)
+
+
+def dk_lines() -> pd.DataFrame:
+    """Pregame DraftKings open and close per game, as canonical home margins."""
+    o = _dk_rows()
+    # Close: ESPN's 'close' phase as of tip-off (the feed keeps updating during the game);
+    # failing that, the last 'current' seen before tip-off.
+    grace = pd.Timedelta(minutes=10)
+    close = o[(o.phase == "close") & (o.snap <= o.start + grace)].groupby("game_id")[["margin", "total"]].last()
     pre = o[(o.phase == "current") & (o.snap < o.start)].groupby("game_id")[["margin", "total"]].last()
     close = close.combine_first(pre)
+    # Open: its first recording only (later copies can carry a pre-swap orientation).
     opn = o[o.phase == "open"].groupby("game_id")[["margin", "total"]].first()
     out = close.add_prefix("close_").join(opn.add_prefix("open_"), how="outer")
     out["start"] = o.groupby("game_id").start.first()
@@ -53,12 +83,29 @@ def dk_lines() -> pd.DataFrame:
 
 
 def model_numbers() -> pd.DataFrame:
-    """First and last pregame model numbers per game from the append-only log."""
+    """Pregame model numbers per game from the append-only log, with the DraftKings line the
+    run compared against, both as canonical home margins. Rows whose teams or line orientation
+    cannot be resolved (bracket placeholders, unknown names) are dropped."""
     log = pd.concat([pd.read_csv(f) for f in sorted((LIVE / "predictions").glob("log_*.csv"))],
                     ignore_index=True)
     log["run"] = pd.to_datetime(log.run_utc, utc=True)
+    log = log.merge(canonical(_season_of(log.date).unique()), on="game_id", how="inner")
+    # The model's orientation: which team the log row called home.
+    same = log.home == log.c_home_name
+    swap = (log.home == log.c_away_name) & (log.away == log.c_home_name)
+    log = log[(same & (log.away == log.c_away_name)) | swap].copy()
+    swap = log.home == log.c_away_name
+    log.loc[swap, "pred_margin"] = -log.loc[swap, "pred_margin"]
+    # The line on offer at each run: the last cleaned DraftKings 'current' row at or before the
+    # run (not the number the run logged, which could be mis-oriented during a swap).
+    cur = _dk_rows()
+    cur = cur[cur.phase == "current"][["game_id", "snap", "margin", "total"]].rename(
+        columns={"margin": "market_margin", "total": "market_total"})
+    log = log.drop(columns=["market_margin", "market_total"]).sort_values("run")
+    log = pd.merge_asof(log, cur.sort_values("snap"), left_on="run", right_on="snap", by="game_id",
+                        direction="backward")  # a line stands until the feed changes it
     return log.sort_values("run")[["game_id", "run", "date", "away", "home", "neutral",
-                                   "pred_margin", "pred_total"]]
+                                   "pred_margin", "pred_total", "market_margin", "market_total"]]
 
 
 def results(seasons: list[int]) -> pd.DataFrame:
@@ -77,7 +124,8 @@ def results(seasons: list[int]) -> pd.DataFrame:
 
 def assemble(seasons: list[int], since: str | None = None) -> pd.DataFrame:
     lines = dk_lines()
-    log = model_numbers().merge(lines[["game_id", "start"]], on="game_id")
+    log = model_numbers().drop(columns=["market_margin", "market_total"]).merge(
+        lines[["game_id", "start"]], on="game_id")
     pre = log[log.run < log.start]
     first = pre.groupby("game_id")[["pred_margin", "pred_total"]].first().add_suffix("_first")
     last = pre.groupby("game_id").last()
@@ -150,10 +198,6 @@ def flagged_bets(seasons: list[int], since: str | None = None, until: str | None
     lines = dk_lines()
     res = results(seasons)
     log = model_numbers().merge(lines[["game_id", "start", "close_margin"]], on="game_id")
-    raw = pd.concat([pd.read_csv(f) for f in sorted((LIVE / "predictions").glob("log_*.csv"))],
-                    ignore_index=True)[["run_utc", "game_id", "market_margin"]]
-    raw["run"] = pd.to_datetime(raw.run_utc, utc=True)
-    log = log.merge(raw.drop(columns="run_utc"), on=["game_id", "run"], how="left")
     log = log[(log.run < log.start)].dropna(subset=["pred_margin", "market_margin"])
     if since:
         log = log[log.date >= since]

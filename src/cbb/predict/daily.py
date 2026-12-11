@@ -32,6 +32,7 @@ from scipy.stats import norm
 
 from cbb.build.games import MIN_D1_GAMES, build_season
 from cbb.fetch.espn_history import current_season, fetch as fetch_espn
+from cbb.fetch.dk import dk_only, orient
 from cbb.fetch.espn_live import game_meta
 from cbb.model.drift import days_in, season_start
 from cbb.model.ratings import Params, Prior, fit, predict
@@ -160,30 +161,32 @@ def upcoming(season: int, start: dt.date, days: int, d1: set) -> pd.DataFrame:
     conf = g.dropna(subset=["conference_game"]).drop_duplicates("game_id", keep="last")
     g = g.drop_duplicates("game_id", keep="last")
     g["conference_game"] = g.game_id.map(conf.set_index("game_id").conference_game)
-    return g[g.home_id.isin(d1) & g.away_id.isin(d1)].reset_index(drop=True)
+    # Bracket placeholders ("TBD", negative ids) have enough scheduled games to pass the D-I
+    # test; they are not real matchups, so they are not priced.
+    real = (g.home_id > 0) & (g.away_id > 0) & (g.home_id != g.away_id)
+    return g[real & g.home_id.isin(d1) & g.away_id.isin(d1)].reset_index(drop=True)
 
 
-def latest_odds() -> pd.DataFrame:
+def latest_odds(games: pd.DataFrame) -> pd.DataFrame:
+    """DraftKings current and opening numbers per game, in the orientation of `games`
+    (its home_id/away_id). See cbb.fetch.dk for the ESPN feed quirks this handles: until
+    Dec 11, 2026 a home/away swap at neutral sites could show a false 10-20 pt edge here."""
     files = sorted((LIVE / "odds").glob("*.csv"))
-    if not files:
+    if not files or not len(games):
         return pd.DataFrame()
     o = pd.concat([pd.read_csv(f) for f in files[-2:]], ignore_index=True)
-    o = o[o.source == "core"].copy()
-    # ESPN alternates between "DraftKings" and "Draft Kings" from one snapshot to the
-    # next, and lists in-game odds as "... - Live Odds": merge the spellings, drop live.
-    o["book"] = o.provider.astype(str).str.lower().str.replace(" ", "")
-    o = o[~o.book.str.contains("live")]
-    o = o.sort_values("snapshot_utc").drop_duplicates(["game_id", "book", "phase"], keep="last")
-    # One book per game: the one with the most coverage overall.
-    top = o.book.value_counts().index
-    o["rank"] = o.book.map({p: i for i, p in enumerate(top)})
-    o = o.sort_values("rank").drop_duplicates(["game_id", "phase"])
-    cur = o[o.phase == "current"].set_index("game_id")
-    opn = o[o.phase == "open"].set_index("game_id")
+    o = dk_only(o[o.source == "core"])
+    o["game_id"] = o.game_id.astype(int)
+    ref = games[["game_id", "home_id", "away_id"]].rename(columns={"home_id": "ref_home", "away_id": "ref_away"})
+    o = orient(o, ref.assign(game_id=ref.game_id.astype(int)))
+    if not len(o):
+        return pd.DataFrame()
+    cur = o[o.phase == "current"].groupby("game_id").last()
+    opn = o[o.phase == "open"].groupby("game_id").first()   # first recording: later copies can be pre-swap
     return pd.DataFrame({
         "provider": cur.provider,
-        "market_margin": -cur.home_spread,
-        "open_margin": -opn.home_spread.reindex(cur.index),
+        "market_margin": cur.margin,
+        "open_margin": opn.margin.reindex(cur.index),
         "market_total": cur.total,
         "open_total": opn.total.reindex(cur.index),
         "home_ml": cur.home_ml, "away_ml": cur.away_ml,
@@ -229,7 +232,7 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
     games["dos"] = days_in(games.date, start)
     pred = predict(ratings, games, p).drop(columns=["pred_home_pts", "pred_away_pts"])
     out = games.merge(pred, on="game_id")
-    odds = latest_odds()
+    odds = latest_odds(games)
     if len(odds):
         odds["game_id"] = odds.game_id.astype(int)
         out = out.merge(odds, on="game_id", how="left")
