@@ -8,20 +8,20 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-11 | Fri 7:00 PM | Army | Columbia | +14.6 | +9.5 | +12.5 | +5.1 |  |
 | 12-11 | Fri 12:00 PM | Denver | UTSA | -3.5 | +1.5 | +2.5 | -5.0 |  |
 | 12-12 | Sat 5:30 PM | Miami | Texas (N) | -2.9 | +1.5 | -1.5 | -4.4 |  |
-| 12-11 | Fri 7:00 PM | UNC Greensboro | NC State | +27.9 | +23.5 | +24.5 | +4.4 |  |
+| 12-11 | Fri 7:00 PM | Army | Columbia | +14.6 | +10.5 | +12.5 | +4.1 |  |
 | 12-12 | Sat 8:00 PM | Kansas | UConn | +2.1 | -1.5 | -1.5 | +3.6 |  |
+| 12-11 | Fri 7:00 PM | UNC Greensboro | NC State | +27.9 | +24.5 | +24.5 | +3.4 |  |
 | 12-11 | Fri 10:00 PM | Northern Iowa | UC Irvine | +8.2 | +11.5 | +11.5 | -3.3 | yes |
 | 12-11 | Fri 8:30 PM | Wichita State | Kansas State (N) | -9.7 | -6.5 | -7.5 | -3.2 |  |
 | 12-12 | Sat 3:30 PM | St. John's | Alabama (N) | -7.0 | -4.5 | -5.5 | -2.5 |  |
 | 12-11 | Fri 9:30 PM | Prairie View A&M | San Diego | +16.1 | +18.5 | +16.5 | -2.4 | yes |
+| 12-11 | Fri 7:30 PM | North Carolina Central | Drake | +16.5 | +18.5 | +18.5 | -2.0 |  |
 | 12-11 | Fri 10:00 PM | Montana State | San Diego State | +12.6 | +14.5 | +13.5 | -1.9 |  |
 | 12-11 | Fri 7:00 PM | Tennessee State | Western Illinois | -10.2 | -11.5 | -11.5 | +1.3 | yes |
 | 12-11 | Fri 8:00 PM | Tennessee | Purdue | -3.6 | -2.5 | -1.5 | -1.1 |  |
 | 12-11 | Fri 8:00 PM | Grand Canyon | Memphis | +0.4 | +1.5 | +2.5 | -1.1 |  |
-| 12-11 | Fri 7:30 PM | North Carolina Central | Drake | +16.5 | +17.5 | +18.5 | -1.0 |  |
 | 12-12 | Sat 10:00 PM | Gonzaga | Creighton | -2.4 | -1.5 | -1.5 | -0.9 |  |
 
 ## Top 25 by rating
