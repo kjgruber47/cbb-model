@@ -136,21 +136,81 @@ def report(g: pd.DataFrame) -> str:
     return "\n".join(out)
 
 
+# Candidate rule, fixed on Dec 11, 2026 after looking at Nov 6 - Dec 10 games: bet the spread
+# the first time the model is FLAG_PTS+ off DraftKings' line on offer AND the model's side is
+# the underdog, at that line. Only games from FORWARD_START on test it honestly.
+FLAG_PTS = 4.0
+FORWARD_START = "2026-12-12"
+
+
+def flagged_bets(seasons: list[int], since: str | None = None, until: str | None = None) -> pd.DataFrame:
+    """Spread bets at the line on offer: the first pregame log row where the model is
+    FLAG_PTS+ off DraftKings' then-current line. One bet per game."""
+    from scipy.stats import norm
+    lines = dk_lines()
+    res = results(seasons)
+    log = model_numbers().merge(lines[["game_id", "start", "close_margin"]], on="game_id")
+    raw = pd.concat([pd.read_csv(f) for f in sorted((LIVE / "predictions").glob("log_*.csv"))],
+                    ignore_index=True)[["run_utc", "game_id", "market_margin"]]
+    raw["run"] = pd.to_datetime(raw.run_utc, utc=True)
+    log = log.merge(raw.drop(columns="run_utc"), on=["game_id", "run"], how="left")
+    log = log[(log.run < log.start)].dropna(subset=["pred_margin", "market_margin"])
+    if since:
+        log = log[log.date >= since]
+    if until:
+        log = log[log.date < until]
+    x = log[(log.pred_margin - log.market_margin).abs() >= FLAG_PTS]
+    b = x.sort_values("run").groupby("game_id").first().reset_index().merge(res, on="game_id")
+    b["side"] = np.sign(b.pred_margin - b.market_margin)          # +1 home, -1 away
+    b["on_dog"] = (b.side * np.sign(b.market_margin)) < 0
+    b["won"] = np.sign(b.actual_margin - b.market_margin) * b.side
+    b["clv"] = b.side * (b.close_margin - b.market_margin)        # + = close moved our way
+    resid = (lines.merge(res, on="game_id").pipe(lambda d: d.actual_margin - d.close_margin)).dropna()
+    sd = resid.std() if len(resid) > 200 else 11.5
+    b["implied"] = norm.cdf(b.clv / sd)                           # win prob if the close is right
+    return b
+
+
+def flagged_report(b: pd.DataFrame) -> list[str]:
+    def row(label, x):
+        if not len(x):
+            return f"| {label} | 0 | - | - | - |"
+        return (f"| {label} | {len(x)} | {record(x.won.replace(0, np.nan))} | {x.clv.mean():+.2f} | "
+                f"{100 * x.implied.mean():.1f}% |")
+    out = ["| Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |",
+           "| --- | --- | --- | --- | --- |",
+           row(f"All {FLAG_PTS:g}+ flags", b), row("On the underdog (candidate rule)", b[b.on_dog]),
+           row("On the favorite", b[~b.on_dog])]
+    for m, x in b.groupby(b.date.str[:7]):
+        out.append(row(f"Underdog, {m}", x[x.on_dog]))
+    return out
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--since", help="only games on or after this date (YYYY-MM-DD)")
     ap.add_argument("--seasons", default="2027", help="comma-separated season labels")
     ap.add_argument("--write", action="store_true", help="save data/live/grades.md")
     args = ap.parse_args(argv)
-    g = assemble([int(s) for s in args.seasons.split(",")], args.since)
-    text = report(g)
+    seasons = [int(s) for s in args.seasons.split(",")]
+    g = assemble(seasons, args.since)
+    bets = ["## Spread bets at the line on offer when flagged", "",
+            f"The first time the model is {FLAG_PTS:g}+ pts off DraftKings' then-current line, bet the "
+            "model's side at that line. \"Line moved our way\" is closing-line value: the best early "
+            "sign of a real edge, far less noisy than the record. Lines drift toward underdogs on their "
+            "own (about 0.7 pts from first posting to close this season), so the favorite/underdog "
+            "split matters.", "",
+            f"### Forward test of the candidate rule (games from {FORWARD_START}, rule fixed Dec 11)", ""]
+    fwd = flagged_bets(seasons, since=max(FORWARD_START, args.since or ""))
+    bets += flagged_report(fwd) + ["", "### Since the Nov 5 fix (includes the games the rule was found on)", ""]
+    bets += flagged_report(flagged_bets(seasons, since=max("2026-11-06", args.since or ""))) + [""]
+    text = "\n".join(bets) + "\n" + report(g)
     print(text)
     if args.write:
         (LIVE / "grades.md").write_text(
             "# Paper-trading grades (DraftKings)\n\n"
-            "Model number = last logged before tip-off (opener test: first logged). Before Nov 5, "
-            "2026 the live ratings ignored this season's games (bug), so Nov 1-5 games were priced "
-            "on preseason ratings alone. Break-even at -110 is 52.4%.\n\n" + text)
+            "Before Nov 5, 2026 the live ratings ignored this season's games (bug), so Nov 1-5 games "
+            "were priced on preseason ratings alone. Break-even at -110 is 52.4%.\n\n" + text)
     return 0
 
 

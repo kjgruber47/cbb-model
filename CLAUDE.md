@@ -60,7 +60,7 @@ same games, and by month: November is where the market is weakest and the model 
 - ESPN lists DraftKings as both "DraftKings" and "Draft Kings" (alternating by snapshot) and adds
   in-game "... - Live Odds" entries: merge the spellings and drop live rows when reading odds.
 
-## Known results and caveats (updated Nov 5, 2026; held-out seasons 2020-26)
+## Known results and caveats (updated Dec 11, 2026; held-out seasons 2020-26)
 - Roster prior: 0.15 pts/game behind the market line overall, 0.25 in November.
 - No edge vs the closing line (ATS ~50-51% at any disagreement size).
 - Vs the opening line, after cleaning the tracker's broken openers: ~56% ATS when the model
@@ -85,6 +85,16 @@ same games, and by month: November is where the market is weakest and the model 
 - Live 2026-27, Nov 1-4 (150 games, preseason ratings only because of the D-I bug): spread
   MAE 10.69 vs DraftKings close 9.67; 4+ disagreement 22-29 vs close, 19-22 vs open; totals
   ran ~5 pts under the market before the drift fix (~+0.3 after).
+- Live Nov 6 - Dec 10 (1,523 games, fixed model): spread MAE 9.76 vs DraftKings close 9.33.
+  Vs close: no edge. Bet at DraftKings' line on offer when the model first differed by 4+
+  (median ~20 h before tip): 214-182 (54.0%), close moved our way +0.89 pts. DraftKings' early
+  lines drift ~0.7 pts toward the underdog by the close on their own; controlling for that, each
+  point of model edge still predicts +0.14 pts of movement toward the model (t=6). Underdog-side
+  flags: 155-117, +1.49 pts, fair win ~54.5% if the close is right; favorite-side flags lose
+  (59-65, -0.42). Totals: no edge (~50% at any size, movement +0.3).
+- Candidate rule fixed Dec 11, 2026 (found on the data above, so only games from Dec 12 test
+  it): first time the model is 4+ off DraftKings' line on offer and on the underdog, bet that
+  line. `cbb.evaluate.paper` grades it forward (FORWARD_START) in `data/live/grades.md`.
 - Caveats: backtest roster membership comes from that season's box scores (worth <= ~1 pt);
   model-refit timing vs when openers post (<= ~1 pt); the roster design and the 4-point
   threshold were chosen with test seasons visible. The tracker's opening-line book and time
