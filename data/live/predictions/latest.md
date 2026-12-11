@@ -1,4 +1,4 @@
-# Predictions for Thursday, December 10, 2026
+# Predictions for Friday, December 11, 2026
 
 Ratings fit on 1711 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -11,18 +11,18 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-11 | Fri 12:00 PM | Denver | UTSA | -3.4 | +2.5 | +2.5 | -5.9 |  |
 | 12-11 | Fri 7:00 PM | Army | Columbia | +14.6 | +9.5 | +12.5 | +5.1 |  |
 | 12-12 | Sat 5:30 PM | Miami | Texas (N) | -2.9 | +1.5 | -1.5 | -4.4 |  |
-| 12-10 | Thu 7:00 PM | William & Mary | Delaware | +1.8 | -2.5 | +1.5 | +4.3 |  |
-| 12-10 | Thu 7:00 PM | Mount St. Mary's | Coppin State | +2.2 | -1.5 | -1.5 | +3.7 |  |
 | 12-12 | Sat 8:00 PM | Kansas | UConn | +2.1 | -1.5 | -1.5 | +3.6 |  |
 | 12-11 | Fri 7:00 PM | UNC Greensboro | NC State | +27.9 | +24.5 | +24.5 | +3.4 |  |
 | 12-11 | Fri 10:00 PM | Northern Iowa | UC Irvine | +8.2 | +11.5 | +11.5 | -3.3 | yes |
-| 12-10 | Thu 4:00 PM | Lamar | Portland | -0.4 | -3.5 | +1.5 | +3.1 | yes |
 | 12-11 | Fri 8:00 PM | Wyoming | Colorado State | -1.4 | +1.5 | +1.5 | -2.9 |  |
-| 12-10 | Thu 10:00 PM | SE Louisiana | California | +21.1 | +18.5 | +19.5 | +2.6 |  |
 | 12-12 | Sat 3:30 PM | St. John's | Alabama (N) | -6.9 | -4.5 | -5.5 | -2.4 |  |
-| 12-10 | Thu 8:00 PM | Air Force | Austin Peay | +9.8 | +7.5 | +6.5 | +2.3 | yes |
 | 12-11 | Fri 7:00 PM | Tennessee State | Western Illinois | -10.2 | -12.5 | -11.5 | +2.3 | yes |
-| 12-10 | Thu 7:00 PM | Vermont | Merrimack | +5.7 | +3.5 | +3.5 | +2.2 |  |
+| 12-11 | Fri 10:00 PM | Montana State | San Diego State | +12.3 | +14.5 | +13.5 | -2.2 |  |
+| 12-11 | Fri 8:30 PM | Wichita State | Kansas State (N) | -9.7 | -7.5 | -7.5 | -2.2 |  |
+| 12-11 | Fri 7:00 PM | South Carolina State | Northern Kentucky | +7.9 | +9.5 | +10.5 | -1.6 |  |
+| 12-11 | Fri 9:30 PM | Prairie View A&M | San Diego | +16.0 | +17.5 | +16.5 | -1.5 | yes |
+| 12-11 | Fri 8:00 PM | Tennessee | Purdue | -3.6 | -2.5 | -1.5 | -1.1 |  |
+| 12-11 | Fri 8:00 PM | Grand Canyon | Memphis | +0.4 | +1.5 | +2.5 | -1.1 |  |
 
 ## Top 25 by rating
 
