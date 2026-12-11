@@ -22634,3 +22634,4 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-11T11:44:29Z,401927391,2026-12-11,2026-12-12T03:00Z,STATUS_SCHEDULED,False,300,UC Irvine Anteaters,2460,Northern Iowa Panthers,0,0,scoreboard,100,DraftKings,current,-11.5,146.5,,,,,,,UCI -11.5
 2026-12-11T11:44:29Z,401927391,2026-12-11,2026-12-12T03:00Z,STATUS_SCHEDULED,False,300,UC Irvine Anteaters,2460,Northern Iowa Panthers,0,0,scoreboard,100,DraftKings,close,-11.5,146.5,-690.0,515.0,-106.0,-114.0,-105.0,-115.0,UCI -11.5
 2026-12-11T11:44:29Z,401927391,2026-12-11,2026-12-12T03:00Z,STATUS_SCHEDULED,False,300,UC Irvine Anteaters,2460,Northern Iowa Panthers,0,0,core,100,DraftKings,current,-11.5,146.5,-690,515,-106.0,-114.0,-105.0,-115.0,UCI -11.5
+2026-12-11T12:14:30Z,401925016,2026-12-11,2026-12-12T02:30Z,STATUS_SCHEDULED,False,204,Oregon State Beavers,2320,Lamar Cardinals,0,0,core,100,DraftKings,current,-13.5,165.5,,,-117.0,-103.0,-111.0,-109.0,ORST -13.5
