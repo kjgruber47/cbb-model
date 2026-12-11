@@ -20,9 +20,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-12 | Sat 3:30 PM | St. John's | Alabama (N) | -6.9 | -4.5 | -5.5 | -2.4 |  |
 | 12-11 | Fri 7:00 PM | Tennessee State | Western Illinois | -10.2 | -12.5 | -11.5 | +2.3 | yes |
 | 12-11 | Fri 10:00 PM | Montana State | San Diego State | +12.3 | +14.5 | +13.5 | -2.2 |  |
-| 12-11 | Fri 7:00 PM | South Carolina State | Northern Kentucky | +7.9 | +9.5 | +10.5 | -1.6 |  |
 | 12-11 | Fri 8:00 PM | Tennessee | Purdue | -3.6 | -2.5 | -1.5 | -1.1 |  |
 | 12-11 | Fri 8:00 PM | Grand Canyon | Memphis | +0.4 | +1.5 | +2.5 | -1.1 |  |
+| 12-11 | Fri 7:30 PM | North Carolina Central | Drake | +16.5 | +17.5 | +18.5 | -1.0 |  |
 
 ## Top 25 by rating
 
