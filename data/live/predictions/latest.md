@@ -12,7 +12,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-12 | Sat 5:30 PM | Miami | Texas (N) | -2.9 | +1.5 | -1.5 | -4.4 |  |
 | 12-11 | Fri 7:00 PM | UNC Greensboro | NC State | +27.9 | +23.5 | +24.5 | +4.4 |  |
 | 12-11 | Fri 7:00 PM | Army | Columbia | +14.6 | +10.5 | +12.5 | +4.1 |  |
-| 12-12 | Sat 8:00 PM | Kansas | UConn | +2.1 | -1.5 | -1.5 | +3.6 |  |
 | 12-12 | Sat 12:00 PM | North Carolina | Georgetown | -2.0 | +1.5 | +1.5 | -3.5 |  |
 | 12-11 | Fri 10:00 PM | Northern Iowa | UC Irvine | +8.2 | +11.5 | +11.5 | -3.3 | yes |
 | 12-11 | Fri 8:30 PM | Wichita State | Kansas State (N) | -9.7 | -6.5 | -7.5 | -3.2 |  |
@@ -23,6 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-11 | Fri 8:00 PM | Grand Canyon | Memphis | +0.4 | +1.5 | +2.5 | -1.1 |  |
 | 12-11 | Fri 10:00 PM | Montana State | San Diego State | +12.6 | +13.5 | +13.5 | -0.9 |  |
 | 12-12 | Sat 10:00 PM | Gonzaga | Creighton | -2.4 | -1.5 | -1.5 | -0.9 |  |
+| 12-12 | Sat 4:00 PM | Louisville | Kentucky | -2.2 | -1.5 | -1.5 | -0.7 |  |
 
 ## Top 25 by rating
 
