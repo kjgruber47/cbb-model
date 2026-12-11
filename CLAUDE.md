@@ -28,6 +28,9 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/predictions/` | scheduled job: model vs market per game, plus `latest.md` | yes |
 | `data/live/ratings/` | scheduled job: team ratings as of each day | yes |
 | `data/live/grades.md` | scheduled job: paper-trading grades vs DraftKings (`cbb.evaluate.paper`) | yes |
+| `data/live/plays.md`, `plays.csv` | scheduled job: current rule plays, stakes, line to take it down to (`cbb.predict.plays`) | yes |
+| `data/live/plays_alerted.csv` | scheduled job: plays already posted to the alert issue | yes |
+| `data/external/ny_teams.csv` | 22 D-I schools with NY home venues (NY law bars betting games with a NY college team) | yes |
 
 ## What runs where
 - GitHub Actions has open internet; it fetches ESPN live odds, ThePredictionTracker, and the
@@ -38,6 +41,10 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   repo would need an external trigger instead. `daily-snapshot.yml` is manual-only.
 - Odds rows are appended only when a number changes; `data/live/predictions/log_YYYY-MM.csv`
   is the append-only paper-trading record (model and market numbers with timestamps).
+- Play alerts: `cbb.predict.plays` posts each new rule play once as a comment on the GitHub issue
+  named by repo variable `CBB_ALERT_ISSUE` (unset = no alerts; the loop has `issues: write`).
+  Kyle bets by hand (Dec 11, play money): books bar automated betting. His bets go in the Claude
+  Sheet "CBB bet log" (https://claude.ai/artifact/AKQKw4WesnyNtoW6FypmuF), not in the repo.
 - Claude's cloud workspace can only reach GitHub (sportsdataverse releases and this repo), so
   analysis and backtests run there on data the Actions jobs commit. Actions logs are not
   readable from the workspace: jobs write summaries into committed files instead.
@@ -106,6 +113,9 @@ same games, and by month: November is where the market is weakest and the model 
   2024-26 vs ESPN openers: 74, 44-30, +1.52. Underdog-only is this season's evidence: favorite
   5+ flags lost live (16-22, -0.21) but were positive in 2020-26 (+1.1 to +1.3); tracked too.
   Line value per bet has sd ~2 pts, so ~50 forward bets separate this from break-even.
+- Staking (Dec 11): 1u at 5-6 pts, 1.5u at 6-8, 2u at 8+. A Kelly sizer fit on 2024-26 did worse
+  live (it backed favorites, which flipped this season). Timing: plays mostly appear 6 pm -
+  midnight ET; line value left if bet 0/1/3/6/12 h after the flag: +1.8/+1.5/+1.3/+1.1/+0.8.
 - Caveats: backtest roster membership comes from that season's box scores (worth <= ~1 pt);
   model-refit timing vs when openers post (<= ~1 pt); the roster design and the 4-point
   threshold were chosen with test seasons visible. The tracker's opening-line book and time
