@@ -18,11 +18,11 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-12,Sat 10:00 PM,Sam Houston,Nevada,False,10.49,,,,,153.78,,,,72.35,0.83,,9,8,False,,,401911462,2440,2534
 2026-12-12,Sat 10:00 PM,Gonzaga,Creighton,False,-2.41,-1.50,-1.50,-0.91,-0.91,157.64,158.50,159.50,-0.86,71.57,0.41,0.47,10,9,False,Draft Kings,2026-12-11T18:18:02Z,401909498,156,2250
 2026-12-12,Sat 11:59 PM,SE Louisiana,Hawai'i,False,9.91,,,,,140.43,,,,67.25,0.82,,7,11,True,,,401929007,62,2545
-2026-12-12,Sat 12:00 PM,Georgia Tech,Florida,True,26.74,23.50,23.50,3.24,3.24,160.17,159.50,159.50,0.67,72.29,0.99,0.96,10,11,False,Draft Kings,2026-12-11T20:18:02Z,401920313,57,59
+2026-12-12,Sat 12:00 PM,Georgia Tech,Florida,True,26.74,23.50,23.50,3.24,3.24,160.17,156.50,159.50,3.67,72.29,0.99,,10,11,False,Draft Kings,2026-12-11T20:48:02Z,401920313,57,59
 2026-12-12,Sat 12:00 PM,UCF,Indiana,False,13.15,,,,,160.13,,,,69.65,0.88,,11,10,False,,,401916293,84,2116
 2026-12-12,Sat 12:00 PM,Villanova,Wisconsin,True,-1.26,,,,,144.62,,,,68.04,0.45,,10,10,False,,,401920897,275,222
 2026-12-12,Sat 12:00 PM,George Washington,Boston College,False,1.38,,,,,139.43,,,,65.15,0.55,,11,10,False,,,401909559,103,45
-2026-12-12,Sat 12:00 PM,North Carolina,Georgetown,False,-2.04,1.50,1.50,-3.54,-3.54,159.67,157.50,157.50,2.17,70.86,0.43,0.53,10,9,False,Draft Kings,2026-12-11T17:48:02Z,401909520,46,153
+2026-12-12,Sat 12:00 PM,North Carolina,Georgetown,False,-2.04,2.50,1.50,-4.54,-3.54,159.67,157.50,157.50,2.17,70.86,0.43,0.53,10,9,False,Draft Kings,2026-12-11T20:48:02Z,401909520,46,153
 2026-12-12,Sat 12:30 PM,Old Dominion,George Mason,False,9.29,,,,,131.77,,,,63.14,0.80,,10,9,False,,,401920080,2244,295
 2026-12-12,Sat 1:00 PM,Missouri State,Tarleton State,False,6.48,,,,,139.85,,,,68.11,0.72,,7,5,True,,,401928627,2627,2623
 2026-12-12,Sat 1:00 PM,Virginia Lynchburg,Wofford,False,55.11,,,,,187.07,,,,81.11,1.00,,10,10,False,,,401926213,2747,3229
@@ -93,7 +93,7 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-12,Sat 7:00 PM,Nebraska,Missouri,True,-6.44,,,,,151.60,,,,68.05,0.28,,10,10,False,,,401921690,142,158
 2026-12-12,Sat 7:00 PM,Samford,Presbyterian,False,-0.69,,,,,152.59,,,,66.47,0.47,,9,7,True,,,401926118,2506,2535
 2026-12-12,Sat 7:00 PM,Siena,UAlbany,False,-10.46,,,,,162.01,,,,73.56,0.17,,11,11,False,,,401923319,399,2561
-2026-12-12,Sat 7:00 PM,Colgate,Iona,False,-2.67,-2.50,-2.50,-0.17,-0.17,133.44,129.50,128.50,3.94,64.16,0.40,0.46,11,9,False,Draft Kings,2026-12-11T20:18:02Z,401920778,314,2142
+2026-12-12,Sat 7:00 PM,Colgate,Iona,False,-2.67,-2.50,-2.50,-0.17,-0.17,133.44,129.50,128.50,3.94,64.16,0.40,0.44,11,9,False,Draft Kings,2026-12-11T20:48:02Z,401920778,314,2142
 2026-12-12,Sat 7:00 PM,UAB,Western Kentucky,False,10.63,,,,,157.19,,,,72.72,0.83,,8,10,False,,,401919025,98,5
 2026-12-12,Sat 7:00 PM,Santa Clara,Murray State,True,-0.14,,,,,165.67,,,,77.13,0.50,,11,11,False,,,401917570,93,2541
 2026-12-12,Sat 7:00 PM,South Florida,Dayton,False,-0.86,,,,,156.01,,,,71.26,0.47,,10,10,False,,,401911191,2168,58
@@ -102,7 +102,7 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-12,Sat 8:00 PM,Kansas,UConn,False,2.12,1.50,-1.50,0.62,3.62,148.25,149.50,149.50,-1.25,69.51,0.58,0.52,9,10,False,Draft Kings,2026-12-11T18:18:02Z,401909792,41,2305
 2026-12-12,Sat 8:00 PM,Yale,UC Santa Barbara,True,8.56,8.50,8.50,0.06,0.06,134.73,133.50,133.50,1.23,62.03,0.78,0.77,7,10,True,Draft Kings,2026-12-11T19:48:02Z,401924747,2540,43
 2026-12-12,Sat 8:00 PM,IU Indianapolis,Loyola Chicago,False,14.44,12.50,12.50,1.94,1.94,150.77,149.50,149.50,1.27,71.26,0.91,,9,10,False,Draft Kings,2026-12-11T20:18:02Z,401921178,2350,85
-2026-12-12,Sat 8:00 PM,Southern Illinois,Little Rock,False,-5.24,-3.50,-3.50,-1.74,-1.74,156.65,153.50,153.50,3.15,70.22,0.32,0.40,8,9,False,Draft Kings,2026-12-11T20:18:02Z,401920957,2031,79
+2026-12-12,Sat 8:00 PM,Southern Illinois,Little Rock,False,-5.24,-3.50,-3.50,-1.74,-1.74,156.65,153.50,153.50,3.15,70.22,0.32,0.40,8,9,False,Draft Kings,2026-12-11T20:48:02Z,401920957,2031,79
 2026-12-12,Sat 9:00 PM,Southern Utah,San José State,False,12.31,,,,,155.23,,,,68.94,0.87,,10,9,False,,,401911476,23,253
 2026-12-12,Sat 9:00 PM,Central Arkansas,Colorado,False,11.38,,,,,144.86,,,,69.55,0.85,,9,7,True,,,401909766,38,2110
 2026-12-13,Sun 12:00 PM,Western Carolina,Virginia,False,25.54,,,,,151.35,,,,68.32,0.99,,11,8,False,,,401920432,258,2717
