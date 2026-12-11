@@ -22614,3 +22614,6 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-11T08:14:29Z,401925016,2026-12-11,2026-12-12T02:30Z,STATUS_SCHEDULED,False,204,Oregon State Beavers,2320,Lamar Cardinals,0,0,scoreboard,100,DraftKings,current,-12.5,165.5,,,,,,,ORST -12.5
 2026-12-11T08:14:29Z,401925016,2026-12-11,2026-12-12T02:30Z,STATUS_SCHEDULED,False,204,Oregon State Beavers,2320,Lamar Cardinals,0,0,scoreboard,100,DraftKings,close,-12.5,165.5,,,-113.0,-107.0,-107.0,-113.0,ORST -12.5
 2026-12-11T08:14:29Z,401925016,2026-12-11,2026-12-12T02:30Z,STATUS_SCHEDULED,False,204,Oregon State Beavers,2320,Lamar Cardinals,0,0,core,100,DraftKings,current,-12.5,165.5,,,-113.0,-107.0,-107.0,-113.0,ORST -12.5
+2026-12-11T09:14:29Z,401912236,2026-12-11,2026-12-12T00:00Z,STATUS_SCHEDULED,False,171,Columbia Lions,349,Army Black Knights,0,0,scoreboard,100,DraftKings,close,-9.5,137.5,,,-116.0,-104.0,-115.0,-105.0,COLU -9.5
+2026-12-11T09:14:29Z,401912236,2026-12-11,2026-12-12T00:00Z,STATUS_SCHEDULED,False,171,Columbia Lions,349,Army Black Knights,0,0,core,100,DraftKings,current,-9.5,137.5,,,-116.0,-104.0,-115.0,-105.0,COLU -9.5
+2026-12-11T09:14:29Z,401925016,2026-12-11,2026-12-12T02:30Z,STATUS_SCHEDULED,False,204,Oregon State Beavers,2320,Lamar Cardinals,0,0,core,100,DraftKings,current,-12.5,165.5,,,-113.0,-107.0,-111.0,-109.0,ORST -12.5
