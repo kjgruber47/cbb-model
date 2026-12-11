@@ -15,6 +15,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-12 | Sat 8:00 PM | Kansas | UConn | +2.1 | -1.5 | -1.5 | +3.6 |  |
 | 12-11 | Fri 7:00 PM | UNC Greensboro | NC State | +27.9 | +24.5 | +24.5 | +3.4 |  |
 | 12-11 | Fri 10:00 PM | Northern Iowa | UC Irvine | +8.2 | +11.5 | +11.5 | -3.3 | yes |
+| 12-11 | Fri 7:00 PM | Army | Columbia | +14.6 | +11.5 | +12.5 | +3.1 |  |
 | 12-10 | Thu 4:00 PM | Lamar | Portland | -0.4 | -3.5 | +1.5 | +3.1 | yes |
 | 12-11 | Fri 8:00 PM | Wyoming | Colorado State | -1.4 | +1.5 | +1.5 | -2.9 |  |
 | 12-10 | Thu 10:00 PM | SE Louisiana | California | +21.1 | +18.5 | +19.5 | +2.6 |  |
@@ -22,7 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-10 | Thu 8:00 PM | Air Force | Austin Peay | +9.8 | +7.5 | +6.5 | +2.3 | yes |
 | 12-11 | Fri 7:00 PM | Tennessee State | Western Illinois | -10.2 | -12.5 | -11.5 | +2.3 | yes |
 | 12-10 | Thu 7:00 PM | Vermont | Merrimack | +5.7 | +3.5 | +3.5 | +2.2 |  |
-| 12-11 | Fri 10:00 PM | Montana State | San Diego State | +12.3 | +14.5 | +13.5 | -2.2 |  |
 
 ## Top 25 by rating
 
