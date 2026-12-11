@@ -20,9 +20,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-11 | Fri 7:00 PM | Tennessee State | Western Illinois | -10.2 | -11.5 | -11.5 | +1.3 | yes |
 | 12-11 | Fri 8:00 PM | Tennessee | Purdue | -3.6 | -2.5 | -1.5 | -1.1 |  |
 | 12-11 | Fri 8:00 PM | Grand Canyon | Memphis | +0.4 | +1.5 | +2.5 | -1.1 |  |
+| 12-11 | Fri 7:30 PM | North Carolina Central | Drake | +16.5 | +17.5 | +18.5 | -1.0 |  |
 | 12-11 | Fri 10:00 PM | Montana State | San Diego State | +12.6 | +13.5 | +13.5 | -0.9 |  |
 | 12-12 | Sat 10:00 PM | Gonzaga | Creighton | -2.4 | -1.5 | -1.5 | -0.9 |  |
-| 12-12 | Sat 4:00 PM | Louisville | Kentucky | -2.2 | -1.5 | -1.5 | -0.7 |  |
 
 ## Top 25 by rating
 
