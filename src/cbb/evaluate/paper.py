@@ -259,7 +259,7 @@ def flagged_report(b4: pd.DataFrame, b5: pd.DataFrame) -> list[str]:
 
     def units(label, x):
         if not len(x):
-            return f"| {label} | 0 | - | - | - |"
+            return f"| {label} | 0 | - | - |"
         u = x.edge.map(stake)
         pay = np.where(x.won == 1, 0.909, np.where(x.won == -1, -1.0, 0.0))
         won, ev = float((u * pay).sum()), float((u * (x.implied * 1.909 - 1)).sum())
