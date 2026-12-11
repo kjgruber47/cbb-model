@@ -184,16 +184,38 @@ def report(g: pd.DataFrame) -> str:
     return "\n".join(out)
 
 
-# Candidate rule, fixed on Dec 11, 2026 after looking at Nov 6 - Dec 10 games: bet the spread
-# the first time the model is FLAG_PTS+ off DraftKings' line on offer AND the model's side is
-# the underdog, at that line. Only games from FORWARD_START on test it honestly.
+# Candidate rule, fixed Dec 11, 2026 after looking at Nov 6 - Dec 10 games (clean data):
+# bet the spread the first time the model is RULE_PTS+ off DraftKings' line on offer, the
+# model's side is the underdog, and both teams have played RULE_MIN_GAMES+ games; bet at that
+# line. Only games from FORWARD_START on test it honestly.
+#   - Edge size: line value rises ~0.35 pts per point of disagreement, live and vs ESPN BET /
+#     DraftKings openers 2024-26; 4-5 pt underdog flags were only about break-even.
+#   - Games played: flags while a team has 0-3 games were weak live and in 2024-26.
+#   - Underdog only: this season's evidence only. In 2020-26 favorite-side flags did as well,
+#     so favorite-side RULE_PTS+ flags are tracked alongside.
 FLAG_PTS = 4.0
+RULE_PTS = 5.0
+RULE_MIN_GAMES = 4
 FORWARD_START = "2026-12-12"
 
 
-def flagged_bets(seasons: list[int], since: str | None = None, until: str | None = None) -> pd.DataFrame:
+def games_before(seasons: list[int]) -> pd.DataFrame:
+    """Completed games per team as (team, date) rows, for counting games played before a date."""
+    frames = []
+    for s in seasons:
+        f = RAW_ESPN / f"mbb_schedule_{s}.csv"
+        if f.exists():
+            d = pd.read_csv(f, low_memory=False, usecols=["game_date", "home_id", "away_id", "status_type_completed"])
+            d = d[d.status_type_completed == True]  # noqa: E712
+            frames += [d[["game_date", "home_id"]].set_axis(["date", "team"], axis=1),
+                       d[["game_date", "away_id"]].set_axis(["date", "team"], axis=1)]
+    return pd.concat(frames)
+
+
+def flagged_bets(seasons: list[int], since: str | None = None, until: str | None = None,
+                 pts: float = FLAG_PTS) -> pd.DataFrame:
     """Spread bets at the line on offer: the first pregame log row where the model is
-    FLAG_PTS+ off DraftKings' then-current line. One bet per game."""
+    `pts`+ off DraftKings' then-current line. One bet per game."""
     from scipy.stats import norm
     lines = dk_lines()
     res = results(seasons)
@@ -203,30 +225,44 @@ def flagged_bets(seasons: list[int], since: str | None = None, until: str | None
         log = log[log.date >= since]
     if until:
         log = log[log.date < until]
-    x = log[(log.pred_margin - log.market_margin).abs() >= FLAG_PTS]
+    x = log[(log.pred_margin - log.market_margin).abs() >= pts]
     b = x.sort_values("run").groupby("game_id").first().reset_index().merge(res, on="game_id")
     b["side"] = np.sign(b.pred_margin - b.market_margin)          # +1 home, -1 away
     b["on_dog"] = (b.side * np.sign(b.market_margin)) < 0
+    b["edge"] = (b.pred_margin - b.market_margin).abs()
     b["won"] = np.sign(b.actual_margin - b.market_margin) * b.side
     b["clv"] = b.side * (b.close_margin - b.market_margin)        # + = close moved our way
     resid = (lines.merge(res, on="game_id").pipe(lambda d: d.actual_margin - d.close_margin)).dropna()
     sd = resid.std() if len(resid) > 200 else 11.5
     b["implied"] = norm.cdf(b.clv / sd)                           # win prob if the close is right
+    # Fewest games either team had completed before the game date.
+    ids = canonical(seasons)[["game_id", "c_home", "c_away"]]
+    b = b.merge(ids, on="game_id", how="left")
+    gp = games_before(seasons)
+    def n(team, date):
+        return int(((gp.team == team) & (gp.date < date)).sum())
+    b["min_games"] = [min(n(h, d), n(a, d)) for h, a, d in zip(b.c_home, b.c_away, b.date)]
     return b
 
 
-def flagged_report(b: pd.DataFrame) -> list[str]:
+def flagged_report(b4: pd.DataFrame, b5: pd.DataFrame) -> list[str]:
     def row(label, x):
         if not len(x):
             return f"| {label} | 0 | - | - | - |"
         return (f"| {label} | {len(x)} | {record(x.won.replace(0, np.nan))} | {x.clv.mean():+.2f} | "
                 f"{100 * x.implied.mean():.1f}% |")
+    seasoned = b5.min_games >= RULE_MIN_GAMES
+    rule = b5[b5.on_dog & seasoned]
     out = ["| Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |",
            "| --- | --- | --- | --- | --- |",
-           row(f"All {FLAG_PTS:g}+ flags", b), row("On the underdog (candidate rule)", b[b.on_dog]),
-           row("On the favorite", b[~b.on_dog])]
-    for m, x in b.groupby(b.date.str[:7]):
-        out.append(row(f"Underdog, {m}", x[x.on_dog]))
+           row(f"**Rule: underdog, {RULE_PTS:g}+ pts, both teams {RULE_MIN_GAMES}+ games**", rule),
+           row(f"Favorite, {RULE_PTS:g}+ pts, both teams {RULE_MIN_GAMES}+ games (tracked)", b5[~b5.on_dog & seasoned]),
+           row(f"Underdog, {RULE_PTS:g}+ pts, a team with under {RULE_MIN_GAMES} games", b5[b5.on_dog & ~seasoned]),
+           row(f"All {FLAG_PTS:g}+ flags", b4),
+           row(f"Underdog, {FLAG_PTS:g}+ pts (first candidate)", b4[b4.on_dog]),
+           row(f"Favorite, {FLAG_PTS:g}+ pts", b4[~b4.on_dog])]
+    for m, x in rule.groupby(rule.date.str[:7]):
+        out.append(row(f"Rule, {m}", x))
     return out
 
 
@@ -239,15 +275,18 @@ def main(argv: list[str] | None = None) -> int:
     seasons = [int(s) for s in args.seasons.split(",")]
     g = assemble(seasons, args.since)
     bets = ["## Spread bets at the line on offer when flagged", "",
-            f"The first time the model is {FLAG_PTS:g}+ pts off DraftKings' then-current line, bet the "
-            "model's side at that line. \"Line moved our way\" is closing-line value: the best early "
-            "sign of a real edge, far less noisy than the record. Lines drift toward underdogs on their "
-            "own (about 0.7 pts from first posting to close this season), so the favorite/underdog "
+            "The first time the model is N+ pts off DraftKings' then-current line, bet the model's side "
+            "at that line. \"Line moved our way\" is closing-line value: the best early sign of a real "
+            "edge, far less noisy than the record. This season lines drift ~0.35 pts toward underdogs "
+            "on their own from first posting to close (none in 2020-26), so the favorite/underdog "
             "split matters.", "",
-            f"### Forward test of the candidate rule (games from {FORWARD_START}, rule fixed Dec 11)", ""]
-    fwd = flagged_bets(seasons, since=max(FORWARD_START, args.since or ""))
-    bets += flagged_report(fwd) + ["", "### Since the Nov 5 fix (includes the games the rule was found on)", ""]
-    bets += flagged_report(flagged_bets(seasons, since=max("2026-11-06", args.since or ""))) + [""]
+            f"### Forward test (games from {FORWARD_START}; rule fixed Dec 11)", ""]
+    def both(since, until=None):
+        return (flagged_bets(seasons, since=since, until=until),
+                flagged_bets(seasons, since=since, until=until, pts=RULE_PTS))
+    bets += flagged_report(*both(max(FORWARD_START, args.since or "")))
+    bets += ["", f"### Nov 6 - Dec 11 (the games the rule was found on: in-sample)", ""]
+    bets += flagged_report(*both(max("2026-11-06", args.since or ""), FORWARD_START)) + [""]
     text = "\n".join(bets) + "\n" + report(g)
     print(text)
     if args.write:
