@@ -14,6 +14,7 @@ on:
 permissions:
   contents: write
   actions: write   # to start the next loop
+  issues: write    # play alerts (cbb.predict.plays), only if CBB_ALERT_ISSUE is set
 
 # One loop at a time. A queued fallback or successor waits for the running loop.
 concurrency:
@@ -38,6 +39,10 @@ jobs:
 
       - name: Snapshot loop
         id: loop
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # Issue number for new-play alerts: repo variable CBB_ALERT_ISSUE (unset = no alerts).
+          CBB_ALERT_ISSUE: ${{ vars.CBB_ALERT_ISSUE }}
         run: |
           git config user.name "cbb-model bot"
           git config user.email "actions@users.noreply.github.com"

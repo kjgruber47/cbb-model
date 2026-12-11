@@ -1,0 +1,182 @@
+"""Live play list for the candidate rule, plus alerts for new plays.
+
+Rule (fixed Dec 11, 2026; see cbb.evaluate.paper RULE_*): the model is RULE_PTS+ off
+DraftKings' current line, the model's side is the underdog, and both teams have played
+RULE_MIN_GAMES+ games. Stake by the edge at the line actually bet:
+1 unit at 5-6 pts, 1.5 at 6-8, 2 at 8+.
+
+Writes every pass:
+  data/live/plays.md   current plays (not yet tipped), tracked favorite-side plays, and plays
+                       that qualified earlier today but no longer do (line moved)
+  data/live/plays.csv  the same plays as rows
+Alerts: when CBB_ALERT_ISSUE (an issue number) and GH_TOKEN are set, each new play is posted
+once as a comment on that GitHub issue (the GitHub app can push it to a phone);
+data/live/plays_alerted.csv remembers what was sent. Games involving a New York school
+(data/external/ny_teams.csv) can't be bet at NY-licensed books: listed, marked, not alerted.
+
+Timing (Nov 6 - Dec 10): most plays appear 6 pm - midnight ET when next-day lines post,
+~21 h before tip. Line value left if bet 0/1/3/6/12 h after the flag: +1.8/+1.5/+1.3/+1.1/+0.8.
+"""
+from __future__ import annotations
+
+import math
+import os
+import subprocess
+
+import numpy as np
+import pandas as pd
+
+from cbb.paths import EXTERNAL, LIVE
+
+RULE_PTS = 5.0
+RULE_MIN_GAMES = 4
+STAKES = [(8.0, 2.0), (6.0, 1.5), (5.0, 1.0)]   # (edge at least, units)
+
+
+def stake(edge: float) -> float:
+    for lo, units in STAKES:
+        if edge >= lo:
+            return units
+    return 0.0
+
+
+def ny_teams() -> set:
+    f = EXTERNAL / "ny_teams.csv"
+    return set(pd.read_csv(f).team_id) if f.exists() else set()
+
+
+def games_played(season: int, today) -> dict:
+    """Completed games per team before today (all opponents), from the schedule file."""
+    from cbb.paths import RAW_ESPN
+    s = pd.read_csv(RAW_ESPN / f"mbb_schedule_{season}.csv", low_memory=False,
+                    usecols=["game_date", "home_id", "away_id", "status_type_completed"])
+    s = s[(s.status_type_completed == True) & (s.game_date < str(today))]  # noqa: E712
+    return pd.concat([s.home_id, s.away_id]).value_counts().to_dict()
+
+
+def _spread(x: float) -> str:
+    return "PK" if x == 0 else f"{x:+g}"
+
+
+def candidates(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
+    """Every priced, not-yet-started game where the model is RULE_PTS+ off the line."""
+    now = pd.Timestamp.now(tz="UTC")
+    g = out.dropna(subset=["pred_margin", "market_margin"]).copy()
+    g = g[pd.to_datetime(g.start_utc, utc=True) > now]
+    gp = games_played(season, today)
+    ny = ny_teams()
+    g["side"] = np.sign(g.pred_margin - g.market_margin)            # +1 home, -1 away
+    g["edge"] = (g.pred_margin - g.market_margin).abs()
+    g = g[(g.edge >= RULE_PTS) & (g.market_margin != 0)]
+    g["dog"] = (g.side * np.sign(g.market_margin)) < 0
+    g["min_games"] = [min(gp.get(h, 0), gp.get(a, 0)) for h, a in zip(g.home_id, g.away_id)]
+    g["ny_school"] = g.home_id.isin(ny) | g.away_id.isin(ny)
+    g["team"] = np.where(g.side > 0, g.home, g.away)
+    g["opp"] = np.where(g.side > 0, g.away, g.home)
+    # Our team's spread (+ = getting points) and the model's margin for our team.
+    g["spread"] = np.where(g.side > 0, -g.market_margin, g.market_margin)
+    team_margin = g.side * g.pred_margin
+    # Worst spread still worth betting: edge stays at RULE_PTS (rounded to a half point).
+    g["take_down_to"] = [math.ceil((RULE_PTS - m) * 2) / 2 for m in team_margin]
+    g["units"] = g.edge.map(stake)
+    g["rule"] = g.dog & (g.min_games >= RULE_MIN_GAMES)
+    g["tracked_fav"] = ~g.dog & (g.min_games >= RULE_MIN_GAMES)
+    return g
+
+
+def first_flagged(g: pd.DataFrame) -> pd.DataFrame:
+    """When each candidate first reached RULE_PTS+ on the same side, from the paper log
+    (rows in the same home/away orientation as now), and the DraftKings line then."""
+    files = sorted((LIVE / "predictions").glob("log_*.csv"))[-2:]
+    if not files or not len(g):
+        return g.assign(flagged_utc=pd.NaT, flagged_spread=np.nan)
+    log = pd.concat([pd.read_csv(f) for f in files], ignore_index=True)
+    log = log.merge(g[["game_id", "home", "side"]].rename(columns={"home": "home_now"}), on="game_id")
+    log = log[(log.home == log.home_now) & log.market_margin.notna()]
+    log = log[log.side * (log.pred_margin - log.market_margin) >= RULE_PTS].sort_values("run_utc")
+    f = log.groupby("game_id").first()
+    g = g.copy()
+    g["flagged_utc"] = pd.to_datetime(g.game_id.map(f.run_utc), utc=True)
+    first_mm = g.game_id.map(f.market_margin)
+    g["flagged_spread"] = np.where(g.side > 0, -first_mm, first_mm)
+    return g
+
+
+def _et(ts) -> str:
+    return "" if pd.isna(ts) else pd.Timestamp(ts).tz_convert("America/New_York").strftime("%a %-I:%M %p")
+
+
+def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
+    g = first_flagged(candidates(out, season, today))
+    now = pd.Timestamp.now(tz="UTC")
+    cols = ["game_id", "date", "start_et", "team", "opp", "neutral", "spread", "take_down_to", "units",
+            "edge", "pred_margin", "market_margin", "min_games", "ny_school", "rule", "tracked_fav",
+            "flagged_utc", "flagged_spread", "odds_as_of"]
+    g = g.sort_values("start_utc")
+    g[cols].to_csv(LIVE / "plays.csv", index=False, float_format="%.2f")
+
+    def table(x, with_units=True):
+        if not len(x):
+            return ["_None right now._", ""]
+        head = "| Tip (ET) | Bet | DraftKings now | Take it down to | Units | Model edge | Flagged | Line then |"
+        rows = [head, "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+        for r in x.itertuples():
+            site = " (neutral)" if r.neutral else (" (home)" if r.side > 0 else " (away)")
+            ny = " **NY school: not bettable in NY**" if r.ny_school else ""
+            then = "" if pd.isna(r.flagged_spread) else _spread(r.flagged_spread)
+            units = f"{r.units:g}" if with_units else "-"
+            rows.append(f"| {r.start_et} | **{r.team} {_spread(r.spread)}**{site} vs {r.opp}{ny} | "
+                        f"{_spread(r.spread)} | {_spread(r.take_down_to)} | {units} | {r.edge:.1f} | "
+                        f"{_et(r.flagged_utc)} | {then} |")
+        return rows + [""]
+
+    lines = [f"# Plays (updated {_et(now)} ET)", "",
+             "Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog, both teams "
+             "4+ games played. Bet at your best available NY book. **Take it down to**: the worst spread "
+             "still worth betting (model edge stays 5+). Units by the edge at the line you get: "
+             "1 at 5-6 pts, 1.5 at 6-8, 2 at 8+. Most plays appear 6 pm - midnight ET; the edge fades "
+             "fast (about half the line value is gone 12 hours later), so bet soon after the alert.", "",
+             "## Current plays", ""]
+    lines += table(g[g.rule])
+    lines += ["## Tracked, not played: favorite side, same filters", "",
+              "Favorite-side flags lost this season but were positive in 2020-26; listed for the record.", ""]
+    lines += table(g[g.tracked_fav], with_units=False)
+    alerted = _alerted()
+    gone = alerted[~alerted.game_id.isin(g[g.rule].game_id) & (pd.to_datetime(alerted.start_utc, utc=True) > now)]
+    if len(gone):
+        lines += ["## Alerted earlier, no longer at 5+ (line moved or model changed)", ""]
+        lines += [f"- {r.text}" for r in gone.itertuples()] + [""]
+    (LIVE / "plays.md").write_text("\n".join(lines))
+    _alert(g[g.rule & ~g.ny_school], out)
+    return g
+
+
+def _alerted() -> pd.DataFrame:
+    f = LIVE / "plays_alerted.csv"
+    return pd.read_csv(f) if f.exists() else pd.DataFrame(columns=["game_id", "alerted_utc", "start_utc", "text"])
+
+
+def _alert(plays: pd.DataFrame, out: pd.DataFrame) -> None:
+    issue, token = os.environ.get("CBB_ALERT_ISSUE"), os.environ.get("GH_TOKEN")
+    done = _alerted()
+    new = plays[~plays.game_id.isin(done.game_id)]
+    if not len(new) or not issue or not token:
+        return
+    starts = out.set_index("game_id").start_utc
+    body = ["**New play" + ("s" if len(new) > 1 else "") + "**", ""]
+    rows = []
+    for r in new.itertuples():
+        site = "neutral" if r.neutral else ("home" if r.side > 0 else "away")
+        text = (f"{r.team} {_spread(r.spread)} ({site}) vs {r.opp}, tip {r.start_et} ET: "
+                f"{r.units:g}u, take it down to {_spread(r.take_down_to)} (model edge {r.edge:.1f})")
+        body.append(f"- {text}")
+        rows.append({"game_id": r.game_id, "alerted_utc": pd.Timestamp.now(tz="UTC").isoformat(),
+                     "start_utc": starts.get(r.game_id), "text": text})
+    body += ["", "Full list: data/live/plays.md"]
+    repo = os.environ.get("GITHUB_REPOSITORY", "kjgruber47/cbb-model")
+    res = subprocess.run(["gh", "issue", "comment", str(issue), "--repo", repo, "--body", "\n".join(body)],
+                         capture_output=True, text=True)
+    if res.returncode == 0:   # only remember plays that were actually sent
+        pd.concat([done, pd.DataFrame(rows)], ignore_index=True).to_csv(LIVE / "plays_alerted.csv", index=False)
+    else:
+        print(f"alert failed: {res.stderr.strip()[:200]}")

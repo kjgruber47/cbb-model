@@ -252,7 +252,7 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
     cols = ["date", "start_et", "away", "home", "neutral", "pred_margin", "market_margin", "open_margin",
             "edge", "edge_vs_open", "pred_total", "market_total", "open_total", "total_edge", "pred_poss",
             "model_home_prob", "market_home_prob", "home_games", "away_games", "early_season",
-            "provider", "odds_as_of", "game_id", "home_id", "away_id"]
+            "provider", "odds_as_of", "game_id", "home_id", "away_id", "start_utc"]
     out = out[cols].sort_values(["date", "start_et"])
 
     ensure(LIVE / "predictions", LIVE / "ratings")
@@ -267,6 +267,11 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
     table.insert(0, "rank", range(1, len(table) + 1))
     table.to_csv(LIVE / "ratings" / f"{today.isoformat()}.csv", index=False, float_format="%.2f")
     write_markdown(out, table, today, len(train))
+    try:  # play list + alerts (cbb.predict.plays); never fail the run over it
+        from cbb.predict.plays import write as write_plays
+        write_plays(out, season, today)
+    except Exception as e:  # noqa: BLE001
+        print(f"play list skipped: {e}")
     return out
 
 

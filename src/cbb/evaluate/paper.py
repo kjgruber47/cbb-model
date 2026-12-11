@@ -251,19 +251,35 @@ def flagged_report(b4: pd.DataFrame, b5: pd.DataFrame) -> list[str]:
             return f"| {label} | 0 | - | - | - |"
         return (f"| {label} | {len(x)} | {record(x.won.replace(0, np.nan))} | {x.clv.mean():+.2f} | "
                 f"{100 * x.implied.mean():.1f}% |")
+    from cbb.predict.plays import ny_teams, stake
+    ny = ny_teams()
     seasoned = b5.min_games >= RULE_MIN_GAMES
-    rule = b5[b5.on_dog & seasoned]
+    is_ny = b5.c_home.isin(ny) | b5.c_away.isin(ny)
+    rule = b5[b5.on_dog & seasoned & ~is_ny]
+
+    def units(label, x):
+        if not len(x):
+            return f"| {label} | 0 | - | - | - |"
+        u = x.edge.map(stake)
+        pay = np.where(x.won == 1, 0.909, np.where(x.won == -1, -1.0, 0.0))
+        won, ev = float((u * pay).sum()), float((u * (x.implied * 1.909 - 1)).sum())
+        return f"| {label} | {u.sum():g}u | {won:+.1f}u ({100 * won / u.sum():+.1f}%) | {ev:+.1f}u ({100 * ev / u.sum():+.1f}%) |"
+    staking = ["", "Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings line "
+               "when flagged), at -110. Expected = what the closing line implies.", "",
+               "| Units | Risked | Won | Expected if close is right |", "| --- | --- | --- | --- |",
+               units("Rule plays", rule), units("Tracked favorites, same filters", b5[~b5.on_dog & seasoned & ~is_ny])]
     out = ["| Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |",
            "| --- | --- | --- | --- | --- |",
-           row(f"**Rule: underdog, {RULE_PTS:g}+ pts, both teams {RULE_MIN_GAMES}+ games**", rule),
-           row(f"Favorite, {RULE_PTS:g}+ pts, both teams {RULE_MIN_GAMES}+ games (tracked)", b5[~b5.on_dog & seasoned]),
+           row(f"**Rule: underdog, {RULE_PTS:g}+ pts, both teams {RULE_MIN_GAMES}+ games, no NY schools**", rule),
+           row("Rule play involving a NY school (not bettable in NY)", b5[b5.on_dog & seasoned & is_ny]),
+           row(f"Favorite, {RULE_PTS:g}+ pts, both teams {RULE_MIN_GAMES}+ games (tracked)", b5[~b5.on_dog & seasoned & ~is_ny]),
            row(f"Underdog, {RULE_PTS:g}+ pts, a team with under {RULE_MIN_GAMES} games", b5[b5.on_dog & ~seasoned]),
            row(f"All {FLAG_PTS:g}+ flags", b4),
            row(f"Underdog, {FLAG_PTS:g}+ pts (first candidate)", b4[b4.on_dog]),
            row(f"Favorite, {FLAG_PTS:g}+ pts", b4[~b4.on_dog])]
     for m, x in rule.groupby(rule.date.str[:7]):
         out.append(row(f"Rule, {m}", x))
-    return out
+    return out + staking
 
 
 def main(argv: list[str] | None = None) -> int:
