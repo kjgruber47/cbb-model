@@ -1,7 +1,7 @@
 date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id
 2026-12-11,Fri 10:00 PM,Northern Iowa,UC Irvine,False,8.21,11.50,11.50,-3.29,-3.29,146.03,146.50,145.50,-0.47,69.32,0.77,0.85,7,9,True,DraftKings,2026-12-11T15:16:03Z,401927391,300,2460
 2026-12-11,Fri 10:00 PM,Montana State,San Diego State,False,12.55,13.50,13.50,-0.95,-0.95,146.88,146.50,146.50,0.38,67.82,0.87,0.89,9,8,False,DraftKings,2026-12-11T14:46:04Z,401925883,21,147
-2026-12-11,Fri 12:00 PM,Denver,UTSA,False,-3.45,1.50,2.50,-4.95,-5.95,147.11,146.50,146.50,0.61,68.98,0.38,0.54,10,10,False,DraftKings,2026-12-11T16:16:03Z,401926231,2636,2172
+2026-12-11,Fri 12:00 PM,Denver,UTSA,False,-3.45,1.50,2.50,-4.95,-5.95,147.11,145.50,146.50,1.61,68.98,0.38,0.54,10,10,False,DraftKings,2026-12-11T16:46:03Z,401926231,2636,2172
 2026-12-11,Fri 7:00 PM,South Carolina State,Northern Kentucky,False,7.90,8.50,10.50,-0.60,-2.60,146.50,146.50,146.50,0.00,72.74,0.76,0.77,9,9,False,DraftKings,2026-12-11T15:16:03Z,401925928,94,2569
 2026-12-11,Fri 7:00 PM,UNC Greensboro,NC State,False,27.88,23.50,24.50,4.38,3.38,155.93,148.50,152.50,7.43,66.79,0.99,0.96,10,8,False,DraftKings,2026-12-11T15:46:04Z,401918963,152,2430
 2026-12-11,Fri 7:00 PM,Army,Columbia,False,14.60,10.50,12.50,4.10,2.10,138.83,138.50,136.50,0.33,65.53,0.91,0.83,10,10,False,DraftKings,2026-12-11T15:46:04Z,401912236,171,349
