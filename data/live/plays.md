@@ -1,4 +1,4 @@
-# Plays (updated Fri 5:48 PM ET)
+# Plays (updated Fri 5:50 PM ET)
 
 Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog, both teams 4+ games played. Bet at your best available NY book. **Take it down to**: the worst spread still worth betting (model edge stays 5+). Units by the edge at the line you get: 1 at 5-6 pts, 1.5 at 6-8, 2 at 8+. Most plays appear 6 pm - midnight ET; the edge fades fast (about half the line value is gone 12 hours later), so bet soon after the alert.
 
