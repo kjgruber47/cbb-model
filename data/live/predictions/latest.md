@@ -8,8 +8,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-11 | Fri 12:00 PM | Denver | UTSA | -3.4 | +2.5 | +2.5 | -5.9 |  |
 | 12-11 | Fri 7:00 PM | Army | Columbia | +14.6 | +9.5 | +12.5 | +5.1 |  |
+| 12-11 | Fri 12:00 PM | Denver | UTSA | -3.4 | +1.5 | +2.5 | -4.9 |  |
 | 12-12 | Sat 5:30 PM | Miami | Texas (N) | -2.9 | +1.5 | -1.5 | -4.4 |  |
 | 12-12 | Sat 8:00 PM | Kansas | UConn | +2.1 | -1.5 | -1.5 | +3.6 |  |
 | 12-11 | Fri 7:00 PM | UNC Greensboro | NC State | +27.9 | +24.5 | +24.5 | +3.4 |  |
