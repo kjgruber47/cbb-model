@@ -20,9 +20,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-12 | Sat 7:00 PM | South Florida | Dayton | -0.9 | +2.5 | +2.5 | -3.4 |  |
 | 12-11 | Fri 10:00 PM | Northern Iowa | UC Irvine | +8.2 | +11.5 | +11.5 | -3.3 | yes |
 | 12-12 | Sat 12:00 PM | Georgia Tech | Florida (N) | +26.7 | +23.5 | +23.5 | +3.2 |  |
-| 12-12 | Sat 9:00 PM | Southern Utah | San José State | +12.3 | +15.5 | +15.5 | -3.2 |  |
 | 12-11 | Fri 8:30 PM | Wichita State | Kansas State (N) | -9.7 | -6.5 | -7.5 | -3.2 |  |
 | 12-12 | Sat 7:00 PM | UAB | Western Kentucky | +10.6 | +7.5 | +7.5 | +3.1 |  |
+| 12-12 | Sat 10:00 PM | Sam Houston | Nevada | +10.5 | +13.5 | +13.5 | -3.0 |  |
 
 ## Top 25 by rating
 
