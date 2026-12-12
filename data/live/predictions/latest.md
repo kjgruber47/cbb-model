@@ -1,4 +1,4 @@
-# Predictions for Friday, December 11, 2026
+# Predictions for Saturday, December 12, 2026
 
 Ratings fit on 1726 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -9,20 +9,20 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-12 | Sat 1:00 PM | UMBC | Wagner | +4.2 | -1.5 | -1.5 | +5.7 |  |
-| 12-11 | Fri 12:00 PM | Denver | UTSA | -3.5 | +1.5 | +2.5 | -5.0 |  |
 | 12-12 | Sat 10:00 PM | Winthrop | Utah State | +36.3 | +31.5 | +31.5 | +4.8 |  |
 | 12-12 | Sat 5:30 PM | Miami | Texas (N) | -2.9 | +1.5 | -1.5 | -4.4 |  |
-| 12-11 | Fri 7:00 PM | UNC Greensboro | NC State | +27.9 | +23.5 | +24.5 | +4.4 |  |
-| 12-11 | Fri 7:00 PM | Army | Columbia | +14.6 | +10.5 | +12.5 | +4.1 |  |
 | 12-12 | Sat 6:30 PM | Saint Mary's | New Mexico | +0.7 | +4.5 | +4.5 | -3.8 |  |
 | 12-12 | Sat 11:59 PM | Santa Clara | Murray State (N) | -0.1 | +3.5 | +3.5 | -3.6 |  |
 | 12-12 | Sat 5:30 PM | Montana | Cal Poly | +8.1 | +4.5 | +4.5 | +3.6 | yes |
 | 12-12 | Sat 12:00 PM | North Carolina | Georgetown | -2.0 | +1.5 | +1.5 | -3.5 |  |
+| 12-12 | Sat 3:30 PM | St. John's | Alabama (N) | -7.0 | -3.5 | -5.5 | -3.5 |  |
 | 12-12 | Sat 7:00 PM | South Florida | Dayton | -0.9 | +2.5 | +2.5 | -3.4 |  |
-| 12-12 | Sat 1:00 PM | Boston University | Maine | -3.2 | -6.5 | -6.5 | +3.3 |  |
-| 12-11 | Fri 10:00 PM | Northern Iowa | UC Irvine | +8.2 | +11.5 | +11.5 | -3.3 | yes |
 | 12-12 | Sat 12:00 PM | Georgia Tech | Florida (N) | +26.7 | +23.5 | +23.5 | +3.2 |  |
 | 12-12 | Sat 4:00 PM | Stephen F. Austin | Louisiana Tech | -1.7 | +1.5 | +1.5 | -3.2 |  |
+| 12-12 | Sat 1:00 PM | Dartmouth | New Hampshire | +1.7 | -1.5 | -2.5 | +3.2 | yes |
+| 12-12 | Sat 7:00 PM | UAB | Western Kentucky | +10.6 | +7.5 | +7.5 | +3.1 |  |
+| 12-12 | Sat 10:00 PM | Sam Houston | Nevada | +10.5 | +13.5 | +13.5 | -3.0 |  |
+| 12-12 | Sat 3:00 PM | UC Riverside | California | +19.4 | +16.5 | +17.5 | +2.9 | yes |
 
 ## Top 25 by rating
 
