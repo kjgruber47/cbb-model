@@ -9,9 +9,9 @@ Writes every pass:
   data/live/plays.md   current plays (not yet tipped), tracked favorite-side plays, and plays
                        that qualified earlier today but no longer do (line moved)
   data/live/plays.csv  the same plays as rows
-Alerts: when CBB_ALERT_ISSUE (an issue number) and GH_TOKEN are set, each new play is posted
-once as a comment on that GitHub issue (the GitHub app can push it to a phone);
-data/live/plays_alerted.csv remembers what was sent. Games involving a New York school
+Alerts: each new play is pushed once through ntfy (secret CBB_NTFY_TOPIC; optional
+CBB_NTFY_SERVER, CBB_NTFY_TOKEN); data/live/plays_alerted.csv remembers what was sent.
+Test with the "Test play alert" workflow or `python -m cbb.predict.plays --test-alert`. Games involving a New York school
 (data/external/ny_teams.csv) can't be bet at NY-licensed books: listed, marked, not alerted.
 
 Timing (Nov 6 - Dec 10): most plays appear 6 pm - midnight ET when next-day lines post,
@@ -21,7 +21,6 @@ from __future__ import annotations
 
 import math
 import os
-import subprocess
 
 import numpy as np
 import pandas as pd
@@ -156,27 +155,66 @@ def _alerted() -> pd.DataFrame:
     return pd.read_csv(f) if f.exists() else pd.DataFrame(columns=["game_id", "alerted_utc", "start_utc", "text"])
 
 
+PLAYS_URL = "https://github.com/kjgruber47/cbb-model/blob/main/data/live/plays.md"
+
+
+def ntfy(title: str, message: str, priority: str = "high", tags: str = "basketball") -> bool:
+    """Push one notification through ntfy. Channel (topic) from the CBB_NTFY_TOPIC secret;
+    optional CBB_NTFY_SERVER (default https://ntfy.sh) and CBB_NTFY_TOKEN (access token).
+    Returns False when not configured or when the send fails."""
+    import requests
+    topic = os.environ.get("CBB_NTFY_TOPIC")
+    if not topic:
+        return False
+    server = (os.environ.get("CBB_NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
+    headers = {"Title": title, "Priority": priority, "Tags": tags, "Click": PLAYS_URL}
+    if os.environ.get("CBB_NTFY_TOKEN"):
+        headers["Authorization"] = f"Bearer {os.environ['CBB_NTFY_TOKEN']}"
+    try:
+        r = requests.post(f"{server}/{topic}", data=message.encode("utf-8"), headers=headers, timeout=15)
+        if r.ok:
+            return True
+        print(f"ntfy send failed: HTTP {r.status_code}")
+    except requests.RequestException as e:
+        print(f"ntfy send failed: {type(e).__name__}")   # never print the topic: it is the secret
+    return False
+
+
 def _alert(plays: pd.DataFrame, out: pd.DataFrame) -> None:
-    issue, token = os.environ.get("CBB_ALERT_ISSUE"), os.environ.get("GH_TOKEN")
+    """One ntfy push per new play; a play is remembered only once its push went through."""
+    if not os.environ.get("CBB_NTFY_TOPIC"):
+        return
     done = _alerted()
     new = plays[~plays.game_id.isin(done.game_id)]
-    if not len(new) or not issue or not token:
-        return
     starts = out.set_index("game_id").start_utc
-    body = ["**New play" + ("s" if len(new) > 1 else "") + "**", ""]
     rows = []
     for r in new.itertuples():
         site = "neutral" if r.neutral else ("home" if r.side > 0 else "away")
+        title = f"CBB play: {r.team} {_spread(r.spread)}"
         text = (f"{r.team} {_spread(r.spread)} ({site}) vs {r.opp}, tip {r.start_et} ET: "
                 f"{r.units:g}u, take it down to {_spread(r.take_down_to)} (model edge {r.edge:.1f})")
-        body.append(f"- {text}")
-        rows.append({"game_id": r.game_id, "alerted_utc": pd.Timestamp.now(tz="UTC").isoformat(),
-                     "start_utc": starts.get(r.game_id), "text": text})
-    body += ["", "Full list: data/live/plays.md"]
-    repo = os.environ.get("GITHUB_REPOSITORY", "kjgruber47/cbb-model")
-    res = subprocess.run(["gh", "issue", "comment", str(issue), "--repo", repo, "--body", "\n".join(body)],
-                         capture_output=True, text=True)
-    if res.returncode == 0:   # only remember plays that were actually sent
+        body = (f"{r.units:g}u · take it down to {_spread(r.take_down_to)}\n"
+                f"vs {r.opp} ({site}) · tip {r.start_et} ET\nModel edge {r.edge:.1f} pts at DraftKings {_spread(r.spread)}")
+        if ntfy(title, body):
+            rows.append({"game_id": r.game_id, "alerted_utc": pd.Timestamp.now(tz="UTC").isoformat(),
+                         "start_utc": starts.get(r.game_id), "text": text})
+    if rows:
         pd.concat([done, pd.DataFrame(rows)], ignore_index=True).to_csv(LIVE / "plays_alerted.csv", index=False)
-    else:
-        print(f"alert failed: {res.stderr.strip()[:200]}")
+
+
+def main(argv: list[str] | None = None) -> int:
+    """`python -m cbb.predict.plays --test-alert` sends one test push (for setup)."""
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--test-alert", action="store_true")
+    args = ap.parse_args(argv)
+    if args.test_alert:
+        ok = ntfy("CBB model: test alert", "Alerts are set up. New plays will arrive like this.",
+                  priority="default", tags="white_check_mark")
+        print("test alert sent" if ok else "test alert NOT sent (is the CBB_NTFY_TOPIC secret set?)")
+        return 0 if ok else 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

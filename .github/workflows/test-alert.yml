@@ -1,0 +1,25 @@
+name: Test play alert
+
+# Manual: sends one test push through ntfy, to check the CBB_NTFY_TOPIC secret.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e .
+      - name: Send test alert
+        env:
+          CBB_NTFY_TOPIC: ${{ secrets.CBB_NTFY_TOPIC }}
+          CBB_NTFY_SERVER: ${{ vars.CBB_NTFY_SERVER }}
+          CBB_NTFY_TOKEN: ${{ secrets.CBB_NTFY_TOKEN }}
+        run: python -m cbb.predict.plays --test-alert

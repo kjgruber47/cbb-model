@@ -41,8 +41,9 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   repo would need an external trigger instead. `daily-snapshot.yml` is manual-only.
 - Odds rows are appended only when a number changes; `data/live/predictions/log_YYYY-MM.csv`
   is the append-only paper-trading record (model and market numbers with timestamps).
-- Play alerts: `cbb.predict.plays` posts each new rule play once as a comment on the GitHub issue
-  named by repo variable `CBB_ALERT_ISSUE` (unset = no alerts; the loop has `issues: write`).
+- Play alerts: `cbb.predict.plays` pushes each new rule play once via ntfy (Kyle already uses
+  ntfy). Channel = repo secret `CBB_NTFY_TOPIC` (never print or commit it; unset = no alerts);
+  optional var `CBB_NTFY_SERVER`, secret `CBB_NTFY_TOKEN`. Manual "Test play alert" workflow.
   Kyle bets by hand (Dec 11, play money): books bar automated betting. His bets go in the Claude
   Sheet "CBB bet log" (https://claude.ai/artifact/AKQKw4WesnyNtoW6FypmuF), not in the repo.
 - Claude's cloud workspace can only reach GitHub (sportsdataverse releases and this repo), so
