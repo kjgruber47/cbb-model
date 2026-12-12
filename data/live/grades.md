@@ -33,9 +33,9 @@ Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings l
 | Rule play involving a NY school (not bettable in NY) | 8 | 6-2 (75.0%) | +1.88 | 56.3% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 33 | 15-18 (45.5%) | -0.15 | 49.5% |
 | Underdog, 5+ pts, a team with under 4 games | 62 | 30-32 (48.4%) | +0.90 | 53.0% |
-| All 4+ flags | 365 | 191-174 (52.3%) | +0.78 | 52.6% |
-| Underdog, 4+ pts (first candidate) | 239 | 129-110 (54.0%) | +1.07 | 53.6% |
-| Favorite, 4+ pts | 126 | 62-64 (49.2%) | +0.21 | 50.7% |
+| All 4+ flags | 364 | 189-175 (51.9%) | +0.76 | 52.6% |
+| Underdog, 4+ pts (first candidate) | 237 | 127-110 (53.6%) | +1.07 | 53.6% |
+| Favorite, 4+ pts | 127 | 62-65 (48.8%) | +0.19 | 50.6% |
 | Rule, 2026-11 | 53 | 29-24 (54.7%) | +1.92 | 56.4% |
 | Rule, 2026-12 | 23 | 18-5 (78.3%) | +1.52 | 55.1% |
 
