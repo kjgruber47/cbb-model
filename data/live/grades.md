@@ -29,21 +29,21 @@ Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings l
 
 | Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |
 | --- | --- | --- | --- | --- |
-| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 76 | 47-29 (61.8%) | +1.80 | 56.0% |
+| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 76 | 47-29 (61.8%) | +1.82 | 56.1% |
 | Rule play involving a NY school (not bettable in NY) | 8 | 6-2 (75.0%) | +1.88 | 56.3% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 33 | 15-18 (45.5%) | -0.15 | 49.5% |
 | Underdog, 5+ pts, a team with under 4 games | 62 | 30-32 (48.4%) | +0.90 | 53.0% |
-| All 4+ flags | 364 | 189-175 (51.9%) | +0.76 | 52.6% |
-| Underdog, 4+ pts (first candidate) | 237 | 127-110 (53.6%) | +1.07 | 53.6% |
+| All 4+ flags | 363 | 189-174 (52.1%) | +0.76 | 52.5% |
+| Underdog, 4+ pts (first candidate) | 236 | 127-109 (53.8%) | +1.06 | 53.6% |
 | Favorite, 4+ pts | 127 | 62-65 (48.8%) | +0.19 | 50.6% |
-| Rule, 2026-11 | 53 | 29-24 (54.7%) | +1.92 | 56.4% |
+| Rule, 2026-11 | 53 | 29-24 (54.7%) | +1.94 | 56.5% |
 | Rule, 2026-12 | 23 | 18-5 (78.3%) | +1.52 | 55.1% |
 
 Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings line when flagged), at -110. Expected = what the closing line implies.
 
 | Units | Risked | Won | Expected if close is right |
 | --- | --- | --- | --- |
-| Rule plays | 92.5u | +14.4u (+15.6%) | +7.2u (+7.8%) |
+| Rule plays | 92.5u | +14.4u (+15.6%) | +7.3u (+7.9%) |
 | Tracked favorites, same filters | 35u | -4.5u (-12.7%) | -1.9u (-5.5%) |
 
 Games graded: 1711 (2026-11-01 to 2026-12-11)
