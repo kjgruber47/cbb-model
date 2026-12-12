@@ -26731,3 +26731,7 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-12T18:54:51Z,401917570,2026-12-12,2026-12-13T04:59Z,STATUS_SCHEDULED,True,93,Murray State Racers,2541,Santa Clara Broncos,0,0,scoreboard,100,Draft Kings,current,-3.5,166.5,,,,,,,MUR -3.5
 2026-12-12T18:54:51Z,401917570,2026-12-12,2026-12-13T04:59Z,STATUS_SCHEDULED,True,93,Murray State Racers,2541,Santa Clara Broncos,0,0,scoreboard,100,Draft Kings,close,-3.5,166.5,-185.0,152.0,,,-108.0,-111.0,MUR -3.5
 2026-12-12T18:54:51Z,401917570,2026-12-12,2026-12-13T04:59Z,STATUS_SCHEDULED,True,93,Murray State Racers,2541,Santa Clara Broncos,0,0,core,100,Draft Kings,current,-3.5,166.5,-185,152,,,-108.0,-111.0,MUR -3.5
+2026-12-12T18:56:34Z,401921888,2026-12-12,2026-12-12T19:00Z,STATUS_SCHEDULED,False,356,Illinois Fighting Illini,213,Penn State Nittany Lions,0,0,scoreboard,100,Draft Kings,current,-28.5,176.5,,,,,,,ILL -28.5
+2026-12-12T18:56:34Z,401921888,2026-12-12,2026-12-12T19:00Z,STATUS_SCHEDULED,False,356,Illinois Fighting Illini,213,Penn State Nittany Lions,0,0,scoreboard,100,Draft Kings,close,-28.5,176.5,-10000.0,3600.0,-106.0,-114.0,-114.0,-106.0,ILL -28.5
+2026-12-12T18:56:34Z,401925860,2026-12-12,2026-12-12T19:00Z,STATUS_SCHEDULED,True,218,Temple Owls,179,St. Bonaventure Bonnies,0,0,scoreboard,100,Draft Kings,current,2.5,141.5,,,,,,,SBU -2.5
+2026-12-12T18:56:34Z,401925860,2026-12-12,2026-12-12T19:00Z,STATUS_SCHEDULED,True,218,Temple Owls,179,St. Bonaventure Bonnies,0,0,scoreboard,100,Draft Kings,close,2.5,141.5,112.0,-136.0,-115.0,-105.0,-106.0,-115.0,SBU -2.5
