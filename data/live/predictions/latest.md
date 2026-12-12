@@ -17,12 +17,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-12 | Sat 10:00 PM | Sam Houston | Nevada | +10.5 | +14.5 | +13.5 | -4.0 |  |
 | 12-12 | Sat 2:00 PM | Merrimack | Michigan State | +24.6 | +28.5 | +27.5 | -3.9 |  |
 | 12-12 | Sat 3:00 PM | UC Riverside | California | +19.3 | +15.5 | +17.5 | +3.8 | yes |
+| 12-12 | Sat 2:00 PM | Penn State | Illinois | +31.2 | +27.5 | +29.5 | +3.7 |  |
 | 12-12 | Sat 11:59 PM | Santa Clara | Murray State (N) | -0.1 | +3.5 | +3.5 | -3.6 |  |
 | 12-12 | Sat 12:00 PM | North Carolina | Georgetown | -2.0 | +1.5 | +1.5 | -3.5 |  |
 | 12-12 | Sat 7:00 PM | South Florida | Dayton | -0.9 | +2.5 | +2.5 | -3.4 |  |
 | 12-12 | Sat 1:00 PM | Campbell | Gardner-Webb | -8.9 | -5.5 | -9.5 | -3.4 |  |
 | 12-12 | Sat 3:30 PM | St. John's | Alabama (N) | -6.8 | -3.5 | -5.5 | -3.3 |  |
-| 12-12 | Sat 1:00 PM | Boston University | Maine | -3.2 | -6.5 | -6.5 | +3.3 |  |
 
 ## Top 25 by rating
 
