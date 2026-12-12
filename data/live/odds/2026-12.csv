@@ -25312,3 +25312,5 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-12T09:53:09Z,401923319,2026-12-12,2026-12-13T00:00Z,STATUS_SCHEDULED,False,399,UAlbany Great Danes,2561,Siena Saints,0,0,core,100,DraftKings,current,10.5,168.5,,,-111.0,-109.0,-105.0,-115.0,SIE -10.5
 2026-12-12T09:53:09Z,401920778,2026-12-12,2026-12-13T00:00Z,STATUS_SCHEDULED,False,314,Iona Gaels,2142,Colgate Raiders,0,0,core,100,DraftKings,current,1.5,129.5,101,-122,-112.0,-108.0,-106.0,-114.0,COLG -1.5
 2026-12-12T09:53:09Z,401929007,2026-12-12,2026-12-13T04:59Z,STATUS_SCHEDULED,False,62,Hawai'i Rainbow Warriors,2545,SE Louisiana Lions,0,0,core,100,DraftKings,current,-11.5,136.5,,,-103.0,-117.0,-111.0,-108.0,HAW -11.5
+2026-12-12T10:23:09Z,401925101,2026-12-12,2026-12-12T19:30Z,STATUS_SCHEDULED,False,68,Boise State Broncos,357,Texas A&M-Corpus Christi Islanders,0,0,core,100,DraftKings,current,-17.5,156.5,,,-108.0,-112.0,-115.0,-105.0,BOIS -17.5
+2026-12-12T10:23:09Z,401929007,2026-12-12,2026-12-13T04:59Z,STATUS_SCHEDULED,False,62,Hawai'i Rainbow Warriors,2545,SE Louisiana Lions,0,0,scoreboard,100,DraftKings,close,-11.5,136.5,,,-103.0,-117.0,-111.0,-108.0,HAW -11.5
