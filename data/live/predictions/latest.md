@@ -14,7 +14,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-11 | Fri 7:00 PM | Army | Columbia | +14.6 | +10.5 | +12.5 | +4.1 |  |
 | 12-12 | Sat 2:00 PM | Merrimack | Michigan State | +24.7 | +28.5 | +27.5 | -3.8 |  |
 | 12-12 | Sat 6:30 PM | Saint Mary's | New Mexico | +0.7 | +4.5 | +4.5 | -3.8 |  |
-| 12-12 | Sat 7:00 PM | Santa Clara | Murray State (N) | -0.1 | +3.5 | +3.5 | -3.6 |  |
+| 12-12 | Sat 11:59 PM | Santa Clara | Murray State (N) | -0.1 | +3.5 | +3.5 | -3.6 |  |
 | 12-12 | Sat 5:30 PM | Montana | Cal Poly | +8.1 | +4.5 | +4.5 | +3.6 | yes |
 | 12-12 | Sat 12:00 PM | North Carolina | Georgetown | -2.0 | +1.5 | +1.5 | -3.5 |  |
 | 12-12 | Sat 7:00 PM | South Florida | Dayton | -0.9 | +2.5 | +2.5 | -3.4 |  |
