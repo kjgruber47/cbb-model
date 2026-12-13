@@ -10,19 +10,21 @@ The first time the model is N+ pts off DraftKings' then-current line, bet the mo
 
 | Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |
 | --- | --- | --- | --- | --- |
-| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 0 | - | - | - |
-| Rule play involving a NY school (not bettable in NY) | 0 | - | - | - |
+| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 2 | 1-1 (50.0%) | -0.50 | 48.3% |
+| Rule play involving a NY school (not bettable in NY) | 1 | 1-0 (100.0%) | +3.00 | 60.1% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 0 | - | - | - |
 | Underdog, 5+ pts, a team with under 4 games | 0 | - | - | - |
-| All 4+ flags | 0 | - | - | - |
-| Underdog, 4+ pts (first candidate) | 0 | - | - | - |
-| Favorite, 4+ pts | 0 | - | - | - |
+| All 4+ flags | 11 | 6-5 (54.5%) | +0.91 | 53.1% |
+| Underdog, 4+ pts (first candidate) | 8 | 4-4 (50.0%) | +0.88 | 53.0% |
+| Favorite, 4+ pts | 3 | 2-1 (66.7%) | +1.00 | 53.4% |
+| Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 0 | - | - | - |
+| Rule, 2026-12 | 2 | 1-1 (50.0%) | -0.50 | 48.3% |
 
 Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings line when flagged), at -110. Expected = what the closing line implies.
 
 | Units | Risked | Won | Expected if close is right |
 | --- | --- | --- | --- |
-| Rule plays | 0 | - | - |
+| Rule plays | 2u | -0.1u (-4.5%) | -0.2u (-7.8%) |
 | Tracked favorites, same filters | 0 | - | - |
 
 ### Nov 6 - Dec 11 (the games the rule was found on: in-sample)
@@ -44,35 +46,35 @@ Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings l
 
 | Units | Risked | Won | Expected if close is right |
 | --- | --- | --- | --- |
-| Rule plays | 92.5u | +14.4u (+15.6%) | +7.2u (+7.8%) |
+| Rule plays | 92.5u | +14.4u (+15.6%) | +7.3u (+7.9%) |
 | Tracked favorites, same filters | 35u | -4.5u (-12.7%) | -1.9u (-5.5%) |
 
-Games graded: 1711 (2026-11-01 to 2026-12-11)
+Games graded: 1802 (2026-11-01 to 2026-12-12)
 
 ## Spreads
 
-Mean absolute error, 1711 games: model 9.67, DraftKings close 9.30, open 9.44
-Model minus close, average: -0.07
+Mean absolute error, 1802 games: model 9.63, DraftKings close 9.27, open 9.41
+Model minus close, average: -0.08
 
 | Disagreement | vs close | vs open | Line moved toward model |
 | --- | --- | --- | --- |
-| 0-2 pts | 489-430 (53.2%) | 461-449 (50.7%) | 326 of 630 that moved |
-| 2-4 pts | 244-268 (47.7%) | 277-255 (52.1%) | 239 of 394 that moved |
-| 4-6 pts | 90-110 (45.0%) | 100-87 (53.5%) | 88 of 137 that moved |
-| 6+ pts | 35-43 (44.9%) | 38-41 (48.1%) | 51 of 67 that moved |
-| 2+ pts | 369-421 (46.7%) | 415-383 (52.0%) | 378 of 598 that moved |
-| 4+ pts | 125-153 (45.0%) | 138-128 (51.9%) | 139 of 204 that moved |
+| 0-2 pts | 519-450 (53.6%) | 486-481 (50.3%) | 343 of 667 that moved |
+| 2-4 pts | 262-288 (47.6%) | 294-267 (52.4%) | 252 of 412 that moved |
+| 4-6 pts | 92-110 (45.5%) | 104-88 (54.2%) | 91 of 141 that moved |
+| 6+ pts | 35-44 (44.3%) | 38-41 (48.1%) | 51 of 67 that moved |
+| 2+ pts | 389-442 (46.8%) | 436-396 (52.4%) | 394 of 620 that moved |
+| 4+ pts | 127-154 (45.2%) | 142-129 (52.4%) | 142 of 208 that moved |
 
 ## Totals
 
-Mean absolute error, 1711 games: model 13.53, DraftKings close 13.07, open 13.29
-Model minus close, average: -0.56
+Mean absolute error, 1802 games: model 13.55, DraftKings close 13.10, open 13.30
+Model minus close, average: -0.50
 
 | Disagreement | vs close | vs open | Line moved toward model |
 | --- | --- | --- | --- |
-| 0-2 pts | 322-329 (49.5%) | 349-344 (50.4%) | 282 of 583 that moved |
-| 2-4 pts | 279-209 (57.2%) | 248-280 (47.0%) | 243 of 455 that moved |
-| 4-6 pts | 153-170 (47.4%) | 146-126 (53.7%) | 126 of 231 that moved |
-| 6+ pts | 125-122 (50.6%) | 110-103 (51.6%) | 92 of 175 that moved |
-| 2+ pts | 557-501 (52.6%) | 504-509 (49.8%) | 461 of 861 that moved |
-| 4+ pts | 278-292 (48.8%) | 256-229 (52.8%) | 218 of 406 that moved |
+| 0-2 pts | 339-349 (49.3%) | 373-372 (50.1%) | 305 of 626 that moved |
+| 2-4 pts | 298-223 (57.2%) | 266-289 (47.9%) | 253 of 476 that moved |
+| 4-6 pts | 161-176 (47.8%) | 148-133 (52.7%) | 131 of 238 that moved |
+| 6+ pts | 126-128 (49.6%) | 110-106 (50.9%) | 93 of 178 that moved |
+| 2+ pts | 585-527 (52.6%) | 524-528 (49.8%) | 477 of 892 that moved |
+| 4+ pts | 287-304 (48.6%) | 258-239 (51.9%) | 224 of 416 that moved |
