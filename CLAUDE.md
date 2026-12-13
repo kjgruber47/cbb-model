@@ -154,6 +154,11 @@ same games, and by month: November is where the market is weakest and the model 
   +1.4% vs +2.8%); big dogs similar in expectation with far more variance. Moneyline-only picks by
   probability edge (3-10%+ over no-vig opener, any price band): close-implied about -4% to +2%,
   i.e. the vig; only 10%+ on +400 or longer was positive (+24%, n=21: noise-sized).
+- Team-specific home court (Dec 13): not worth it. Per-team deviations from the league value,
+  ridge-estimated on the 5 prior seasons (sd 0.9-1.7 pts depending on shrinkage), carry into the
+  next season at only ~0.2-0.45x; the close prices ~half of that. Applied out of sample (k fit
+  2020-23, tested 2024-26): MAE 9.049 -> 9.047, gap to close +0.165 -> +0.163, rule plays vs ESPN
+  openers +1.52 -> +1.49 line value. Keep the single home-court value.
 - Caveats: backtest roster membership comes from that season's box scores (worth <= ~1 pt);
   model-refit timing vs when openers post (<= ~1 pt); the roster design and the 4-point
   threshold were chosen with test seasons visible. The tracker's opening-line book and time
