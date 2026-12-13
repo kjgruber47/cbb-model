@@ -55,6 +55,11 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   data/live/tracker/ (`fetch_current`); names map to ESPN ids via data/external/tracker_crosswalk.csv.
   Alerts note when the systems' average sits on the other side of the line (2020-26 and 2024-26:
   line value ~-0.4 at 4-5 pts, ~0 at 5+; ~4 plays a season). Context only.
+  BUT (checked Dec 12): the tracker's season file only lists games already played (through the
+  day before), so the live check almost never has data at bet time. Usable after the fact only.
+- Totals as a filter (Dec 12): no. Underdog cover rate vs the close by third of the total, all
+  games 2014-26: 50.3 / 50.7 / 49.6% (low/mid/high). Our 5+ dog plays: 2024-26 line value
+  +1.90 / +1.64 / +1.24 (low/mid/high opening total); live this season +2.04 / +1.89 / +2.89.
   Watch row in grades (not played): home underdog first flagged at 4.5-5 pts (better than road dogs
   in 2020-26 and 2024-26, not this season; small samples).
   Kyle bets by hand (Dec 11, play money): books bar automated betting. His bets go in the Claude
