@@ -267,6 +267,11 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
     table.insert(0, "rank", range(1, len(table) + 1))
     table.to_csv(LIVE / "ratings" / f"{today.isoformat()}.csv", index=False, float_format="%.2f")
     write_markdown(out, table, today, len(train))
+    try:  # other systems' predictions for the play list; never fail the run over it
+        from cbb.fetch.prediction_tracker import fetch_current
+        print(fetch_current(season))
+    except Exception as e:  # noqa: BLE001
+        print(f"tracker fetch skipped: {e}")
     try:  # play list + alerts (cbb.predict.plays); never fail the run over it
         from cbb.predict.plays import write as write_plays
         write_plays(out, season, today)

@@ -245,7 +245,7 @@ def flagged_bets(seasons: list[int], since: str | None = None, until: str | None
     return b
 
 
-def flagged_report(b4: pd.DataFrame, b5: pd.DataFrame) -> list[str]:
+def flagged_report(b4: pd.DataFrame, b5: pd.DataFrame, b45: pd.DataFrame | None = None) -> list[str]:
     def row(label, x):
         if not len(x):
             return f"| {label} | 0 | - | - | - |"
@@ -277,6 +277,13 @@ def flagged_report(b4: pd.DataFrame, b5: pd.DataFrame) -> list[str]:
            row(f"All {FLAG_PTS:g}+ flags", b4),
            row(f"Underdog, {FLAG_PTS:g}+ pts (first candidate)", b4[b4.on_dog]),
            row(f"Favorite, {FLAG_PTS:g}+ pts", b4[~b4.on_dog])]
+    if b45 is not None and len(b45):
+        # Watch (Dec 12, not played): home underdogs first flagged at 4.5-5 pts did better than road
+        # ones in 2020-26 and 2024-26 but not this season; small samples, so tracked, not bet.
+        ny45 = b45.c_home.isin(ny) | b45.c_away.isin(ny)
+        home_dog = b45.on_dog & (b45.side > 0) & ~b45.neutral.astype(bool)
+        out.append(row("Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played)",
+                       b45[home_dog & (b45.edge < RULE_PTS) & (b45.min_games >= RULE_MIN_GAMES) & ~ny45]))
     for m, x in rule.groupby(rule.date.str[:7]):
         out.append(row(f"Rule, {m}", x))
     return out + staking
@@ -299,7 +306,8 @@ def main(argv: list[str] | None = None) -> int:
             f"### Forward test (games from {FORWARD_START}; rule fixed Dec 11)", ""]
     def both(since, until=None):
         return (flagged_bets(seasons, since=since, until=until),
-                flagged_bets(seasons, since=since, until=until, pts=RULE_PTS))
+                flagged_bets(seasons, since=since, until=until, pts=RULE_PTS),
+                flagged_bets(seasons, since=since, until=until, pts=4.5))
     bets += flagged_report(*both(max(FORWARD_START, args.since or "")))
     bets += ["", f"### Nov 6 - Dec 11 (the games the rule was found on: in-sample)", ""]
     bets += flagged_report(*both(max("2026-11-06", args.since or ""), FORWARD_START)) + [""]

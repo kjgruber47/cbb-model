@@ -1,0 +1,374 @@
+tracker_name,team_id
+A&M-Commerce,2837
+Abilene Christian,2000
+Air Force,2005
+Akron,2006
+Alabama,333
+Alabama A&M,2010
+Alabama St.,2011
+Albany-NY,399
+Alcorn St.,2016
+American,44
+Appalachian St.,2026
+Arizona,12
+Arizona St.,9
+Arkansas,8
+Arkansas Pine Bluff,2029
+Arkansas St.,2032
+Arkansas-Little Rock,2031
+Army,349
+Auburn,2
+Austin Peay,2046
+BYU,252
+Ball St.,2050
+Baylor,239
+Bellarmine,91
+Belmont,2057
+Bethune Cookman,2065
+Binghamton,2066
+Boise St.,68
+Boston,104
+Boston College,103
+Bowling Green,189
+Bradley,71
+Brown,225
+Bryant,2803
+Bucknell,2083
+Buffalo,2084
+Butler,2086
+CS Bakersfield,2934
+CS Northridge,2463
+CS Sacramento,16
+Cal Poly SLO,13
+Cal Riverside,27
+Cal St. Fullerton,2239
+California,25
+California Baptist,2856
+Campbell,2097
+Canisius,2099
+Central Arkansas,2110
+Central Conn. St.,2115
+Central Florida,2116
+Central Michigan,2117
+Chaminade,2124
+Charleston,232
+Charleston Southern,2127
+Chattanooga,236
+Chicago St.,2130
+Cincinnati,2132
+Citadel,2643
+Clemson,228
+Cleveland St.,325
+Coastal Carolina,324
+Colgate,2142
+Colorado,38
+Colorado St.,36
+Columbia,171
+Connecticut,41
+Coppin St.,2154
+Cornell,172
+Creighton,156
+Dartmouth,159
+Davidson,2166
+Dayton,2168
+DePaul,305
+Delaware,48
+Delaware St.,2169
+Denver,2172
+Detroit,2174
+Dixie St.,3101
+Drake,2181
+Drexel,2182
+Duke,150
+Duquesne,2184
+East Carolina,151
+East Tennessee St.,2193
+East Texas A&M,2837
+Eastern Illinois,2197
+Eastern Kentucky,2198
+Eastern Michigan,2199
+Eastern Washington,331
+Elon,2210
+Evansville,339
+Fairfield,2217
+Fairleigh Dickinson,161
+Florida,57
+Florida A&M,50
+Florida Atlantic,2226
+Florida Gulf Coast,526
+Florida International,2229
+Florida St.,52
+Fordham,2230
+Fresno St.,278
+Furman,231
+Gardner Webb,2241
+George Mason,2244
+George Washington,45
+Georgetown,46
+Georgia,61
+Georgia Southern,290
+Georgia St.,2247
+Georgia Tech,59
+Gonzaga,2250
+Grambling St.,2755
+Grand Canyon,2253
+Hampton,2261
+Hartford,42
+Harvard,108
+Hawaii,62
+High Point,2272
+Hofstra,2275
+Holy Cross,107
+Houston,248
+Houston Baptist,2277
+Houston Christian,2277
+Howard,47
+IPFW,2870
+IU Indianapolis,85
+IUPUI,85
+Idaho,70
+Idaho St.,304
+Illinois,356
+Illinois St.,2287
+Illinois-Chicago,82
+Incarnate Word,2916
+Indiana,84
+Indiana St.,282
+Iona,314
+Iowa,2294
+Iowa St.,66
+Jackson St.,2296
+Jacksonville,294
+Jacksonville St.,55
+James Madison,256
+Kansas,2305
+Kansas St.,2306
+Kennesaw St.,338
+Kent St.,2309
+Kentucky,96
+LIU Brooklyn,112358
+LSU,99
+La Salle,2325
+Lafayette,322
+Lamar,2320
+Le Moyne,2330
+Lehigh,2329
+Liberty,2335
+Lindenwood,2815
+Lipscomb,288
+Long Beach St.,299
+Longwood,2344
+Louisiana Tech,2348
+Louisiana-Lafayette,309
+Louisiana-Monroe,2433
+Louisville,97
+Loyola Marymount,2351
+Loyola-Chicago,2350
+Loyola-Maryland,2352
+MD Baltimore Co,2378
+Maine,311
+Manhattan,2363
+Marist,2368
+Marquette,269
+Marshall,276
+Maryland,120
+Massachusetts,113
+McNeese St.,2377
+Md. Eastern Shore,2379
+Memphis,235
+Mercer,2382
+Mercyhurst,2385
+Merrimack,2771
+Miami-Florida,2390
+Miami-Ohio,193
+Michigan,130
+Michigan St.,127
+Middle Tenn St.,2393
+Minnesota,135
+Miss Valley St.,2400
+Mississippi,145
+Mississippi St.,344
+Missouri,142
+Mo Kansas City,140
+Monmouth,2405
+Montana,149
+Montana St.,147
+Morehead St.,2413
+Morgan St.,2415
+Mount St. Marys,116
+Murray St.,93
+NC Asheville,2427
+NC Central,2428
+NC Charlotte,2429
+NC Greensboro,2430
+NC Wilmington,350
+NJIT,2885
+Navy,2426
+Nebraska,158
+Nebraska Omaha,2437
+Nevada,2440
+Nevada Wolf,2440
+New Hampshire,160
+New Haven,2441
+New Mexico,167
+New Mexico St.,166
+New Orleans,2443
+Niagara,315
+Nicholls St.,2447
+Norfolk St.,2450
+North Alabama,2453
+North Carolina,153
+North Carolina A&T,2448
+North Carolina St.,152
+North Dakota,155
+North Dakota St.,2449
+North Florida,2454
+North Texas,249
+Northeastern,111
+Northern Arizona,2464
+Northern Colorado,2458
+Northern Illinois,2459
+Northern Iowa,2460
+Northern Kentucky,94
+Northwestern,77
+Northwestern St.,2466
+Notre Dame,87
+Oakland,2473
+Ohio,195
+Ohio St.,194
+Oklahoma,201
+Oklahoma St.,197
+Old Dominion,295
+Oral Roberts,198
+Oregon,2483
+Oregon St.,204
+Pacific,279
+Penn St.,213
+Pennsylvania,219
+Pepperdine,2492
+Pittsburgh,221
+Portland,2501
+Portland St.,2502
+Prairie View,2504
+Presbyterian,2506
+Princeton,163
+Providence,2507
+Purdue,2509
+Queens,2511
+Quinnipiac,2514
+Radford,2515
+Rhode Island,227
+Rice,242
+Richmond,257
+Rider,2520
+Robert Morris,2523
+Rutgers,164
+SE Louisiana,2545
+SE Missouri St.,2546
+SIU Edwardsville,2565
+SMU,2567
+SW Missouri St.,2623
+Sacred Heart,2529
+Saint Louis,139
+Sam Houston St.,2534
+Samford,2535
+San Diego,301
+San Diego St.,21
+San Francisco,2539
+San Jose St.,23
+Santa Clara,2541
+Seattle,2547
+Seton Hall,2550
+Siena,2561
+South Alabama,6
+South Carolina,2579
+South Carolina St.,2569
+South Carolina Upstat,2908
+South Dakota,233
+South Dakota St.,2571
+South Florida,58
+Southern,2582
+Southern Illinois,79
+Southern Indiana,88
+Southern Miss,2572
+Southern Utah,253
+St. Bonaventure,179
+St. Francis (PA),2598
+St. Francis-NY,2597
+St. John's,2599
+St. Joseph's PA,2603
+St. Mary's,2608
+St. Peter's,2612
+St. Thomas (Mn),2900
+Stanford,24
+Stephen F. Austin,2617
+Stetson,56
+Stonehill,284
+Stony Brook,2619
+Syracuse,183
+TCU,2628
+Tarleton St.,2627
+Temple,218
+Tennessee,2633
+Tennessee St.,2634
+Tennessee Tech,2635
+Tennessee-Martin,2630
+Texas,251
+Texas A&M,245
+Texas A&M Corpus,357
+Texas Arlington,250
+Texas San Antonio,2636
+Texas Southern,2640
+Texas St.,326
+Texas Tech,2641
+Toledo,2649
+Towson,119
+Troy St.,2653
+Tulane,2655
+Tulsa,202
+UAB,5
+UC Davis,302
+UC Irvine,300
+UC San Diego,28
+UC Santa Barbara,2540
+UCLA,26
+UNLV,2439
+USC,30
+UT Rio Grande Valley,292
+UTEP,2638
+Umass Lowell,2349
+Utah,254
+Utah St.,328
+Utah Tech,3101
+Utah Valley,3084
+VA Commonwealth,2670
+VMI,2678
+Valparaiso,2674
+Vanderbilt,238
+Vermont,261
+Villanova,222
+Virginia,258
+Virginia Tech,259
+Wagner,2681
+Wake Forest,154
+Washington,264
+Washington St.,265
+Weber St.,2692
+West Georgia,2698
+West Virginia,277
+Western Carolina,2717
+Western Illinois,2710
+Western Kentucky,98
+Western Michigan,2711
+Wichita St.,2724
+William & Mary,2729
+Winthrop,2737
+Wisconsin,275
+Wisconsin-Green Bay,2739
+Wisconsin-Milwaukee,270
+Wofford,2747
+Wright St.,2750
+Wyoming,2751
+Xavier,2752
+Yale,43
+Youngstown St.,2754

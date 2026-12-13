@@ -38,6 +38,32 @@ def fetch(yy: int, refresh: bool = False) -> str:
     return f"got  {dest.name} ({lines} lines)"
 
 
+def fetch_current(season: int, max_age_hours: float = 3.0) -> str:
+    """Current season's file into data/live/tracker/ (the snapshot loop commits data/live),
+    refreshed at most every `max_age_hours`. Used for the other-systems check on plays."""
+    import datetime as dt
+    from cbb.paths import LIVE
+    yy = season - 1 - 2000
+    out = LIVE / "tracker"
+    ensure(out)
+    stamp = out / "fetched_utc.txt"
+    now = dt.datetime.now(dt.timezone.utc)
+    if stamp.exists():
+        try:
+            last = dt.datetime.fromisoformat(stamp.read_text().strip())
+            if (now - last).total_seconds() < max_age_hours * 3600:
+                return "tracker: fresh"
+        except ValueError:
+            pass
+    r = requests.get(URL.format(yy=yy), headers=HEADERS, timeout=60)
+    if r.status_code != 200:
+        return f"tracker: HTTP {r.status_code}"
+    with gzip.open(out / f"ncaabb{yy:02d}.csv.gz", "wb") as f:
+        f.write(r.content)
+    stamp.write_text(now.isoformat())
+    return f"tracker: got ncaabb{yy:02d}.csv ({r.content.count(b'\n')} lines)"
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("years", nargs="*", type=int, help="two-digit season start years")

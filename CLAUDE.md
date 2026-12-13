@@ -51,6 +51,12 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   In-sample (rule plays, Nov 6 - Dec 11): at the opener +2.54 pts line value (n=41) vs ~+1.1 once
   moved against the model (n=42); flagged 18+ h before tip +2.25 vs ~+1.0 later. With edge held
   fixed: movement t~0.9, hours t~2.0. Stake adjustment for these is a FUTURE idea (Kyle, Dec 12).
+  Other systems (Dec 12): the loop fetches ThePredictionTracker's current file every 3 h into
+  data/live/tracker/ (`fetch_current`); names map to ESPN ids via data/external/tracker_crosswalk.csv.
+  Alerts note when the systems' average sits on the other side of the line (2020-26 and 2024-26:
+  line value ~-0.4 at 4-5 pts, ~0 at 5+; ~4 plays a season). Context only.
+  Watch row in grades (not played): home underdog first flagged at 4.5-5 pts (better than road dogs
+  in 2020-26 and 2024-26, not this season; small samples).
   Kyle bets by hand (Dec 11, play money): books bar automated betting. His bets go in the Claude
   Sheet "CBB bet log" (https://claude.ai/artifact/AKQKw4WesnyNtoW6FypmuF), not in the repo.
 - Claude's cloud workspace can only reach GitHub (sportsdataverse releases and this repo), so

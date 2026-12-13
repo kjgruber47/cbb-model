@@ -85,6 +85,9 @@ def candidates(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
     g["open_spread"] = np.where(g.side > 0, -g.open_margin, g.open_margin) if "open_margin" in g else np.nan
     g["move"] = g.spread - g.open_spread
     g["hours_to_tip"] = (pd.to_datetime(g.start_utc, utc=True) - now).dt.total_seconds() / 3600
+    # + = the other systems' average also sits on our side of DraftKings' line
+    g["others"] = other_systems(g, season)
+    g["others_vs_line"] = g.side * (g.others - g.market_margin)
     seasoned = g.min_games >= RULE_MIN_GAMES
     full = g.edge >= RULE_PTS
     g["rule"] = g.dog & seasoned & full
@@ -93,6 +96,36 @@ def candidates(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
     return g
 
 
+def other_systems(g: pd.DataFrame, season: int) -> pd.Series:
+    """ThePredictionTracker's average of ~30 public systems for each game, as a home margin in
+    the game's own orientation (NaN where the file or a team name isn't matched)."""
+    yy = season - 1 - 2000
+    f = LIVE / "tracker" / f"ncaabb{yy:02d}.csv.gz"
+    xw_f = EXTERNAL / "tracker_crosswalk.csv"
+    if not f.exists() or not xw_f.exists() or not len(g):
+        return pd.Series(np.nan, index=g.index)
+    t = pd.read_csv(f, na_values=["."])
+    if "lineavg" not in t:
+        return pd.Series(np.nan, index=g.index)
+    xw = dict(zip(*pd.read_csv(xw_f).T.values))
+    t["date"] = pd.to_datetime(t.date, format="%m/%d/%Y", errors="coerce").dt.strftime("%Y-%m-%d")
+    t["h"], t["a"] = t.home.map(xw), t.road.map(xw)
+    t = t.dropna(subset=["h", "a", "lineavg"])
+    same = {(d, int(h), int(a)): v for d, h, a, v in zip(t.date, t.h, t.a, t.lineavg)}
+    out = []
+    for d, h, a in zip(g.date, g.home_id, g.away_id):
+        if (d, h, a) in same:
+            out.append(same[(d, h, a)])
+        elif (d, a, h) in same:
+            out.append(-same[(d, a, h)])
+        else:
+            out.append(np.nan)
+    return pd.Series(out, index=g.index)
+
+
+# Other systems (Dec 12): when their average is on the other side of the line from the model,
+# line value was about -0.4 (4-5 pts of edge) and ~0 (5+) in 2020-26 and 2024-26: rare (~4 plays
+# a season). Shown as context, tracked forward; stakes unchanged.
 # What the context means, from rule plays Nov 6 - Dec 11 (in-sample, ~80 plays; with edge size
 # held fixed the movement effect is not yet significant, timing borderline): line value at the
 # opener +2.5 pts vs +1.1 once the line had moved against the model; flagged 18+ h before tip
@@ -108,6 +141,13 @@ def context(r) -> str:
                     "(weaker spot so far)")
     else:
         bits.append(f"Opened {_spread(r.open_spread)}, now {_spread(r.spread)}: moved {-r.move:g} pts toward the model already")
+    if not pd.isna(r.others_vs_line):
+        their = r.side * r.others          # their margin for our team
+        if r.others_vs_line < 0:
+            bits.append(f"Other systems' average ({_spread(round(-their * 2) / 2)}) is on the other side of the line: "
+                        "a weak spot historically")
+        else:
+            bits.append(f"Other systems agree (their average {_spread(round(-their * 2) / 2)})")
     h = r.hours_to_tip
     when = f"{int(h)}h {int((h % 1) * 60):02d}m" if h < 48 else f"{h / 24:.1f} days"
     bits.append(f"Tip in {when}" + (" (late flag: weaker so far)" if h < 18 else ""))
@@ -133,6 +173,11 @@ def first_flagged(g: pd.DataFrame) -> pd.DataFrame:
 
 
 def _since(r) -> str:
+    veto = "; others disagree" if (not pd.isna(r.others_vs_line) and r.others_vs_line < 0) else ""
+    return _since_open(r) + veto
+
+
+def _since_open(r) -> str:
     if pd.isna(r.open_spread):
         return "opener not seen"
     if abs(r.move) < 0.25:
@@ -148,7 +193,7 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
     g = first_flagged(candidates(out, season, today))
     now = pd.Timestamp.now(tz="UTC")
     cols = ["game_id", "date", "start_et", "team", "opp", "neutral", "spread", "take_down_to", "units",
-            "edge", "pred_margin", "market_margin", "min_games", "ny_school", "rule", "near", "tracked_fav",
+            "edge", "pred_margin", "market_margin", "others", "min_games", "ny_school", "rule", "near", "tracked_fav",
             "flagged_utc", "flagged_spread", "odds_as_of"]
     g = g.sort_values("start_utc")
     g[cols].to_csv(LIVE / "plays.csv", index=False, float_format="%.2f")
