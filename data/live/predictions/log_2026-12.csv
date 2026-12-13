@@ -6100,3 +6100,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-13T08:00:42Z,401919789,2026-12-13,Le Moyne,Fairfield,False,7.10,140.88,6.50,140.50,5.50,141.50,DraftKings,2026-12-13T07:59:59Z
 2026-12-13T08:30:42Z,401921769,2026-12-13,Coppin State,West Virginia,False,35.79,131.14,40.50,135.50,39.50,137.50,DraftKings,2026-12-13T08:29:59Z
 2026-12-13T08:30:42Z,401920801,2026-12-13,Alabama State,Auburn,False,34.76,148.42,36.50,144.50,35.50,142.50,DraftKings,2026-12-13T08:29:59Z
+2026-12-13T09:00:41Z,401921270,2026-12-13,Central Connecticut,Loyola Maryland,False,-0.83,130.73,-1.50,130.50,-1.50,131.50,DraftKings,2026-12-13T08:59:59Z
