@@ -10,11 +10,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-12 | Sat 6:30 PM | Saint Mary's | New Mexico | +0.6 | +6.5 | +4.5 | -5.9 |  |
 | 12-12 | Sat 2:30 PM | Texas A&M-Corpus Christi | Boise State | +13.7 | +19.5 | +16.5 | -5.8 |  |
+| 12-12 | Sat 10:00 PM | Sam Houston | Nevada | +10.5 | +15.5 | +13.5 | -5.0 |  |
 | 12-12 | Sat 11:59 PM | Santa Clara | Murray State (N) | -0.1 | +4.5 | +3.5 | -4.6 |  |
 | 12-13 | Sun 5:00 PM | Pepperdine | Sacramento State | -0.2 | -4.5 | -4.5 | +4.3 | yes |
 | 12-12 | Sat 1:00 PM | Dartmouth | New Hampshire | +1.7 | -2.5 | -2.5 | +4.2 | yes |
 | 12-12 | Sat 10:00 PM | Gonzaga | Creighton | -2.5 | +1.5 | -1.5 | -4.0 |  |
-| 12-12 | Sat 10:00 PM | Sam Houston | Nevada | +10.5 | +14.5 | +13.5 | -4.0 |  |
 | 12-13 | Sun 5:00 PM | UT Arlington | Arkansas | +19.6 | +23.5 | +23.5 | -3.9 |  |
 | 12-12 | Sat 2:00 PM | Merrimack | Michigan State | +24.6 | +28.5 | +27.5 | -3.9 |  |
 | 12-12 | Sat 2:00 PM | Penn State | Illinois | +31.2 | +27.5 | +29.5 | +3.7 |  |
