@@ -14,7 +14,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-13 | Sun 5:00 PM | UT Arlington | Arkansas | +19.6 | +23.5 | +23.5 | -3.9 |  |
 | 12-13 | Sun 3:00 PM | Coppin State | West Virginia | +35.9 | +39.5 | +39.5 | -3.6 |  |
 | 12-13 | Sun 4:00 PM | Drexel | NJIT | -6.5 | -3.5 | -3.5 | -3.0 |  |
-| 12-13 | Sun 5:00 PM | North Dakota State | Illinois State | +14.8 | +12.5 | +11.5 | +2.3 |  |
 | 12-13 | Sun 4:00 PM | Northeastern | Vermont | +1.3 | +3.5 | +3.5 | -2.2 |  |
 | 12-13 | Sun 1:00 PM | East Carolina | App State | +7.7 | +5.5 | +5.5 | +2.2 |  |
 | 12-13 | Sun 4:00 PM | Lipscomb | Eastern Kentucky | -0.6 | +1.5 | +1.5 | -2.1 | yes |
@@ -23,6 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-13 | Sun 2:00 PM | American University | Maryland Eastern Shore | -10.7 | -12.5 | -13.5 | +1.8 |  |
 | 12-13 | Sun 12:00 PM | Western Carolina | Virginia | +25.8 | +27.5 | +28.5 | -1.7 |  |
 | 12-13 | Sun 3:30 PM | LSU | Houston (N) | +12.2 | +10.5 | +11.5 | +1.7 |  |
+| 12-13 | Sun 4:00 PM | Eastern Washington | Portland | +5.0 | +3.5 | +4.5 | +1.5 |  |
 
 ## Top 25 by rating
 
