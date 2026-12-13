@@ -18,11 +18,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-13 | Sun 6:00 PM | North Carolina Central | Iowa State | +39.2 | +41.5 | +40.5 | -2.3 |  |
 | 12-13 | Sun 4:00 PM | Northeastern | Vermont | +1.3 | +3.5 | +3.5 | -2.2 |  |
 | 12-13 | Sun 1:00 PM | East Carolina | App State | +7.7 | +5.5 | +5.5 | +2.2 |  |
+| 12-13 | Sun 4:00 PM | Lipscomb | Eastern Kentucky | -0.6 | +1.5 | +1.5 | -2.1 | yes |
 | 12-13 | Sun 4:00 PM | Drexel | NJIT | -6.5 | -4.5 | -3.5 | -2.0 |  |
 | 12-13 | Sun 4:30 PM | Texas State | North Texas (N) | -5.4 | -3.5 | -1.5 | -1.9 |  |
 | 12-13 | Sun 4:00 PM | Alabama State | Auburn | +34.6 | +36.5 | +35.5 | -1.9 | yes |
 | 12-13 | Sun 12:00 PM | Western Carolina | Virginia | +25.8 | +27.5 | +28.5 | -1.7 |  |
-| 12-13 | Sun 4:00 PM | Eastern Washington | Portland | +5.0 | +3.5 | +4.5 | +1.5 |  |
 
 ## Top 25 by rating
 
