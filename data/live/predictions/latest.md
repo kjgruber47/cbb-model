@@ -18,11 +18,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-13 | Sun 4:00 PM | Northeastern | Vermont | +1.3 | +3.5 | +3.5 | -2.2 |  |
 | 12-13 | Sun 4:30 PM | Texas State | North Texas (N) | -5.4 | -3.5 | -1.5 | -1.9 |  |
 | 12-13 | Sun 4:00 PM | Alabama State | Auburn | +34.6 | +36.5 | +35.5 | -1.9 | yes |
-| 12-13 | Sun 5:00 PM | Le Moyne | Fairfield | +7.3 | +5.5 | +5.5 | +1.8 |  |
 | 12-13 | Sun 2:00 PM | American University | Maryland Eastern Shore | -10.7 | -12.5 | -13.5 | +1.8 |  |
+| 12-13 | Sun 3:30 PM | LSU | Houston (N) | +12.2 | +10.5 | +11.5 | +1.7 |  |
 | 12-13 | Sun 4:00 PM | Eastern Washington | Portland | +5.0 | +3.5 | +4.5 | +1.5 |  |
+| 12-13 | Sun 5:00 PM | Central Connecticut | Loyola Maryland | -1.1 | -2.5 | -1.5 | +1.4 |  |
 | 12-13 | Sun 5:00 PM | North Dakota State | Illinois State | +14.8 | +13.5 | +11.5 | +1.3 |  |
-| 12-13 | Sun 6:00 PM | North Carolina Central | Iowa State | +39.2 | +40.5 | +40.5 | -1.3 |  |
 
 ## Top 25 by rating
 
