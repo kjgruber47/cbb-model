@@ -8,10 +8,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-13 | Sun 5:00 PM | UT Arlington | Arkansas | +19.6 | +24.5 | +23.5 | -4.9 |  |
 | 12-13 | Sun 2:00 PM | Alabama A&M | Georgia | +25.3 | +29.5 | +26.5 | -4.2 | yes |
 | 12-13 | Sun 5:00 PM | Pepperdine | Sacramento State | -0.4 | -4.5 | -4.5 | +4.1 | yes |
 | 12-13 | Sun 1:00 PM | Navy | West Florida | +8.5 | +4.5 | +5.5 | +4.0 |  |
+| 12-13 | Sun 5:00 PM | UT Arlington | Arkansas | +19.6 | +23.5 | +23.5 | -3.9 |  |
 | 12-13 | Sun 3:00 PM | Coppin State | West Virginia | +35.9 | +39.5 | +39.5 | -3.6 |  |
 | 12-13 | Sun 4:00 PM | Drexel | NJIT | -6.5 | -3.5 | -3.5 | -3.0 |  |
 | 12-13 | Sun 5:00 PM | North Dakota State | Illinois State | +14.8 | +12.5 | +11.5 | +2.3 |  |
