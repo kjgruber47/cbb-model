@@ -147,6 +147,13 @@ same games, and by month: November is where the market is weakest and the model 
   - Conference play (Jan-Mar): rule plays get rare (2024-26 ESPN openers ~5/season; tracker
     2020-26 ~9/season) but line value holds or improves (+2.48, n=15; +1.59, n=62).
   - Don't change the model during the forward test: it would invalidate the test.
+- Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
+  2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
+  2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%
+  (n=44). Small dogs (+0.5 to +4.5) are worse on the moneyline (live +0.6% vs +4.9%; 2024-26
+  +1.4% vs +2.8%); big dogs similar in expectation with far more variance. Moneyline-only picks by
+  probability edge (3-10%+ over no-vig opener, any price band): close-implied about -4% to +2%,
+  i.e. the vig; only 10%+ on +400 or longer was positive (+24%, n=21: noise-sized).
 - Caveats: backtest roster membership comes from that season's box scores (worth <= ~1 pt);
   model-refit timing vs when openers post (<= ~1 pt); the roster design and the 4-point
   threshold were chosen with test seasons visible. The tracker's opening-line book and time
