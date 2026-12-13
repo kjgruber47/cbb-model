@@ -11,18 +11,18 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-12 | Sat 6:30 PM | Saint Mary's | New Mexico | +0.6 | +6.5 | +4.5 | -5.9 |  |
 | 12-12 | Sat 2:30 PM | Texas A&M-Corpus Christi | Boise State | +13.7 | +19.5 | +16.5 | -5.8 |  |
 | 12-12 | Sat 10:00 PM | Sam Houston | Nevada | +10.5 | +15.5 | +13.5 | -5.0 |  |
-| 12-12 | Sat 11:59 PM | Santa Clara | Murray State (N) | -0.1 | +4.5 | +3.5 | -4.6 |  |
 | 12-13 | Sun 5:00 PM | Pepperdine | Sacramento State | -0.2 | -4.5 | -4.5 | +4.3 | yes |
 | 12-12 | Sat 1:00 PM | Dartmouth | New Hampshire | +1.7 | -2.5 | -2.5 | +4.2 | yes |
 | 12-12 | Sat 10:00 PM | Gonzaga | Creighton | -2.5 | +1.5 | -1.5 | -4.0 |  |
 | 12-13 | Sun 5:00 PM | UT Arlington | Arkansas | +19.6 | +23.5 | +23.5 | -3.9 |  |
 | 12-12 | Sat 2:00 PM | Merrimack | Michigan State | +24.6 | +28.5 | +27.5 | -3.9 |  |
+| 12-12 | Sat 10:00 PM | Winthrop | Utah State | +36.3 | +32.5 | +31.5 | +3.8 |  |
 | 12-12 | Sat 2:00 PM | Penn State | Illinois | +31.2 | +27.5 | +29.5 | +3.7 |  |
+| 12-12 | Sat 11:59 PM | Santa Clara | Murray State (N) | -0.1 | +3.5 | +3.5 | -3.6 |  |
 | 12-12 | Sat 5:30 PM | Montana | Cal Poly | +8.0 | +4.5 | +4.5 | +3.5 | yes |
 | 12-12 | Sat 12:00 PM | North Carolina | Georgetown | -2.0 | +1.5 | +1.5 | -3.5 |  |
 | 12-12 | Sat 7:00 PM | South Florida | Dayton | -0.9 | +2.5 | +2.5 | -3.4 |  |
 | 12-12 | Sat 8:00 PM | Kansas | UConn | +2.1 | +5.5 | -1.5 | -3.4 |  |
-| 12-12 | Sat 1:00 PM | Campbell | Gardner-Webb | -8.9 | -5.5 | -9.5 | -3.4 |  |
 
 ## Top 25 by rating
 
