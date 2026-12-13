@@ -6,8 +6,9 @@ RULE_MIN_GAMES+ games. Stake by the edge at the line actually bet:
 1 unit at 5-6 pts, 1.5 at 6-8, 2 at 8+.
 
 Writes every pass:
-  data/live/plays.md   current plays (not yet tipped), tracked favorite-side plays, and plays
-                       that qualified earlier today but no longer do (line moved)
+  data/live/plays.md   current plays (not yet tipped); near plays, where DraftKings is NEAR_PTS
+                       to RULE_PTS off and another book may have the qualifying line; tracked
+                       favorite-side plays; plays alerted earlier that no longer qualify
   data/live/plays.csv  the same plays as rows
 Alerts: each new play is pushed once through ntfy (secret CBB_NTFY_TOPIC; optional
 CBB_NTFY_SERVER, CBB_NTFY_TOKEN); data/live/plays_alerted.csv remembers what was sent.
@@ -29,6 +30,7 @@ from cbb.paths import EXTERNAL, LIVE
 
 RULE_PTS = 5.0
 RULE_MIN_GAMES = 4
+NEAR_PTS = 4.5      # "check other books": DraftKings 4.5-5 off; another book may have the qualifying line
 STAKES = [(8.0, 2.0), (6.0, 1.5), (5.0, 1.0)]   # (edge at least, units)
 
 
@@ -58,7 +60,7 @@ def _spread(x: float) -> str:
 
 
 def candidates(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
-    """Every priced, not-yet-started game where the model is RULE_PTS+ off the line."""
+    """Every priced, not-yet-started game where the model is NEAR_PTS+ off the line."""
     now = pd.Timestamp.now(tz="UTC")
     g = out.dropna(subset=["pred_margin", "market_margin"]).copy()
     g = g[pd.to_datetime(g.start_utc, utc=True) > now]
@@ -66,7 +68,7 @@ def candidates(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
     ny = ny_teams()
     g["side"] = np.sign(g.pred_margin - g.market_margin)            # +1 home, -1 away
     g["edge"] = (g.pred_margin - g.market_margin).abs()
-    g = g[(g.edge >= RULE_PTS) & (g.market_margin != 0)]
+    g = g[(g.edge >= NEAR_PTS) & (g.market_margin != 0)]
     g["dog"] = (g.side * np.sign(g.market_margin)) < 0
     g["min_games"] = [min(gp.get(h, 0), gp.get(a, 0)) for h, a in zip(g.home_id, g.away_id)]
     g["ny_school"] = g.home_id.isin(ny) | g.away_id.isin(ny)
@@ -78,8 +80,11 @@ def candidates(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
     # Worst spread still worth betting: edge stays at RULE_PTS (rounded to a half point).
     g["take_down_to"] = [math.ceil((RULE_PTS - m) * 2) / 2 for m in team_margin]
     g["units"] = g.edge.map(stake)
-    g["rule"] = g.dog & (g.min_games >= RULE_MIN_GAMES)
-    g["tracked_fav"] = ~g.dog & (g.min_games >= RULE_MIN_GAMES)
+    seasoned = g.min_games >= RULE_MIN_GAMES
+    full = g.edge >= RULE_PTS
+    g["rule"] = g.dog & seasoned & full
+    g["near"] = g.dog & seasoned & ~full          # needs the line in take_down_to, at another book
+    g["tracked_fav"] = ~g.dog & seasoned & full
     return g
 
 
@@ -109,7 +114,7 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
     g = first_flagged(candidates(out, season, today))
     now = pd.Timestamp.now(tz="UTC")
     cols = ["game_id", "date", "start_et", "team", "opp", "neutral", "spread", "take_down_to", "units",
-            "edge", "pred_margin", "market_margin", "min_games", "ny_school", "rule", "tracked_fav",
+            "edge", "pred_margin", "market_margin", "min_games", "ny_school", "rule", "near", "tracked_fav",
             "flagged_utc", "flagged_spread", "odds_as_of"]
     g = g.sort_values("start_utc")
     g[cols].to_csv(LIVE / "plays.csv", index=False, float_format="%.2f")
@@ -137,22 +142,41 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
              "fast (about half the line value is gone 12 hours later), so bet soon after the alert.", "",
              "## Current plays", ""]
     lines += table(g[g.rule])
+    lines += ["## Close: check other books", "",
+              f"DraftKings is {NEAR_PTS:g}-{RULE_PTS:g} pts off the model. A play at 1 unit if another NY book "
+              "has the **Need** line or better.", ""]
+    near = g[g.near]
+    if len(near):
+        lines += ["| Tip (ET) | Team | DraftKings now | Need | Model edge at DraftKings |", "| --- | --- | --- | --- | --- |"]
+        for r in near.itertuples():
+            site = " (neutral)" if r.neutral else (" (home)" if r.side > 0 else " (away)")
+            ny = " **NY school: not bettable in NY**" if r.ny_school else ""
+            lines.append(f"| {r.start_et} | **{r.team}**{site} vs {r.opp}{ny} | {_spread(r.spread)} | "
+                         f"{_spread(r.take_down_to)} or better | {r.edge:.1f} |")
+        lines.append("")
+    else:
+        lines += ["_None right now._", ""]
     lines += ["## Tracked, not played: favorite side, same filters", "",
               "Favorite-side flags lost this season but were positive in 2020-26; listed for the record.", ""]
     lines += table(g[g.tracked_fav], with_units=False)
     alerted = _alerted()
+    alerted = alerted[alerted.kind == "play"]
     gone = alerted[~alerted.game_id.isin(g[g.rule].game_id) & (pd.to_datetime(alerted.start_utc, utc=True) > now)]
     if len(gone):
         lines += ["## Alerted earlier, no longer at 5+ (line moved or model changed)", ""]
         lines += [f"- {r.text}" for r in gone.itertuples()] + [""]
     (LIVE / "plays.md").write_text("\n".join(lines))
-    _alert(g[g.rule & ~g.ny_school], out)
+    _alert(g[(g.rule | g.near) & ~g.ny_school], out)
     return g
 
 
 def _alerted() -> pd.DataFrame:
     f = LIVE / "plays_alerted.csv"
-    return pd.read_csv(f) if f.exists() else pd.DataFrame(columns=["game_id", "alerted_utc", "start_utc", "text"])
+    a = pd.read_csv(f) if f.exists() else pd.DataFrame(columns=["game_id", "kind", "alerted_utc", "start_utc", "text"])
+    if "kind" not in a:
+        a["kind"] = "play"                     # rows written before near-play alerts existed
+    a["kind"] = a.kind.fillna("play")
+    return a
 
 
 PLAYS_URL = "https://github.com/kjgruber47/cbb-model/blob/main/data/live/plays.md"
@@ -181,22 +205,38 @@ def ntfy(title: str, message: str, priority: str = "high", tags: str = "basketba
 
 
 def _alert(plays: pd.DataFrame, out: pd.DataFrame) -> None:
-    """One ntfy push per new play; a play is remembered only once its push went through."""
+    """One ntfy push per new play, and one per new near play ("check other books"); a near play
+    that later reaches RULE_PTS at DraftKings gets the regular play alert too. Each is
+    remembered only once its push went through."""
     if not os.environ.get("CBB_NTFY_TOPIC"):
         return
     done = _alerted()
-    new = plays[~plays.game_id.isin(done.game_id)]
+    sent = set(zip(done.game_id, done.kind))
     starts = out.set_index("game_id").start_utc
     rows = []
-    for r in new.itertuples():
+    for r in plays.itertuples():
+        kind = "near" if r.near else "play"
+        if (r.game_id, kind) in sent or (kind == "near" and (r.game_id, "play") in sent):
+            continue
         site = "neutral" if r.neutral else ("home" if r.side > 0 else "away")
-        title = f"CBB play: {r.team} {_spread(r.spread)}"
-        text = (f"{r.team} {_spread(r.spread)} ({site}) vs {r.opp}, tip {r.start_et} ET: "
-                f"{r.units:g}u, take it down to {_spread(r.take_down_to)} (model edge {r.edge:.1f})")
-        body = (f"{r.units:g}u · take it down to {_spread(r.take_down_to)}\n"
-                f"vs {r.opp} ({site}) · tip {r.start_et} ET\nModel edge {r.edge:.1f} pts at DraftKings {_spread(r.spread)}")
-        if ntfy(title, body):
-            rows.append({"game_id": r.game_id, "alerted_utc": pd.Timestamp.now(tz="UTC").isoformat(),
+        if kind == "play":
+            title = f"CBB play: {r.team} {_spread(r.spread)}"
+            text = (f"{r.team} {_spread(r.spread)} ({site}) vs {r.opp}, tip {r.start_et} ET: "
+                    f"{r.units:g}u, take it down to {_spread(r.take_down_to)} (model edge {r.edge:.1f})")
+            body = (f"{r.units:g}u · take it down to {_spread(r.take_down_to)}\n"
+                    f"vs {r.opp} ({site}) · tip {r.start_et} ET\n"
+                    f"Model edge {r.edge:.1f} pts at DraftKings {_spread(r.spread)}")
+            prio = "high"
+        else:
+            title = f"Check other books: {r.team} {_spread(r.take_down_to)} or better"
+            text = (f"{r.team} ({site}) vs {r.opp}, tip {r.start_et} ET: DraftKings {_spread(r.spread)} "
+                    f"(edge {r.edge:.1f}); a 1u play at {_spread(r.take_down_to)} or better elsewhere")
+            body = (f"DraftKings {_spread(r.spread)} is {r.edge:.1f} pts off the model.\n"
+                    f"1u if FanDuel, BetMGM or another NY book has {_spread(r.take_down_to)} or better.\n"
+                    f"vs {r.opp} ({site}) · tip {r.start_et} ET")
+            prio = "default"
+        if ntfy(title, body, priority=prio):
+            rows.append({"game_id": r.game_id, "kind": kind, "alerted_utc": pd.Timestamp.now(tz="UTC").isoformat(),
                          "start_utc": starts.get(r.game_id), "text": text})
     if rows:
         pd.concat([done, pd.DataFrame(rows)], ignore_index=True).to_csv(LIVE / "plays_alerted.csv", index=False)

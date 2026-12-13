@@ -44,6 +44,9 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 - Play alerts: `cbb.predict.plays` pushes each new rule play once via ntfy (Kyle already uses
   ntfy). Channel = repo secret `CBB_NTFY_TOPIC` (never print or commit it; unset = no alerts);
   optional var `CBB_NTFY_SERVER`, secret `CBB_NTFY_TOKEN`. Manual "Test play alert" workflow.
+  Near plays (Dec 12): DraftKings 4.5-5 off the model (NEAR_PTS) get a "check other books" push
+  with the line needed elsewhere, since the live feed has only DraftKings. Kyle's bet log counts
+  every bet he makes together (live, any book, off-rule): no separate grading there.
   Kyle bets by hand (Dec 11, play money): books bar automated betting. His bets go in the Claude
   Sheet "CBB bet log" (https://claude.ai/artifact/AKQKw4WesnyNtoW6FypmuF), not in the repo.
 - Claude's cloud workspace can only reach GitHub (sportsdataverse releases and this repo), so
