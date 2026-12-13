@@ -10,19 +10,19 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-13 | Sun 5:00 PM | UT Arlington | Arkansas | +19.6 | +24.5 | +23.5 | -4.9 |  |
 | 12-13 | Sun 2:00 PM | Alabama A&M | Georgia | +25.3 | +29.5 | +26.5 | -4.2 | yes |
+| 12-14 | Mon 10:00 PM | Northern Colorado | Stanford | +18.4 | +22.5 | +22.5 | -4.1 |  |
 | 12-13 | Sun 1:00 PM | Navy | West Florida | +8.5 | +4.5 | +5.5 | +4.0 |  |
+| 12-14 | Mon 10:00 PM | Arizona State | Oregon State | +1.9 | -1.5 | -1.5 | +3.4 |  |
 | 12-13 | Sun 1:00 PM | East Carolina | App State | +7.7 | +4.5 | +5.5 | +3.2 |  |
 | 12-13 | Sun 5:00 PM | Pepperdine | Sacramento State | -0.4 | -3.5 | -4.5 | +3.1 | yes |
+| 12-14 | Mon 7:30 PM | Charleston | Belmont | +4.2 | +1.5 | +1.5 | +2.7 |  |
 | 12-13 | Sun 3:00 PM | Coppin State | West Virginia | +35.9 | +38.5 | +39.5 | -2.6 |  |
 | 12-13 | Sun 4:00 PM | Northeastern | Vermont | +1.3 | +3.5 | +3.5 | -2.2 |  |
+| 12-14 | Mon 8:30 PM | Winthrop | Wyoming | +22.5 | +20.5 | +20.5 | +2.0 |  |
 | 12-13 | Sun 4:00 PM | Drexel | NJIT | -6.5 | -4.5 | -3.5 | -2.0 |  |
 | 12-13 | Sun 4:30 PM | Texas State | North Texas (N) | -5.4 | -3.5 | -1.5 | -1.9 |  |
 | 12-13 | Sun 4:00 PM | Alabama State | Auburn | +34.6 | +36.5 | +35.5 | -1.9 | yes |
 | 12-13 | Sun 2:00 PM | American University | Maryland Eastern Shore | -10.7 | -12.5 | -13.5 | +1.8 |  |
-| 12-13 | Sun 3:30 PM | LSU | Houston (N) | +12.2 | +10.5 | +11.5 | +1.7 |  |
-| 12-14 | Mon 7:00 PM | Northwestern State | UT Martin | +8.9 | +10.5 | +10.5 | -1.6 |  |
-| 12-13 | Sun 4:00 PM | Eastern Washington | Portland | +5.0 | +3.5 | +4.5 | +1.5 |  |
-| 12-13 | Sun 5:00 PM | Central Connecticut | Loyola Maryland | -1.1 | -2.5 | -1.5 | +1.4 |  |
 
 ## Top 25 by rating
 
