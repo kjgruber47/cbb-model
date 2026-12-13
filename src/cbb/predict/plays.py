@@ -80,12 +80,38 @@ def candidates(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
     # Worst spread still worth betting: edge stays at RULE_PTS (rounded to a half point).
     g["take_down_to"] = [math.ceil((RULE_PTS - m) * 2) / 2 for m in team_margin]
     g["units"] = g.edge.map(stake)
+    # Context: our team's spread at DraftKings' opener, and the move since (+ = we now get more
+    # points than the opener: the line moved against the model), and hours to tip.
+    g["open_spread"] = np.where(g.side > 0, -g.open_margin, g.open_margin) if "open_margin" in g else np.nan
+    g["move"] = g.spread - g.open_spread
+    g["hours_to_tip"] = (pd.to_datetime(g.start_utc, utc=True) - now).dt.total_seconds() / 3600
     seasoned = g.min_games >= RULE_MIN_GAMES
     full = g.edge >= RULE_PTS
     g["rule"] = g.dog & seasoned & full
     g["near"] = g.dog & seasoned & ~full          # needs the line in take_down_to, at another book
     g["tracked_fav"] = ~g.dog & seasoned & full
     return g
+
+
+# What the context means, from rule plays Nov 6 - Dec 11 (in-sample, ~80 plays; with edge size
+# held fixed the movement effect is not yet significant, timing borderline): line value at the
+# opener +2.5 pts vs +1.1 once the line had moved against the model; flagged 18+ h before tip
+# +2.3 vs about +1.0 later. Context only: stakes don't change (a possible later step).
+def context(r) -> str:
+    bits = []
+    if pd.isna(r.open_spread):
+        bits.append("Opener not seen")
+    elif abs(r.move) < 0.25:
+        bits.append(f"At DraftKings' opener ({_spread(r.open_spread)}): strongest spot so far")
+    elif r.move > 0:
+        bits.append(f"Opened {_spread(r.open_spread)}, now {_spread(r.spread)}: moved {r.move:g} pts against the model "
+                    "(weaker spot so far)")
+    else:
+        bits.append(f"Opened {_spread(r.open_spread)}, now {_spread(r.spread)}: moved {-r.move:g} pts toward the model already")
+    h = r.hours_to_tip
+    when = f"{int(h)}h {int((h % 1) * 60):02d}m" if h < 48 else f"{h / 24:.1f} days"
+    bits.append(f"Tip in {when}" + (" (late flag: weaker so far)" if h < 18 else ""))
+    return ". ".join(bits)
 
 
 def first_flagged(g: pd.DataFrame) -> pd.DataFrame:
@@ -106,6 +132,14 @@ def first_flagged(g: pd.DataFrame) -> pd.DataFrame:
     return g
 
 
+def _since(r) -> str:
+    if pd.isna(r.open_spread):
+        return "opener not seen"
+    if abs(r.move) < 0.25:
+        return f"at opener {_spread(r.open_spread)}"
+    return f"opened {_spread(r.open_spread)}, {abs(r.move):g} " + ("against model" if r.move > 0 else "toward model")
+
+
 def _et(ts) -> str:
     return "" if pd.isna(ts) else pd.Timestamp(ts).tz_convert("America/New_York").strftime("%a %-I:%M %p")
 
@@ -122,8 +156,8 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
     def table(x, with_units=True):
         if not len(x):
             return ["_None right now._", ""]
-        head = "| Tip (ET) | Bet | DraftKings now | Take it down to | Units | Model edge | Flagged | Line then |"
-        rows = [head, "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+        head = "| Tip (ET) | Bet | DraftKings now | Take it down to | Units | Model edge | Since open | Flagged | Line then |"
+        rows = [head, "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
         for r in x.itertuples():
             site = " (neutral)" if r.neutral else (" (home)" if r.side > 0 else " (away)")
             ny = " **NY school: not bettable in NY**" if r.ny_school else ""
@@ -131,7 +165,7 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
             units = f"{r.units:g}" if with_units else "-"
             rows.append(f"| {r.start_et} | **{r.team} {_spread(r.spread)}**{site} vs {r.opp}{ny} | "
                         f"{_spread(r.spread)} | {_spread(r.take_down_to)} | {units} | {r.edge:.1f} | "
-                        f"{_et(r.flagged_utc)} | {then} |")
+                        f"{_since(r)} | {_et(r.flagged_utc)} | {then} |")
         return rows + [""]
 
     lines = [f"# Plays (updated {_et(now)} ET)", "",
@@ -139,7 +173,10 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
              "4+ games played. Bet at your best available NY book. **Take it down to**: the worst spread "
              "still worth betting (model edge stays 5+). Units by the edge at the line you get: "
              "1 at 5-6 pts, 1.5 at 6-8, 2 at 8+. Most plays appear 6 pm - midnight ET; the edge fades "
-             "fast (about half the line value is gone 12 hours later), so bet soon after the alert.", "",
+             "fast (about half the line value is gone 12 hours later), so bet soon after the alert. "
+             "**Since open**: plays at DraftKings' opener have done best so far (+2.5 pts line value vs "
+             "+1.1 once the line moved against the model), as have flags 18+ h before tip; in-sample and "
+             "not yet separate from edge size, so stakes don't change.", "",
              "## Current plays", ""]
     lines += table(g[g.rule])
     lines += ["## Close: check other books", "",
@@ -147,12 +184,12 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
               "has the **Need** line or better.", ""]
     near = g[g.near]
     if len(near):
-        lines += ["| Tip (ET) | Team | DraftKings now | Need | Model edge at DraftKings |", "| --- | --- | --- | --- | --- |"]
+        lines += ["| Tip (ET) | Team | DraftKings now | Need | Model edge at DraftKings | Since open |", "| --- | --- | --- | --- | --- | --- |"]
         for r in near.itertuples():
             site = " (neutral)" if r.neutral else (" (home)" if r.side > 0 else " (away)")
             ny = " **NY school: not bettable in NY**" if r.ny_school else ""
             lines.append(f"| {r.start_et} | **{r.team}**{site} vs {r.opp}{ny} | {_spread(r.spread)} | "
-                         f"{_spread(r.take_down_to)} or better | {r.edge:.1f} |")
+                         f"{_spread(r.take_down_to)} or better | {r.edge:.1f} | {_since(r)} |")
         lines.append("")
     else:
         lines += ["_None right now._", ""]
@@ -225,7 +262,7 @@ def _alert(plays: pd.DataFrame, out: pd.DataFrame) -> None:
                     f"{r.units:g}u, take it down to {_spread(r.take_down_to)} (model edge {r.edge:.1f})")
             body = (f"{r.units:g}u · take it down to {_spread(r.take_down_to)}\n"
                     f"vs {r.opp} ({site}) · tip {r.start_et} ET\n"
-                    f"Model edge {r.edge:.1f} pts at DraftKings {_spread(r.spread)}")
+                    f"Model edge {r.edge:.1f} pts at DraftKings {_spread(r.spread)}\n{context(r)}")
             prio = "high"
         else:
             title = f"Check other books: {r.team} {_spread(r.take_down_to)} or better"
@@ -233,7 +270,7 @@ def _alert(plays: pd.DataFrame, out: pd.DataFrame) -> None:
                     f"(edge {r.edge:.1f}); a 1u play at {_spread(r.take_down_to)} or better elsewhere")
             body = (f"DraftKings {_spread(r.spread)} is {r.edge:.1f} pts off the model.\n"
                     f"1u if FanDuel, BetMGM or another NY book has {_spread(r.take_down_to)} or better.\n"
-                    f"vs {r.opp} ({site}) · tip {r.start_et} ET")
+                    f"vs {r.opp} ({site}) · tip {r.start_et} ET\n{context(r)}")
             prio = "default"
         if ntfy(title, body, priority=prio):
             rows.append({"game_id": r.game_id, "kind": kind, "alerted_utc": pd.Timestamp.now(tz="UTC").isoformat(),

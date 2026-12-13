@@ -47,6 +47,10 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   Near plays (Dec 12): DraftKings 4.5-5 off the model (NEAR_PTS) get a "check other books" push
   with the line needed elsewhere, since the live feed has only DraftKings. Kyle's bet log counts
   every bet he makes together (live, any book, off-rule): no separate grading there.
+  Alerts and plays.md carry context (Dec 12): DraftKings opener and the move since, hours to tip.
+  In-sample (rule plays, Nov 6 - Dec 11): at the opener +2.54 pts line value (n=41) vs ~+1.1 once
+  moved against the model (n=42); flagged 18+ h before tip +2.25 vs ~+1.0 later. With edge held
+  fixed: movement t~0.9, hours t~2.0. Stake adjustment for these is a FUTURE idea (Kyle, Dec 12).
   Kyle bets by hand (Dec 11, play money): books bar automated betting. His bets go in the Claude
   Sheet "CBB bet log" (https://claude.ai/artifact/AKQKw4WesnyNtoW6FypmuF), not in the repo.
 - Claude's cloud workspace can only reach GitHub (sportsdataverse releases and this repo), so
