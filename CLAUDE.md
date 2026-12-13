@@ -124,6 +124,18 @@ same games, and by month: November is where the market is weakest and the model 
 - Staking (Dec 11): 1u at 5-6 pts, 1.5u at 6-8, 2u at 8+. A Kelly sizer fit on 2024-26 did worse
   live (it backed favorites, which flipped this season). Timing: plays mostly appear 6 pm -
   midnight ET; line value left if bet 0/1/3/6/12 h after the flag: +1.8/+1.5/+1.3/+1.1/+0.8.
+- Improvement checks (Dec 12, live Nov 6 - Dec 11 unless noted):
+  - Player availability is NOT the gap now: with a 24+ mpg player out (box scores), the model's
+    extra error vs the DraftKings close is +0.05 pts/game vs +0.40 with nobody out; plays whose
+    line moved against the model had our side missing a regular 20% vs 18% otherwise; the close
+    moves only ~0.4 pts per 30 min of home absence. (24+ mpg, 3+ prior games, from player box.)
+  - Big lines: on 16+ pt closes the model is ~1.0 pt less extreme than the close and the close is
+    right, but rule plays on +16 or bigger dogs have the best line value (n=28, 18-10, +3.07):
+    DraftKings opens big lines too far and they come back. Don't 'fix' compression blindly.
+  - Model's extra error vs the close: Nov +0.41, Dec +0.13 pts/game.
+  - Conference play (Jan-Mar): rule plays get rare (2024-26 ESPN openers ~5/season; tracker
+    2020-26 ~9/season) but line value holds or improves (+2.48, n=15; +1.59, n=62).
+  - Don't change the model during the forward test: it would invalidate the test.
 - Caveats: backtest roster membership comes from that season's box scores (worth <= ~1 pt);
   model-refit timing vs when openers post (<= ~1 pt); the roster design and the 4-point
   threshold were chosen with test seasons visible. The tracker's opening-line book and time
