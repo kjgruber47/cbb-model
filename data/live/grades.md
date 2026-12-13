@@ -36,6 +36,7 @@ Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings l
 | All 4+ flags | 365 | 192-173 (52.6%) | +0.78 | 52.6% |
 | Underdog, 4+ pts (first candidate) | 238 | 129-109 (54.2%) | +1.06 | 53.6% |
 | Favorite, 4+ pts | 127 | 63-64 (49.6%) | +0.24 | 50.8% |
+| Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 7 | 2-5 (28.6%) | +0.43 | 51.4% |
 | Rule, 2026-11 | 53 | 29-24 (54.7%) | +1.94 | 56.5% |
 | Rule, 2026-12 | 23 | 18-5 (78.3%) | +1.52 | 55.1% |
 

@@ -1,2 +1,1 @@
-game_id,date,start_et,team,opp,neutral,spread,take_down_to,units,edge,pred_margin,market_margin,min_games,ny_school,rule,near,tracked_fav,flagged_utc,flagged_spread,odds_as_of
-401911462,2026-12-12,Sat 10:00 PM,Sam Houston,Nevada,False,15.50,16.00,0.00,4.98,10.52,15.50,10,False,False,True,False,,,2026-12-13T02:58:16Z
+game_id,date,start_et,team,opp,neutral,spread,take_down_to,units,edge,pred_margin,market_margin,others,min_games,ny_school,rule,near,tracked_fav,flagged_utc,flagged_spread,odds_as_of
