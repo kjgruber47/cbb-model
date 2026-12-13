@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-13 | Sun 4:00 PM | Eastern Washington | Portland | +5.0 | +3.5 | +4.5 | +1.5 |  |
 | 12-13 | Sun 5:00 PM | North Dakota State | Illinois State | +14.8 | +13.5 | +11.5 | +1.3 |  |
 | 12-13 | Sun 6:00 PM | North Carolina Central | Iowa State | +39.2 | +40.5 | +40.5 | -1.3 |  |
-| 12-13 | Sun 3:00 PM | Abilene Christian | Utah | +11.5 | +12.5 | +11.5 | -1.0 | yes |
+| 12-13 | Sun 7:00 PM | Loyola Marymount | McNeese (N) | +3.3 | +4.5 | +2.5 | -1.2 | yes |
 
 ## Top 25 by rating
 
