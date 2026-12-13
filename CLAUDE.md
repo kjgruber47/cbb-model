@@ -159,6 +159,17 @@ same games, and by month: November is where the market is weakest and the model 
   next season at only ~0.2-0.45x; the close prices ~half of that. Applied out of sample (k fit
   2020-23, tested 2024-26): MAE 9.049 -> 9.047, gap to close +0.165 -> +0.163, rule plays vs ESPN
   openers +1.52 -> +1.49 line value. Keep the single home-court value.
+- Schedule spots (Dec 13; schedules 2014-26, D-I vs D-I; script logic: rest = days since last
+  game, back-to-back = 1 day, travel = away team's home-state centroid to venue state):
+  - Back-to-backs are under-priced. Result minus close, per one-sided back-to-back: -1.3/+1.4 pts
+    (t~3.5-4, n=62k); the model misses ~2.5-2.8 (it has no rest term); the close moves ~1.06.
+  - As a bet (exactly one team played the day before, take the rested team): 730-653 vs close
+    (52.8%), 2014-26. Almost all of it is conference tournaments (97% neutral, Jan-Mar 'conference'
+    rows): 570-493 (53.6%), ~83/season; vs openers 55.4% (n=789) with the line moving +0.67 toward
+    the rested team. Nov-Dec tournaments: 50.5% (n=310). By season 44-64%: noisy, marginal.
+  - Travel under-priced ~0.4 pts per 1,000 miles (t~4); altitude +0.5 (t~1.8): small.
+  - Candidates for after the forward test: a rest/back-to-back term in the model (matters most in
+    March), and a conference-tournament rest angle tracked live in March 2027.
 - Caveats: backtest roster membership comes from that season's box scores (worth <= ~1 pt);
   model-refit timing vs when openers post (<= ~1 pt); the roster design and the 4-point
   threshold were chosen with test seasons visible. The tracker's opening-line book and time
