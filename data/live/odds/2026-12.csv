@@ -29273,3 +29273,4 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-13T20:02:47Z,401920873,2026-12-13,2026-12-13T21:00Z,STATUS_SCHEDULED,False,2885,NJIT Highlanders,2182,Drexel Dragons,0,0,scoreboard,100,DraftKings,close,4.5,134.5,146.0,-177.0,-118.0,-102.0,-109.0,-110.0,DREX -4.5
 2026-12-13T20:02:47Z,401920873,2026-12-13,2026-12-13T21:00Z,STATUS_SCHEDULED,False,2885,NJIT Highlanders,2182,Drexel Dragons,0,0,core,100,DraftKings,current,4.5,134.5,146,-177,-118.0,-102.0,-109.0,-110.0,DREX -4.5
 2026-12-13T20:02:47Z,401920729,2026-12-13,2026-12-13T23:00Z,STATUS_SCHEDULED,False,2294,Iowa Hawkeyes,2710,Western Illinois Leathernecks,0,0,core,100,DraftKings,current,-31.5,132.5,,,-112.0,-108.0,-109.0,-111.0,IOWA -31.5
+2026-12-13T20:04:15Z,401921136,2026-12-13,2026-12-13T19:00Z,STATUS_HALFTIME,True,2641,Texas Tech Red Raiders,30,USC Trojans,34,36,core,200,DraftKings - Live Odds,current,-2.5,146.5,-154,118,-111.0,-117.0,-112.0,-116.0,TTU -2.5
