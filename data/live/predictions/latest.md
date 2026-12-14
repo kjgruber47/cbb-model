@@ -1,4 +1,4 @@
-# Predictions for Sunday, December 13, 2026
+# Predictions for Monday, December 14, 2026
 
 Ratings fit on 1832 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -9,20 +9,16 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-14 | Mon 7:30 PM | Charleston | Belmont | +4.2 | -1.5 | +1.5 | +5.7 |  |
-| 12-13 | Sun 5:00 PM | UT Arlington | Arkansas | +19.6 | +24.5 | +23.5 | -4.9 |  |
-| 12-13 | Sun 2:00 PM | Alabama A&M | Georgia | +25.3 | +29.5 | +26.5 | -4.2 | yes |
 | 12-14 | Mon 10:00 PM | Northern Colorado | Stanford | +18.4 | +22.5 | +22.5 | -4.1 |  |
-| 12-13 | Sun 1:00 PM | Navy | West Florida | +8.5 | +4.5 | +5.5 | +4.0 |  |
-| 12-13 | Sun 1:00 PM | East Carolina | App State | +7.7 | +4.5 | +5.5 | +3.2 |  |
-| 12-13 | Sun 5:00 PM | Pepperdine | Sacramento State | -0.4 | -3.5 | -4.5 | +3.1 | yes |
-| 12-13 | Sun 3:00 PM | Coppin State | West Virginia | +35.9 | +38.5 | +39.5 | -2.6 |  |
-| 12-13 | Sun 4:00 PM | Northeastern | Vermont | +1.3 | +3.5 | +3.5 | -2.2 |  |
 | 12-14 | Mon 7:00 PM | Towson | Howard | +0.5 | -1.5 | -1.5 | +2.0 |  |
-| 12-13 | Sun 4:00 PM | Drexel | NJIT | -6.5 | -4.5 | -3.5 | -2.0 |  |
-| 12-13 | Sun 4:30 PM | Texas State | North Texas (N) | -5.4 | -3.5 | -1.5 | -1.9 |  |
-| 12-13 | Sun 4:00 PM | Alabama State | Auburn | +34.6 | +36.5 | +35.5 | -1.9 | yes |
-| 12-13 | Sun 2:00 PM | American University | Maryland Eastern Shore | -10.7 | -12.5 | -13.5 | +1.8 |  |
-| 12-13 | Sun 3:30 PM | LSU | Houston (N) | +12.2 | +10.5 | +11.5 | +1.7 |  |
+| 12-14 | Mon 7:00 PM | Stetson | Cincinnati | +32.0 | +30.5 | +30.5 | +1.5 | yes |
+| 12-14 | Mon 8:30 PM | Winthrop | Wyoming | +22.5 | +21.5 | +20.5 | +1.0 |  |
+| 12-14 | Mon 7:00 PM | Northwestern State | UT Martin | +8.9 | +9.5 | +10.5 | -0.6 |  |
+| 12-14 | Mon 9:00 PM | Santa Clara | McNeese (N) | -4.9 | -4.5 | -4.5 | -0.4 | yes |
+| 12-14 | Mon 10:00 PM | Arizona State | Oregon State | +1.9 | +1.5 | -1.5 | +0.4 |  |
+| 12-14 | Mon 9:00 PM | California Baptist | UC Davis | +3.8 | +3.5 | +1.5 | +0.3 |  |
+| 12-14 | Mon 9:00 PM | Denver | Utah Tech | +1.4 | +1.5 | +2.5 | -0.1 |  |
+| 12-14 | Mon 11:00 AM | Queens University | Sacred Heart | -5.5 | -5.5 | -4.5 | -0.0 |  |
 
 ## Top 25 by rating
 
@@ -49,7 +45,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 19 | Cincinnati | +23.4 | +13.6 | +9.8 | 67.2 | 10 |
 | 20 | Virginia | +23.0 | +13.6 | +9.4 | 67.9 | 11 |
 | 21 | Marquette | +22.8 | +10.3 | +12.6 | 66.4 | 12 |
-| 22 | BYU | +22.4 | +14.9 | +7.4 | 70.5 | 11 |
+| 22 | BYU | +22.3 | +14.9 | +7.4 | 70.5 | 11 |
 | 23 | Louisville | +22.3 | +15.3 | +7.0 | 68.7 | 11 |
 | 24 | Michigan State | +21.9 | +12.3 | +9.6 | 67.4 | 11 |
 | 25 | Ole Miss | +21.8 | +8.6 | +13.3 | 68.1 | 10 |
