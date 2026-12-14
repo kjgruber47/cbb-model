@@ -8,8 +8,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-15 | Tue 8:45 PM | Sam Houston | Omaha | -9.3 | -3.5 | -3.5 | -5.8 |  |
 | 12-14 | Mon 7:30 PM | Charleston | Belmont | +4.2 | -1.5 | +1.5 | +5.7 |  |
+| 12-15 | Tue 8:45 PM | Sam Houston | Omaha | -9.3 | -4.5 | -3.5 | -4.8 |  |
 | 12-15 | Tue 7:30 PM | Mississippi Valley State | Mississippi State | +27.8 | +32.5 | +32.5 | -4.7 |  |
 | 12-15 | Tue 5:00 PM | Siena | Monmouth | -1.8 | -6.5 | -6.5 | +4.7 |  |
 | 12-15 | Tue 9:00 PM | Mercer | New Mexico | +19.0 | +23.5 | +23.5 | -4.5 |  |
