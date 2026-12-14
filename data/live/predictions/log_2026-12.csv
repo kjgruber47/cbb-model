@@ -6567,3 +6567,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-14T21:11:29Z,401917575,2026-12-15,Pacific,New Mexico State,False,0.06,135.12,-1.50,134.50,1.50,134.50,DraftKings,2026-12-14T21:10:57Z
 2026-12-14T21:11:29Z,401928798,2026-12-15,Sam Houston,Omaha,False,-9.27,151.11,-3.50,150.50,-3.50,149.50,DraftKings,2026-12-14T21:10:57Z
 2026-12-14T21:11:29Z,401918080,2026-12-15,Clemson,South Carolina,False,3.55,136.55,4.50,134.50,4.50,136.50,DraftKings,2026-12-14T21:10:57Z
+2026-12-14T21:13:09Z,401917573,2026-12-14,Santa Clara,McNeese,True,-3.72,155.62,-3.50,152.50,-4.50,153.50,DraftKings,2026-12-14T21:12:20Z
