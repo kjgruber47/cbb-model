@@ -54,11 +54,11 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-16,Wed 6:30 PM,Akron,Buffalo,False,-3.07,,,,,142.04,,,,66.27,0.39,,8,7,True,,,401911053,2084,2006,2026-12-16T23:30Z
 2026-12-16,Wed 6:30 PM,Sacred Heart,Georgetown,False,22.53,,,,,163.19,,,,68.82,0.98,,11,9,False,,,401909521,46,2529,2026-12-16T23:30Z
 2026-12-16,Wed 7:00 PM,Alcorn State,Miami,False,48.77,,,,,154.89,,,,74.08,1.00,,12,11,False,,,401921725,2390,2016,2026-12-17T00:00Z
+2026-12-16,Wed 7:00 PM,Northern Arizona,West Virginia,False,25.93,,,,,138.36,,,,60.91,0.99,,11,8,False,,,401921770,277,2464,2026-12-17T00:00Z
 2026-12-16,Wed 7:00 PM,Oakland,Toledo,False,10.01,,,,,154.49,,,,69.35,0.82,,11,12,False,,,401928816,2649,2473,2026-12-17T00:00Z
 2026-12-16,Wed 7:00 PM,Alabama State,West Florida,False,9.61,,,,,145.74,,,,67.89,0.81,,9,8,False,,,401922256,2697,2011,2026-12-17T00:00Z
 2026-12-16,Wed 7:00 PM,Stetson,Wright State,False,17.94,,,,,149.62,,,,66.36,0.95,,9,7,True,,,401922243,2750,56,2026-12-17T00:00Z
 2026-12-16,Wed 7:00 PM,UNC Asheville,Queens University,False,8.11,,,,,164.07,,,,70.80,0.77,,12,10,False,,,401922236,2511,2427,2026-12-17T00:00Z
-2026-12-16,Wed 7:00 PM,Northern Arizona,West Virginia,False,25.93,,,,,138.36,,,,60.91,0.99,,11,8,False,,,401921770,277,2464,2026-12-17T00:00Z
 2026-12-16,Wed 7:00 PM,Florida International,UCF,False,18.81,,,,,167.92,,,,74.64,0.96,,11,9,False,,,401921758,2116,2229,2026-12-17T00:00Z
 2026-12-16,Wed 7:00 PM,Longwood,Elon,False,7.66,,,,,152.89,,,,69.62,0.76,,10,10,False,,,401921145,2210,2344,2026-12-17T00:00Z
 2026-12-16,Wed 7:00 PM,Maryland Eastern Shore,Saint Joseph's,False,22.37,,,,,129.76,,,,66.40,0.98,,9,12,False,,,401920199,2603,2379,2026-12-17T00:00Z
@@ -86,6 +86,6 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-16,Wed 8:30 PM,Texas Southern,Minnesota,False,28.87,,,,,145.66,,,,67.72,1.00,,11,9,False,,,401916310,135,2640,2026-12-17T01:30Z
 2026-12-16,Wed 8:30 PM,Louisiana Tech,Troy,False,1.89,,,,,134.61,,,,63.70,0.57,,10,10,False,,,401911950,2653,2348,2026-12-17T01:30Z
 2026-12-16,Wed 9:00 PM,Memphis,Texas,False,14.37,,,,,159.38,,,,72.39,0.90,,11,11,False,,,401906873,251,235,2026-12-17T02:00Z
-2026-12-16,Wed 9:00 PM,Long Island University,Louisville,False,32.51,,,,,152.63,,,,70.34,1.00,,11,12,False,,,401918953,97,112358,2026-12-17T02:00Z
 2026-12-16,Wed 9:00 PM,Utah Valley,Boise State,False,13.31,,,,,161.16,,,,73.99,0.89,,10,9,False,,,401920437,68,3084,2026-12-17T02:00Z
+2026-12-16,Wed 9:00 PM,Long Island University,Louisville,False,32.51,,,,,152.63,,,,70.34,1.00,,11,12,False,,,401918953,97,112358,2026-12-17T02:00Z
 2026-12-16,Wed 9:00 PM,Portland,Utah,False,9.52,,,,,146.49,,,,68.50,0.81,,10,10,False,,,401917576,254,2501,2026-12-17T02:00Z
