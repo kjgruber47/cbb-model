@@ -9,7 +9,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-14 | Mon 7:30 PM | Charleston | Belmont | +4.2 | -1.5 | +1.5 | +5.7 |  |
-| 12-14 | Mon 10:00 PM | Northern Colorado | Stanford | +18.4 | +22.5 | +22.5 | -4.1 |  |
+| 12-14 | Mon 10:00 PM | Northern Colorado | Stanford | +18.4 | +21.5 | +22.5 | -3.1 |  |
 | 12-14 | Mon 7:00 PM | Towson | Howard | +0.5 | -1.5 | -1.5 | +2.0 |  |
 | 12-14 | Mon 7:00 PM | Stetson | Cincinnati | +32.0 | +30.5 | +30.5 | +1.5 | yes |
 | 12-14 | Mon 8:30 PM | Winthrop | Wyoming | +22.5 | +21.5 | +20.5 | +1.0 |  |
