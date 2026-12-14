@@ -1,5 +1,5 @@
 date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id,start_utc
-2026-12-14,Mon 10:00 PM,Arizona State,Oregon State,False,1.82,1.50,-1.50,0.32,3.32,155.37,154.50,151.50,0.87,68.61,0.57,0.51,11,10,False,DraftKings,2026-12-14T17:10:58Z,401921737,204,9,2026-12-15T03:00Z
+2026-12-14,Mon 10:00 PM,Arizona State,Oregon State,False,1.82,1.50,-1.50,0.32,3.32,155.37,154.50,151.50,0.87,68.61,0.57,0.50,11,10,False,DraftKings,2026-12-14T17:40:57Z,401921737,204,9,2026-12-15T03:00Z
 2026-12-14,Mon 10:00 PM,Northern Colorado,Stanford,False,18.18,21.50,22.50,-3.32,-4.32,139.44,140.50,139.50,-1.06,67.66,0.95,0.95,11,8,False,DraftKings,2026-12-14T16:40:57Z,401921730,24,2458,2026-12-15T03:00Z
 2026-12-14,Mon 11:00 AM,Queens University,Sacred Heart,False,-5.58,-6.50,-4.50,0.92,-1.08,171.50,164.50,165.50,7.00,71.18,0.31,0.29,9,12,False,DraftKings,2026-12-14T16:40:57Z,401922235,2529,2511,2026-12-14T16:00Z
 2026-12-14,Mon 7:00 PM,Towson,Howard,False,0.40,-1.50,-1.50,1.90,1.90,134.27,136.50,137.50,-2.23,67.90,0.51,0.48,10,9,False,DraftKings,2026-12-14T16:40:57Z,401926860,47,119,2026-12-15T00:00Z
