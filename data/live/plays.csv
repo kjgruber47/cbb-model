@@ -1,2 +1,7 @@
 game_id,date,start_et,team,opp,neutral,spread,take_down_to,units,edge,pred_margin,market_margin,others,min_games,ny_school,rule,near,tracked_fav,flagged_utc,flagged_spread,odds_as_of
 401920764,2026-12-14,Mon 7:30 PM,Belmont,Charleston,False,1.50,1.00,1.00,5.67,4.17,-1.50,,11,False,True,False,False,2026-12-14 02:06:19+00:00,1.50,2026-12-14T20:10:58Z
+401924885,2026-12-15,Tue 5:00 PM,Monmouth,Siena,False,6.50,7.00,0.00,4.65,-1.85,-6.50,,11,True,False,True,False,,,2026-12-14T20:40:57Z
+401920689,2026-12-15,Tue 7:00 PM,Delaware State,UConn,False,42.50,42.50,1.00,5.46,37.04,42.50,,10,False,True,False,False,2026-12-14 20:41:30+00:00,42.50,2026-12-14T20:40:57Z
+401906798,2026-12-15,Tue 7:30 PM,Mississippi Valley State,Mississippi State,False,32.50,33.00,0.00,4.68,27.82,32.50,,9,False,False,True,False,,,2026-12-14T20:40:57Z
+401928798,2026-12-15,Tue 8:45 PM,Sam Houston,Omaha,False,-3.50,-4.00,1.00,5.77,-9.27,-3.50,,11,False,False,False,True,2026-12-14 20:41:30+00:00,-3.50,2026-12-14T20:40:57Z
+401924900,2026-12-15,Tue 9:00 PM,Mercer,New Mexico,False,23.50,24.00,0.00,4.55,18.95,23.50,,9,False,False,True,False,,,2026-12-14T20:40:57Z
