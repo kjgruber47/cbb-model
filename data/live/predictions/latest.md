@@ -13,12 +13,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-14 | Mon 7:00 PM | Stetson | Cincinnati | +32.0 | +29.5 | +30.5 | +2.5 | yes |
 | 12-14 | Mon 7:00 PM | Towson | Howard | +0.4 | -1.5 | -1.5 | +1.9 |  |
 | 12-14 | Mon 9:00 PM | California Baptist | UC Davis | +3.7 | +2.5 | +1.5 | +1.2 |  |
+| 12-14 | Mon 8:30 PM | Winthrop | Wyoming | +22.6 | +21.5 | +20.5 | +1.1 |  |
 | 12-14 | Mon 11:00 AM | Queens University | Sacred Heart | -5.6 | -6.5 | -4.5 | +0.9 |  |
 | 12-14 | Mon 7:00 PM | Northwestern State | UT Martin | +8.9 | +8.5 | +10.5 | +0.4 |  |
 | 12-14 | Mon 10:00 PM | Arizona State | Oregon State | +1.8 | +1.5 | -1.5 | +0.3 |  |
 | 12-14 | Mon 9:00 PM | Santa Clara | McNeese (N) | -3.7 | -3.5 | -4.5 | -0.2 |  |
 | 12-14 | Mon 9:00 PM | Denver | Utah Tech | +1.3 | +1.5 | +2.5 | -0.2 |  |
-| 12-14 | Mon 8:30 PM | Winthrop | Wyoming | +22.6 | +22.5 | +20.5 | +0.1 |  |
 
 ## Top 25 by rating
 
