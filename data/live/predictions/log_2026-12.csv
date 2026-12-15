@@ -6770,3 +6770,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-15T11:46:24Z,401921069,2026-12-16,San Francisco,Texas State,False,11.11,137.78,,,,,,
 2026-12-15T11:46:24Z,401916310,2026-12-16,Texas Southern,Minnesota,False,28.86,145.65,,,,,,
 2026-12-15T11:46:24Z,401920927,2026-12-17,Mount St. Mary's,Nebraska,False,37.24,144.06,,,,,,
+2026-12-15T12:16:24Z,401926110,2026-12-15,Northern Kentucky,East Tennessee State,False,8.10,145.43,7.50,144.50,6.50,147.50,DraftKings,2026-12-15T12:15:45Z
+2026-12-15T12:16:24Z,401926872,2026-12-15,Milwaukee,Little Rock,False,0.09,155.64,4.50,151.50,3.50,150.50,DraftKings,2026-12-15T12:15:45Z

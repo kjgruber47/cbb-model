@@ -11,9 +11,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-15 | Tue 7:00 PM | Delaware State | UConn | +37.0 | +42.5 | +42.5 | -5.5 |  |
 | 12-15 | Tue 7:30 PM | Mississippi Valley State | Mississippi State | +27.8 | +32.5 | +32.5 | -4.7 |  |
 | 12-15 | Tue 5:00 PM | Siena | Monmouth | -1.9 | -6.5 | -6.5 | +4.6 |  |
+| 12-15 | Tue 8:00 PM | Milwaukee | Little Rock | +0.1 | +4.5 | +3.5 | -4.4 |  |
 | 12-15 | Tue 8:00 PM | Drake | Evansville | +0.5 | -3.5 | -3.5 | +4.0 |  |
 | 12-15 | Tue 8:45 PM | Sam Houston | Omaha | -9.3 | -5.5 | -3.5 | -3.8 |  |
-| 12-15 | Tue 8:00 PM | Milwaukee | Little Rock | +0.1 | +3.5 | +3.5 | -3.4 |  |
 | 12-15 | Tue 5:00 PM | North Alabama | Morehead State | +1.5 | -1.5 | -1.5 | +3.0 | yes |
 | 12-15 | Tue 7:00 PM | UNC Greensboro | Seton Hall | +25.1 | +22.5 | +22.5 | +2.6 |  |
 | 12-15 | Tue 9:00 PM | Mercer | New Mexico | +18.9 | +21.5 | +23.5 | -2.6 |  |
@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-15 | Tue 8:00 PM | Jackson State | Tulsa | +22.5 | +24.5 | +24.5 | -2.0 |  |
 | 12-15 | Tue 7:00 PM | Iona | Charlotte | +11.8 | +13.5 | +13.5 | -1.7 |  |
 | 12-15 | Tue 9:00 PM | Cal Poly | Colorado | +14.9 | +16.5 | +17.5 | -1.6 |  |
-| 12-15 | Tue 7:00 PM | Northern Kentucky | East Tennessee State | +8.1 | +6.5 | +6.5 | +1.6 |  |
+| 12-15 | Tue 7:00 PM | Youngstown State | Ole Miss | +28.0 | +26.5 | +28.5 | +1.5 |  |
 
 ## Top 25 by rating
 
