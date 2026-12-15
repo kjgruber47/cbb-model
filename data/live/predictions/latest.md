@@ -17,12 +17,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-15 | Tue 5:00 PM | North Alabama | Morehead State | +1.5 | -1.5 | -1.5 | +3.0 | yes |
 | 12-15 | Tue 7:00 PM | UNC Greensboro | Seton Hall | +25.1 | +22.5 | +22.5 | +2.6 |  |
 | 12-15 | Tue 9:00 PM | Mercer | New Mexico | +18.9 | +21.5 | +23.5 | -2.6 |  |
+| 12-15 | Tue 8:00 PM | Florida A&M | Saint Louis | +39.0 | +41.5 | +39.5 | -2.5 |  |
 | 12-15 | Tue 7:00 PM | Delaware | Duquesne | +6.1 | +8.5 | +7.5 | -2.4 |  |
 | 12-15 | Tue 7:00 PM | UT Rio Grande Valley | Dayton | +10.5 | +12.5 | +11.5 | -2.0 |  |
 | 12-15 | Tue 8:00 PM | Jackson State | Tulsa | +22.5 | +24.5 | +24.5 | -2.0 |  |
 | 12-15 | Tue 6:00 PM | Stony Brook | Ohio State | +18.7 | +20.5 | +20.5 | -1.8 |  |
 | 12-15 | Tue 7:00 PM | Iona | Charlotte | +11.8 | +13.5 | +13.5 | -1.7 |  |
-| 12-15 | Tue 9:00 PM | Cal Poly | Colorado | +14.9 | +16.5 | +17.5 | -1.6 |  |
 
 ## Top 25 by rating
 
