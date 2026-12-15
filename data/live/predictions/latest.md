@@ -13,7 +13,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-15 | Tue 7:30 PM | Mississippi Valley State | Mississippi State | +27.8 | +32.5 | +32.5 | -4.7 |  |
 | 12-15 | Tue 5:00 PM | Siena | Monmouth | -1.8 | -6.5 | -6.5 | +4.7 |  |
 | 12-15 | Tue 8:00 PM | Milwaukee | Little Rock | +0.1 | +4.5 | +3.5 | -4.4 |  |
-| 12-15 | Tue 7:00 PM | Campbell | Duke | +31.1 | +35.5 | +36.5 | -4.4 |  |
 | 12-15 | Tue 8:00 PM | Drake | Evansville | +0.5 | -3.5 | -3.5 | +4.0 |  |
 | 12-15 | Tue 9:00 PM | Mercer | New Mexico | +19.0 | +22.5 | +23.5 | -3.5 |  |
 | 12-14 | Mon 10:00 PM | Northern Colorado | Stanford | +18.2 | +21.5 | +22.5 | -3.3 |  |
@@ -23,6 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-15 | Tue 7:00 PM | UNC Greensboro | Seton Hall | +25.1 | +22.5 | +22.5 | +2.6 |  |
 | 12-15 | Tue 9:00 PM | Cal Poly | Colorado | +14.9 | +17.5 | +17.5 | -2.6 |  |
 | 12-14 | Mon 7:00 PM | Stetson | Cincinnati | +32.0 | +29.5 | +30.5 | +2.5 | yes |
+| 12-15 | Tue 8:00 PM | Middle Tennessee | Auburn (N) | +21.1 | +23.5 | +23.5 | -2.4 |  |
 
 ## Top 25 by rating
 
