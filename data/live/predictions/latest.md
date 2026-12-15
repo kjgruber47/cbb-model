@@ -20,9 +20,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-15 | Tue 8:00 PM | Florida A&M | Saint Louis | +39.0 | +41.5 | +39.5 | -2.5 |  |
 | 12-15 | Tue 7:00 PM | Delaware | Duquesne | +6.1 | +8.5 | +7.5 | -2.4 |  |
 | 12-15 | Tue 7:00 PM | UT Rio Grande Valley | Dayton | +10.5 | +12.5 | +11.5 | -2.0 |  |
+| 12-15 | Tue 8:00 PM | Jackson State | Tulsa | +22.5 | +24.5 | +24.5 | -2.0 |  |
 | 12-15 | Tue 7:00 PM | Iona | Charlotte | +11.8 | +13.5 | +13.5 | -1.7 |  |
 | 12-15 | Tue 9:00 PM | Cal Poly | Colorado | +14.9 | +16.5 | +17.5 | -1.6 |  |
-| 12-15 | Tue 7:00 PM | Northern Kentucky | East Tennessee State | +8.1 | +6.5 | +6.5 | +1.6 |  |
 
 ## Top 25 by rating
 
