@@ -1,4 +1,4 @@
-# Predictions for Monday, December 14, 2026
+# Predictions for Tuesday, December 15, 2026
 
 Ratings fit on 1860 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -12,17 +12,17 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-15 | Tue 8:45 PM | Sam Houston | Omaha | -9.3 | -4.5 | -3.5 | -4.8 |  |
 | 12-15 | Tue 7:30 PM | Mississippi Valley State | Mississippi State | +27.8 | +32.5 | +32.5 | -4.7 |  |
 | 12-15 | Tue 8:00 PM | Drake | Evansville | +0.5 | -3.5 | -3.5 | +4.0 |  |
-| 12-15 | Tue 5:00 PM | Siena | Monmouth | -1.8 | -5.5 | -6.5 | +3.7 |  |
+| 12-15 | Tue 5:00 PM | Siena | Monmouth | -1.9 | -5.5 | -6.5 | +3.6 |  |
 | 12-15 | Tue 8:00 PM | Milwaukee | Little Rock | +0.1 | +3.5 | +3.5 | -3.4 |  |
-| 12-14 | Mon 10:00 PM | Northern Colorado | Stanford | +18.2 | +21.5 | +22.5 | -3.3 |  |
-| 12-14 | Mon 10:00 PM | Arizona State | Oregon State | +1.8 | -1.5 | -1.5 | +3.3 |  |
 | 12-15 | Tue 5:00 PM | North Alabama | Morehead State | +1.5 | -1.5 | -1.5 | +3.0 | yes |
-| 12-14 | Mon 7:30 PM | Charleston | Belmont | +4.2 | +1.5 | +1.5 | +2.7 |  |
 | 12-15 | Tue 7:00 PM | UNC Greensboro | Seton Hall | +25.1 | +22.5 | +22.5 | +2.6 |  |
-| 12-15 | Tue 9:00 PM | Mercer | New Mexico | +19.0 | +21.5 | +23.5 | -2.5 |  |
-| 12-14 | Mon 7:00 PM | Stetson | Cincinnati | +32.0 | +29.5 | +30.5 | +2.5 | yes |
+| 12-15 | Tue 9:00 PM | Mercer | New Mexico | +18.9 | +21.5 | +23.5 | -2.6 |  |
 | 12-15 | Tue 7:00 PM | Delaware | Duquesne | +6.1 | +8.5 | +7.5 | -2.4 |  |
 | 12-15 | Tue 7:00 PM | UT Rio Grande Valley | Dayton | +10.5 | +12.5 | +11.5 | -2.0 |  |
+| 12-15 | Tue 8:00 PM | Jackson State | Tulsa | +22.5 | +24.5 | +24.5 | -2.0 |  |
+| 12-15 | Tue 6:00 PM | Stony Brook | Ohio State | +18.7 | +20.5 | +20.5 | -1.8 |  |
+| 12-15 | Tue 7:00 PM | Iona | Charlotte | +11.8 | +13.5 | +13.5 | -1.7 |  |
+| 12-15 | Tue 9:00 PM | Cal Poly | Colorado | +14.9 | +16.5 | +17.5 | -1.6 |  |
 
 ## Top 25 by rating
 
@@ -37,7 +37,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 7 | Miami | +28.0 | +13.8 | +14.2 | 69.5 | 12 |
 | 8 | Kansas | +27.7 | +14.5 | +13.2 | 70.5 | 11 |
 | 9 | Texas Tech | +27.6 | +9.5 | +18.0 | 66.2 | 10 |
-| 10 | UConn | +27.0 | +15.6 | +11.5 | 65.5 | 10 |
+| 10 | UConn | +27.1 | +15.6 | +11.5 | 65.5 | 10 |
 | 11 | Iowa State | +26.9 | +10.1 | +16.8 | 67.4 | 11 |
 | 12 | Arizona | +26.2 | +17.2 | +9.0 | 70.8 | 11 |
 | 13 | UCLA | +24.9 | +15.2 | +9.7 | 67.0 | 11 |
@@ -50,6 +50,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 20 | Cincinnati | +23.5 | +13.6 | +9.9 | 67.2 | 10 |
 | 21 | Marquette | +22.9 | +10.3 | +12.6 | 66.4 | 12 |
 | 22 | BYU | +22.3 | +14.9 | +7.5 | 70.5 | 11 |
-| 23 | Louisville | +22.2 | +15.2 | +7.0 | 68.7 | 11 |
-| 24 | Michigan State | +22.0 | +12.4 | +9.6 | 67.4 | 11 |
+| 23 | Louisville | +22.2 | +15.3 | +7.0 | 68.7 | 11 |
+| 24 | Michigan State | +22.0 | +12.3 | +9.6 | 67.4 | 11 |
 | 25 | Ole Miss | +22.0 | +8.7 | +13.3 | 68.0 | 10 |

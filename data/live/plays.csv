@@ -1,4 +1,4 @@
 game_id,date,start_et,team,opp,neutral,spread,take_down_to,units,edge,pred_margin,market_margin,others,min_games,ny_school,rule,near,tracked_fav,flagged_utc,flagged_spread,odds_as_of
 401920689,2026-12-15,Tue 7:00 PM,Delaware State,UConn,False,43.50,42.50,1.50,6.46,37.04,43.50,,10,False,True,False,False,2026-12-14 20:41:30+00:00,42.50,2026-12-15T02:14:12Z
-401906798,2026-12-15,Tue 7:30 PM,Mississippi Valley State,Mississippi State,False,32.50,33.00,0.00,4.68,27.82,32.50,,9,False,False,True,False,,,2026-12-15T02:14:12Z
+401906798,2026-12-15,Tue 7:30 PM,Mississippi Valley State,Mississippi State,False,32.50,33.00,0.00,4.68,27.82,32.50,,9,False,False,True,False,,,2026-12-15T05:14:12Z
 401928798,2026-12-15,Tue 8:45 PM,Sam Houston,Omaha,False,-4.50,-4.00,0.00,4.77,-9.27,-4.50,,11,False,False,False,False,2026-12-14 20:41:30+00:00,-3.50,2026-12-15T04:14:12Z
