@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-15 | Tue 8:00 PM | Jackson State | Tulsa | +22.5 | +24.5 | +24.5 | -2.0 |  |
 | 12-15 | Tue 7:00 PM | Iona | Charlotte | +11.8 | +13.5 | +13.5 | -1.7 |  |
 | 12-15 | Tue 9:00 PM | Cal Poly | Colorado | +14.9 | +16.5 | +17.5 | -1.6 |  |
-| 12-15 | Tue 7:00 PM | Youngstown State | Ole Miss | +28.0 | +26.5 | +28.5 | +1.5 |  |
+| 12-15 | Tue 7:00 PM | Central Connecticut | VCU | +27.0 | +28.5 | +27.5 | -1.5 |  |
 
 ## Top 25 by rating
 
