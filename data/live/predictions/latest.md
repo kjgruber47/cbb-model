@@ -8,8 +8,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-16 | Wed 7:00 PM | Maryland Eastern Shore | Saint Joseph's | +22.4 | +28.5 | +28.5 | -6.1 |  |
 | 12-15 | Tue 7:00 PM | Delaware State | UConn | +37.0 | +42.5 | +42.5 | -5.5 |  |
+| 12-16 | Wed 7:00 PM | Maryland Eastern Shore | Saint Joseph's | +22.4 | +27.5 | +28.5 | -5.1 |  |
 | 12-16 | Wed 6:00 PM | Norfolk State | Columbia | +17.2 | +12.5 | +13.5 | +4.7 |  |
 | 12-15 | Tue 7:00 PM | UNC Greensboro | Seton Hall | +25.1 | +20.5 | +22.5 | +4.6 |  |
 | 12-15 | Tue 5:00 PM | Siena | Monmouth | -1.9 | -6.5 | -6.5 | +4.6 |  |
@@ -18,11 +18,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-16 | Wed 7:00 PM | Alabama | South Florida | -3.9 | -7.5 | -7.5 | +3.6 |  |
 | 12-16 | Wed 7:00 PM | Oakland | Toledo | +10.0 | +6.5 | +6.5 | +3.5 |  |
 | 12-16 | Wed 8:30 PM | Louisiana Tech | Troy | +1.9 | -1.5 | -1.5 | +3.4 |  |
-| 12-16 | Wed 7:00 PM | Longwood | Elon | +7.7 | +4.5 | +4.5 | +3.2 |  |
-| 12-16 | Wed 8:00 PM | Mercyhurst | Northwestern | +17.6 | +14.5 | +14.5 | +3.1 |  |
 | 12-15 | Tue 5:00 PM | North Alabama | Morehead State | +1.5 | -1.5 | -1.5 | +3.0 | yes |
 | 12-15 | Tue 7:00 PM | UT Rio Grande Valley | Dayton | +10.5 | +13.5 | +11.5 | -3.0 |  |
 | 12-15 | Tue 8:45 PM | Sam Houston | Omaha | -9.3 | -6.5 | -3.5 | -2.8 |  |
+| 12-15 | Tue 7:30 PM | Mississippi Valley State | Mississippi State | +27.8 | +30.5 | +32.5 | -2.7 |  |
+| 12-16 | Wed 8:30 PM | San Francisco | Texas State | +11.1 | +8.5 | +8.5 | +2.6 |  |
 
 ## Top 25 by rating
 
