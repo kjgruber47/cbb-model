@@ -15,14 +15,14 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-15 | Tue 7:30 PM | Mississippi Valley State | Mississippi State | +27.8 | +31.5 | +32.5 | -3.7 |  |
 | 12-15 | Tue 7:00 PM | UNC Greensboro | Seton Hall | +25.1 | +21.5 | +22.5 | +3.6 |  |
 | 12-16 | Wed 7:00 PM | Alabama | South Florida | -3.9 | -7.5 | -7.5 | +3.6 |  |
+| 12-16 | Wed 7:00 PM | Oakland | Toledo | +10.0 | +6.5 | +6.5 | +3.5 |  |
+| 12-16 | Wed 8:30 PM | Louisiana Tech | Troy | +1.9 | -1.5 | -1.5 | +3.4 |  |
+| 12-16 | Wed 8:00 PM | Oral Roberts | Oklahoma State | +26.8 | +23.5 | +23.5 | +3.3 |  |
 | 12-15 | Tue 7:00 PM | UT Rio Grande Valley | Dayton | +10.5 | +13.5 | +11.5 | -3.0 |  |
 | 12-15 | Tue 8:45 PM | Sam Houston | Omaha | -9.3 | -6.5 | -3.5 | -2.8 |  |
 | 12-16 | Wed 8:30 PM | San Francisco | Texas State | +11.1 | +8.5 | +8.5 | +2.6 |  |
+| 12-16 | Wed 7:00 PM | Northern Arizona | West Virginia | +25.9 | +28.5 | +28.5 | -2.6 |  |
 | 12-15 | Tue 9:00 PM | Mercer | New Mexico | +18.9 | +21.5 | +23.5 | -2.6 |  |
-| 12-15 | Tue 7:00 PM | Delaware | Duquesne | +6.1 | +8.5 | +7.5 | -2.4 |  |
-| 12-15 | Tue 8:00 PM | Mount St. Mary's | Creighton | +33.2 | +31.5 | +34.5 | +1.7 |  |
-| 12-15 | Tue 7:00 PM | Iona | Charlotte | +11.8 | +13.5 | +13.5 | -1.7 |  |
-| 12-15 | Tue 9:00 PM | Cal Poly | Colorado | +14.9 | +16.5 | +17.5 | -1.6 |  |
 
 ## Top 25 by rating
 
