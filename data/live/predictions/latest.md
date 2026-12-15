@@ -15,9 +15,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-15 | Tue 8:00 PM | Milwaukee | Little Rock | +0.1 | +4.5 | +3.5 | -4.4 |  |
 | 12-15 | Tue 8:00 PM | Drake | Evansville | +0.5 | -3.5 | -3.5 | +4.0 |  |
 | 12-15 | Tue 8:45 PM | Sam Houston | Omaha | -9.3 | -5.5 | -3.5 | -3.8 |  |
+| 12-15 | Tue 7:00 PM | UT Rio Grande Valley | Dayton | +10.5 | +13.5 | +11.5 | -3.0 |  |
 | 12-15 | Tue 9:00 PM | Mercer | New Mexico | +18.9 | +21.5 | +23.5 | -2.6 |  |
 | 12-15 | Tue 7:00 PM | Central Connecticut | VCU | +27.0 | +29.5 | +27.5 | -2.5 |  |
-| 12-15 | Tue 7:00 PM | UT Rio Grande Valley | Dayton | +10.5 | +12.5 | +11.5 | -2.0 |  |
 | 12-15 | Tue 8:00 PM | Mount St. Mary's | Creighton | +33.2 | +31.5 | +34.5 | +1.7 |  |
 | 12-15 | Tue 7:00 PM | Iona | Charlotte | +11.8 | +13.5 | +13.5 | -1.7 |  |
 | 12-15 | Tue 9:00 PM | Cal Poly | Colorado | +14.9 | +16.5 | +17.5 | -1.6 |  |
