@@ -192,8 +192,12 @@ same games, and by month: November is where the market is weakest and the model 
   - Rule (DK-triggered, 156 plays): at DraftKings 90-65, CLV +0.79, ROI +10.2%; at best NY line
     (points + cents/20) 91-63, +0.94, +12.6%; incl. offshore +0.96, +12.8%. Shopping adds ~+0.15 pts
     and ~3 cents a bet. By season: 2025 26-27 (CLV +0.24, ~break-even), 2026 64-38 (+1.08).
-  - Triggering on the best NY line instead of DK: 228 plays; the 73 extra went 38-35 (ROI -2.6%) despite
-    "CLV" +3.3: lone outlier/stale quotes. Keep the DK trigger; bet at the best NY line.
+  - Triggering on the best NY line instead of DK: 228 plays; the 73 extra went 38-35 (ROI -2.6%), CLV
+    +3.3. Split by DK's edge at that snapshot: DK 4.5-5 (= the live "near play" alert) 29 plays,
+    12-17 but CLV +1.22 (fair ~54%: the record looks like bad luck); DK 4-4.5: 17, 10-7, +1.47;
+    DK under 4 or not posted: 27, 16-11, CLV +5.9 to +7.6 (implausible = lone stale/outlier quotes).
+    Too few to conclude. Kept as is: DK triggers; near-play alert at 1u when another NY book has it;
+    no alerts off a lone book when DK is far away.
   - Who posts first: BetOnline first (or tied) in 84% of games, ~22 h before tip; FanDuel 64%,
     DraftKings 51%, BetRivers/Bally 18% (~15 h). First lines' distance from the close: BetOnline 0.92,
     FanDuel/DK 0.88, Caesars/BetRivers/Bally ~0.70 (later = closer). BetOnline as an early warning:
