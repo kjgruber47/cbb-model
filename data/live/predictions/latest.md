@@ -9,20 +9,20 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-16 | Wed 6:00 PM | Norfolk State | Columbia | +17.2 | +10.5 | +13.5 | +6.7 |  |
-| 12-16 | Wed 7:00 PM | Alabama State | West Florida | +9.6 | +3.5 | +5.5 | +6.1 |  |
 | 12-16 | Wed 7:00 PM | Maryland Eastern Shore | Saint Joseph's | +22.4 | +27.5 | +28.5 | -5.1 |  |
+| 12-16 | Wed 7:00 PM | Alabama State | West Florida | +9.6 | +4.5 | +5.5 | +5.1 |  |
 | 12-16 | Wed 7:00 PM | Longwood | Elon | +7.5 | +2.5 | +4.5 | +5.0 |  |
+| 12-16 | Wed 7:00 PM | Alabama | South Florida | -3.7 | -8.5 | -7.5 | +4.8 |  |
 | 12-16 | Wed 7:00 PM | Oakland | Toledo | +10.1 | +5.5 | +6.5 | +4.6 |  |
 | 12-16 | Wed 8:30 PM | Louisiana Tech | Troy | +1.9 | -2.5 | -1.5 | +4.4 |  |
+| 12-16 | Wed 6:30 PM | Saint Peter's | Rutgers | +24.6 | +21.5 | +23.5 | +3.1 |  |
 | 12-16 | Wed 9:00 PM | Utah Valley | Boise State | +13.5 | +16.5 | +15.5 | -3.0 |  |
-| 12-16 | Wed 7:00 PM | Alabama | South Florida | -3.7 | -6.5 | -7.5 | +2.8 |  |
 | 12-16 | Wed 6:00 PM | West Georgia | Georgia | +32.1 | +29.5 | +31.5 | +2.6 |  |
 | 12-16 | Wed 8:30 PM | San Francisco | Texas State | +11.1 | +8.5 | +8.5 | +2.6 |  |
 | 12-16 | Wed 7:00 PM | Northern Arizona | West Virginia | +26.0 | +28.5 | +28.5 | -2.5 |  |
 | 12-16 | Wed 7:00 PM | Alcorn State | Miami | +48.8 | +46.5 | +46.5 | +2.3 |  |
 | 12-16 | Wed 8:00 PM | UL Monroe | Louisiana | +7.2 | +9.5 | +9.5 | -2.3 |  |
 | 12-16 | Wed 8:00 PM | Oral Roberts | Oklahoma State | +26.7 | +24.5 | +23.5 | +2.2 |  |
-| 12-16 | Wed 6:30 PM | Saint Peter's | Rutgers | +24.6 | +22.5 | +23.5 | +2.1 |  |
 
 ## Top 25 by rating
 
