@@ -201,6 +201,13 @@ same games, and by month: November is where the market is weakest and the model 
     DK under 4 or not posted: 27, 16-11, CLV +5.9 to +7.6 (implausible = lone stale/outlier quotes).
     Too few to conclude. Kept as is: DK triggers; near-play alert at 1u when another NY book has it;
     no alerts off a lone book when DK is far away.
+  - Retests on this data (dog flags, both teams 4+ games, first time 4+ at DK; bet at best NY):
+    edge 4-4.9 n=309 line value +0.57 fair 52.0% ROI +2.4% (still ~break-even: keep 5+); 5-5.9 n=66
+    +0.97; 6-7.9 n=34 +1.13; 8+ n=18 +1.42 (bigger edge = more value: staking tiers hold). DK 4-4.9
+    but best NY 5+: 29, 13-16, +1.22. 5+ by site: home dog +2.09 (n=22), neutral +1.07 (29), road
+    +0.76 (67). +16 dogs +0.55 (45) vs smaller +1.41 (73): opposite of live (+3.07, n=28), so mixed.
+    Timing (5+ rule flags): flagged under 6 h before tip +0.25 (47) vs 6-18 h +1.13 (63), 18 h+ +0.87.
+    Nothing changed (forward test); home dogs and late flags are the threads to watch.
   - Who posts first: BetOnline first (or tied) in 84% of games, ~22 h before tip; FanDuel 64%,
     DraftKings 51%, BetRivers/Bally 18% (~15 h). First lines' distance from the close: BetOnline 0.92,
     FanDuel/DK 0.88, Caesars/BetRivers/Bally ~0.70 (later = closer). BetOnline as an early warning:
