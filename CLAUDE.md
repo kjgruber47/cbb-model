@@ -125,6 +125,12 @@ same games, and by month: November is where the market is weakest and the model 
   (regulation) game; closing totals run ~0.8 below average actual totals because overtime
   (5.8% of games, ~19 extra pts) skews the mean. `pred_total` is the regulation number;
   `pred_total_with_ot` is the mean, for reference only.
+- Totals errors vs spreads (Dec 16): no meaningful leak. Rule-type dog plays by model total minus market
+  total: line value flat (live 90 plays slope -0.04/pt, t -0.8; 2023-26 ESPN openers 74 plays +0.01/pt).
+  All games 2020-26: model margin / close margin ratio 0.964 when the model's total is 6+ under the
+  close, 1.017 when 6+ over (pace errors scale margins a little: ~0.2-0.4 pts on a 10-pt spread);
+  extra spread error vs close +0.33 in the 6+ under group vs +0.16 elsewhere. Live 6+ total flags:
+  179-174 (50.7%), 10+ off 13-21.
 - Suspect openers recur in every source; always filter them before testing against openers.
 - Nov 5, 2026 (held-out 2020-26, roster prior): drift on vs off, spread MAE gap to the line
   0.153 -> 0.147 (Nov 0.246 -> 0.243); vs ESPN openers 4+ 53.3% -> 54.0% (n=787), tracker
