@@ -8,6 +8,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-16 | Wed 7:00 PM | Alabama State | West Florida | +9.6 | +3.5 | +5.5 | +6.1 |  |
 | 12-15 | Tue 7:00 PM | Delaware State | UConn | +37.0 | +42.5 | +42.5 | -5.5 |  |
 | 12-16 | Wed 7:00 PM | Maryland Eastern Shore | Saint Joseph's | +22.4 | +27.5 | +28.5 | -5.1 |  |
 | 12-15 | Tue 8:00 PM | Drake | Evansville | +0.5 | -4.5 | -3.5 | +5.0 |  |
@@ -15,7 +16,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-15 | Tue 7:00 PM | UNC Greensboro | Seton Hall | +25.1 | +20.5 | +22.5 | +4.6 |  |
 | 12-15 | Tue 5:00 PM | Siena | Monmouth | -1.9 | -6.5 | -6.5 | +4.6 |  |
 | 12-16 | Wed 7:00 PM | Oakland | Toledo | +10.0 | +5.5 | +6.5 | +4.5 |  |
-| 12-16 | Wed 7:00 PM | Alabama State | West Florida | +9.6 | +5.5 | +5.5 | +4.1 |  |
 | 12-15 | Tue 9:00 PM | Pacific | New Mexico State | +0.1 | +3.5 | +1.5 | -3.4 |  |
 | 12-15 | Tue 8:00 PM | Milwaukee | Little Rock | +0.1 | +3.5 | +3.5 | -3.4 |  |
 | 12-16 | Wed 8:30 PM | Louisiana Tech | Troy | +1.9 | -1.5 | -1.5 | +3.4 |  |
