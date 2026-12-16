@@ -1,0 +1,62 @@
+name: Check Odds API key
+
+# Manual: checks the ODDS_API_KEY secret with The Odds API's /sports call, which costs
+# no credits, and commits the result (credits left / used) to data/live/oddsapi_status.txt.
+# The key is never printed or committed.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Call /sports (free)
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error, datetime
+          key = os.environ.get("ODDS_API_KEY", "").strip()
+          now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+          lines = [f"checked: {now}"]
+          if not key:
+              lines.append("status: ODDS_API_KEY secret is missing or empty")
+          else:
+              url = "https://api.the-odds-api.com/v4/sports/?apiKey=" + key
+              try:
+                  with urllib.request.urlopen(url, timeout=30) as r:
+                      body = json.load(r)
+                      h = r.headers
+                      lines.append(f"status: OK (HTTP {r.status})")
+                      lines.append(f"credits remaining: {h.get('x-requests-remaining')}")
+                      lines.append(f"credits used: {h.get('x-requests-used')}")
+                      ncaab = [s for s in body if s.get("key") == "basketball_ncaab"]
+                      lines.append(f"basketball_ncaab listed: {bool(ncaab)}"
+                                   + (f", active: {ncaab[0].get('active')}" if ncaab else ""))
+              except urllib.error.HTTPError as e:
+                  lines.append(f"status: FAILED (HTTP {e.code})")
+                  try:
+                      lines.append("message: " + json.load(e).get("message", "")[:200])
+                  except Exception:
+                      pass
+              except Exception as e:
+                  lines.append(f"status: FAILED ({type(e).__name__})")
+          os.makedirs("data/live", exist_ok=True)
+          open("data/live/oddsapi_status.txt", "w").write("\n".join(lines) + "\n")
+          print("\n".join(lines))
+          PY
+      - name: Commit result
+        run: |
+          git config user.name "cbb-model bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/live/oddsapi_status.txt
+          git commit -m "Odds API key check" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
