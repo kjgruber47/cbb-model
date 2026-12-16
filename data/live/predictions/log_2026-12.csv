@@ -7143,3 +7143,7 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-16T03:52:54Z,401911528,2026-12-17,Idaho State,UC Davis,False,6.37,145.39,,,,,,
 2026-12-16T03:52:54Z,401906812,2026-12-17,Jackson State,Oklahoma,False,26.25,140.22,,,,,,
 2026-12-16T03:52:54Z,401921172,2026-12-17,Cleveland State,Oregon State,False,25.08,158.96,,,,,,
+2026-12-16T04:22:58Z,401922256,2026-12-16,Alabama State,West Florida,False,9.60,145.82,3.50,140.50,5.50,141.50,DraftKings,2026-12-16T04:22:11Z
+2026-12-16T04:22:58Z,401921758,2026-12-16,Florida International,UCF,False,18.82,167.93,17.50,167.50,17.50,167.50,DraftKings,2026-12-16T04:22:11Z
+2026-12-16T04:22:58Z,401906766,2026-12-16,Alabama,South Florida,False,-3.83,176.77,-7.50,175.50,-7.50,175.50,DraftKings,2026-12-16T04:22:11Z
+2026-12-16T04:22:58Z,401920437,2026-12-16,Utah Valley,Boise State,False,13.36,161.19,16.50,161.50,15.50,160.50,DraftKings,2026-12-16T04:22:11Z
