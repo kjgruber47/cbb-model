@@ -10,7 +10,7 @@ The first time the model is N+ pts off DraftKings' then-current line, bet the mo
 
 | Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |
 | --- | --- | --- | --- | --- |
-| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 5 | 2-3 (40.0%) | +0.00 | 50.0% |
+| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 4 | 2-2 (50.0%) | -0.25 | 49.1% |
 | Rule play involving a NY school (not bettable in NY) | 2 | 2-0 (100.0%) | +1.50 | 55.1% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 1 | 1-0 (100.0%) | +4.00 | 63.5% |
 | Underdog, 5+ pts, a team with under 4 games | 0 | - | - | - |
@@ -18,35 +18,35 @@ The first time the model is N+ pts off DraftKings' then-current line, bet the mo
 | Underdog, 4+ pts (first candidate) | 21 | 9-12 (42.9%) | +0.90 | 53.1% |
 | Favorite, 4+ pts | 6 | 3-3 (50.0%) | +1.17 | 54.0% |
 | Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 0 | - | - | - |
-| Rule, 2026-12 | 5 | 2-3 (40.0%) | +0.00 | 50.0% |
+| Rule, 2026-12 | 4 | 2-2 (50.0%) | -0.25 | 49.1% |
 
 Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings line when flagged), at -110. Expected = what the closing line implies.
 
 | Units | Risked | Won | Expected if close is right |
 | --- | --- | --- | --- |
-| Rule plays | 5u | -1.2u (-23.6%) | -0.2u (-4.5%) |
+| Rule plays | 4u | -0.2u (-4.5%) | -0.2u (-6.2%) |
 | Tracked favorites, same filters | 1u | +0.9u (+90.9%) | +0.2u (+21.1%) |
 
 ### Nov 6 - Dec 11 (the games the rule was found on: in-sample)
 
 | Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |
 | --- | --- | --- | --- | --- |
-| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 76 | 47-29 (61.8%) | +1.80 | 56.1% |
+| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 75 | 46-29 (61.3%) | +1.76 | 55.9% |
 | Rule play involving a NY school (not bettable in NY) | 8 | 6-2 (75.0%) | +1.88 | 56.3% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 33 | 15-18 (45.5%) | -0.15 | 49.5% |
 | Underdog, 5+ pts, a team with under 4 games | 62 | 30-32 (48.4%) | +0.90 | 53.0% |
-| All 4+ flags | 365 | 191-174 (52.3%) | +0.76 | 52.6% |
-| Underdog, 4+ pts (first candidate) | 239 | 129-110 (54.0%) | +1.05 | 53.6% |
+| All 4+ flags | 364 | 191-173 (52.5%) | +0.76 | 52.6% |
+| Underdog, 4+ pts (first candidate) | 238 | 129-109 (54.2%) | +1.05 | 53.6% |
 | Favorite, 4+ pts | 126 | 62-64 (49.2%) | +0.21 | 50.7% |
 | Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 7 | 2-5 (28.6%) | +0.43 | 51.5% |
 | Rule, 2026-11 | 53 | 29-24 (54.7%) | +1.92 | 56.5% |
-| Rule, 2026-12 | 23 | 18-5 (78.3%) | +1.52 | 55.1% |
+| Rule, 2026-12 | 22 | 17-5 (77.3%) | +1.36 | 54.6% |
 
 Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings line when flagged), at -110. Expected = what the closing line implies.
 
 | Units | Risked | Won | Expected if close is right |
 | --- | --- | --- | --- |
-| Rule plays | 92.5u | +14.4u (+15.6%) | +7.3u (+7.9%) |
+| Rule plays | 91.5u | +13.5u (+14.7%) | +7.0u (+7.7%) |
 | Tracked favorites, same filters | 35u | -4.5u (-12.7%) | -1.9u (-5.5%) |
 
 Games graded: 1876 (2026-11-01 to 2026-12-15)
