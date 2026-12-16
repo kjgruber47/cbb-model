@@ -14,15 +14,15 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-16 | Wed 6:00 PM | Norfolk State | Columbia | +17.2 | +12.5 | +13.5 | +4.7 |  |
 | 12-15 | Tue 7:00 PM | UNC Greensboro | Seton Hall | +25.1 | +20.5 | +22.5 | +4.6 |  |
 | 12-15 | Tue 5:00 PM | Siena | Monmouth | -1.9 | -6.5 | -6.5 | +4.6 |  |
+| 12-16 | Wed 7:00 PM | Oakland | Toledo | +10.0 | +5.5 | +6.5 | +4.5 |  |
 | 12-16 | Wed 7:00 PM | Alabama State | West Florida | +9.6 | +5.5 | +5.5 | +4.1 |  |
-| 12-16 | Wed 7:00 PM | Oakland | Toledo | +10.0 | +6.5 | +6.5 | +3.5 |  |
 | 12-15 | Tue 8:00 PM | Milwaukee | Little Rock | +0.1 | +3.5 | +3.5 | -3.4 |  |
 | 12-16 | Wed 8:30 PM | Louisiana Tech | Troy | +1.9 | -1.5 | -1.5 | +3.4 |  |
 | 12-16 | Wed 7:00 PM | Alcorn State | Miami | +48.8 | +45.5 | +46.5 | +3.3 |  |
+| 12-16 | Wed 7:00 PM | Longwood | Elon | +7.7 | +4.5 | +4.5 | +3.2 |  |
 | 12-15 | Tue 5:00 PM | North Alabama | Morehead State | +1.5 | -1.5 | -1.5 | +3.0 | yes |
 | 12-15 | Tue 7:00 PM | UT Rio Grande Valley | Dayton | +10.5 | +13.5 | +11.5 | -3.0 |  |
 | 12-15 | Tue 7:30 PM | Mississippi Valley State | Mississippi State | +27.8 | +30.5 | +32.5 | -2.7 |  |
-| 12-16 | Wed 7:00 PM | Alabama | South Florida | -3.9 | -6.5 | -7.5 | +2.6 |  |
 
 ## Top 25 by rating
 
