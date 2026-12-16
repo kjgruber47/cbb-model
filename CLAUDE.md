@@ -30,6 +30,8 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/grades.md` | scheduled job: paper-trading grades vs DraftKings (`cbb.evaluate.paper`) | yes |
 | `data/live/plays.md`, `plays.csv` | scheduled job: current rule plays, stakes, line to take it down to (`cbb.predict.plays`) | yes |
 | `data/live/plays_alerted.csv` | scheduled job: plays already posted to the alert issue | yes |
+| `data/live/books/YYYY-MM.csv`, `books_latest.csv` | scheduled job (`cbb.fetch.odds_api`): every NY book + offshore books from The Odds API, ESPN home view, matched to ESPN game ids | yes |
+| `data/live/oddsapi_status.txt` | The Odds API: last pull, credits left, unmatched games | yes |
 | `data/external/ny_teams.csv` | 22 D-I schools with NY home venues (NY law bars betting games with a NY college team) | yes |
 
 ## What runs where
@@ -57,6 +59,17 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   line value ~-0.4 at 4-5 pts, ~0 at 5+; ~4 plays a season). Context only.
   BUT (checked Dec 12): the tracker's season file only lists games already played (through the
   day before), so the live check almost never has data at bet time. Usable after the fact only.
+- The Odds API (Dec 16; Kyle's $30 plan, 20,000 credits/month; key in secret `ODDS_API_KEY`, never
+  print it, not even inside a URL): `cbb.fetch.odds_api` runs in the loop right after the ESPN
+  snapshot (SNAP_CMD in snapshot-loop.yml). regions us,us2 x spreads/h2h/totals = ~6 credits a pull,
+  skipped 1-8 am ET, when nothing is scheduled, and below 3,000 credits left (~6-7k/month).
+  NY books kept: DraftKings, FanDuel, BetMGM, Caesars (williamhill_us), Fanatics, BetRivers,
+  theScore Bet (espnbet), Bally Bet (Resorts World Bet isn't in the API). Offshore: MyBookie,
+  Bovada, BetOnline, BetUS, LowVig. Matched by team-name similarity + tip time; misses listed in
+  oddsapi_status.txt. `plays.best_lines` adds the best NY and offshore spread to plays.md and alerts,
+  with edge/units at the best NY line; a near play gets a "CBB play at <book>" alert when a NY book
+  already has the qualifying line. The rule still triggers on DraftKings only (forward test).
+  Manual "Check Odds API key" workflow: free /sports call, writes the same status file.
 - Totals as a filter (Dec 12): no. Underdog cover rate vs the close by third of the total, all
   games 2014-26: 50.3 / 50.7 / 49.6% (low/mid/high). Our 5+ dog plays: 2024-26 line value
   +1.90 / +1.64 / +1.24 (low/mid/high opening total); live this season +2.04 / +1.89 / +2.89.

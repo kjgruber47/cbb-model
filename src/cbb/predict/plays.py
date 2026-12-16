@@ -123,6 +123,53 @@ def other_systems(g: pd.DataFrame, season: int) -> pd.Series:
     return pd.Series(out, index=g.index)
 
 
+def best_lines(g: pd.DataFrame) -> pd.DataFrame:
+    """Best spread for our team at any NY book and at any offshore book, from The Odds API
+    (data/live/books_latest.csv, written by cbb.fetch.odds_api; ignored if over 2 h old).
+    Edge and units at the best NY line use the same model margin as the DraftKings edge.
+    The rule itself still triggers on DraftKings only (fixed for the forward test)."""
+    cols = ["ny_book", "ny_spread", "ny_price", "ny_edge", "ny_units", "off_book", "off_spread", "off_price"]
+    g = g.copy()
+    for c in cols:
+        g[c] = pd.Series(None if c.endswith("book") else np.nan, index=g.index,
+                         dtype=object if c.endswith("book") else float)
+    f = LIVE / "books_latest.csv"
+    if not f.exists() or not len(g):
+        return g
+    b = pd.read_csv(f, dtype={"game_id": str})
+    if not len(b) or "home_spread" not in b:
+        return g
+    snap = pd.to_datetime(b.snapshot_utc, utc=True).max()
+    if pd.Timestamp.now(tz="UTC") - snap > pd.Timedelta(hours=2):
+        return g
+    b = b.dropna(subset=["home_spread"])
+    by_game = {k: v for k, v in b.groupby("game_id")}
+    for i, r in g.iterrows():
+        x = by_game.get(str(r.game_id))
+        if x is None:
+            continue
+        ours = pd.DataFrame({"book": x.book, "ny": x.ny.astype(str) == "True",
+                             "spread": x.home_spread if r.side > 0 else -x.home_spread,
+                             "price": x.home_spread_price if r.side > 0 else x.away_spread_price})
+        for flag, pre in ((True, "ny"), (False, "off")):
+            y = ours[ours.ny == flag].sort_values(["spread", "price"], ascending=False)
+            if len(y):
+                g.at[i, f"{pre}_book"] = y.book.iloc[0]
+                g.at[i, f"{pre}_spread"] = y.spread.iloc[0]
+                g.at[i, f"{pre}_price"] = y.price.iloc[0]
+        if not pd.isna(g.at[i, "ny_spread"]):
+            g.at[i, "ny_edge"] = r.edge + g.at[i, "ny_spread"] - r.spread
+            g.at[i, "ny_units"] = stake(g.at[i, "ny_edge"])
+    return g
+
+
+def _line(book, spread, price) -> str:
+    if pd.isna(spread):
+        return "-"
+    p = "" if pd.isna(price) else f" ({int(price):+d})"
+    return f"{book} {_spread(spread)}{p}"
+
+
 # Other systems (Dec 12): when their average is on the other side of the line from the model,
 # line value was about -0.4 (4-5 pts of edge) and ~0 (5+) in 2020-26 and 2024-26: rare (~4 plays
 # a season). Shown as context, tracked forward; stakes unchanged.
@@ -190,26 +237,31 @@ def _et(ts) -> str:
 
 
 def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
-    g = first_flagged(candidates(out, season, today))
+    g = best_lines(first_flagged(candidates(out, season, today)))
     now = pd.Timestamp.now(tz="UTC")
     cols = ["game_id", "date", "start_et", "team", "opp", "neutral", "spread", "take_down_to", "units",
             "edge", "pred_margin", "market_margin", "others", "min_games", "ny_school", "rule", "near", "tracked_fav",
-            "flagged_utc", "flagged_spread", "odds_as_of"]
+            "flagged_utc", "flagged_spread", "odds_as_of",
+            "ny_book", "ny_spread", "ny_price", "ny_edge", "ny_units", "off_book", "off_spread", "off_price"]
     g = g.sort_values("start_utc")
     g[cols].to_csv(LIVE / "plays.csv", index=False, float_format="%.2f")
 
     def table(x, with_units=True):
         if not len(x):
             return ["_None right now._", ""]
-        head = "| Tip (ET) | Bet | DraftKings now | Take it down to | Units | Model edge | Since open | Flagged | Line then |"
-        rows = [head, "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+        head = ("| Tip (ET) | Bet | DraftKings now | Best NY book | Offshore | Take it down to | Units | Model edge "
+                "| Since open | Flagged | Line then |")
+        rows = [head, "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
         for r in x.itertuples():
             site = " (neutral)" if r.neutral else (" (home)" if r.side > 0 else " (away)")
             ny = " **NY school: not bettable in NY**" if r.ny_school else ""
             then = "" if pd.isna(r.flagged_spread) else _spread(r.flagged_spread)
             units = f"{r.units:g}" if with_units else "-"
+            if with_units and not pd.isna(r.ny_units) and r.ny_units != r.units:
+                units += f" ({r.ny_units:g} at best NY)"
             rows.append(f"| {r.start_et} | **{r.team} {_spread(r.spread)}**{site} vs {r.opp}{ny} | "
-                        f"{_spread(r.spread)} | {_spread(r.take_down_to)} | {units} | {r.edge:.1f} | "
+                        f"{_spread(r.spread)} | {_line(r.ny_book, r.ny_spread, r.ny_price)} | "
+                        f"{_line(r.off_book, r.off_spread, r.off_price)} | {_spread(r.take_down_to)} | {units} | {r.edge:.1f} | "
                         f"{_since(r)} | {_et(r.flagged_utc)} | {then} |")
         return rows + [""]
 
@@ -229,12 +281,15 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
               "has the **Need** line or better.", ""]
     near = g[g.near]
     if len(near):
-        lines += ["| Tip (ET) | Team | DraftKings now | Need | Model edge at DraftKings | Since open |", "| --- | --- | --- | --- | --- | --- |"]
+        lines += ["| Tip (ET) | Team | DraftKings now | Need | Best NY book | Offshore | Model edge at DraftKings | Since open |",
+                  "| --- | --- | --- | --- | --- | --- | --- | --- |"]
         for r in near.itertuples():
             site = " (neutral)" if r.neutral else (" (home)" if r.side > 0 else " (away)")
             ny = " **NY school: not bettable in NY**" if r.ny_school else ""
+            have = " **(qualifies)**" if not pd.isna(r.ny_edge) and r.ny_edge >= RULE_PTS else ""
             lines.append(f"| {r.start_et} | **{r.team}**{site} vs {r.opp}{ny} | {_spread(r.spread)} | "
-                         f"{_spread(r.take_down_to)} or better | {r.edge:.1f} | {_since(r)} |")
+                         f"{_spread(r.take_down_to)} or better | {_line(r.ny_book, r.ny_spread, r.ny_price)}{have} | "
+                         f"{_line(r.off_book, r.off_spread, r.off_price)} | {r.edge:.1f} | {_since(r)} |")
         lines.append("")
     else:
         lines += ["_None right now._", ""]
@@ -286,6 +341,21 @@ def ntfy(title: str, message: str, priority: str = "high", tags: str = "basketba
     return False
 
 
+def _books_note(r) -> str:
+    """Line-shopping lines for an alert (empty if The Odds API has nothing for the game)."""
+    out = ""
+    if not pd.isna(r.ny_spread):
+        out += f"Best NY: {_line(r.ny_book, r.ny_spread, r.ny_price)}"
+        if r.ny_edge >= RULE_PTS:
+            out += f" = {r.ny_units:g}u (edge {r.ny_edge:.1f})"
+        else:
+            out += f" (edge {r.ny_edge:.1f}: not enough)"
+        out += "\n"
+    if not pd.isna(r.off_spread):
+        out += f"Offshore: {_line(r.off_book, r.off_spread, r.off_price)}\n"
+    return out
+
+
 def _alert(plays: pd.DataFrame, out: pd.DataFrame) -> None:
     """One ntfy push per new play, and one per new near play ("check other books"); a near play
     that later reaches RULE_PTS at DraftKings gets the regular play alert too. Each is
@@ -307,16 +377,18 @@ def _alert(plays: pd.DataFrame, out: pd.DataFrame) -> None:
                     f"{r.units:g}u, take it down to {_spread(r.take_down_to)} (model edge {r.edge:.1f})")
             body = (f"{r.units:g}u · take it down to {_spread(r.take_down_to)}\n"
                     f"vs {r.opp} ({site}) · tip {r.start_et} ET\n"
-                    f"Model edge {r.edge:.1f} pts at DraftKings {_spread(r.spread)}\n{context(r)}")
+                    f"Model edge {r.edge:.1f} pts at DraftKings {_spread(r.spread)}\n{_books_note(r)}{context(r)}")
             prio = "high"
         else:
-            title = f"Check other books: {r.team} {_spread(r.take_down_to)} or better"
+            found = not pd.isna(r.ny_edge) and r.ny_edge >= RULE_PTS
+            title = (f"CBB play at {r.ny_book}: {r.team} {_spread(r.ny_spread)}" if found
+                     else f"Check other books: {r.team} {_spread(r.take_down_to)} or better")
             text = (f"{r.team} ({site}) vs {r.opp}, tip {r.start_et} ET: DraftKings {_spread(r.spread)} "
                     f"(edge {r.edge:.1f}); a 1u play at {_spread(r.take_down_to)} or better elsewhere")
             body = (f"DraftKings {_spread(r.spread)} is {r.edge:.1f} pts off the model.\n"
-                    f"1u if FanDuel, BetMGM or another NY book has {_spread(r.take_down_to)} or better.\n"
-                    f"vs {r.opp} ({site}) · tip {r.start_et} ET\n{context(r)}")
-            prio = "default"
+                    f"1u if another NY book has {_spread(r.take_down_to)} or better.\n"
+                    f"vs {r.opp} ({site}) · tip {r.start_et} ET\n{_books_note(r)}{context(r)}")
+            prio = "high" if found else "default"
         if ntfy(title, body, priority=prio):
             rows.append({"game_id": r.game_id, "kind": kind, "alerted_utc": pd.Timestamp.now(tz="UTC").isoformat(),
                          "start_utc": starts.get(r.game_id), "text": text})
