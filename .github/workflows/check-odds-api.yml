@@ -2,7 +2,9 @@ name: Check Odds API key
 
 # Manual: checks the ODDS_API_KEY secret with The Odds API's /sports call, which costs
 # no credits, and commits the result (credits left / used) to data/live/oddsapi_status.txt.
-# The key is never printed or committed.
+# Then takes one real pull of every NY + offshore book (cbb.fetch.odds_api, ~6 credits) so
+# the result shows which books came back and how many games matched. The key is never
+# printed or committed.
 on:
   workflow_dispatch:
 
@@ -49,11 +51,20 @@ jobs:
           open("data/live/oddsapi_status.txt", "w").write("\n".join(lines) + "\n")
           print("\n".join(lines))
           PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e .
+      - name: One pull of every book (~6 credits)
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python -m cbb.fetch.odds_api --force
       - name: Commit result
         run: |
           git config user.name "cbb-model bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/live/oddsapi_status.txt
+          git add data/live/oddsapi_status.txt data/live/books data/live/books_latest.csv 2>/dev/null; git add data/live/oddsapi_status.txt
           git commit -m "Odds API key check" || exit 0
           for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push && exit 0
