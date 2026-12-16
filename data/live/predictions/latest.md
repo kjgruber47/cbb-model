@@ -8,7 +8,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-16 | Wed 6:00 PM | Norfolk State | Columbia | +17.2 | +11.5 | +13.5 | +5.7 |  |
+| 12-16 | Wed 6:00 PM | Norfolk State | Columbia | +17.2 | +10.5 | +13.5 | +6.7 |  |
 | 12-16 | Wed 7:00 PM | Alabama State | West Florida | +9.6 | +4.5 | +5.5 | +5.1 |  |
 | 12-16 | Wed 7:00 PM | Maryland Eastern Shore | Saint Joseph's | +22.4 | +27.5 | +28.5 | -5.1 |  |
 | 12-16 | Wed 7:00 PM | Oakland | Toledo | +10.0 | +5.5 | +6.5 | +4.5 |  |
