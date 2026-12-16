@@ -151,8 +151,9 @@ def best_lines(g: pd.DataFrame) -> pd.DataFrame:
         ours = pd.DataFrame({"book": x.book, "ny": x.ny.astype(str) == "True",
                              "spread": x.home_spread if r.side > 0 else -x.home_spread,
                              "price": x.home_spread_price if r.side > 0 else x.away_spread_price})
+        ours["score"] = ours.spread + _cents(ours.price) / 20
         for flag, pre in ((True, "ny"), (False, "off")):
-            y = ours[ours.ny == flag].sort_values(["spread", "price"], ascending=False)
+            y = ours[ours.ny == flag].sort_values(["score", "spread"], ascending=False)
             if len(y):
                 g.at[i, f"{pre}_book"] = y.book.iloc[0]
                 g.at[i, f"{pre}_spread"] = y.spread.iloc[0]
@@ -163,6 +164,15 @@ def best_lines(g: pd.DataFrame) -> pd.DataFrame:
     return g
 
 
+def _cents(price: pd.Series) -> pd.Series:
+    """Price in cents vs -110 (-105 -> +5, -134 -> -24, +100 -> +10); missing = -110."""
+    p = price.astype(float).fillna(-110.0)
+    return np.where(p < 0, p + 110, p - 90)
+
+
+# Best line rule, shared with Kyle's dashboard (Dec 16): adjusted = points + cents / 20, i.e. each
+# half point = 10 cents. +27 at -110 (27.0) beats +27.5 at -134 (26.3). A flat scale for now;
+# a half point is worth less on big spreads. Change both places together.
 def _line(book, spread, price) -> str:
     if pd.isna(spread):
         return "-"
