@@ -1,0 +1,47 @@
+name: Odds API history backfill
+
+# Manual: every-book spreads at 4 times a day for 2025-26 and 2024-25 from The Odds API's
+# historical endpoint (cbb.fetch.odds_api_hist; 10 credits a snapshot, ~11,900 in all).
+# Resumable: commits every round; stops itself at 5,000 credits left or if a snapshot costs
+# more than 10. Writes only data/external/oddsapi_hist/, so it can't clash with the live loop.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: oddsapi-history
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e .
+      - name: Backfill in rounds, committing each
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: |
+          git config user.name "cbb-model bot"
+          git config user.email "actions@users.noreply.github.com"
+          for round in $(seq 1 15); do
+            python -m cbb.fetch.odds_api_hist --minutes 8 || break
+            git add data/external/oddsapi_hist
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Odds API history backfill, round $round"
+              for i in 1 2 3 4 5; do
+                git pull -q --rebase origin main && git push -q && break
+                sleep $(( RANDOM % 10 + 5 ))
+              done
+            fi
+            cat data/external/oddsapi_hist/progress.txt
+            grep -q "stopped" data/external/oddsapi_hist/progress.txt && break
+            grep -Eq "^took 0 snapshots" data/external/oddsapi_hist/progress.txt && break
+          done
