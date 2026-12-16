@@ -172,6 +172,13 @@ same games, and by month: November is where the market is weakest and the model 
   - Conference play (Jan-Mar): rule plays get rare (2024-26 ESPN openers ~5/season; tracker
     2020-26 ~9/season) but line value holds or improves (+2.48, n=15; +1.59, n=62).
   - Don't change the model during the forward test: it would invalidate the test.
+- Other models as a filter (Dec 16; tracker systems BPI, Massey, Dokter Entropy, TeamRankings, Sagarin,
+  Moore, Pugh, Talisman, Donchess, Dunkel; "agree" = system on our side of the line we bet):
+  "2+ agree" filters nothing (169 of 173 historical rule plays). 2020-21..2025-26 vs tracker openers:
+  75-100% agree 131 plays 83-42, line value +0.89 vs under 75% 42 plays 23-19, +0.20; all big 4 agree
+  112, 71-36, +1.02 vs fewer 61, 35-25, +0.15 (share slope +2.06 per 100%, t 3.1, edge fixed). Live
+  this season (86 plays, after the fact): no difference (all 4 agree 58, 33-25, +1.78 vs 28, 20-8,
+  +1.57). Systems publish on game day, after most flags. Not adopted; could be a staking tilt later.
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%
