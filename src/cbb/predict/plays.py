@@ -125,7 +125,8 @@ def other_systems(g: pd.DataFrame, season: int) -> pd.Series:
 
 def best_lines(g: pd.DataFrame) -> pd.DataFrame:
     """Best spread for our team at any NY book and at any offshore book, from The Odds API
-    (data/live/books_latest.csv, written by cbb.fetch.odds_api; ignored if over 2 h old).
+    (data/live/books_latest.csv, written by cbb.fetch.odds_api; ignored if over 45 min old,
+    i.e. not from this loop pass or the one before).
     Edge and units at the best NY line use the same model margin as the DraftKings edge.
     The rule itself still triggers on DraftKings only (fixed for the forward test)."""
     cols = ["ny_book", "ny_spread", "ny_price", "ny_edge", "ny_units", "off_book", "off_spread", "off_price"]
@@ -140,7 +141,7 @@ def best_lines(g: pd.DataFrame) -> pd.DataFrame:
     if not len(b) or "home_spread" not in b:
         return g
     snap = pd.to_datetime(b.snapshot_utc, utc=True).max()
-    if pd.Timestamp.now(tz="UTC") - snap > pd.Timedelta(hours=2):
+    if pd.Timestamp.now(tz="UTC") - snap > pd.Timedelta(minutes=45):
         return g
     b = b.dropna(subset=["home_spread"])
     by_game = {k: v for k, v in b.groupby("game_id")}
