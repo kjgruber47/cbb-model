@@ -10,7 +10,7 @@ The first time the model is N+ pts off DraftKings' then-current line, bet the mo
 
 | Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |
 | --- | --- | --- | --- | --- |
-| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 4 | 2-2 (50.0%) | -0.25 | 49.1% |
+| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 5 | 2-3 (40.0%) | +0.00 | 50.0% |
 | Rule play involving a NY school (not bettable in NY) | 2 | 2-0 (100.0%) | +1.50 | 55.1% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 1 | 1-0 (100.0%) | +4.00 | 63.5% |
 | Underdog, 5+ pts, a team with under 4 games | 0 | - | - | - |
@@ -18,13 +18,13 @@ The first time the model is N+ pts off DraftKings' then-current line, bet the mo
 | Underdog, 4+ pts (first candidate) | 21 | 9-12 (42.9%) | +0.90 | 53.1% |
 | Favorite, 4+ pts | 6 | 3-3 (50.0%) | +1.17 | 54.0% |
 | Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 0 | - | - | - |
-| Rule, 2026-12 | 4 | 2-2 (50.0%) | -0.25 | 49.1% |
+| Rule, 2026-12 | 5 | 2-3 (40.0%) | +0.00 | 50.0% |
 
 Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings line when flagged), at -110. Expected = what the closing line implies.
 
 | Units | Risked | Won | Expected if close is right |
 | --- | --- | --- | --- |
-| Rule plays | 4u | -0.2u (-4.5%) | -0.2u (-6.2%) |
+| Rule plays | 5u | -1.2u (-23.6%) | -0.2u (-4.5%) |
 | Tracked favorites, same filters | 1u | +0.9u (+90.9%) | +0.2u (+21.1%) |
 
 ### Nov 6 - Dec 11 (the games the rule was found on: in-sample)
