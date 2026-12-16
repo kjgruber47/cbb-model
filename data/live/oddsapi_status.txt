@@ -1,5 +1,8 @@
-checked: 2026-12-16 20:05 UTC
-status: OK (HTTP 200)
-credits remaining: 20000
-credits used: 0
-basketball_ncaab listed: True, active: True
+last pull: 2026-12-16T20:17:46Z
+status: OK
+credits remaining: 19997
+credits used: 3
+cost of last pull: 3
+events: 58, matched to ESPN: 58, book rows: 455, changed: 455
+books seen: Bally Bet, BetMGM, BetOnline, BetRivers, Caesars, DraftKings, FanDuel, Fanatics, MyBookie, theScore Bet
+unmatched (0):
