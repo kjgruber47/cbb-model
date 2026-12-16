@@ -43,7 +43,7 @@ jobs:
           CBB_NTFY_TOPIC: ${{ secrets.CBB_NTFY_TOPIC }}
           CBB_NTFY_SERVER: ${{ vars.CBB_NTFY_SERVER }}
           CBB_NTFY_TOKEN: ${{ secrets.CBB_NTFY_TOKEN }}
-          # Every NY book + offshore lines from The Odds API (cbb.fetch.odds_api; ~6 credits a
+          # Every NY book + offshore lines from The Odds API (cbb.fetch.odds_api; 3 credits a
           # pull, skipped 1-8 am ET); unset secret = skipped. Runs after ESPN (needs its slate).
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           SNAP_CMD: python -m cbb.fetch.espn_live && python -m cbb.fetch.odds_api

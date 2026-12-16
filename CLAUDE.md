@@ -61,11 +61,12 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   day before), so the live check almost never has data at bet time. Usable after the fact only.
 - The Odds API (Dec 16; Kyle's $30 plan, 20,000 credits/month; key in secret `ODDS_API_KEY`, never
   print it, not even inside a URL): `cbb.fetch.odds_api` runs in the loop right after the ESPN
-  snapshot (SNAP_CMD in snapshot-loop.yml). regions us,us2 x spreads/h2h/totals = ~6 credits a pull,
-  skipped 1-8 am ET, when nothing is scheduled, and below 3,000 credits left (~6-7k/month).
+  snapshot (SNAP_CMD in snapshot-loop.yml). `bookmakers=` exactly 10 books (each group of 10 = 1
+  region) x spreads/h2h/totals = 3 credits a pull; an 11th book doubles it. Skipped 1-8 am ET, when
+  nothing is scheduled, and below 3,000 credits left (~3-3.5k/month).
   NY books kept: DraftKings, FanDuel, BetMGM, Caesars (williamhill_us), Fanatics, BetRivers,
-  theScore Bet (espnbet), Bally Bet (Resorts World Bet isn't in the API). Offshore: MyBookie,
-  Bovada, BetOnline, BetUS, LowVig. Matched by team-name similarity + tip time; misses listed in
+  theScore Bet (espnbet), Bally Bet (Resorts World Bet isn't in the API). Offshore (Kyle's pick,
+  Dec 16): MyBookie, BetOnline. Matched by team-name similarity + tip time; misses listed in
   oddsapi_status.txt. `plays.best_lines` adds the best NY and offshore spread to plays.md and alerts,
   with edge/units at the best NY line; a near play gets a "CBB play at <book>" alert when a NY book
   already has the qualifying line. The rule still triggers on DraftKings only (forward test).

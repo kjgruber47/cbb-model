@@ -1,14 +1,15 @@
 """Every NY book (plus offshore books) from The Odds API, matched to ESPN game ids.
 
 One call to /v4/sports/basketball_ncaab/odds returns every upcoming game. Cost (The Odds
-API): 1 credit per region per market, so regions us,us2 x spreads, moneylines, totals = 6
-credits a pull. Pulled once per snapshot-loop pass (every 30 min), skipped 1-8 am ET and when
+API): with the bookmakers parameter, each group of up to 10 books counts as 1 region, and each
+region costs 1 credit per market. Exactly 10 books x spreads, moneylines, totals = 3 credits a
+pull; an 11th book would double it. Pulled once per snapshot-loop pass (every 30 min), skipped 1-8 am ET and when
 no game tips in the next 48 h, and stopped entirely below RESERVE credits left.
 
 Books kept (Dec 16, 2026):
   NY-licensed: DraftKings, FanDuel, BetMGM, Caesars, Fanatics, BetRivers, theScore Bet
   (formerly ESPN Bet), Bally Bet. Resorts World Bet (the 9th NY book) is not covered.
-  Offshore (bettable on NY schools): MyBookie, Bovada, BetOnline, BetUS, LowVig.
+  Offshore (bettable on NY schools): MyBookie, BetOnline (trimmed Dec 16 to stay at 10 books).
 
 Writes:
   data/live/books/YYYY-MM.csv   append-only, a row only when a book's numbers change
@@ -32,7 +33,6 @@ from cbb.paths import LIVE, ensure
 
 SPORT = "basketball_ncaab"
 URL = f"https://api.the-odds-api.com/v4/sports/{SPORT}/odds/"
-REGIONS = "us,us2"
 MARKETS = "spreads,h2h,totals"
 RESERVE = 3000           # stop pulling with fewer credits than this left
 QUIET_ET = range(1, 8)   # no pulls 1:00-7:59 am ET (lines barely move)
@@ -42,11 +42,9 @@ NY_BOOKS = {
     "williamhill_us": "Caesars", "fanatics": "Fanatics", "betrivers": "BetRivers",
     "espnbet": "theScore Bet", "ballybet": "Bally Bet",
 }
-OFFSHORE_BOOKS = {
-    "mybookieag": "MyBookie", "bovada": "Bovada", "betonlineag": "BetOnline",
-    "betus": "BetUS", "lowvig": "LowVig",
-}
+OFFSHORE_BOOKS = {"mybookieag": "MyBookie", "betonlineag": "BetOnline"}
 BOOKS = {**NY_BOOKS, **OFFSHORE_BOOKS}
+assert len(BOOKS) <= 10, "11+ books bills as 2 regions: double the credits"
 
 VALUES = ["home_spread", "home_spread_price", "away_spread_price", "home_ml", "away_ml",
           "total", "over_price", "under_price"]
@@ -200,7 +198,7 @@ def main(argv: list[str] | None = None) -> int:
     if not len(slate):
         print("odds api: no scheduled games on the slate, skipped")
         return 0
-    params = {"apiKey": key, "regions": REGIONS, "markets": MARKETS, "oddsFormat": "american",
+    params = {"apiKey": key, "bookmakers": ",".join(BOOKS), "markets": MARKETS, "oddsFormat": "american",
               "dateFormat": "iso",
               "commenceTimeTo": (now + dt.timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ")}
     try:
