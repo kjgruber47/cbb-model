@@ -1,0 +1,2 @@
+game_id,date,start_utc,team,opp,flagged_utc,flagged_spread,flagged_edge,flagged_units,alerted,ny_school,spread_now,move_since_flag,qualifies_now
+401920199,2026-12-16,2026-12-17T00:00Z,Maryland Eastern Shore,Saint Joseph's,2026-12-15T22:19:32Z,28.50,6.12,1.50,True,False,26.50,-2.00,False
