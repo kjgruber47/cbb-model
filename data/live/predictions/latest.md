@@ -10,8 +10,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-16 | Wed 6:00 PM | Norfolk State | Columbia | +17.2 | +10.5 | +13.5 | +6.7 |  |
 | 12-16 | Wed 7:00 PM | Alabama State | West Florida | +9.6 | +3.5 | +5.5 | +6.1 |  |
-| 12-16 | Wed 7:00 PM | Longwood | Elon | +7.5 | +1.5 | +4.5 | +6.0 |  |
 | 12-16 | Wed 7:00 PM | Maryland Eastern Shore | Saint Joseph's | +22.4 | +27.5 | +28.5 | -5.1 |  |
+| 12-16 | Wed 7:00 PM | Longwood | Elon | +7.5 | +2.5 | +4.5 | +5.0 |  |
 | 12-16 | Wed 7:00 PM | Oakland | Toledo | +10.1 | +5.5 | +6.5 | +4.6 |  |
 | 12-16 | Wed 8:30 PM | Louisiana Tech | Troy | +1.9 | -2.5 | -1.5 | +4.4 |  |
 | 12-16 | Wed 9:00 PM | Utah Valley | Boise State | +13.5 | +16.5 | +15.5 | -3.0 |  |
