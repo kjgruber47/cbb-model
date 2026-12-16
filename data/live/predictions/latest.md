@@ -19,10 +19,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-16 | Wed 8:30 PM | San Francisco | Texas State | +11.1 | +8.5 | +8.5 | +2.6 |  |
 | 12-16 | Wed 7:00 PM | Northern Arizona | West Virginia | +25.9 | +28.5 | +28.5 | -2.6 |  |
 | 12-16 | Wed 8:00 PM | Oral Roberts | Oklahoma State | +26.7 | +24.5 | +23.5 | +2.2 |  |
-| 12-16 | Wed 8:00 PM | Mercyhurst | Northwestern | +17.6 | +15.5 | +14.5 | +2.1 |  |
 | 12-16 | Wed 6:30 PM | Saint Peter's | Rutgers | +24.6 | +22.5 | +23.5 | +2.1 |  |
 | 12-16 | Wed 7:00 PM | Georgia State | James Madison | +9.6 | +7.5 | +9.5 | +2.1 |  |
 | 12-16 | Wed 7:00 PM | South Carolina Upstate | Butler | +24.5 | +22.5 | +24.5 | +2.0 |  |
+| 12-16 | Wed 9:00 PM | Portland | Utah | +9.6 | +11.5 | +10.5 | -1.9 |  |
 
 ## Top 25 by rating
 
