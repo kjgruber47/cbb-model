@@ -304,6 +304,10 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
         lines += [f"- {r.text}" for r in gone.itertuples()] + [""]
     (LIVE / "plays.md").write_text("\n".join(lines))
     _alert(g[(g.rule | g.near) & ~g.ny_school], out)
+    try:
+        write_flagged(out, season, today)
+    except Exception as e:                      # never let this break the play list or alerts
+        print(f"flagged.csv not written: {type(e).__name__}: {e}")
     return g
 
 
@@ -339,6 +343,57 @@ def ntfy(title: str, message: str, priority: str = "high", tags: str = "basketba
     except requests.RequestException as e:
         print(f"ntfy send failed: {type(e).__name__}")   # never print the topic: it is the secret
     return False
+
+
+def write_flagged(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
+    """Every game on today's and the next days' slate that qualified as a rule play at ANY point
+    (from the paper log), so a play stays marked after its line moves: first flag time, the
+    DraftKings line and edge then, units then, whether it was alerted, and DraftKings now.
+    Writes data/live/flagged.csv (for the dashboard). move_since_flag < 0 = the line has since
+    moved toward the model (the bet at the flag beat the market)."""
+    cols = ["game_id", "date", "start_utc", "team", "opp", "flagged_utc", "flagged_spread", "flagged_edge",
+            "flagged_units", "alerted", "ny_school", "spread_now", "move_since_flag", "qualifies_now"]
+    files = sorted((LIVE / "predictions").glob("log_*.csv"))[-2:]
+    ids = set(out.game_id.astype(str))
+    if not files or not ids:
+        pd.DataFrame(columns=cols).to_csv(LIVE / "flagged.csv", index=False)
+        return pd.DataFrame(columns=cols)
+    log = pd.concat([pd.read_csv(f, dtype={"game_id": str}) for f in files], ignore_index=True)
+    log = log[log.game_id.isin(ids) & log.market_margin.notna() & log.pred_margin.notna()].copy()
+    now_rows = out.assign(game_id=out.game_id.astype(str)).set_index("game_id")
+    gp = games_played(season, today)
+    ny = ny_teams()
+    edge = log.pred_margin - log.market_margin
+    log["team"] = np.where(edge > 0, log.home, log.away)
+    log["opp"] = np.where(edge > 0, log.away, log.home)
+    log["spread"] = np.where(edge > 0, -log.market_margin, log.market_margin)   # + = getting points
+    log["edge_abs"] = edge.abs()
+    q = log[(log.edge_abs >= RULE_PTS) & (log.spread > 0)].sort_values("run_utc")
+    rows = []
+    for (gid, team), x in q.groupby(["game_id", "team"]):
+        r0, now = x.iloc[0], now_rows.loc[gid]
+        h, a = now.home_id, now.away_id
+        if min(gp.get(h, 0), gp.get(a, 0)) < RULE_MIN_GAMES:
+            continue
+        if team == now.home:
+            spread_now, edge_now = -now.market_margin, now.pred_margin - now.market_margin
+        elif team == now.away:
+            spread_now, edge_now = now.market_margin, now.market_margin - now.pred_margin
+        else:
+            continue                                   # name no longer on this game (bracket change)
+        rows.append({"game_id": gid, "date": now.date, "start_utc": now.start_utc, "team": team, "opp": r0.opp,
+                     "flagged_utc": r0.run_utc, "flagged_spread": r0.spread, "flagged_edge": round(r0.edge_abs, 2),
+                     "flagged_units": stake(r0.edge_abs), "alerted": False,
+                     "ny_school": bool(h in ny or a in ny), "spread_now": spread_now,
+                     "move_since_flag": spread_now - r0.spread,
+                     "qualifies_now": bool(edge_now >= RULE_PTS and spread_now > 0)})
+    f = pd.DataFrame(rows, columns=cols)
+    if len(f):
+        al = _alerted()
+        al = set(al[al.kind == "play"].game_id.astype(str))
+        f["alerted"] = f.game_id.isin(al)
+    f.sort_values("start_utc").to_csv(LIVE / "flagged.csv", index=False, float_format="%.2f")
+    return f
 
 
 def _books_note(r) -> str:
