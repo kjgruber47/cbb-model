@@ -18,11 +18,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-16 | Wed 7:00 PM | Alabama | South Florida | -3.9 | -7.5 | -7.5 | +3.6 |  |
 | 12-16 | Wed 7:00 PM | Oakland | Toledo | +10.0 | +6.5 | +6.5 | +3.5 |  |
 | 12-16 | Wed 8:30 PM | Louisiana Tech | Troy | +1.9 | -1.5 | -1.5 | +3.4 |  |
+| 12-16 | Wed 7:00 PM | Alcorn State | Miami | +48.8 | +45.5 | +46.5 | +3.3 |  |
 | 12-15 | Tue 5:00 PM | North Alabama | Morehead State | +1.5 | -1.5 | -1.5 | +3.0 | yes |
 | 12-15 | Tue 7:00 PM | UT Rio Grande Valley | Dayton | +10.5 | +13.5 | +11.5 | -3.0 |  |
 | 12-15 | Tue 8:45 PM | Sam Houston | Omaha | -9.3 | -6.5 | -3.5 | -2.8 |  |
 | 12-15 | Tue 7:30 PM | Mississippi Valley State | Mississippi State | +27.8 | +30.5 | +32.5 | -2.7 |  |
-| 12-16 | Wed 8:30 PM | San Francisco | Texas State | +11.1 | +8.5 | +8.5 | +2.6 |  |
 
 ## Top 25 by rating
 
