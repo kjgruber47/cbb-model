@@ -186,6 +186,18 @@ same games, and by month: November is where the market is weakest and the model 
   - Travel under-priced ~0.4 pts per 1,000 miles (t~4); altitude +0.5 (t~1.8): small.
   - Candidates for after the forward test: a rest/back-to-back term in the model (matters most in
     March), and a conference-tournament rest angle tracked live in March 2027.
+- Multi-book history (Dec 16; Odds API snapshots 4x/day, 2024-25 + 2025-26, 11,475 of 11,601 events
+  matched; script scripts/analysis_oddsapi_hist.py). Coarse timing: flags only at 11/17/21/00:30 ET and
+  the "close" = median of books at the last pregame snapshot, so line value here understates live.
+  - Rule (DK-triggered, 156 plays): at DraftKings 90-65, CLV +0.79, ROI +10.2%; at best NY line
+    (points + cents/20) 91-63, +0.94, +12.6%; incl. offshore +0.96, +12.8%. Shopping adds ~+0.15 pts
+    and ~3 cents a bet. By season: 2025 26-27 (CLV +0.24, ~break-even), 2026 64-38 (+1.08).
+  - Triggering on the best NY line instead of DK: 228 plays; the 73 extra went 38-35 (ROI -2.6%) despite
+    "CLV" +3.3: lone outlier/stale quotes. Keep the DK trigger; bet at the best NY line.
+  - Who posts first: BetOnline first (or tied) in 84% of games, ~22 h before tip; FanDuel 64%,
+    DraftKings 51%, BetRivers/Bally 18% (~15 h). First lines' distance from the close: BetOnline 0.92,
+    FanDuel/DK 0.88, Caesars/BetRivers/Bally ~0.70 (later = closer). BetOnline as an early warning:
+    only 10% of DK rule plays had a BetOnline 5+ flag at an earlier snapshot: not worth an alert.
 - Caveats: backtest roster membership comes from that season's box scores (worth <= ~1 pt);
   model-refit timing vs when openers post (<= ~1 pt); the roster design and the 4-point
   threshold were chosen with test seasons visible. The tracker's opening-line book and time
