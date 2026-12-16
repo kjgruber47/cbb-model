@@ -14,12 +14,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-16 | Wed 8:30 PM | Louisiana Tech | Troy | +1.9 | -2.5 | -1.5 | +4.4 |  |
 | 12-16 | Wed 7:00 PM | Maryland Eastern Shore | Saint Joseph's | +22.4 | +26.5 | +28.5 | -4.1 |  |
 | 12-16 | Wed 7:00 PM | Alabama | South Florida | -3.7 | -7.5 | -7.5 | +3.8 |  |
+| 12-16 | Wed 6:00 PM | West Georgia | Georgia | +32.1 | +28.5 | +31.5 | +3.6 |  |
 | 12-16 | Wed 7:00 PM | Northern Arizona | West Virginia | +26.0 | +29.5 | +28.5 | -3.5 |  |
 | 12-16 | Wed 6:30 PM | Saint Peter's | Rutgers | +24.6 | +21.5 | +23.5 | +3.1 |  |
 | 12-16 | Wed 7:00 PM | Georgia State | James Madison | +9.6 | +6.5 | +9.5 | +3.1 |  |
 | 12-16 | Wed 9:00 PM | Utah Valley | Boise State | +13.5 | +16.5 | +15.5 | -3.0 |  |
 | 12-16 | Wed 7:00 PM | Longwood | Elon | +7.5 | +4.5 | +4.5 | +3.0 |  |
-| 12-16 | Wed 6:00 PM | West Georgia | Georgia | +32.1 | +29.5 | +31.5 | +2.6 |  |
 | 12-16 | Wed 8:30 PM | San Francisco | Texas State | +11.1 | +8.5 | +8.5 | +2.6 |  |
 | 12-16 | Wed 7:00 PM | Florida International | UCF | +18.9 | +16.5 | +17.5 | +2.4 |  |
 | 12-16 | Wed 7:00 PM | Alcorn State | Miami | +48.8 | +46.5 | +46.5 | +2.3 |  |
