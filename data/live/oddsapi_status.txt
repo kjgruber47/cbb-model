@@ -1,0 +1,5 @@
+checked: 2026-12-16 20:05 UTC
+status: OK (HTTP 200)
+credits remaining: 20000
+credits used: 0
+basketball_ncaab listed: True, active: True
