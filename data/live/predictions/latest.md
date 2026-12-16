@@ -13,16 +13,16 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-16 | Wed 7:00 PM | Alabama State | West Florida | +9.6 | +4.5 | +5.5 | +5.1 |  |
 | 12-16 | Wed 7:00 PM | Alabama | South Florida | -3.7 | -8.5 | -7.5 | +4.8 |  |
 | 12-16 | Wed 7:00 PM | Oakland | Toledo | +10.1 | +5.5 | +6.5 | +4.6 |  |
+| 12-17 | Thu 9:00 PM | Bethune-Cookman | Iowa | +22.0 | +26.5 | +25.5 | -4.5 |  |
 | 12-17 | Thu 7:00 PM | Coppin State | Liberty | +17.1 | +21.5 | +21.5 | -4.4 |  |
 | 12-16 | Wed 7:00 PM | Maryland Eastern Shore | Saint Joseph's | +22.4 | +26.5 | +28.5 | -4.1 |  |
 | 12-16 | Wed 6:00 PM | West Georgia | Georgia | +32.1 | +28.5 | +31.5 | +3.6 |  |
 | 12-16 | Wed 7:00 PM | Northern Arizona | West Virginia | +26.0 | +29.5 | +28.5 | -3.5 |  |
-| 12-17 | Thu 9:00 PM | Bethune-Cookman | Iowa | +22.0 | +25.5 | +25.5 | -3.5 |  |
 | 12-16 | Wed 8:00 PM | UL Monroe | Louisiana | +7.2 | +10.5 | +9.5 | -3.3 |  |
+| 12-16 | Wed 7:00 PM | UAlbany | St. Bonaventure | +20.7 | +17.5 | +19.5 | +3.2 |  |
 | 12-16 | Wed 6:30 PM | Saint Peter's | Rutgers | +24.6 | +21.5 | +23.5 | +3.1 |  |
 | 12-16 | Wed 9:00 PM | Utah Valley | Boise State | +13.5 | +16.5 | +15.5 | -3.0 |  |
 | 12-17 | Thu 7:00 PM | Manhattan | Wagner | +6.4 | +3.5 | +2.5 | +2.9 |  |
-| 12-17 | Thu 8:00 PM | Green Bay | North Dakota | -1.2 | +1.5 | +1.5 | -2.7 |  |
 
 ## Top 25 by rating
 
