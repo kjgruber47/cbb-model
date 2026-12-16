@@ -33,6 +33,7 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/flagged.csv` | scheduled job (`plays.write_flagged`): every slate game that qualified as a rule play at ANY point, with flag time, line/edge/units then, alerted, DraftKings now, move since (for the dashboard) | yes |
 | `data/live/books/YYYY-MM.csv`, `books_latest.csv` | scheduled job (`cbb.fetch.odds_api`): every NY book + offshore books from The Odds API, ESPN home view, matched to ESPN game ids | yes |
 | `data/live/oddsapi_status.txt` | The Odds API: last pull, credits left, unmatched games | yes |
+| `data/external/oddsapi_hist/` | manual "Odds API history backfill" (`cbb.fetch.odds_api_hist`, Dec 16): the same 10 books' spreads at 11:00/17:00/21:00/00:30 ET for 2025-26 and 2024-25 (`plan.csv`, ~11,900 credits; `status.csv`, `progress.txt`). API team names, not yet matched to ESPN ids | yes |
 | `data/external/ny_teams.csv` | 22 D-I schools with NY home venues (NY law bars betting games with a NY college team) | yes |
 
 ## What runs where
