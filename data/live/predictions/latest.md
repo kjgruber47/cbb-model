@@ -8,14 +8,14 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-16 | Wed 6:00 PM | Norfolk State | Columbia | +17.2 | +10.5 | +13.5 | +6.7 |  |
+| 12-16 | Wed 6:00 PM | Norfolk State | Columbia | +17.2 | +11.5 | +13.5 | +5.7 |  |
 | 12-16 | Wed 8:30 PM | Louisiana Tech | Troy | +1.9 | -3.5 | -1.5 | +5.4 |  |
 | 12-16 | Wed 7:00 PM | Alabama State | West Florida | +9.6 | +4.5 | +5.5 | +5.1 |  |
 | 12-16 | Wed 7:00 PM | Alabama | South Florida | -3.7 | -8.5 | -7.5 | +4.8 |  |
-| 12-16 | Wed 6:00 PM | West Georgia | Georgia | +32.1 | +27.5 | +31.5 | +4.6 |  |
 | 12-16 | Wed 7:00 PM | Oakland | Toledo | +10.1 | +5.5 | +6.5 | +4.6 |  |
 | 12-17 | Thu 7:00 PM | Coppin State | Liberty | +17.1 | +21.5 | +21.5 | -4.4 |  |
 | 12-16 | Wed 7:00 PM | Maryland Eastern Shore | Saint Joseph's | +22.4 | +26.5 | +28.5 | -4.1 |  |
+| 12-16 | Wed 6:00 PM | West Georgia | Georgia | +32.1 | +28.5 | +31.5 | +3.6 |  |
 | 12-16 | Wed 7:00 PM | Northern Arizona | West Virginia | +26.0 | +29.5 | +28.5 | -3.5 |  |
 | 12-17 | Thu 9:00 PM | Bethune-Cookman | Iowa | +22.0 | +25.5 | +25.5 | -3.5 |  |
 | 12-16 | Wed 8:00 PM | UL Monroe | Louisiana | +7.2 | +10.5 | +9.5 | -3.3 |  |
