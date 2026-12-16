@@ -73,6 +73,9 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   with edge/units at the best NY line; a near play gets a "CBB play at <book>" alert when a NY book
   already has the qualifying line. The rule still triggers on DraftKings only (forward test).
   Manual "Check Odds API key" workflow: free /sports call, writes the same status file.
+  Ideas Kyle chose to hold (Dec 16): (1) faster pulls 4-10 pm ET (Kyle asleep ~10 pm), every 10 min
+  for the ESPN snapshot + model refresh + Odds API (~70 credits/day); revisit with January's credits.
+  (2) 2023-24 history at 17:00/21:00 ET (~3,000 credits) as a third season for the rule at best NY line.
 - Totals as a filter (Dec 12): no. Underdog cover rate vs the close by third of the total, all
   games 2014-26: 50.3 / 50.7 / 49.6% (low/mid/high). Our 5+ dog plays: 2024-26 line value
   +1.90 / +1.64 / +1.24 (low/mid/high opening total); live this season +2.04 / +1.89 / +2.89.
