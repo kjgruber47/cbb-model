@@ -1,4 +1,4 @@
-# Plays (updated Wed 6:58 PM ET)
+# Plays (updated Wed 7:28 PM ET)
 
 Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog, both teams 4+ games played. Bet at your best available NY book. **Take it down to**: the worst spread still worth betting (model edge stays 5+). Units by the edge at the line you get: 1 at 5-6 pts, 1.5 at 6-8, 2 at 8+. Most plays appear 6 pm - midnight ET; the edge fades fast (about half the line value is gone 12 hours later), so bet soon after the alert. **Since open**: plays at DraftKings' opener have done best so far (+2.5 pts line value vs +1.1 once the line moved against the model), as have flags 18+ h before tip; in-sample and not yet separate from edge size, so stakes don't change.
 
@@ -7,6 +7,7 @@ Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog,
 | Tip (ET) | Bet | DraftKings now | Best NY book | Offshore | Take it down to | Units | Model edge | Since open | Flagged | Line then |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Wed 8:30 PM | **Troy +3.5** (home) vs Louisiana Tech | +3.5 | theScore Bet +3.5 (-115) | BetOnline +3.5 (-110) | +3.5 | 1 | 5.4 | opened +1.5, 2 against model | Wed 4:57 PM | +3.5 |
+| Thu 9:00 PM | **Bethune-Cookman +27.5** (away) vs Iowa | +27.5 | BetMGM +28.5 (-118) | BetOnline +28 (-110) | +27.5 | 1 (1.5 at best NY) | 5.5 | opened +25.5, 2 against model | Wed 7:28 PM | +27.5 |
 
 ## Close: check other books
 
@@ -18,10 +19,4 @@ _None right now._
 
 Favorite-side flags lost this season but were positive in 2020-26; listed for the record.
 
-| Tip (ET) | Bet | DraftKings now | Best NY book | Offshore | Take it down to | Units | Model edge | Since open | Flagged | Line then |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Wed 7:00 PM | **West Florida -4.5** (home) vs Alabama State | -4.5 | theScore Bet -4.5 (-115) | BetOnline -5 (-115) | -4.5 | - | 5.1 | opened -5.5, 1 against model | Tue 10:21 PM | -3.5 |
-
-## Alerted earlier, no longer at 5+ (line moved or model changed)
-
-- Maryland Eastern Shore +28.5 (away) vs Saint Joseph's, tip Wed 7:00 PM ET: 1.5u, take it down to +27.5 (model edge 6.1)
+_None right now._
