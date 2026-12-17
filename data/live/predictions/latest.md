@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-16 | Wed 7:00 PM | Northern Arizona | West Virginia | +26.0 | +29.5 | +28.5 | -3.5 |  |
 | 12-16 | Wed 8:00 PM | UL Monroe | Louisiana | +7.2 | +10.5 | +9.5 | -3.3 |  |
 | 12-16 | Wed 7:00 PM | UAlbany | St. Bonaventure | +20.7 | +17.5 | +19.5 | +3.2 |  |
+| 12-16 | Wed 8:00 PM | Mercyhurst | Northwestern | +17.7 | +14.5 | +14.5 | +3.2 |  |
 | 12-16 | Wed 6:30 PM | Saint Peter's | Rutgers | +24.6 | +21.5 | +23.5 | +3.1 |  |
-| 12-16 | Wed 9:00 PM | Utah Valley | Boise State | +13.5 | +16.5 | +15.5 | -3.0 |  |
 
 ## Top 25 by rating
 

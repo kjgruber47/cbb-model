@@ -1,4 +1,4 @@
-# Plays (updated Wed 7:58 PM ET)
+# Plays (updated Wed 8:28 PM ET)
 
 Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog, both teams 4+ games played. Bet at your best available NY book. **Take it down to**: the worst spread still worth betting (model edge stays 5+). Units by the edge at the line you get: 1 at 5-6 pts, 1.5 at 6-8, 2 at 8+. Most plays appear 6 pm - midnight ET; the edge fades fast (about half the line value is gone 12 hours later), so bet soon after the alert. **Since open**: plays at DraftKings' opener have done best so far (+2.5 pts line value vs +1.1 once the line moved against the model), as have flags 18+ h before tip; in-sample and not yet separate from edge size, so stakes don't change.
 
@@ -6,8 +6,8 @@ Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog,
 
 | Tip (ET) | Bet | DraftKings now | Best NY book | Offshore | Take it down to | Units | Model edge | Since open | Flagged | Line then |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Wed 8:30 PM | **Troy +3.5** (home) vs Louisiana Tech | +3.5 | theScore Bet +3.5 (-115) | BetOnline +3.5 (-110) | +3.5 | 1 | 5.4 | opened +1.5, 2 against model | Wed 4:57 PM | +3.5 |
-| Thu 9:00 PM | **Bethune-Cookman +27.5** (away) vs Iowa | +27.5 | BetMGM +28.5 (-118) | BetOnline +28 (-110) | +27.5 | 1 (1.5 at best NY) | 5.5 | opened +25.5, 2 against model | Wed 7:28 PM | +27.5 |
+| Wed 8:30 PM | **Troy +3.5** (home) vs Louisiana Tech | +3.5 | Bally Bet +3.5 (-108) | BetOnline +3.5 (-105) | +3.5 | 1 | 5.4 | opened +1.5, 2 against model | Wed 4:57 PM | +3.5 |
+| Thu 9:00 PM | **Bethune-Cookman +27.5** (away) vs Iowa | +27.5 | theScore Bet +27.5 (-110) | BetOnline +27.5 (-110) | +27.5 | 1 | 5.5 | opened +25.5, 2 against model | Wed 7:28 PM | +27.5 |
 
 ## Close: check other books
 
