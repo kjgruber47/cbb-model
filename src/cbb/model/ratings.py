@@ -56,6 +56,17 @@ class Params:
     nc_home_slope: float = 1.0
     nc_home_int: float = 0.0
     nc_home_days: float = 90.0
+    # ---- v2 candidates (Dec 2026; all off by default = v1 behaviour) ----
+    # Shooting luck: in the fit, remove this share of each side's 3-point (and free-throw)
+    # makes above/below what the shooting team's own season-to-date rate predicts
+    # (rates shrunk toward the league with luck_shrink_3 / luck_shrink_ft attempts).
+    luck_3p: float = 0.0
+    luck_ft: float = 0.0
+    luck_shrink_3: float = 250.0
+    luck_shrink_ft: float = 100.0
+    # Rest: points of margin lost by a team playing on the day after a game (needs
+    # 'home_rest' / 'away_rest' columns, days since each team's previous game).
+    rest_b2b: float = 0.0
 
 
 def drift_terms(games: pd.DataFrame, p: Params) -> tuple[np.ndarray, np.ndarray]:
@@ -126,6 +137,35 @@ def recency_weights(days_ago: np.ndarray, full: float, floor: float) -> np.ndarr
     return np.clip(1.0 - slope * (days_ago - full), floor, 1.0)
 
 
+def _rates(games: pd.DataFrame, made: str, att: str, n: int, hi, ai, shrink: float, side: str):
+    """Season-to-date shooting rate per team (both sides of its games), shrunk to the league,
+    plus the league's home/away split for `side` (shooting better at home is not luck)."""
+    hm, ha = games[f"home_{made}"].to_numpy(), games[f"home_{att}"].to_numpy()
+    am, aa = games[f"away_{made}"].to_numpy(), games[f"away_{att}"].to_numpy()
+    m = np.bincount(hi, hm, n) + np.bincount(ai, am, n)
+    a = np.bincount(hi, ha, n) + np.bincount(ai, aa, n)
+    league = m.sum() / max(a.sum(), 1)
+    site = (hm.sum() / max(ha.sum(), 1)) if side == "home" else (am.sum() / max(aa.sum(), 1))
+    return (m + shrink * league) / (a + shrink) + (site - league)
+
+
+def luck_adjust(games: pd.DataFrame, side: str, idx, n: int, p: "Params") -> np.ndarray:
+    """Points to add to `side`'s score to remove p.luck_3p / p.luck_ft of its shooting luck:
+    makes minus what its own (shrunk) season-to-date rate predicts on the attempts it took."""
+    hi = games.home_id.map(games.attrs["idx"]).to_numpy()
+    ai = games.away_id.map(games.attrs["idx"]).to_numpy()
+    adj = np.zeros(len(games))
+    if p.luck_3p:
+        r3 = _rates(games, "fg3m", "fg3a", n, hi, ai, p.luck_shrink_3, side)
+        luck = games[f"{side}_fg3m"].to_numpy() - r3[idx] * games[f"{side}_fg3a"].to_numpy()
+        adj -= p.luck_3p * 3 * luck
+    if p.luck_ft:
+        rf = _rates(games, "ftm", "fta", n, hi, ai, p.luck_shrink_ft, side)
+        luck = games[f"{side}_ftm"].to_numpy() - rf[idx] * games[f"{side}_fta"].to_numpy()
+        adj -= p.luck_ft * luck
+    return adj
+
+
 def fit(games: pd.DataFrame, teams: np.ndarray, prior: Prior, p: Params,
         as_of: pd.Timestamp | None = None) -> Ratings:
     """Fit ratings from `games` (D-I vs D-I, completed, before the prediction date)."""
@@ -136,13 +176,20 @@ def fit(games: pd.DataFrame, teams: np.ndarray, prior: Prior, p: Params,
     if len(games) == 0:
         return Ratings(teams, pO, pD, pT, prior.mu, prior.hca, prior.tmu, np.zeros(n))
 
+    games = games.copy()
+    games.attrs["idx"] = idx
     hi = games.home_id.map(idx).to_numpy()
     ai = games.away_id.map(idx).to_numpy()
     at_home = (~games.neutral.to_numpy()).astype(float)
     poss = games.poss.to_numpy()
     t_adj, e_adj = drift_terms(games, p)
-    ppp_h = 100 * games.home_pts.to_numpy() / poss - e_adj
-    ppp_a = 100 * games.away_pts.to_numpy() / poss - e_adj
+    home_pts = games.home_pts.to_numpy().astype(float)
+    away_pts = games.away_pts.to_numpy().astype(float)
+    if (p.luck_3p or p.luck_ft) and "home_fg3a" in games:
+        home_pts = home_pts + luck_adjust(games, "home", hi, n, p)
+        away_pts = away_pts + luck_adjust(games, "away", ai, n, p)
+    ppp_h = 100 * home_pts / poss - e_adj
+    ppp_a = 100 * away_pts / poss - e_adj
     if p.blowout_cap:
         mid = (ppp_h + ppp_a) / 2
         gap = np.clip(ppp_h - ppp_a, -p.blowout_cap, p.blowout_cap)
@@ -226,6 +273,13 @@ def predict(r: Ratings, games: pd.DataFrame, p: Params | None = None) -> pd.Data
         out["pred_home_pts"] += delta / 2   # margin moves; total unchanged
         out["pred_away_pts"] -= delta / 2
         out["pred_margin"] = m + delta
+    if p.rest_b2b and {"home_rest", "away_rest"} <= set(games):
+        hb = (games.home_rest.to_numpy() == 1).astype(float)
+        ab = (games.away_rest.to_numpy() == 1).astype(float)
+        delta = p.rest_b2b * (ab - hb)
+        out["pred_home_pts"] += delta / 2
+        out["pred_away_pts"] -= delta / 2
+        out["pred_margin"] = out.pred_margin + delta
     # Expected overtime adds points (not margin) in games expected to be close.
     regulation = out.pred_home_pts + out.pred_away_pts
     # pred_total targets the typical game, which is what totals lines price: the

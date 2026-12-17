@@ -82,11 +82,15 @@ def dk_lines() -> pd.DataFrame:
     return out.reset_index()
 
 
-def model_numbers() -> pd.DataFrame:
+PRED_DIR = LIVE / "predictions"
+V2_START = "2026-12-17"   # shadow model v2 logging began (params_v2.json)
+
+
+def model_numbers(pred_dir=None) -> pd.DataFrame:
     """Pregame model numbers per game from the append-only log, with the DraftKings line the
     run compared against, both as canonical home margins. Rows whose teams or line orientation
     cannot be resolved (bracket placeholders, unknown names) are dropped."""
-    log = pd.concat([pd.read_csv(f) for f in sorted((LIVE / "predictions").glob("log_*.csv"))],
+    log = pd.concat([pd.read_csv(f) for f in sorted((pred_dir or PRED_DIR).glob("log_*.csv"))],
                     ignore_index=True)
     log["run"] = pd.to_datetime(log.run_utc, utc=True)
     log = log.merge(canonical(_season_of(log.date).unique()), on="game_id", how="inner")
@@ -213,13 +217,13 @@ def games_before(seasons: list[int]) -> pd.DataFrame:
 
 
 def flagged_bets(seasons: list[int], since: str | None = None, until: str | None = None,
-                 pts: float = FLAG_PTS) -> pd.DataFrame:
+                 pts: float = FLAG_PTS, pred_dir=None) -> pd.DataFrame:
     """Spread bets at the line on offer: the first pregame log row where the model is
     `pts`+ off DraftKings' then-current line. One bet per game."""
     from scipy.stats import norm
     lines = dk_lines()
     res = results(seasons)
-    log = model_numbers().merge(lines[["game_id", "start", "close_margin"]], on="game_id")
+    log = model_numbers(pred_dir).merge(lines[["game_id", "start", "close_margin"]], on="game_id")
     log = log[(log.run < log.start)].dropna(subset=["pred_margin", "market_margin"])
     if since:
         log = log[log.date >= since]
@@ -243,6 +247,61 @@ def flagged_bets(seasons: list[int], since: str | None = None, until: str | None
         return int(((gp.team == team) & (gp.date < date)).sum())
     b["min_games"] = [min(n(h, d), n(a, d)) for h, a, d in zip(b.c_home, b.c_away, b.date)]
     return b
+
+
+def totals_bets(seasons: list[int], since: str | None = None, pts: float = 6.0, pred_dir=None) -> pd.DataFrame:
+    """Totals bets at the number on offer: the first pregame log row where the model's total is
+    `pts`+ off DraftKings' then-current total; over if the model is higher."""
+    from scipy.stats import norm
+    lines = dk_lines()
+    res = results(seasons)
+    log = model_numbers(pred_dir).merge(lines[["game_id", "start", "close_total"]], on="game_id")
+    log = log[(log.run < log.start)].dropna(subset=["pred_total", "market_total"])
+    if since:
+        log = log[log.date >= since]
+    x = log[(log.pred_total - log.market_total).abs() >= pts]
+    b = x.sort_values("run").groupby("game_id").first().reset_index().merge(res, on="game_id")
+    b["side"] = np.sign(b.pred_total - b.market_total)            # +1 over, -1 under
+    b["won"] = np.sign(b.actual_total - b.market_total) * b.side
+    b["clv"] = b.side * (b.close_total - b.market_total)
+    resid = (lines.merge(res, on="game_id").pipe(lambda d: d.actual_total - d.close_total)).dropna()
+    b["implied"] = norm.cdf(b.clv / (resid.std() if len(resid) > 200 else 16.5))
+    return b
+
+
+def shadow_report(seasons: list[int]) -> list[str]:
+    """v1 (live) vs shadow v2 on the same games and the same DraftKings numbers, from V2_START."""
+    from cbb.predict.plays import ny_teams
+    v2_dir = LIVE / "predictions_v2"
+    if not v2_dir.exists() or not any(v2_dir.glob("log_*.csv")):
+        return []
+    ny = ny_teams()
+
+    def rule(b):
+        if not len(b):
+            return b
+        return b[b.on_dog & (b.min_games >= RULE_MIN_GAMES) & ~(b.c_home.isin(ny) | b.c_away.isin(ny))]
+
+    def row(label, x):
+        if not len(x):
+            return f"| {label} | 0 | - | - | - |"
+        return (f"| {label} | {len(x)} | {record(x.won.replace(0, np.nan))} | {x.clv.mean():+.2f} | "
+                f"{100 * x.implied.mean():.1f}% |")
+    r1 = rule(flagged_bets(seasons, since=V2_START, pts=RULE_PTS))
+    r2 = rule(flagged_bets(seasons, since=V2_START, pts=RULE_PTS, pred_dir=v2_dir))
+    t1 = totals_bets(seasons, since=V2_START)
+    t2 = totals_bets(seasons, since=V2_START, pred_dir=v2_dir)
+    both = set(r1.game_id) & set(r2.game_id) if len(r1) and len(r2) else set()
+    return ["", f"### Shadow model v2 vs live v1 (games from {V2_START}; v2 logged only, never alerted)", "",
+            "v2 = half of each team's 3-point shooting luck removed + a back-to-back rest term; its totals "
+            "come from a separate fit with faster-moving pace ratings (params_v2.json). Backtest 2020-26: "
+            "extra error vs the close 0.176 -> 0.129 pts/game (spreads), 0.242 -> 0.156 (totals).", "",
+            "| Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |",
+            "| --- | --- | --- | --- | --- |",
+            row("Rule plays, v1 (live)", r1), row("Rule plays, v2 (shadow)", r2),
+            row("  v2 only (v1 didn't flag)", r2[~r2.game_id.isin(both)] if len(r2) else r2),
+            row("  v1 only (v2 didn't flag)", r1[~r1.game_id.isin(both)] if len(r1) else r1),
+            row("Totals 6+ off DraftKings, v1", t1), row("Totals 6+ off DraftKings, v2", t2)]
 
 
 def flagged_report(b4: pd.DataFrame, b5: pd.DataFrame, b45: pd.DataFrame | None = None) -> list[str]:
@@ -311,6 +370,10 @@ def main(argv: list[str] | None = None) -> int:
     bets += flagged_report(*both(max(FORWARD_START, args.since or "")))
     bets += ["", f"### Nov 6 - Dec 11 (the games the rule was found on: in-sample)", ""]
     bets += flagged_report(*both(max("2026-11-06", args.since or ""), FORWARD_START)) + [""]
+    try:
+        bets += shadow_report(seasons)
+    except Exception as e:  # noqa: BLE001  never let the shadow break the grades
+        print(f"shadow report skipped: {type(e).__name__}: {e}")
     text = "\n".join(bets) + "\n" + report(g)
     print(text)
     if args.write:

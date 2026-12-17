@@ -1,0 +1,5 @@
+{
+  "_note": "Shadow model v2 (Dec 17, 2026): overrides on params.json. Logged next to v1, never alerted. Spreads: remove half of each side's 3-point shooting luck (vs its own shrunk season rate, home/away split kept) + back-to-back rest term (fit 2012-19). Totals: same, plus faster-moving pace ratings (lam_tempo 3) and stronger recency (floor 0.5), tuned on 2012-19 totals error.",
+  "spread": {"luck_3p": 0.5, "rest_b2b": 1.2},
+  "total": {"luck_3p": 0.5, "rest_b2b": 1.2, "lam_tempo": 3.0, "recency_floor": 0.5}
+}

@@ -277,7 +277,70 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
         write_plays(out, season, today)
     except Exception as e:  # noqa: BLE001
         print(f"play list skipped: {e}")
+    try:  # shadow model v2: logged only, never alerted; never fail the run over it
+        shadow_v2(season, today, prev, d1, teams, start, train, games, out)
+    except Exception as e:  # noqa: BLE001
+        print(f"shadow v2 skipped: {type(e).__name__}: {e}")
     return out
+
+
+PARAMS_V2_FILE = ROOT / "src" / "cbb" / "model" / "params_v2.json"
+
+
+def rest_days(season: int, games: pd.DataFrame) -> pd.DataFrame:
+    """home_rest / away_rest: days since each team's previous game on this season's schedule."""
+    s = pd.read_csv(RAW_ESPN / f"mbb_schedule_{season}.csv", low_memory=False,
+                    usecols=["game_id", "game_date", "home_id", "away_id"]).drop_duplicates("game_id")
+    long = pd.concat([s[["game_date", "home_id"]].set_axis(["d", "t"], axis=1),
+                      s[["game_date", "away_id"]].set_axis(["d", "t"], axis=1)])
+    long["d"] = pd.to_datetime(long.d)
+    by_team = {t: np.sort(x.d.unique()) for t, x in long.groupby("t")}
+
+    def rest(team, date):
+        ds = by_team.get(team)
+        if ds is None:
+            return np.nan
+        prev = ds[ds < np.datetime64(pd.Timestamp(date).normalize())]
+        return (pd.Timestamp(date).normalize() - pd.Timestamp(prev[-1])).days if len(prev) else np.nan
+    g = games.copy()
+    g["home_rest"] = [rest(t, d) for t, d in zip(g.home_id, g.date)]
+    g["away_rest"] = [rest(t, d) for t, d in zip(g.away_id, g.date)]
+    return g
+
+
+def shadow_v2(season, today, prev, d1, teams, start, train, games, out) -> None:
+    """Shadow model v2 (Dec 17, 2026): its own spread fit and totals fit (params_v2.json
+    overrides on params.json), compared with v1 on the same DraftKings numbers. Writes
+    data/live/predictions_v2/YYYY-MM-DD.csv and the append-only log there; no alerts."""
+    if not PARAMS_V2_FILE.exists():
+        return
+    cfg = json.loads(PARAMS_V2_FILE.read_text())
+    base = load_params()
+    g = rest_days(season, games)
+    preds = {}
+    for kind in ("spread", "total"):
+        p = replace(base, **cfg[kind])
+        p_final = replace(p, lam_eff=p.lam_final, lam_tempo=p.lam_final, recency_floor=1.0)
+        prev_teams = np.array(sorted(set(prev.home_id) | set(prev.away_id)))
+        prior = Prior.from_ratings(fit(prev, prev_teams, Prior.flat(hca=p.hca_prior), p_final), p)
+        prior = with_roster_prior(prior, season)
+        r = fit(train, teams, prior, p, as_of=pd.Timestamp(today))
+        preds[kind] = predict(r, g, p).set_index("game_id")
+    v2 = out.copy()
+    v2["pred_margin"] = v2.game_id.map(preds["spread"].pred_margin)
+    v2["pred_total"] = v2.game_id.map(preds["total"].pred_total)
+    v2["pred_poss"] = v2.game_id.map(preds["total"].pred_poss)
+    v2["edge"] = v2.pred_margin - v2.market_margin
+    v2["edge_vs_open"] = v2.pred_margin - v2.open_margin
+    v2["total_edge"] = v2.pred_total - v2.market_total
+    v2["model_home_prob"] = norm.cdf(v2.pred_margin / MARGIN_SD)
+    v2["v1_pred_margin"] = out.pred_margin
+    v2["v1_pred_total"] = out.pred_total
+    d = LIVE / "predictions_v2"
+    ensure(d)
+    v2.to_csv(d / f"{today.isoformat()}.csv", index=False, float_format="%.2f")
+    log_predictions(v2, d)
+    print(f"shadow v2: {v2.pred_margin.notna().sum()} games priced")
 
 
 LOG_COLS = ["run_utc", "game_id", "date", "away", "home", "neutral", "pred_margin", "pred_total",
@@ -285,12 +348,12 @@ LOG_COLS = ["run_utc", "game_id", "date", "away", "home", "neutral", "pred_margi
 LOG_CHANGE = ["pred_margin", "pred_total", "market_margin", "market_total"]
 
 
-def log_predictions(out: pd.DataFrame) -> None:
+def log_predictions(out: pd.DataFrame, folder=None) -> None:
     """Append-only paper-trading record: a row whenever the model's or the market's number moves."""
     run_utc = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     new = out.assign(run_utc=run_utc)[LOG_COLS].copy()
     new[LOG_CHANGE] = new[LOG_CHANGE].round(2)
-    path = LIVE / "predictions" / f"log_{run_utc[:7]}.csv"
+    path = (folder or LIVE / "predictions") / f"log_{run_utc[:7]}.csv"
     if path.exists():
         old = pd.read_csv(path)
         last = old.sort_values("run_utc").drop_duplicates("game_id", keep="last").set_index("game_id")[LOG_CHANGE]

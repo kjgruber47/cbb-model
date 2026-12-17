@@ -30,6 +30,7 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/grades.md` | scheduled job: paper-trading grades vs DraftKings (`cbb.evaluate.paper`) | yes |
 | `data/live/plays.md`, `plays.csv` | scheduled job: current rule plays, stakes, line to take it down to (`cbb.predict.plays`) | yes |
 | `data/live/plays_alerted.csv` | scheduled job: plays already posted to the alert issue | yes |
+| `data/live/predictions_v2/` | scheduled job (`daily.shadow_v2`, Dec 17): shadow model v2's numbers per game (v1's alongside) + append-only log; never alerted | yes |
 | `data/live/flagged.csv` | scheduled job (`plays.write_flagged`): every slate game that qualified as a rule play at ANY point, with flag time, line/edge/units then, alerted, DraftKings now, move since (for the dashboard) | yes |
 | `data/live/books/YYYY-MM.csv`, `books_latest.csv` | scheduled job (`cbb.fetch.odds_api`): every NY book + offshore books from The Odds API, ESPN home view, matched to ESPN game ids | yes |
 | `data/live/oddsapi_status.txt` | The Odds API: last pull, credits left, unmatched games | yes |
@@ -179,6 +180,31 @@ same games, and by month: November is where the market is weakest and the model 
   112, 71-36, +1.02 vs fewer 61, 35-25, +0.15 (share slope +2.06 per 100%, t 3.1, edge fixed). Live
   this season (86 plays, after the fact): no difference (all 4 agree 58, 33-25, +1.78 vs 28, 20-8,
   +1.57). Systems publish on game day, after most flags. Not adopted; could be a staking tilt later.
+- v2 research (Dec 17; scripts/compare_versions.py, scripts/replay_season.py; backtests 2012-26, roster
+  prior; "gap" = model's extra error vs the ESPN close, pts/game, test 2020-26 / train 2012-19):
+  - Data audit: clean. Box points mismatch 0.06%, no duplicates, 2 bad-possession games. 60 games marked
+    neutral at the home team's own arena, 12 home/away reversed: negligible. Teams that skipped
+    2020-21 (Ivies, Bethune-Cookman, Howard, ...) got the new-team prior in 2021-22: affects that
+    season only (not fixed).
+  - 3-point luck (Params.luck_3p): remove that share of each side's 3P makes above/below its own
+    shrunk season-to-date rate (luck_shrink_3=250 attempts; league home/away 3P% split kept, else
+    home edge leaks out). 0.5 picked on train: gap test 0.176 -> 0.132, train 0.042 -> 0.007, Nov
+    0.323 -> 0.281; totals 0.242 -> 0.197. 0.25/0.4/0.6/0.75/1.0 all worse on train. FT luck
+    (luck_ft): small, not kept.
+  - Rest (Params.rest_b2b, home_rest/away_rest = days since previous game): one-sided back-to-back
+    costs 1.19 pts (train fit, t 3.1; test 2.22, t 5.7). 1.2 kept: tiny overall (gap -0.002).
+  - Totals model (separate fit): lam_tempo 3 + recency_floor 0.5 on top: totals gap train 0.094 ->
+    0.054, test 0.197 -> 0.156 (v1 0.242). Spreads unaffected by lam_tempo; recency 0.5 hurts spreads
+    slightly, so totals get their own fit.
+  - Rule plays vs ESPN openers 2024-26: v1 74, 44-30, +1.52 -> v2 91, 56-35, +1.63; tracker openers
+    2021-26: 173, +0.72 -> 227, +1.02. Totals 6+ vs ESPN openers 2024-26: 54.1%, +1.67 -> 57.2%, +2.47.
+  - This season replayed (Nov 6 - Dec 16 vs our DraftKings snapshots, out of sample): gap 0.331 ->
+    0.235; rule-type plays vs DK opener 40, 26-14, +2.73 -> 43, 29-14, +3.00; totals gap 0.394 ->
+    0.254; totals 6+ vs DK opener 123, 70-53, +0.59 -> 61, 32-29, +2.21.
+  - Shadow v2 live from Dec 17 (`daily.shadow_v2`, `model/params_v2.json`): writes
+    data/live/predictions_v2/ (day file with v1 columns alongside + append-only log), no alerts.
+    grades.md "Shadow model v2" section compares rule plays and 6+ totals on the same DK numbers
+    (`paper.shadow_report`, V2_START). Switch v1 -> v2 only after a fair live comparison.
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%

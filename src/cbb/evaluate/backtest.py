@@ -29,7 +29,22 @@ def load_games() -> pd.DataFrame:
     return g
 
 
+def add_rest(g: pd.DataFrame) -> pd.DataFrame:
+    """Days since each team's previous game (any opponent), as home_rest / away_rest."""
+    long = pd.concat([g[["game_id", "date", "home_id"]].rename(columns={"home_id": "tid"}),
+                      g[["game_id", "date", "away_id"]].rename(columns={"away_id": "tid"})])
+    long = long.sort_values(["tid", "date", "game_id"])
+    long["rest"] = long.groupby("tid").date.diff().dt.days
+    r = long.set_index(["game_id", "tid"]).rest
+    g = g.copy()
+    g["home_rest"] = r.reindex(list(zip(g.game_id, g.home_id))).to_numpy()
+    g["away_rest"] = r.reindex(list(zip(g.game_id, g.away_id))).to_numpy()
+    return g
+
+
 def d1_games(g: pd.DataFrame) -> pd.DataFrame:
+    if "home_rest" not in g:
+        g = add_rest(g)
     return g[g.home_d1 & g.away_d1 & g.poss_ok].copy()
 
 
@@ -89,7 +104,9 @@ def run(games: pd.DataFrame, seasons: list[int], p: Params, verbose: bool = True
 def attach(preds: pd.DataFrame, games: pd.DataFrame) -> pd.DataFrame:
     lines = pd.read_csv(PROCESSED / "lines.csv.gz")
     cols = ["game_id", "home_team", "away_team", "neutral", "home_pts", "away_pts", "margin", "total",
-            "season_type", "conference_game"]
+            "season_type", "conference_game", "home_id", "away_id"]
+    if "home_rest" in games:
+        cols += ["home_rest", "away_rest"]
     d = preds.merge(games[cols], on="game_id", how="left")
     return d.merge(lines[["game_id", "line", "line_open", "sys_dok", "sys_avg"]], on="game_id", how="left")
 
@@ -149,6 +166,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--season-drift", choices=["on", "off"],
                     help="day-of-season pace/efficiency drift (default: from params)")
     ap.add_argument("--nc-home", help="non-conference home calibration 'slope,int' (1,0 = off)")
+    ap.add_argument("--luck-3p", type=float)
+    ap.add_argument("--luck-ft", type=float)
+    ap.add_argument("--rest-b2b", type=float)
+    ap.add_argument("--luck-shrink-3", type=float)
     ap.add_argument("--tag", default="baseline")
     args = ap.parse_args(argv)
 
@@ -161,6 +182,8 @@ def main(argv: list[str] | None = None) -> int:
         "lam_eff": args.lam_eff, "lam_final": args.lam_final, "lam_tempo": args.lam_tempo,
         "regress": args.regress, "blowout_cap": args.blowout_cap,
         "season_drift": None if args.season_drift is None else args.season_drift == "on",
+        "luck_3p": args.luck_3p, "luck_ft": args.luck_ft, "rest_b2b": args.rest_b2b,
+        "luck_shrink_3": args.luck_shrink_3,
     }.items() if v is not None}
     if args.nc_home:
         slope, intercept = (float(v) for v in args.nc_home.split(","))
@@ -168,7 +191,7 @@ def main(argv: list[str] | None = None) -> int:
     p = replace(p, **overrides)
     print("params:", asdict(p))
 
-    games = load_games()
+    games = add_rest(load_games())
     roster = pd.read_csv(PROCESSED / "preseason_features.csv.gz") if args.prior == "roster" else None
     preds = run(games, parse_seasons(args.seasons), p, roster=roster)
     d = attach(preds, games)
