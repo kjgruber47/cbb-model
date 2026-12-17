@@ -62,6 +62,15 @@ v2 = half of each team's 3-point shooting luck removed + a back-to-back rest ter
 |   v1 only (v2 didn't flag) | 0 | - | - | - |
 | Totals 6+ off DraftKings, v1 | 0 | - | - | - |
 | Totals 6+ off DraftKings, v2 | 0 | - | - | - |
+
+Every finished game since v2 started, each model's last pregame number (same games). Lower is better; positive difference = v2 better; t of 2+ is a clear difference.
+
+| Average distance | Games | v1 | v2 | v1 minus v2 |
+| --- | --- | --- | --- | --- |
+| Spread: model to DraftKings close | 0 | - | - | - |
+| Spread: model to final margin | 0 | - | - | - |
+| Total: model to DraftKings close | 0 | - | - | - |
+| Total: model to final total | 0 | - | - | - |
 Games graded: 1920 (2026-11-01 to 2026-12-16)
 
 ## Spreads

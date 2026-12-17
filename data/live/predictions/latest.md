@@ -11,6 +11,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-17 | Thu 7:00 PM | Manhattan | Wagner | +6.4 | +2.5 | +2.5 | +3.9 |  |
 | 12-18 | Fri 9:00 PM | Pepperdine | Montana | +0.1 | -3.5 | -3.5 | +3.6 |  |
 | 12-17 | Thu 7:00 PM | Coppin State | Liberty | +17.1 | +20.5 | +21.5 | -3.4 |  |
+| 12-17 | Thu 7:00 PM | Holy Cross | Texas A&M | +41.4 | +44.5 | +41.5 | -3.1 |  |
 | 12-18 | Fri 9:30 PM | Iowa State | Missouri State (N) | -28.4 | -31.5 | -31.5 | +3.1 | yes |
 | 12-18 | Fri 8:00 PM | Northern Iowa | Southern Illinois | +4.9 | +7.5 | +7.5 | -2.6 |  |
 | 12-17 | Thu 9:00 PM | Bethune-Cookman | Iowa | +21.9 | +24.5 | +25.5 | -2.6 |  |
@@ -21,7 +22,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-18 | Fri 8:00 PM | Little Rock | Kansas State | +16.7 | +14.5 | +14.5 | +2.2 |  |
 | 12-18 | Fri 2:00 PM | Florida Atlantic | Loyola Chicago (N) | +0.3 | +2.5 | +2.5 | -2.2 |  |
 | 12-18 | Fri 7:00 PM | William & Mary | Richmond | +8.6 | +6.5 | +6.5 | +2.1 |  |
-| 12-17 | Thu 7:00 PM | Holy Cross | Texas A&M | +41.4 | +43.5 | +41.5 | -2.1 |  |
 | 12-17 | Thu 7:00 PM | Mount St. Mary's | Nebraska | +37.5 | +35.5 | +33.5 | +2.0 |  |
 
 ## Top 25 by rating
