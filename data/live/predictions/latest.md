@@ -12,13 +12,13 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-17 | Thu 7:00 PM | Manhattan | Wagner | +6.4 | +1.5 | +2.5 | +4.9 |  |
 | 12-17 | Thu 7:00 PM | Coppin State | Liberty | +17.1 | +21.5 | +21.5 | -4.4 |  |
 | 12-17 | Thu 9:30 PM | Cleveland State | Oregon State | +24.9 | +21.5 | +23.5 | +3.4 |  |
+| 12-17 | Thu 8:00 PM | Green Bay | North Dakota | -1.2 | +1.5 | +1.5 | -2.7 |  |
 | 12-17 | Thu 7:00 PM | Mount St. Mary's | Nebraska | +37.2 | +34.5 | +33.5 | +2.7 |  |
 | 12-17 | Thu 6:00 PM | Illinois State | Murray State | +7.0 | +9.5 | +9.5 | -2.5 |  |
 | 12-17 | Thu 7:30 PM | Middle Tennessee | UAB | +3.6 | +5.5 | +5.5 | -1.9 |  |
 | 12-17 | Thu 9:00 PM | Idaho State | UC Davis | +6.3 | +4.5 | +5.5 | +1.8 |  |
 | 12-17 | Thu 9:00 PM | Jackson State | Oklahoma | +26.1 | +27.5 | +28.5 | -1.4 |  |
 | 12-17 | Thu 8:00 PM | Grambling | Duke | +35.1 | +34.5 | +34.5 | +0.6 |  |
-| 12-17 | Thu 8:00 PM | Green Bay | North Dakota | -1.2 | -1.5 | +1.5 | +0.3 |  |
 | 12-17 | Thu 8:00 PM | North Carolina A&T | Howard | +6.3 | +6.5 | +5.5 | -0.2 |  |
 | 12-17 | Thu 8:30 PM | Nicholls | Houston Christian | +8.3 | +8.5 | +8.5 | -0.2 |  |
 | 12-17 | Thu 7:00 PM | Holy Cross | Texas A&M | +41.3 | +41.5 | +41.5 | -0.2 |  |
