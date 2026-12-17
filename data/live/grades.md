@@ -49,6 +49,19 @@ Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings l
 | Rule plays | 92.5u | +14.4u (+15.6%) | +7.4u (+8.0%) |
 | Tracked favorites, same filters | 35u | -4.5u (-12.7%) | -1.9u (-5.5%) |
 
+
+### Shadow model v2 vs live v1 (games from 2026-12-17; v2 logged only, never alerted)
+
+v2 = half of each team's 3-point shooting luck removed + a back-to-back rest term; its totals come from a separate fit with faster-moving pace ratings (params_v2.json). Backtest 2020-26: extra error vs the close 0.176 -> 0.129 pts/game (spreads), 0.242 -> 0.156 (totals).
+
+| Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |
+| --- | --- | --- | --- | --- |
+| Rule plays, v1 (live) | 0 | - | - | - |
+| Rule plays, v2 (shadow) | 0 | - | - | - |
+|   v2 only (v1 didn't flag) | 0 | - | - | - |
+|   v1 only (v2 didn't flag) | 0 | - | - | - |
+| Totals 6+ off DraftKings, v1 | 0 | - | - | - |
+| Totals 6+ off DraftKings, v2 | 0 | - | - | - |
 Games graded: 1920 (2026-11-01 to 2026-12-16)
 
 ## Spreads
