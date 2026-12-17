@@ -205,7 +205,10 @@ same games, and by month: November is where the market is weakest and the model 
   - Shadow v2 live from Dec 17 (`daily.shadow_v2`, `model/params_v2.json`): writes
     data/live/predictions_v2/ (day file with v1 columns alongside + append-only log), no alerts.
     grades.md "Shadow model v2" section compares rule plays and 6+ totals on the same DK numbers
-    (`paper.shadow_report`, V2_START). Switch v1 -> v2 only after a fair live comparison.
+    (`paper.shadow_report`, V2_START), plus an every-game paired table (`paper.every_game`): each
+    model's last pregame number vs the DK close and vs the final. Replay sizing: ~100 games to see a
+    0.2-pt edge in distance to the close, ~550 for error vs results. Kyle (Dec 17): no fixed switch
+    rule; he decides from the numbers.
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%
