@@ -286,6 +286,36 @@ def totals_bets(seasons: list[int], since: str | None = None, pts: float = 6.0, 
     return b
 
 
+def every_game(seasons: list[int], v2_dir) -> list[str]:
+    """Every finished game since V2_START, both models' last pregame numbers, paired: how far each
+    sits from DraftKings' close and from the final score. Information only (no switch rule)."""
+    lines = dk_lines()
+    res = results(seasons)
+
+    def last(pred_dir):
+        m = model_numbers(pred_dir).merge(lines[["game_id", "start"]], on="game_id")
+        m = m[(m.run < m.start) & (m.date >= V2_START)]
+        return m.groupby("game_id")[["pred_margin", "pred_total"]].last()
+    g = last(None).join(last(v2_dir), lsuffix="_1", rsuffix="_2", how="inner").reset_index()
+    g = g.merge(lines[["game_id", "close_margin", "close_total"]], on="game_id").merge(res, on="game_id")
+
+    def line(label, a, b):
+        ok = a.notna() & b.notna()
+        a, b = a[ok], b[ok]
+        if len(a) < 2:
+            return f"| {label} | {len(a)} | - | - | - |"
+        d = a - b
+        t = d.mean() / (d.std() / np.sqrt(len(d))) if d.std() > 0 else 0.0
+        return f"| {label} | {len(a)} | {a.mean():.2f} | {b.mean():.2f} | {d.mean():+.2f} (t {t:.1f}) |"
+    return ["", "Every finished game since v2 started, each model's last pregame number (same games). "
+            "Lower is better; positive difference = v2 better; t of 2+ is a clear difference.", "",
+            "| Average distance | Games | v1 | v2 | v1 minus v2 |", "| --- | --- | --- | --- | --- |",
+            line("Spread: model to DraftKings close", (g.pred_margin_1 - g.close_margin).abs(), (g.pred_margin_2 - g.close_margin).abs()),
+            line("Spread: model to final margin", (g.pred_margin_1 - g.actual_margin).abs(), (g.pred_margin_2 - g.actual_margin).abs()),
+            line("Total: model to DraftKings close", (g.pred_total_1 - g.close_total).abs(), (g.pred_total_2 - g.close_total).abs()),
+            line("Total: model to final total", (g.pred_total_1 - g.actual_total).abs(), (g.pred_total_2 - g.actual_total).abs())]
+
+
 def shadow_report(seasons: list[int]) -> list[str]:
     """v1 (live) vs shadow v2 on the same games and the same DraftKings numbers, from V2_START."""
     from cbb.predict.plays import ny_teams
@@ -309,6 +339,7 @@ def shadow_report(seasons: list[int]) -> list[str]:
     t1 = totals_bets(seasons, since=V2_START)
     t2 = totals_bets(seasons, since=V2_START, pred_dir=v2_dir)
     both = set(r1.game_id) & set(r2.game_id) if len(r1) and len(r2) else set()
+    games = every_game(seasons, v2_dir)
     return ["", f"### Shadow model v2 vs live v1 (games from {V2_START}; v2 logged only, never alerted)", "",
             "v2 = half of each team's 3-point shooting luck removed + a back-to-back rest term; its totals "
             "come from a separate fit with faster-moving pace ratings (params_v2.json). Backtest 2020-26: "
@@ -318,7 +349,7 @@ def shadow_report(seasons: list[int]) -> list[str]:
             row("Rule plays, v1 (live)", r1), row("Rule plays, v2 (shadow)", r2),
             row("  v2 only (v1 didn't flag)", r2[~r2.game_id.isin(both)] if len(r2) else r2),
             row("  v1 only (v2 didn't flag)", r1[~r1.game_id.isin(both)] if len(r1) else r1),
-            row("Totals 6+ off DraftKings, v1", t1), row("Totals 6+ off DraftKings, v2", t2)]
+            row("Totals 6+ off DraftKings, v1", t1), row("Totals 6+ off DraftKings, v2", t2)] + games
 
 
 def flagged_report(b4: pd.DataFrame, b5: pd.DataFrame, b45: pd.DataFrame | None = None) -> list[str]:
