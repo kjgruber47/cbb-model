@@ -78,6 +78,13 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   Ideas Kyle chose to hold (Dec 16): (1) faster pulls 4-10 pm ET (Kyle asleep ~10 pm), every 10 min
   for the ESPN snapshot + model refresh + Odds API (~70 credits/day); revisit with January's credits.
   (2) 2023-24 history at 17:00/21:00 ET (~3,000 credits) as a third season for the rule at best NY line.
+  Queued by Kyle (Dec 17), not built: (3) "sudden move" warning: flag rule plays whose DraftKings line
+  jumped 1+ pt against our side in one 30-min step in the 6 h before the flag (likely news: Troy Dec 16,
+  best player ruled out). Live Nov 6 - Dec 16: no jump 43 plays 26-17, line value +2.42; 1-1.5 pt jump
+  33, 23-10, +0.88; 2+ jump 13, 6-7, +1.00. Plan: warning in alerts/plays.csv/flagged.csv + a grades
+  row; maybe smaller stakes later. A news feed is low value (thin CBB injury data; lines react faster).
+  (4) Dashboard repo bridge from Kyle's server chat: dashboard code into `dashboard/` here, server
+  auto-deploys with test-then-switch, runs as a limited user; optional private bets repo synced hourly.
 - Totals as a filter (Dec 12): no. Underdog cover rate vs the close by third of the total, all
   games 2014-26: 50.3 / 50.7 / 49.6% (low/mid/high). Our 5+ dog plays: 2024-26 line value
   +1.90 / +1.64 / +1.24 (low/mid/high opening total); live this season +2.04 / +1.89 / +2.89.
