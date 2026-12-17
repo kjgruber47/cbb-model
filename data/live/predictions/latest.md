@@ -19,8 +19,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-17 | Thu 9:00 PM | Idaho State | UC Davis | +6.3 | +4.5 | +5.5 | +1.8 |  |
 | 12-17 | Thu 9:00 PM | Jackson State | Oklahoma | +26.1 | +27.5 | +28.5 | -1.4 |  |
 | 12-17 | Thu 8:30 PM | Nicholls | Houston Christian | +8.3 | +9.5 | +8.5 | -1.2 |  |
-| 12-17 | Thu 8:00 PM | North Carolina A&T | Howard | +6.3 | +5.5 | +5.5 | +0.8 |  |
 | 12-17 | Thu 8:00 PM | Grambling | Duke | +35.1 | +34.5 | +34.5 | +0.6 |  |
+| 12-17 | Thu 8:00 PM | North Carolina A&T | Howard | +6.3 | +6.5 | +5.5 | -0.2 |  |
 | 12-17 | Thu 7:00 PM | Holy Cross | Texas A&M | +41.3 | +41.5 | +41.5 | -0.2 |  |
 
 ## Top 25 by rating
