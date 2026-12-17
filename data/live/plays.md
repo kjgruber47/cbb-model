@@ -1,4 +1,4 @@
-# Plays (updated Thu 1:00 AM ET)
+# Plays (updated Thu 1:30 AM ET)
 
 Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog, both teams 4+ games played. Bet at your best available NY book. **Take it down to**: the worst spread still worth betting (model edge stays 5+). Units by the edge at the line you get: 1 at 5-6 pts, 1.5 at 6-8, 2 at 8+. Most plays appear 6 pm - midnight ET; the edge fades fast (about half the line value is gone 12 hours later), so bet soon after the alert. **Since open**: plays at DraftKings' opener have done best so far (+2.5 pts line value vs +1.1 once the line moved against the model), as have flags 18+ h before tip; in-sample and not yet separate from edge size, so stakes don't change.
 
@@ -6,7 +6,7 @@ Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog,
 
 | Tip (ET) | Bet | DraftKings now | Best NY book | Offshore | Take it down to | Units | Model edge | Since open | Flagged | Line then |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Thu 9:00 PM | **Bethune-Cookman +27.5** (away) vs Iowa | +27.5 | Bally Bet +27.5 (-108) | BetOnline +27.5 (-110) | +27.5 | 1 | 5.5 | opened +25.5, 2 against model | Wed 7:28 PM | +27.5 |
+| Thu 9:00 PM | **Bethune-Cookman +27.5** (away) vs Iowa | +27.5 | - | - | +27.5 | 1 | 5.5 | opened +25.5, 2 against model | Wed 7:28 PM | +27.5 |
 
 ## Close: check other books
 
