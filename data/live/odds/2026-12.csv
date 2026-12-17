@@ -35398,3 +35398,6 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-17T12:31:26Z,401911528,2026-12-17,2026-12-18T02:00Z,STATUS_SCHEDULED,False,302,UC Davis Aggies,304,Idaho State Bengals,0,0,scoreboard,100,DraftKings,current,-5.5,146.5,,,,,,,UCD -5.5
 2026-12-17T12:31:26Z,401911528,2026-12-17,2026-12-18T02:00Z,STATUS_SCHEDULED,False,302,UC Davis Aggies,304,Idaho State Bengals,0,0,scoreboard,100,DraftKings,close,-5.5,146.5,-226.0,185.0,-104.0,-116.0,-107.0,-113.0,UCD -5.5
 2026-12-17T12:31:26Z,401911528,2026-12-17,2026-12-18T02:00Z,STATUS_SCHEDULED,False,302,UC Davis Aggies,304,Idaho State Bengals,0,0,core,100,DraftKings,current,-5.5,146.5,-218,178,-104.0,-116.0,-107.0,-113.0,UCD -5.5
+2026-12-17T13:01:27Z,401924782,2026-12-17,2026-12-18T00:00Z,STATUS_SCHEDULED,False,2681,Wagner Seahawks,2363,Manhattan Jaspers,0,0,scoreboard,100,DraftKings,close,-1.5,136.5,-131.0,109.0,-117.0,-103.0,-114.0,-106.0,WAG -1.5
+2026-12-17T13:01:27Z,401924782,2026-12-17,2026-12-18T00:00Z,STATUS_SCHEDULED,False,2681,Wagner Seahawks,2363,Manhattan Jaspers,0,0,core,100,DraftKings,current,-1.5,136.5,-131,109,-117.0,-103.0,-114.0,-106.0,WAG -1.5
+2026-12-17T13:01:27Z,401911528,2026-12-17,2026-12-18T02:00Z,STATUS_SCHEDULED,False,302,UC Davis Aggies,304,Idaho State Bengals,0,0,core,100,DraftKings,current,-5.5,146.5,-226,185,-104.0,-116.0,-107.0,-113.0,UCD -5.5
