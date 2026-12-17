@@ -1,7 +1,7 @@
 date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id,start_utc
-2026-12-17,Thu 6:00 PM,Illinois State,Murray State,False,7.02,8.50,9.50,-1.48,-2.48,153.88,153.50,149.50,0.38,70.88,0.74,0.78,12,10,False,DraftKings,2026-12-17T20:05:50Z,401922513,93,2287,2026-12-17T23:00Z
+2026-12-17,Thu 6:00 PM,Illinois State,Murray State,False,7.02,8.50,9.50,-1.48,-2.48,153.88,153.50,149.50,0.38,70.88,0.74,0.78,12,10,False,DraftKings,2026-12-17T20:35:49Z,401922513,93,2287,2026-12-17T23:00Z
 2026-12-17,Thu 7:00 PM,Mount St. Mary's,Nebraska,False,37.48,35.50,33.50,1.98,3.98,143.41,143.50,145.50,-0.09,68.53,1.00,,11,11,False,DraftKings,2026-12-17T19:33:39Z,401920927,158,116,2026-12-18T00:00Z
-2026-12-17,Thu 7:00 PM,Holy Cross,Texas A&M,False,41.39,43.50,41.50,-2.11,-0.11,155.61,164.50,161.50,-8.89,76.43,1.00,,11,10,False,DraftKings,2026-12-17T20:05:50Z,401920813,245,107,2026-12-18T00:00Z
+2026-12-17,Thu 7:00 PM,Holy Cross,Texas A&M,False,41.39,43.50,41.50,-2.11,-0.11,155.61,164.50,161.50,-8.89,76.43,1.00,,11,10,False,DraftKings,2026-12-17T20:35:49Z,401920813,245,107,2026-12-18T00:00Z
 2026-12-17,Thu 7:00 PM,Coppin State,Liberty,False,17.10,20.50,21.50,-3.40,-4.40,136.44,134.50,134.50,1.94,64.12,0.94,0.96,8,11,False,DraftKings,2026-12-17T19:03:38Z,401925634,2335,2154,2026-12-18T00:00Z
 2026-12-17,Thu 7:00 PM,Manhattan,Wagner,False,6.38,2.50,2.50,3.88,3.88,135.63,136.50,136.50,-0.87,66.82,0.72,0.57,9,11,False,DraftKings,2026-12-17T19:03:38Z,401924782,2681,2363,2026-12-18T00:00Z
 2026-12-17,Thu 7:30 PM,Middle Tennessee,UAB,False,3.68,5.50,5.50,-1.82,-1.82,149.57,149.50,149.50,0.07,67.57,0.63,0.66,11,10,False,DraftKings,2026-12-17T16:33:39Z,401919026,5,2393,2026-12-18T00:30Z
