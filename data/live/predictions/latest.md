@@ -8,8 +8,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-17 | Thu 9:00 PM | Bethune-Cookman | Iowa | +22.0 | +27.5 | +25.5 | -5.5 |  |
 | 12-17 | Thu 7:00 PM | Manhattan | Wagner | +6.4 | +1.5 | +2.5 | +4.9 |  |
+| 12-17 | Thu 9:00 PM | Bethune-Cookman | Iowa | +22.0 | +26.5 | +25.5 | -4.5 |  |
 | 12-17 | Thu 7:00 PM | Coppin State | Liberty | +17.1 | +21.5 | +21.5 | -4.4 |  |
 | 12-17 | Thu 9:30 PM | Cleveland State | Oregon State | +24.9 | +21.5 | +23.5 | +3.4 |  |
 | 12-17 | Thu 8:00 PM | Green Bay | North Dakota | -1.2 | +1.5 | +1.5 | -2.7 |  |
