@@ -27,6 +27,7 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/raw/` | scheduled job: raw ESPN JSON, gzipped | yes |
 | `data/live/predictions/` | scheduled job: model vs market per game, plus `latest.md` | yes |
 | `data/live/ratings/` | scheduled job: team ratings as of each day | yes |
+| `data/live/results.csv` | scheduled job (`paper.write_results`, Dec 17): every completed game this season with final score, from ESPN's schedule file (the live odds feed misses ~1 in 5 finals, mostly late tips); for the dashboard's bet grading | yes |
 | `data/live/grades.md` | scheduled job: paper-trading grades vs DraftKings (`cbb.evaluate.paper`) | yes |
 | `data/live/plays.md`, `plays.csv` | scheduled job: current rule plays, stakes, line to take it down to (`cbb.predict.plays`) | yes |
 | `data/live/plays_alerted.csv` | scheduled job: plays already posted to the alert issue | yes |

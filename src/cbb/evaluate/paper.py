@@ -126,6 +126,23 @@ def results(seasons: list[int]) -> pd.DataFrame:
     return r[["game_id", "actual_margin", "actual_total"]]
 
 
+def write_results(seasons: list[int]) -> None:
+    """data/live/results.csv: every completed game this season with its final score, from ESPN's
+    full schedule file (complete, unlike the live odds feed's STATUS_FINAL rows)."""
+    frames = []
+    for s in seasons:
+        f = RAW_ESPN / f"mbb_schedule_{s}.csv"
+        if f.exists():
+            d = pd.read_csv(f, low_memory=False, usecols=[
+                "game_id", "game_date", "status_type_completed", "home_id", "away_id",
+                "home_location", "away_location", "home_score", "away_score"])
+            frames.append(d[d.status_type_completed == True])  # noqa: E712
+    r = pd.concat(frames).drop_duplicates("game_id").rename(columns={
+        "game_date": "date", "home_location": "home", "away_location": "away"})
+    r = r[["game_id", "date", "home_id", "away_id", "home", "away", "home_score", "away_score"]]
+    r.sort_values(["date", "game_id"]).to_csv(LIVE / "results.csv", index=False)
+
+
 def assemble(seasons: list[int], since: str | None = None) -> pd.DataFrame:
     lines = dk_lines()
     log = model_numbers().drop(columns=["market_margin", "market_total"]).merge(
@@ -377,6 +394,10 @@ def main(argv: list[str] | None = None) -> int:
     text = "\n".join(bets) + "\n" + report(g)
     print(text)
     if args.write:
+        try:  # final scores for the dashboard's bet grading (the live odds feed misses ~1 in 5 finals)
+            write_results(seasons)
+        except Exception as e:  # noqa: BLE001
+            print(f"results.csv skipped: {type(e).__name__}: {e}")
         (LIVE / "grades.md").write_text(
             "# Paper-trading grades (DraftKings)\n\n"
             "Before Nov 5, 2026 the live ratings ignored this season's games (bug), so Nov 1-5 games "
