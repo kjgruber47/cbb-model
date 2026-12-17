@@ -16,8 +16,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-17 | Thu 7:00 PM | Mount St. Mary's | Nebraska | +37.2 | +34.5 | +33.5 | +2.7 |  |
 | 12-17 | Thu 6:00 PM | Illinois State | Murray State | +7.0 | +9.5 | +9.5 | -2.5 |  |
 | 12-17 | Thu 7:30 PM | Middle Tennessee | UAB | +3.6 | +5.5 | +5.5 | -1.9 |  |
-| 12-17 | Thu 9:00 PM | Idaho State | UC Davis | +6.3 | +4.5 | +5.5 | +1.8 |  |
 | 12-17 | Thu 8:30 PM | Nicholls | Houston Christian | +8.3 | +9.5 | +8.5 | -1.2 |  |
+| 12-17 | Thu 9:00 PM | Idaho State | UC Davis | +6.3 | +5.5 | +5.5 | +0.8 |  |
 | 12-17 | Thu 9:00 PM | Jackson State | Oklahoma | +26.1 | +26.5 | +28.5 | -0.4 |  |
 | 12-17 | Thu 8:00 PM | Grambling | Duke | +35.1 | +35.5 | +34.5 | -0.4 |  |
 | 12-17 | Thu 8:00 PM | North Carolina A&T | Howard | +6.3 | +6.5 | +5.5 | -0.2 |  |
