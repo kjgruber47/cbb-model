@@ -148,3 +148,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-18T20:44:39Z,401913533,2026-12-20,Illinois,Missouri,True,-19.28,168.13,,,,,,
 2026-12-18T20:44:39Z,401911236,2026-12-20,Nevada,Loyola Chicago,True,-9.71,143.03,,,,,,
 2026-12-18T20:44:39Z,401930158,2026-12-20,Howard,UTEP,False,5.30,141.57,,,,,,
+2026-12-18T20:47:09Z,401909793,2026-12-19,Kansas,Ohio State,True,-8.00,160.96,-7.50,159.50,-7.50,161.50,Draft Kings,2026-12-18T20:45:53Z
+2026-12-18T20:47:09Z,401909747,2026-12-19,Arkansas,Arizona,True,9.21,162.91,6.50,160.50,8.50,159.50,Draft Kings,2026-12-18T20:45:53Z
