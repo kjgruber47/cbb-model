@@ -393,3 +393,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-18T08:10:35Z,401919012,2026-12-18,Mississippi Valley State,Tulane,False,12.61,144.94,15.50,145.50,14.50,145.50,Draft Kings,2026-12-18T08:09:48Z
 2026-12-18T08:10:35Z,401920419,2026-12-18,High Point,LSU,False,7.48,154.57,7.50,154.50,9.50,154.50,Draft Kings,2026-12-18T08:09:48Z
 2026-12-18T08:40:35Z,401919012,2026-12-18,Mississippi Valley State,Tulane,False,12.61,144.94,14.50,146.50,14.50,145.50,Draft Kings,2026-12-18T08:39:48Z
+2026-12-18T09:10:35Z,401929626,2026-12-18,New Mexico,UC Irvine,False,-4.92,153.72,-4.50,150.50,-4.50,151.50,Draft Kings,2026-12-18T09:09:48Z
+2026-12-18T09:10:35Z,401911235,2026-12-18,Florida Atlantic,Loyola Chicago,True,-0.09,150.21,2.50,149.50,2.50,149.50,Draft Kings,2026-12-18T09:09:48Z
