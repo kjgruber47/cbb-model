@@ -9,20 +9,20 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-18 | Fri 7:30 PM | South Carolina State | Wichita State | +29.5 | +24.5 | +25.5 | +5.0 |  |
+| 12-19 | Sat 10:00 PM | Baylor | Washington | -4.3 | -8.5 | -8.5 | +4.2 |  |
 | 12-19 | Sat 12:00 PM | Seton Hall | Georgetown | -1.7 | +2.5 | +2.5 | -4.2 |  |
 | 12-19 | Sat 1:00 PM | Tennessee Tech | The Citadel | -7.4 | -11.5 | -11.5 | +4.1 |  |
+| 12-19 | Sat 8:30 PM | Utah State | Tulsa (N) | -16.6 | -12.5 | -13.5 | -4.1 |  |
 | 12-18 | Fri 8:30 PM | Alabama State | Air Force | +6.5 | +10.5 | +8.5 | -4.0 |  |
-| 12-18 | Fri 9:00 PM | Pepperdine | Montana | +0.1 | -3.5 | -3.5 | +3.6 |  |
+| 12-19 | Sat 4:30 PM | Virginia Tech | UCF (N) | -5.4 | -1.5 | -2.5 | -3.9 |  |
+| 12-19 | Sat 7:00 PM | Sam Houston | Utah | +0.6 | +4.5 | +4.5 | -3.9 |  |
+| 12-19 | Sat 4:00 PM | App State | Louisiana Tech | -0.1 | +3.5 | +3.5 | -3.6 |  |
+| 12-19 | Sat 4:30 PM | Coastal Carolina | Troy | +5.1 | +1.5 | +2.5 | +3.6 |  |
+| 12-18 | Fri 7:00 PM | Drake | Davidson (N) | +7.0 | +3.5 | +4.5 | +3.5 |  |
 | 12-19 | Sat 2:00 PM | Kennesaw State | South Florida | +13.0 | +9.5 | +9.5 | +3.5 |  |
 | 12-19 | Sat 5:00 PM | Gonzaga | Michigan State (N) | -1.8 | +1.5 | +2.5 | -3.3 |  |
 | 12-18 | Fri 8:00 PM | Little Rock | Kansas State | +16.8 | +13.5 | +14.5 | +3.3 |  |
-| 12-19 | Sat 12:00 PM | Syracuse | Providence (N) | -0.2 | +2.5 | +2.5 | -2.7 |  |
-| 12-18 | Fri 6:30 PM | New Haven | Stony Brook | +12.8 | +15.5 | +14.5 | -2.7 |  |
-| 12-18 | Fri 7:00 PM | Drake | Davidson (N) | +7.0 | +4.5 | +4.5 | +2.5 |  |
-| 12-18 | Fri 8:00 PM | Belmont | Bradley | -5.0 | -2.5 | -3.5 | -2.5 |  |
-| 12-18 | Fri 8:00 PM | Northern Iowa | Southern Illinois | +5.0 | +7.5 | +7.5 | -2.5 |  |
-| 12-18 | Fri 7:00 PM | Northern Colorado | Charleston | +10.2 | +12.5 | +11.5 | -2.3 |  |
-| 12-18 | Fri 8:00 PM | Utah Tech | UC Riverside | +2.2 | +4.5 | +4.5 | -2.3 |  |
+| 12-19 | Sat 1:00 PM | South Carolina | Maryland (N) | +2.4 | +5.5 | +4.5 | -3.1 |  |
 
 ## Top 25 by rating
 
