@@ -17,12 +17,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-19 | Sat 5:00 PM | Gonzaga | Michigan State (N) | -1.8 | +1.5 | +2.5 | -3.3 |  |
 | 12-18 | Fri 8:00 PM | Little Rock | Kansas State | +16.8 | +13.5 | +14.5 | +3.3 |  |
 | 12-19 | Sat 12:00 PM | Syracuse | Providence (N) | -0.2 | +2.5 | +2.5 | -2.7 |  |
-| 12-19 | Sat 6:30 PM | Arkansas | Arizona (N) | +9.2 | +6.5 | +8.5 | +2.7 |  |
 | 12-18 | Fri 6:30 PM | New Haven | Stony Brook | +12.8 | +15.5 | +14.5 | -2.7 |  |
 | 12-18 | Fri 7:00 PM | Drake | Davidson (N) | +7.0 | +4.5 | +4.5 | +2.5 |  |
 | 12-18 | Fri 8:00 PM | Belmont | Bradley | -5.0 | -2.5 | -3.5 | -2.5 |  |
 | 12-18 | Fri 8:00 PM | Northern Iowa | Southern Illinois | +5.0 | +7.5 | +7.5 | -2.5 |  |
 | 12-18 | Fri 7:00 PM | Northern Colorado | Charleston | +10.2 | +12.5 | +11.5 | -2.3 |  |
+| 12-18 | Fri 8:00 PM | Utah Tech | UC Riverside | +2.2 | +4.5 | +4.5 | -2.3 |  |
 
 ## Top 25 by rating
 
