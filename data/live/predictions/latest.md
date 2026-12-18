@@ -9,9 +9,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-18 | Fri 7:30 PM | South Carolina State | Wichita State | +29.5 | +24.5 | +25.5 | +5.0 |  |
-| 12-19 | Sat 5:00 PM | Gonzaga | Michigan State (N) | -1.8 | +2.5 | +2.5 | -4.3 |  |
 | 12-18 | Fri 8:30 PM | Alabama State | Air Force | +6.5 | +10.5 | +8.5 | -4.0 |  |
 | 12-18 | Fri 9:00 PM | Pepperdine | Montana | +0.1 | -3.5 | -3.5 | +3.6 |  |
+| 12-19 | Sat 5:00 PM | Gonzaga | Michigan State (N) | -1.8 | +1.5 | +2.5 | -3.3 |  |
 | 12-18 | Fri 8:00 PM | Little Rock | Kansas State | +16.8 | +13.5 | +14.5 | +3.3 |  |
 | 12-18 | Fri 6:30 PM | New Haven | Stony Brook | +12.8 | +15.5 | +14.5 | -2.7 |  |
 | 12-18 | Fri 7:00 PM | Drake | Davidson (N) | +7.0 | +4.5 | +4.5 | +2.5 |  |
@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-18 | Fri 6:00 PM | Grand Canyon | Florida (N) | +9.3 | +11.5 | +10.5 | -2.2 |  |
 | 12-18 | Fri 7:00 PM | William & Mary | Richmond | +8.7 | +6.5 | +6.5 | +2.2 |  |
 | 12-19 | Sat 1:00 PM | South Carolina | Maryland (N) | +2.4 | +4.5 | +4.5 | -2.1 |  |
-| 12-18 | Fri 6:30 PM | Binghamton | Niagara | +1.8 | +3.5 | +2.5 | -1.7 |  |
+| 12-18 | Fri 5:00 PM | Southern Indiana | Vanderbilt | +40.2 | +38.5 | +38.5 | +1.7 |  |
 
 ## Top 25 by rating
 
