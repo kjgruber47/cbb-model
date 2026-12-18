@@ -1,2 +1,1 @@
 game_id,date,start_utc,team,opp,flagged_utc,flagged_spread,flagged_edge,flagged_units,alerted,ny_school,spread_now,move_since_flag,qualifies_now
-401920730,2026-12-17,2026-12-18T02:00Z,Bethune-Cookman,Iowa,2026-12-17T00:28:50Z,27.50,5.46,1.00,True,False,24.50,-3.00,False
