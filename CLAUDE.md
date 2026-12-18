@@ -86,18 +86,20 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   best player ruled out). Live Nov 6 - Dec 16: no jump 43 plays 26-17, line value +2.42; 1-1.5 pt jump
   33, 23-10, +0.88; 2+ jump 13, 6-7, +1.00. Plan: warning in alerts/plays.csv/flagged.csv + a grades
   row; maybe smaller stakes later. A news feed is low value (thin CBB injury data; lines react faster).
-  (4) Dashboard repo bridge from Kyle's server chat: dashboard code into `dashboard/` here, server
-  auto-deploys with test-then-switch, runs as a limited user; optional private bets repo synced hourly.
-  (5) Dashboard UI requests (Kyle, Dec 18): filters for spread edge (greater/less than a value) and
-  "underdogs only"; a new table page listing the day's games/plays in spreadsheet form (addition, not
-  a replacement for the cards), sortable by any column incl. total edge.
+- Dashboard (`dashboard/`, Flask, on Kyle's own server; in this repo since Dec 18): pages Today /
+  Tomorrow (cards) / Table (sortable spreadsheet view) / Ratings / Grades / Bets; filters emin, emax,
+  dogs=1. Reads only data/live (+ ny_teams.csv). Bets live in SQLite on the server, never here; the
+  Bets tab replaced the old Claude Sheet bet log. The server pulls this repo every 10 min and deploys
+  dashboard/ changes after a test load as a limited user (rolls back on failure); requirements.txt
+  changes are not installed automatically. Edit it here like any code; see dashboard/README.md.
+  Optional later: a private bets repo synced hourly so Claude can read the bet log.
 - Totals as a filter (Dec 12): no. Underdog cover rate vs the close by third of the total, all
   games 2014-26: 50.3 / 50.7 / 49.6% (low/mid/high). Our 5+ dog plays: 2024-26 line value
   +1.90 / +1.64 / +1.24 (low/mid/high opening total); live this season +2.04 / +1.89 / +2.89.
   Watch row in grades (not played): home underdog first flagged at 4.5-5 pts (better than road dogs
   in 2020-26 and 2024-26, not this season; small samples).
-  Kyle bets by hand (Dec 11, play money): books bar automated betting. His bets go in the Claude
-  Sheet "CBB bet log" (https://claude.ai/artifact/AKQKw4WesnyNtoW6FypmuF), not in the repo.
+  Kyle bets by hand (Dec 11, play money): books bar automated betting. His bets go in the
+  dashboard's Bets tab (server SQLite, CSV export); the old Claude Sheet bet log is retired.
 - Claude's cloud workspace can only reach GitHub (sportsdataverse releases and this repo), so
   analysis and backtests run there on data the Actions jobs commit. Actions logs are not
   readable from the workspace: jobs write summaries into committed files instead.
