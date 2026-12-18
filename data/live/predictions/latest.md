@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-18 | Fri 2:00 PM | Florida Atlantic | Loyola Chicago (N) | +0.2 | +2.5 | +2.5 | -2.3 |  |
 | 12-18 | Fri 7:00 PM | William & Mary | Richmond | +8.6 | +6.5 | +6.5 | +2.1 |  |
 | 12-18 | Fri 9:30 PM | Iowa State | Missouri State (N) | -28.5 | -30.5 | -31.5 | +2.0 | yes |
-| 12-18 | Fri 7:30 PM | Mississippi Valley State | Tulane | +13.5 | +15.5 | +14.5 | -2.0 |  |
+| 12-18 | Fri 7:00 PM | Fairleigh Dickinson | Loyola Maryland | -1.8 | -3.5 | -2.5 | +1.7 |  |
 
 ## Top 25 by rating
 
