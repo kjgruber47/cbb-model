@@ -78,6 +78,8 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   Ideas Kyle chose to hold (Dec 16): (1) faster pulls 4-10 pm ET (Kyle asleep ~10 pm), every 10 min
   for the ESPN snapshot + model refresh + Odds API (~70 credits/day); revisit with January's credits.
   (2) 2023-24 history at 17:00/21:00 ET (~3,000 credits) as a third season for the rule at best NY line.
+  Kyle's to-do checklist (Claude Sheet, Dec 18): https://claude.ai/artifact/QEdYEwW1c5NNuLNeZBsMtw
+  (keep it in step when queued items are done or added).
   Queued by Kyle (Dec 17), not built: (3) "sudden move" warning: flag rule plays whose DraftKings line
   jumped 1+ pt against our side in one 30-min step in the 6 h before the flag (likely news: Troy Dec 16,
   best player ruled out). Live Nov 6 - Dec 16: no jump 43 plays 26-17, line value +2.42; 1-1.5 pt jump
