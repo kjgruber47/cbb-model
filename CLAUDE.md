@@ -1,5 +1,7 @@
 # cbb-model: notes for working in this repo
 
+New chat? Start with `HANDOFF.md` (what runs where, the rule, open items), then this file.
+
 College basketball model for betting markets (spreads, totals, moneylines). Python, `src/` layout.
 Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -e .`.
 
