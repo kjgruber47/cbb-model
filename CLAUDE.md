@@ -85,6 +85,9 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   row; maybe smaller stakes later. A news feed is low value (thin CBB injury data; lines react faster).
   (4) Dashboard repo bridge from Kyle's server chat: dashboard code into `dashboard/` here, server
   auto-deploys with test-then-switch, runs as a limited user; optional private bets repo synced hourly.
+  (5) Dashboard UI requests (Kyle, Dec 18): filters for spread edge (greater/less than a value) and
+  "underdogs only"; a new table page listing the day's games/plays in spreadsheet form (addition, not
+  a replacement for the cards), sortable by any column incl. total edge.
 - Totals as a filter (Dec 12): no. Underdog cover rate vs the close by third of the total, all
   games 2014-26: 50.3 / 50.7 / 49.6% (low/mid/high). Our 5+ dog plays: 2024-26 line value
   +1.90 / +1.64 / +1.24 (low/mid/high opening total); live this season +2.04 / +1.89 / +2.89.
