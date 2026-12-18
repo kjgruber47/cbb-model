@@ -18,11 +18,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-18 | Fri 7:00 PM | Drake | Davidson (N) | +7.0 | +4.5 | +4.5 | +2.5 |  |
 | 12-18 | Fri 8:00 PM | Belmont | Bradley | -5.0 | -2.5 | -3.5 | -2.5 |  |
 | 12-18 | Fri 8:00 PM | Northern Iowa | Southern Illinois | +5.0 | +7.5 | +7.5 | -2.5 |  |
+| 12-18 | Fri 7:00 PM | Northern Colorado | Charleston | +10.2 | +12.5 | +11.5 | -2.3 |  |
 | 12-18 | Fri 8:00 PM | Utah Tech | UC Riverside | +2.2 | +4.5 | +4.5 | -2.3 |  |
+| 12-18 | Fri 6:00 PM | Grand Canyon | Florida (N) | +9.3 | +11.5 | +10.5 | -2.2 |  |
 | 12-18 | Fri 2:00 PM | Florida Atlantic | Loyola Chicago (N) | +0.3 | +2.5 | +2.5 | -2.2 |  |
-| 12-19 | Sat 1:00 PM | South Carolina | Maryland (N) | +2.4 | +4.5 | +4.5 | -2.1 |  |
 | 12-18 | Fri 7:00 PM | South Dakota State | Eastern Kentucky | -4.2 | -2.5 | -3.5 | -1.7 |  |
-| 12-18 | Fri 5:30 PM | Missouri | Indiana | +7.8 | +9.5 | +9.5 | -1.7 |  |
 
 ## Top 25 by rating
 
