@@ -8,21 +8,21 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-18 | Fri 9:00 PM | Pepperdine | Montana | +0.1 | -4.5 | -3.5 | +4.6 |  |
 | 12-17 | Thu 7:00 PM | Manhattan | Wagner | +6.4 | +2.5 | +2.5 | +3.9 |  |
-| 12-18 | Fri 9:00 PM | Pepperdine | Montana | +0.1 | -3.5 | -3.5 | +3.6 |  |
 | 12-18 | Fri 7:00 PM | Drake | Davidson (N) | +7.0 | +3.5 | +4.5 | +3.5 |  |
 | 12-17 | Thu 7:00 PM | Coppin State | Liberty | +17.1 | +20.5 | +21.5 | -3.4 |  |
 | 12-18 | Fri 8:00 PM | Little Rock | Kansas State | +16.7 | +13.5 | +14.5 | +3.2 |  |
 | 12-17 | Thu 7:00 PM | Holy Cross | Texas A&M | +41.4 | +44.5 | +41.5 | -3.1 |  |
 | 12-18 | Fri 9:30 PM | Iowa State | Missouri State (N) | -28.4 | -31.5 | -31.5 | +3.1 | yes |
 | 12-17 | Thu 7:00 PM | Mount St. Mary's | Nebraska | +37.5 | +34.5 | +33.5 | +3.0 |  |
-| 12-18 | Fri 7:00 PM | Campbell | East Carolina | -1.3 | +1.5 | -1.5 | -2.8 |  |
 | 12-17 | Thu 8:00 PM | Green Bay | North Dakota | -1.1 | +1.5 | +1.5 | -2.6 |  |
 | 12-18 | Fri 8:00 PM | Northern Iowa | Southern Illinois | +4.9 | +7.5 | +7.5 | -2.6 |  |
 | 12-17 | Thu 9:00 PM | Bethune-Cookman | Iowa | +21.9 | +24.5 | +25.5 | -2.6 |  |
 | 12-17 | Thu 9:30 PM | Cleveland State | Oregon State | +25.0 | +22.5 | +23.5 | +2.5 |  |
 | 12-18 | Fri 8:00 PM | Belmont | Bradley | -5.0 | -2.5 | -3.5 | -2.5 |  |
 | 12-18 | Fri 8:00 PM | Utah Tech | UC Riverside | +2.2 | +4.5 | +4.5 | -2.3 |  |
+| 12-18 | Fri 2:00 PM | Florida Atlantic | Loyola Chicago (N) | +0.3 | +2.5 | +2.5 | -2.2 |  |
 
 ## Top 25 by rating
 
