@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-18 | Fri 8:00 PM | Utah Tech | UC Riverside | +2.2 | +4.5 | +4.5 | -2.3 |  |
 | 12-18 | Fri 6:00 PM | Grand Canyon | Florida (N) | +9.3 | +11.5 | +10.5 | -2.2 |  |
 | 12-18 | Fri 7:00 PM | William & Mary | Richmond | +8.7 | +6.5 | +6.5 | +2.2 |  |
+| 12-19 | Sat 1:00 PM | South Carolina | Maryland (N) | +2.4 | +4.5 | +4.5 | -2.1 |  |
 | 12-18 | Fri 6:30 PM | Binghamton | Niagara | +1.8 | +3.5 | +2.5 | -1.7 |  |
-| 12-18 | Fri 5:00 PM | Southern Indiana | Vanderbilt | +40.2 | +38.5 | +38.5 | +1.7 |  |
 
 ## Top 25 by rating
 

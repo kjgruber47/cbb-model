@@ -629,3 +629,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-18T19:44:37Z,401919037,2026-12-18,South Carolina State,Wichita State,False,27.42,144.50,24.50,146.50,25.50,146.50,DraftKings,2026-12-18T19:43:45Z
 2026-12-18T19:44:37Z,401909780,2026-12-18,Iowa State,Missouri State,True,-28.34,133.64,-29.50,132.50,-31.50,132.50,DraftKings,2026-12-18T19:43:45Z
 2026-12-18T19:44:37Z,401912714,2026-12-19,North Carolina,Kentucky,True,-0.24,150.02,1.50,151.50,-1.50,152.50,DraftKings,2026-12-18T19:43:45Z
+2026-12-18T20:14:39Z,401919790,2026-12-18,Le Moyne,Saint Peter's,False,4.77,131.16,5.50,133.50,3.50,131.50,DraftKings,2026-12-18T20:13:44Z
+2026-12-18T20:14:39Z,401916301,2026-12-19,South Carolina,Maryland,True,4.47,143.94,4.50,139.50,4.50,142.50,DraftKings,2026-12-18T20:13:44Z
