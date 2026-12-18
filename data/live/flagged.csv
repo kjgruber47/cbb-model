@@ -1,1 +1,1 @@
-game_id,date,start_utc,team,opp,flagged_utc,flagged_spread,flagged_edge,flagged_units,alerted,ny_school,spread_now,move_since_flag,qualifies_now
+game_id,date,start_utc,team,opp,flagged_utc,flagged_spread,flagged_edge,flagged_units,alerted,ny_school,spread_now,move_since_flag,qualifies_now,jump_before_flag,jump_utc
