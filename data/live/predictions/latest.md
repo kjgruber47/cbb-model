@@ -16,13 +16,13 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-18 | Fri 8:30 PM | Alabama State | Air Force | +6.5 | +9.5 | +8.5 | -3.0 |  |
 | 12-18 | Fri 6:30 PM | New Haven | Stony Brook | +12.8 | +15.5 | +14.5 | -2.7 |  |
 | 12-18 | Fri 8:00 PM | Belmont | Bradley | -5.0 | -2.5 | -3.5 | -2.5 |  |
-| 12-18 | Fri 7:00 PM | Northern Colorado | Charleston | +10.2 | +12.5 | +11.5 | -2.3 |  |
 | 12-18 | Fri 8:00 PM | Utah Tech | UC Riverside | +2.2 | +4.5 | +4.5 | -2.3 |  |
 | 12-18 | Fri 6:00 PM | Grand Canyon | Florida (N) | +9.3 | +11.5 | +10.5 | -2.2 |  |
 | 12-18 | Fri 2:00 PM | Florida Atlantic | Loyola Chicago (N) | +0.3 | +2.5 | +2.5 | -2.2 |  |
 | 12-18 | Fri 7:00 PM | William & Mary | Richmond | +8.7 | +6.5 | +6.5 | +2.2 |  |
 | 12-18 | Fri 5:30 PM | Missouri | Indiana | +7.8 | +9.5 | +9.5 | -1.7 |  |
 | 12-18 | Fri 12:00 PM | Charlotte | UIC | +3.1 | +1.5 | +1.5 | +1.6 |  |
+| 12-18 | Fri 7:00 PM | Le Moyne | Saint Peter's | +4.0 | +5.5 | +3.5 | -1.5 |  |
 
 ## Top 25 by rating
 
