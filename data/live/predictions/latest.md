@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-19 | Sat 2:00 PM | Kennesaw State | South Florida | +13.0 | +9.5 | +9.5 | +3.5 |  |
 | 12-19 | Sat 5:00 PM | Gonzaga | Michigan State (N) | -1.8 | +1.5 | +2.5 | -3.3 |  |
 | 12-18 | Fri 8:00 PM | Little Rock | Kansas State | +16.8 | +13.5 | +14.5 | +3.3 |  |
-| 12-19 | Sat 1:00 PM | South Carolina | Maryland (N) | +2.4 | +5.5 | +4.5 | -3.1 |  |
+| 12-18 | Fri 6:00 PM | Grand Canyon | Florida (N) | +9.3 | +12.5 | +10.5 | -3.2 |  |
 
 ## Top 25 by rating
 
