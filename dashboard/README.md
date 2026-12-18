@@ -7,6 +7,10 @@ Kyle's own server (not in GitHub Actions). Moved here Dec 18, 2026 so code chang
 - `bets.py`: the bet log (SQLite at `CBB_BETS`, never in this repo), auto-grading from `results.csv`
   and the odds feed, CSV export, nightly backup (`python bets.py backup`).
 - `cbb-ui.service.reference`: the systemd unit, for reference.
+- `remind.py`: one reminder push for a play alerted 4+ h ago that is still a play and not in the bet
+  log (quiet 11 pm - 8 am ET; waits until 8 am). Run by the server's cron every 10 min; stdlib only;
+  needs `CBB_NTFY_TOPIC` (same channel as the play alerts), optional `CBB_DASH_URL`, `CBB_REMIND_STATE`.
+  `python remind.py --dry-run` shows what it would send.
 
 Settings, from the environment (no values here):
 - `CBB_REPO`: path of the synced copy of this repo (default `/root/cbb-data`).

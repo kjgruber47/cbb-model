@@ -96,6 +96,9 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   dashboard/ changes after a test load as a limited user (rolls back on failure); requirements.txt
   changes are not installed automatically. Edit it here like any code; see dashboard/README.md.
   Optional later: a private bets repo synced hourly so Claude can read the bet log.
+  Reminders (Dec 18, `dashboard/remind.py`, server cron every 10 min): one second push for a play
+  alerted 4+ h ago, game not started, still a play (plays.csv rule, or ny_edge 5+), and no bet with
+  that game_id in the log; due 11 pm - 8 am ET waits until 8 am. Its own state file; stdlib only.
 - Totals as a filter (Dec 12): no. Underdog cover rate vs the close by third of the total, all
   games 2014-26: 50.3 / 50.7 / 49.6% (low/mid/high). Our 5+ dog plays: 2024-26 line value
   +1.90 / +1.64 / +1.24 (low/mid/high opening total); live this season +2.04 / +1.89 / +2.89.
