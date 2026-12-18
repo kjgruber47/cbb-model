@@ -1,5 +1,5 @@
 date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id,start_utc
-2026-12-18,Fri 10:00 PM,New Mexico,UC Irvine,False,-5.05,-4.50,-4.50,-0.55,-0.55,153.81,150.50,151.50,3.31,71.99,0.32,0.37,8,10,False,Draft Kings,2026-12-18T09:09:48Z,401929626,300,167,2026-12-19T03:00Z
+2026-12-18,Fri 10:00 PM,New Mexico,UC Irvine,False,-5.05,-4.50,-4.50,-0.55,-0.55,153.81,150.50,151.50,3.31,71.99,0.32,0.37,8,10,False,Draft Kings,2026-12-18T10:09:47Z,401929626,300,167,2026-12-19T03:00Z
 2026-12-18,Fri 10:00 PM,Iona,Saint Mary's,False,22.46,21.50,22.50,0.96,-0.04,142.93,144.50,144.50,-1.57,65.58,0.98,0.96,12,13,False,Draft Kings,2026-12-18T05:39:47Z,401917577,2608,314,2026-12-19T03:00Z
 2026-12-18,Fri 10:00 PM,San José State,Stanford,False,12.04,11.50,11.50,0.54,0.54,144.97,144.50,142.50,0.47,65.84,0.86,0.85,12,11,False,Draft Kings,2026-12-18T05:39:47Z,401911477,24,23,2026-12-19T03:00Z
 2026-12-18,Fri 11:00 PM,Southern,Pacific,False,15.16,14.50,14.50,0.66,0.66,144.28,145.50,146.50,-1.22,68.14,0.92,,11,9,False,Draft Kings,2026-12-18T08:39:48Z,401917578,279,2582,2026-12-19T04:00Z
