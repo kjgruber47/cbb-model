@@ -1,0 +1,6 @@
+bets.db*
+backups/
+venv/
+*.bak
+.env
+last_sync.txt
