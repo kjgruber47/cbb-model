@@ -45,3 +45,33 @@ def orient(o: pd.DataFrame, ref: pd.DataFrame) -> pd.DataFrame:
     med = o.game_id.map(pre.groupby("game_id").margin.median())
     bad = (med.abs() >= 2) & (o.margin.abs() >= 2) & (np.sign(o.margin) == -np.sign(med))
     return o[~bad].sort_values("snap")
+
+
+JUMP_PTS = 1.0     # sudden-move warning: one snapshot-to-snapshot move this big against our side
+JUMP_HOURS = 6.0   # ... within this many hours before the flag
+
+
+def biggest_jump(cur: pd.DataFrame, game_id, side: float, until, hours: float = JUMP_HOURS):
+    """Largest single step that DraftKings' current line moved AGAINST `side` (+1 home, -1 away)
+    in the `hours` before `until`, in points, and when it happened.
+
+    `cur`: DraftKings 'current' rows already oriented (game_id, snap, margin = home margin).
+    A move against our side = the home margin moving away from it: -(change in margin) * side.
+    Live Nov 6 - Dec 16, 2026: rule plays with no such step of 1+ pt had +2.42 pts line value
+    (n=43); with one, +0.88 to +1.00 (n=46): usually news the model can't see (Troy, Dec 16)."""
+    if pd.isna(until) or not len(cur):
+        return 0.0, pd.NaT
+    until = pd.Timestamp(until)
+    until = until.tz_localize("UTC") if until.tzinfo is None else until.tz_convert("UTC")
+    x = cur[(cur.game_id == game_id) & (cur.snap <= until)].sort_values("snap")
+    x = x.dropna(subset=["margin"])
+    if len(x) < 2:
+        return 0.0, pd.NaT
+    m = x.margin.to_numpy()
+    t = x.snap.dt.tz_convert("UTC").dt.tz_localize(None).to_numpy()
+    against = -(m[1:] - m[:-1]) * side
+    recent = t[1:] >= (until - pd.Timedelta(hours=hours)).tz_localize(None).to_datetime64()
+    if not recent.any():
+        return 0.0, pd.NaT
+    i = int(np.argmax(np.where(recent, against, -np.inf)))
+    return float(max(against[i], 0.0)), pd.Timestamp(t[1:][i], tz="UTC") if against[i] > 0 else pd.NaT

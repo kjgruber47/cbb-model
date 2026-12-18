@@ -264,6 +264,11 @@ def flagged_bets(seasons: list[int], since: str | None = None, until: str | None
     def n(team, date):
         return int(((gp.team == team) & (gp.date < date)).sum())
     b["min_games"] = [min(n(h, d), n(a, d)) for h, a, d in zip(b.c_home, b.c_away, b.date)]
+    # Sudden-move warning (Dec 18): biggest DraftKings step against our side in the 6 h before the flag.
+    from cbb.fetch.dk import biggest_jump
+    cur = _dk_rows()
+    cur = cur[cur.phase == "current"][["game_id", "snap", "margin"]]
+    b["jump"] = [biggest_jump(cur, gid, sd, run)[0] for gid, sd, run in zip(b.game_id, b.side, b.run)] if len(b) else []
     return b
 
 
@@ -413,6 +418,9 @@ def flagged_report(b4: pd.DataFrame, b5: pd.DataFrame, b45: pd.DataFrame | None 
     out = ["| Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |",
            "| --- | --- | --- | --- | --- |",
            row(f"**Rule: underdog, {RULE_PTS:g}+ pts, both teams {RULE_MIN_GAMES}+ games, no NY schools**", rule),
+           row("  of which: after a sudden DraftKings jump against our side (1+ pt in one step, 6 h before the flag)",
+               rule[rule.jump >= 1.0] if "jump" in rule else rule.iloc[:0]),
+           row("  of which: no sudden jump", rule[rule.jump < 1.0] if "jump" in rule else rule.iloc[:0]),
            row("Rule play involving a NY school (not bettable in NY)", b5[b5.on_dog & seasoned & is_ny]),
            row(f"Favorite, {RULE_PTS:g}+ pts, both teams {RULE_MIN_GAMES}+ games (tracked)", b5[~b5.on_dog & seasoned & ~is_ny]),
            row(f"Underdog, {RULE_PTS:g}+ pts, a team with under {RULE_MIN_GAMES} games", b5[b5.on_dog & ~seasoned]),

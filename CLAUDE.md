@@ -81,11 +81,14 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   (2) 2023-24 history at 17:00/21:00 ET (~3,000 credits) as a third season for the rule at best NY line.
   Kyle's to-do checklist (Claude Sheet, Dec 18): https://claude.ai/artifact/QEdYEwW1c5NNuLNeZBsMtw
   (keep it in step when queued items are done or added).
-  Queued by Kyle (Dec 17), not built: (3) "sudden move" warning: flag rule plays whose DraftKings line
-  jumped 1+ pt against our side in one 30-min step in the 6 h before the flag (likely news: Troy Dec 16,
-  best player ruled out). Live Nov 6 - Dec 16: no jump 43 plays 26-17, line value +2.42; 1-1.5 pt jump
-  33, 23-10, +0.88; 2+ jump 13, 6-7, +1.00. Plan: warning in alerts/plays.csv/flagged.csv + a grades
-  row; maybe smaller stakes later. A news feed is low value (thin CBB injury data; lines react faster).
+- Sudden-move warning (built Dec 18; `cbb.fetch.dk.biggest_jump`, JUMP_PTS 1.0, JUMP_HOURS 6): the
+  biggest single DraftKings step against our side in the 6 h before the flag. 1+ pt = likely news the
+  model can't see (Troy Dec 16, best player ruled out). Live Nov 6 - Dec 17 rule plays: jump 39 plays
+  25-14, line value +0.97; no jump 44, 25-19, +2.30. Shown as a warning only (alerts: title "- check
+  news first" + ntfy warning tag; plays.md; plays.csv `jump`; flagged.csv `jump_before_flag`;
+  dashboard cards/table); stakes and the rule unchanged. grades.md splits rule plays jump / no jump.
+  A news feed was judged low value (thin CBB injury data; lines react faster). ntfy titles now go as a
+  URL parameter (headers can't carry non-ASCII names).
 - Dashboard (`dashboard/`, Flask, on Kyle's own server; in this repo since Dec 18): pages Today /
   Tomorrow (cards) / Table (sortable spreadsheet view) / Ratings / Grades / Bets; filters emin, emax,
   dogs=1. Reads only data/live (+ ny_teams.csv). Bets live in SQLite on the server, never here; the

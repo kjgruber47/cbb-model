@@ -212,6 +212,52 @@ def context(r) -> str:
     return ". ".join(bits)
 
 
+def dk_current(out: pd.DataFrame) -> pd.DataFrame:
+    """DraftKings 'current' rows of the last two months, oriented like `out` (its home/away ids)."""
+    from cbb.fetch.dk import dk_only, orient
+    files = sorted((LIVE / "odds").glob("*.csv"))[-2:]
+    if not files or not len(out):
+        return pd.DataFrame(columns=["game_id", "snap", "margin"])
+    o = dk_only(pd.concat([pd.read_csv(f, low_memory=False) for f in files], ignore_index=True))
+    o = o[(o.source == "core") & (o.phase == "current")] if "source" in o else o[o.phase == "current"]
+    o["game_id"] = o.game_id.astype(int)
+    ref = out[["game_id", "home_id", "away_id"]].rename(columns={"home_id": "ref_home", "away_id": "ref_away"})
+    return orient(o, ref.assign(game_id=ref.game_id.astype(int)))[["game_id", "snap", "margin"]]
+
+
+def add_jumps(g: pd.DataFrame, out: pd.DataFrame) -> pd.DataFrame:
+    """Sudden-move warning (Dec 18): the biggest single DraftKings step against our side in the
+    JUMP_HOURS before the flag (or before now, if not flagged yet)."""
+    from cbb.fetch.dk import JUMP_HOURS, biggest_jump
+    g = g.copy()
+    g["jump"], g["jump_utc"] = 0.0, pd.NaT
+    if not len(g):
+        return g
+    try:
+        cur = dk_current(out)
+    except Exception as e:  # noqa: BLE001  context only: never block a play
+        print(f"jump check skipped: {type(e).__name__}: {e}")
+        return g
+    now = pd.Timestamp.now(tz="UTC")
+    res = [biggest_jump(cur, int(r.game_id), r.side, r.flagged_utc if not pd.isna(r.flagged_utc) else now, JUMP_HOURS)
+           for r in g.itertuples()]
+    g["jump"] = [j for j, _ in res]
+    g["jump_utc"] = pd.to_datetime([t for _, t in res], utc=True)
+    return g
+
+
+def jump_note(r) -> str:
+    """One-line warning when the play followed a sudden DraftKings move against our side."""
+    from cbb.fetch.dk import JUMP_PTS
+    j = getattr(r, "jump", 0.0)
+    if pd.isna(j) or j < JUMP_PTS:
+        return ""
+    when = _et(r.jump_utc) if not pd.isna(r.jump_utc) else "recently"
+    return (f"⚠ Sudden move: DraftKings jumped {j:g} pt{'' if j == 1 else 's'} against this side ({when} ET). Likely news "
+            "(injury, suspension) the model can't see: check before betting. Plays after a jump have kept "
+            "about a third of the usual line value.")
+
+
 def first_flagged(g: pd.DataFrame) -> pd.DataFrame:
     """When each candidate first reached RULE_PTS+ on the same side, from the paper log
     (rows in the same home/away orientation as now), and the DraftKings line then."""
@@ -248,12 +294,13 @@ def _et(ts) -> str:
 
 
 def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
-    g = best_lines(first_flagged(candidates(out, season, today)))
+    g = add_jumps(best_lines(first_flagged(candidates(out, season, today))), out)
     now = pd.Timestamp.now(tz="UTC")
     cols = ["game_id", "date", "start_et", "team", "opp", "neutral", "spread", "take_down_to", "units",
             "edge", "pred_margin", "market_margin", "others", "min_games", "ny_school", "rule", "near", "tracked_fav",
             "flagged_utc", "flagged_spread", "odds_as_of",
-            "ny_book", "ny_spread", "ny_price", "ny_edge", "ny_units", "off_book", "off_spread", "off_price"]
+            "ny_book", "ny_spread", "ny_price", "ny_edge", "ny_units", "off_book", "off_spread", "off_price",
+            "jump", "jump_utc"]
     g = g.sort_values("start_utc")
     g[cols].to_csv(LIVE / "plays.csv", index=False, float_format="%.2f")
 
@@ -270,7 +317,8 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
             units = f"{r.units:g}" if with_units else "-"
             if with_units and not pd.isna(r.ny_units) and r.ny_units != r.units:
                 units += f" ({r.ny_units:g} at best NY)"
-            rows.append(f"| {r.start_et} | **{r.team} {_spread(r.spread)}**{site} vs {r.opp}{ny} | "
+            jmp = f" ⚠ jumped {r.jump:g} against" if r.jump >= 1.0 else ""
+            rows.append(f"| {r.start_et} | **{r.team} {_spread(r.spread)}**{site} vs {r.opp}{ny}{jmp} | "
                         f"{_spread(r.spread)} | {_line(r.ny_book, r.ny_spread, r.ny_price)} | "
                         f"{_line(r.off_book, r.off_spread, r.off_price)} | {_spread(r.take_down_to)} | {units} | {r.edge:.1f} | "
                         f"{_since(r)} | {_et(r.flagged_utc)} | {then} |")
@@ -284,7 +332,9 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
              "fast (about half the line value is gone 12 hours later), so bet soon after the alert. "
              "**Since open**: plays at DraftKings' opener have done best so far (+2.5 pts line value vs "
              "+1.1 once the line moved against the model), as have flags 18+ h before tip; in-sample and "
-             "not yet separate from edge size, so stakes don't change.", "",
+             "not yet separate from edge size, so stakes don't change. **⚠ jumped**: DraftKings moved 1+ pt "
+             "against this side in one step in the 6 h before the flag, usually news (injury, suspension) "
+             "the model can't see: check before betting.", "",
              "## Current plays", ""]
     lines += table(g[g.rule])
     lines += ["## Close: check other books", "",
@@ -343,11 +393,13 @@ def ntfy(title: str, message: str, priority: str = "high", tags: str = "basketba
     if not topic:
         return False
     server = (os.environ.get("CBB_NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
-    headers = {"Title": title, "Priority": priority, "Tags": tags, "Click": PLAYS_URL}
+    # Title goes as a URL parameter: HTTP headers can't carry non-ASCII (e.g. "San José State").
+    headers = {"Priority": priority, "Tags": tags, "Click": PLAYS_URL}
     if os.environ.get("CBB_NTFY_TOKEN"):
         headers["Authorization"] = f"Bearer {os.environ['CBB_NTFY_TOKEN']}"
     try:
-        r = requests.post(f"{server}/{topic}", data=message.encode("utf-8"), headers=headers, timeout=15)
+        r = requests.post(f"{server}/{topic}", params={"title": title}, data=message.encode("utf-8"),
+                          headers=headers, timeout=15)
         if r.ok:
             return True
         print(f"ntfy send failed: HTTP {r.status_code}")
@@ -363,7 +415,8 @@ def write_flagged(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
     Writes data/live/flagged.csv (for the dashboard). move_since_flag < 0 = the line has since
     moved toward the model (the bet at the flag beat the market)."""
     cols = ["game_id", "date", "start_utc", "team", "opp", "flagged_utc", "flagged_spread", "flagged_edge",
-            "flagged_units", "alerted", "ny_school", "spread_now", "move_since_flag", "qualifies_now"]
+            "flagged_units", "alerted", "ny_school", "spread_now", "move_since_flag", "qualifies_now",
+            "jump_before_flag", "jump_utc"]
     files = sorted((LIVE / "predictions").glob("log_*.csv"))[-2:]
     ids = set(out.game_id.astype(str))
     if not files or not ids:
@@ -397,8 +450,19 @@ def write_flagged(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
                      "flagged_units": stake(r0.edge_abs), "alerted": False,
                      "ny_school": bool(h in ny or a in ny), "spread_now": spread_now,
                      "move_since_flag": spread_now - r0.spread,
-                     "qualifies_now": bool(edge_now >= RULE_PTS and spread_now > 0)})
-    f = pd.DataFrame(rows, columns=cols)
+                     "qualifies_now": bool(edge_now >= RULE_PTS and spread_now > 0),
+                     "side": 1.0 if team == now.home else -1.0})
+    f = pd.DataFrame(rows, columns=cols + ["side"])
+    if len(f):
+        try:   # sudden-move warning: biggest DraftKings step against this side in the 6 h before the flag
+            from cbb.fetch.dk import biggest_jump
+            cur = dk_current(out)
+            res = [biggest_jump(cur, int(r.game_id), r.side, pd.Timestamp(r.flagged_utc)) for r in f.itertuples()]
+            f["jump_before_flag"] = [j for j, _ in res]
+            f["jump_utc"] = pd.to_datetime([t for _, t in res], utc=True)
+        except Exception as e:  # noqa: BLE001
+            print(f"flagged jump check skipped: {type(e).__name__}: {e}")
+    f = f[cols]
     if len(f):
         al = _alerted()
         al = set(al[al.kind == "play"].game_id.astype(str))
@@ -438,12 +502,14 @@ def _alert(plays: pd.DataFrame, out: pd.DataFrame) -> None:
             continue
         site = "neutral" if r.neutral else ("home" if r.side > 0 else "away")
         if kind == "play":
-            title = f"CBB play: {r.team} {_spread(r.spread)}"
+            # Header text must stay ASCII (HTTP headers); ntfy's "warning" tag draws the ⚠ itself.
+            title = f"CBB play: {r.team} {_spread(r.spread)}" + (" - check news first" if jump_note(r) else "")
             text = (f"{r.team} {_spread(r.spread)} ({site}) vs {r.opp}, tip {r.start_et} ET: "
                     f"{r.units:g}u, take it down to {_spread(r.take_down_to)} (model edge {r.edge:.1f})")
             body = (f"{r.units:g}u · take it down to {_spread(r.take_down_to)}\n"
                     f"vs {r.opp} ({site}) · tip {r.start_et} ET\n"
-                    f"Model edge {r.edge:.1f} pts at DraftKings {_spread(r.spread)}\n{_books_note(r)}{context(r)}")
+                    f"Model edge {r.edge:.1f} pts at DraftKings {_spread(r.spread)}\n"
+                    + (jump_note(r) + "\n" if jump_note(r) else "") + f"{_books_note(r)}{context(r)}")
             prio = "high"
         else:
             found = not pd.isna(r.ny_edge) and r.ny_edge >= RULE_PTS
@@ -453,9 +519,11 @@ def _alert(plays: pd.DataFrame, out: pd.DataFrame) -> None:
                     f"(edge {r.edge:.1f}); a 1u play at {_spread(r.take_down_to)} or better elsewhere")
             body = (f"DraftKings {_spread(r.spread)} is {r.edge:.1f} pts off the model.\n"
                     f"1u if another NY book has {_spread(r.take_down_to)} or better.\n"
-                    f"vs {r.opp} ({site}) · tip {r.start_et} ET\n{_books_note(r)}{context(r)}")
+                    f"vs {r.opp} ({site}) · tip {r.start_et} ET\n"
+                    + (jump_note(r) + "\n" if jump_note(r) else "") + f"{_books_note(r)}{context(r)}")
             prio = "high" if found else "default"
-        if ntfy(title, body, priority=prio):
+        tags = "basketball,warning" if jump_note(r) else "basketball"
+        if ntfy(title, body, priority=prio, tags=tags):
             rows.append({"game_id": r.game_id, "kind": kind, "alerted_utc": pd.Timestamp.now(tz="UTC").isoformat(),
                          "start_utc": starts.get(r.game_id), "text": text})
     if rows:
