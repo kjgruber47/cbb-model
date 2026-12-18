@@ -6,7 +6,6 @@ Kyle's own server (not in GitHub Actions). Moved here Dec 18, 2026 so code chang
 - `app.py`: the pages (Today / Tomorrow / Ratings / Grades / Bets). Reads only `CBB_REPO/data/live/*`.
 - `bets.py`: the bet log (SQLite at `CBB_BETS`, never in this repo), auto-grading from `results.csv`
   and the odds feed, CSV export, nightly backup (`python bets.py backup`).
-- `sync.sh`: the server's shallow, read-only pull of this repo (never pushes).
 - `cbb-ui.service.reference`: the systemd unit, for reference.
 
 Settings, from the environment (no values here):
@@ -15,6 +14,13 @@ Settings, from the environment (no values here):
 - `CBB_ORIGINS`: comma-separated origins allowed to save/delete bets (default localhost only); the
   server sets its public address here.
 
-Deploying: the server tests each new version of this folder before switching to it, and keeps the
-old one if the test fails (set up by Kyle's server chat). Bets, backups, venv and secrets never go in
-this folder.
+Pages: /cbb (today's cards), /cbb/tomorrow, /cbb/table (spreadsheet view, sortable), /cbb/ratings,
+/cbb/grades, /cbb/bets. Cards and table take filters: `emin`, `emax` (|spread edge|), `dogs=1` (model's
+side is DraftKings' underdog), `sort`, `dir`.
+
+Deploying (live from Dec 18): every 10 minutes the server pulls this repo; if `app.py` or `bets.py`
+changed it test-loads the new version as a limited user (`cbb`) against a throwaway copy of the bets
+DB, checks the pages return 200, then switches and restarts, rolling back if the live check fails. A
+version that fails is skipped until a newer commit. `requirements.txt` changes are NOT installed
+automatically: tell Kyle if a package is added. Deploy log on the server: /srv/cbb/deploy.log. Bets,
+backups, venv and secrets never go in this folder.
