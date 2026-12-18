@@ -67,6 +67,9 @@ class Params:
     # Rest: points of margin lost by a team playing on the day after a game (needs
     # 'home_rest' / 'away_rest' columns, days since each team's previous game).
     rest_b2b: float = 0.0
+    # Tempo only (Dec 18, 2026; off by default): a game's weight in the tempo fit halves
+    # every this many days, instead of recency_full / recency_floor. Efficiency unaffected.
+    tempo_half_life: float | None = None
 
 
 def drift_terms(games: pd.DataFrame, p: Params) -> tuple[np.ndarray, np.ndarray]:
@@ -233,7 +236,8 @@ def fit(games: pd.DataFrame, teams: np.ndarray, prior: Prior, p: Params,
     )
     lam_t = np.concatenate([[p.lam_mu], np.full(n, p.lam_tempo)])
     prior_t = np.concatenate([[prior.tmu], pT])
-    XtWt = Xt.T.multiply(w_game)
+    w_tempo = w_game if p.tempo_half_life is None else 0.5 ** (days_ago / p.tempo_half_life)
+    XtWt = Xt.T.multiply(w_tempo)
     At = (XtWt @ Xt).toarray() + np.diag(lam_t)
     bt = XtWt @ tempo + lam_t * prior_t
     bt_ = np.linalg.solve(At, bt)

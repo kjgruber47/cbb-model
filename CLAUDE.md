@@ -32,6 +32,7 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/plays.md`, `plays.csv` | scheduled job: current rule plays, stakes, line to take it down to (`cbb.predict.plays`) | yes |
 | `data/live/plays_alerted.csv` | scheduled job: plays already posted to the alert issue | yes |
 | `data/live/predictions_v2/` | scheduled job (`daily.shadow_v2`, Dec 17): shadow model v2's numbers per game (v1's alongside) + append-only log; never alerted | yes |
+| `data/live/predictions_t30/` | scheduled job (`daily.shadow_t30`, Dec 18): 30-day tempo totals per game + append-only log; margins there are v1's; never alerted | yes |
 | `data/live/flagged.csv` | scheduled job (`plays.write_flagged`): every slate game that qualified as a rule play at ANY point, with flag time, line/edge/units then, alerted, DraftKings now, move since (for the dashboard) | yes |
 | `data/live/books/YYYY-MM.csv`, `books_latest.csv` | scheduled job (`cbb.fetch.odds_api`): every NY book + offshore books from The Odds API, ESPN home view, matched to ESPN game ids | yes |
 | `data/live/oddsapi_status.txt` | The Odds API: last pull, credits left, unmatched games | yes |
@@ -221,6 +222,15 @@ same games, and by month: November is where the market is weakest and the model 
     model's last pregame number vs the DK close and vs the final. Replay sizing: ~100 games to see a
     0.2-pt edge in distance to the close, ~550 for error vs results. Kyle (Dec 17): no fixed switch
     rule; he decides from the numbers.
+- Tempo window (Dec 18; `--tempo-half-life`, Params.tempo_half_life, tempo fit only; efficiency side = v2's
+  totals fit; picked on 2012-19, then tested once on 2020-26): weight halving every 30 days with
+  lam_tempo 2.5. Totals gap vs ESPN close: train 0.055 -> 0.038, test 0.156 -> 0.130 (better in all 7
+  seasons; gain 0.026 pts/game, 95% 0.017-0.035); possessions MAE 3.250 -> 3.228. By month: Nov 0, Dec
+  +0.02, Jan-Mar +0.03-0.04. 15-20 day half-lives no better; linear fades to zero worse than v2. Spreads:
+  no change (+0.000). Totals 6+ vs ESPN openers 2024-26: 247-197 -> 282-198 (within noise). This season
+  replayed (Nov 6 - Dec 17): no gain (gap 0.246 -> 0.261; 6+ 32-29 -> 30-27).
+  - Logged only from Dec 18 (`daily.shadow_t30`, `model/params_t30.json`); grades.md section from
+    T30_START (`paper.t30_report`). v1 and v2 untouched. Plan: judge it after January-February.
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%

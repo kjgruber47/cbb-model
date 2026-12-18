@@ -281,6 +281,10 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
         shadow_v2(season, today, prev, d1, teams, start, train, games, out)
     except Exception as e:  # noqa: BLE001
         print(f"shadow v2 skipped: {type(e).__name__}: {e}")
+    try:  # 30-day tempo totals: logged only, never alerted; never fail the run over it
+        shadow_t30(season, today, prev, teams, train, games, out)
+    except Exception as e:  # noqa: BLE001
+        print(f"shadow t30 skipped: {type(e).__name__}: {e}")
     return out
 
 
@@ -341,6 +345,34 @@ def shadow_v2(season, today, prev, d1, teams, start, train, games, out) -> None:
     v2.to_csv(d / f"{today.isoformat()}.csv", index=False, float_format="%.2f")
     log_predictions(v2, d)
     print(f"shadow v2: {v2.pred_margin.notna().sum()} games priced")
+
+
+PARAMS_T30_FILE = ROOT / "src" / "cbb" / "model" / "params_t30.json"
+
+
+def shadow_t30(season, today, prev, teams, train, games, out) -> None:
+    """Third totals number (Dec 18, 2026): v2's totals fit with a 30-day half-life on tempo
+    only (params_t30.json overrides on params.json). Totals only: the margin columns are v1's,
+    for reference. Writes data/live/predictions_t30/ (day file + append-only log); no alerts."""
+    if not PARAMS_T30_FILE.exists():
+        return
+    p = replace(load_params(), **json.loads(PARAMS_T30_FILE.read_text())["total"])
+    p_final = replace(p, lam_eff=p.lam_final, lam_tempo=p.lam_final, recency_floor=1.0, tempo_half_life=None)
+    prev_teams = np.array(sorted(set(prev.home_id) | set(prev.away_id)))
+    prior = Prior.from_ratings(fit(prev, prev_teams, Prior.flat(hca=p.hca_prior), p_final), p)
+    prior = with_roster_prior(prior, season)
+    r = fit(train, teams, prior, p, as_of=pd.Timestamp(today))
+    pred = predict(r, rest_days(season, games), p).set_index("game_id")
+    t = out.copy()
+    t["pred_total"] = t.game_id.map(pred.pred_total)
+    t["pred_poss"] = t.game_id.map(pred.pred_poss)
+    t["total_edge"] = t.pred_total - t.market_total
+    t["v1_pred_total"] = out.pred_total
+    d = LIVE / "predictions_t30"
+    ensure(d)
+    t.to_csv(d / f"{today.isoformat()}.csv", index=False, float_format="%.2f")
+    log_predictions(t, d)
+    print(f"shadow t30: {t.pred_total.notna().sum()} totals priced")
 
 
 LOG_COLS = ["run_utc", "game_id", "date", "away", "home", "neutral", "pred_margin", "pred_total",

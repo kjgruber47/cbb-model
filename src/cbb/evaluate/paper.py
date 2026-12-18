@@ -84,6 +84,7 @@ def dk_lines() -> pd.DataFrame:
 
 PRED_DIR = LIVE / "predictions"
 V2_START = "2026-12-17"   # shadow model v2 logging began (params_v2.json)
+T30_START = "2026-12-19"  # 30-day tempo totals: first full day logged (params_t30.json)
 
 
 def model_numbers(pred_dir=None) -> pd.DataFrame:
@@ -352,6 +353,40 @@ def shadow_report(seasons: list[int]) -> list[str]:
             row("Totals 6+ off DraftKings, v1", t1), row("Totals 6+ off DraftKings, v2", t2)] + games
 
 
+def t30_report(seasons: list[int]) -> list[str]:
+    """Totals only: v1, v2 and the 30-day tempo version on the same games, from T30_START."""
+    dirs = {"v1": None, "v2": LIVE / "predictions_v2", "30-day tempo": LIVE / "predictions_t30"}
+    if not all(d is None or any(d.glob("log_*.csv")) for d in dirs.values()):
+        return []
+    lines, res = dk_lines(), results(seasons)
+    last = {}
+    for k, d in dirs.items():
+        m = model_numbers(d).merge(lines[["game_id", "start"]], on="game_id")
+        m = m[(m.run < m.start) & (m.date >= T30_START)]
+        last[k] = m.groupby("game_id").pred_total.last()
+    g = pd.DataFrame(last).dropna().reset_index()
+    g = (g.merge(lines[["game_id", "close_total"]], on="game_id").merge(res, on="game_id")
+         .dropna(subset=["close_total", "actual_total"]))
+    head = ["", f"### 30-day tempo totals (games from {T30_START}; logged only, never alerted)", "",
+            "v2's totals with faster-fading tempo: a game's weight halves every 30 days, last season counts as "
+            "2.5 games (params_t30.json). Backtest 2020-26: extra totals error vs the close 0.156 -> 0.130 "
+            "pts/game; no gain in November, most from January on. Spreads are not affected.", ""]
+    if not len(g):
+        return head + ["No finished games yet."]
+    line_err = (g.close_total - g.actual_total).abs().mean()
+    out = head + [f"Same {len(g)} finished games for all three, last pregame number. Lower is better.", "",
+                  "| Totals | Distance to DraftKings close | Extra error vs the close | 6+ off DraftKings | Line moved our way (pts) |",
+                  "| --- | --- | --- | --- | --- |"]
+    for k, d in dirs.items():
+        b = totals_bets(seasons, since=T30_START, pred_dir=d)
+        rec = f"{record(b.won.replace(0, np.nan))} | {b.clv.mean():+.2f}" if len(b) else "0 | -"
+        out.append(f"| {k} | {(g[k] - g.close_total).abs().mean():.2f} | "
+                   f"{(g[k] - g.actual_total).abs().mean() - line_err:+.2f} | {rec} |")
+    d = (g["v2"] - g.actual_total).abs() - (g["30-day tempo"] - g.actual_total).abs()
+    t = d.mean() / (d.std() / np.sqrt(len(d))) if len(d) > 1 and d.std() > 0 else 0.0
+    return out + ["", f"30-day tempo better than v2 by {d.mean():+.3f} pts/game (t {t:.1f}; 2+ is a clear difference)."]
+
+
 def flagged_report(b4: pd.DataFrame, b5: pd.DataFrame, b45: pd.DataFrame | None = None) -> list[str]:
     def row(label, x):
         if not len(x):
@@ -422,6 +457,10 @@ def main(argv: list[str] | None = None) -> int:
         bets += shadow_report(seasons)
     except Exception as e:  # noqa: BLE001  never let the shadow break the grades
         print(f"shadow report skipped: {type(e).__name__}: {e}")
+    try:
+        bets += t30_report(seasons) + [""]
+    except Exception as e:  # noqa: BLE001  never let the shadow break the grades
+        print(f"t30 report skipped: {type(e).__name__}: {e}")
     text = "\n".join(bets) + "\n" + report(g)
     print(text)
     if args.write:

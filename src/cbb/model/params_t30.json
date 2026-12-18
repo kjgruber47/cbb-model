@@ -1,0 +1,4 @@
+{
+  "_note": "30-day tempo totals (Dec 18, 2026): overrides on params.json. v2's totals settings (params_v2.json) except tempo: a game's weight in the tempo fit halves every 30 days and last season's tempo counts as 2.5 games. Picked on 2012-19. Logged only, never alerted.",
+  "total": {"luck_3p": 0.5, "rest_b2b": 1.2, "recency_floor": 0.5, "lam_tempo": 2.5, "tempo_half_life": 30.0}
+}

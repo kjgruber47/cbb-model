@@ -28,12 +28,15 @@ ap.add_argument("--luck-ft", type=float, default=0.0)
 ap.add_argument("--rest-b2b", type=float, default=0.0)
 ap.add_argument("--lam-tempo", type=float)
 ap.add_argument("--recency-floor", type=float)
+ap.add_argument("--tempo-half-life", type=float)
 a = ap.parse_args()
 p = replace(Params(**json.loads(PARAMS_FILE.read_text())), luck_3p=a.luck_3p, luck_ft=a.luck_ft, rest_b2b=a.rest_b2b)
 if a.lam_tempo is not None:
     p = replace(p, lam_tempo=a.lam_tempo)
 if a.recency_floor is not None:
     p = replace(p, recency_floor=a.recency_floor)
+if a.tempo_half_life is not None:
+    p = replace(p, tempo_half_life=a.tempo_half_life)
 
 games = bt.add_rest(bt.load_games())
 last_d1 = set(games[(games.season == 2026) & games.home_d1].home_id) | set(games[(games.season == 2026) & games.away_d1].away_id)
