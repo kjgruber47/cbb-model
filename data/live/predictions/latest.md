@@ -8,9 +8,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-18 | Fri 9:00 PM | Pepperdine | Montana | +0.1 | -4.5 | -3.5 | +4.6 |  |
 | 12-18 | Fri 7:30 PM | South Carolina State | Wichita State | +29.4 | +25.5 | +25.5 | +3.9 |  |
 | 12-17 | Thu 7:00 PM | Manhattan | Wagner | +6.4 | +2.5 | +2.5 | +3.9 |  |
+| 12-18 | Fri 9:00 PM | Pepperdine | Montana | +0.1 | -3.5 | -3.5 | +3.6 |  |
 | 12-18 | Fri 7:00 PM | Drake | Davidson (N) | +7.0 | +3.5 | +4.5 | +3.5 |  |
 | 12-17 | Thu 7:00 PM | Coppin State | Liberty | +17.1 | +20.5 | +21.5 | -3.4 |  |
 | 12-17 | Thu 7:00 PM | Holy Cross | Texas A&M | +41.4 | +44.5 | +41.5 | -3.1 |  |
