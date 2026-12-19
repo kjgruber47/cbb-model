@@ -226,11 +226,12 @@ def dk_current(out: pd.DataFrame) -> pd.DataFrame:
 
 
 def add_jumps(g: pd.DataFrame, out: pd.DataFrame) -> pd.DataFrame:
-    """Sudden-move warning (Dec 18): the biggest single DraftKings step against our side in the
-    JUMP_HOURS before the flag (or before now, if not flagged yet)."""
-    from cbb.fetch.dk import JUMP_HOURS, biggest_jump
+    """News warning (Dec 18; narrowed Dec 19, see cbb.fetch.dk.news_warning): `jump` = biggest single
+    DraftKings step against our side in the JUMP_HOURS before the flag (or now, if not flagged yet);
+    `warn` = 'jump' (JUMP_PTS+ step), 'late' (play created by a move within LATE_HOURS of tip) or ''."""
+    from cbb.fetch.dk import news_warning
     g = g.copy()
-    g["jump"], g["jump_utc"] = 0.0, pd.NaT
+    g["jump"], g["jump_utc"], g["warn"] = 0.0, pd.NaT, ""
     if not len(g):
         return g
     try:
@@ -239,23 +240,27 @@ def add_jumps(g: pd.DataFrame, out: pd.DataFrame) -> pd.DataFrame:
         print(f"jump check skipped: {type(e).__name__}: {e}")
         return g
     now = pd.Timestamp.now(tz="UTC")
-    res = [biggest_jump(cur, int(r.game_id), r.side, r.flagged_utc if not pd.isna(r.flagged_utc) else now, JUMP_HOURS)
-           for r in g.itertuples()]
-    g["jump"] = [j for j, _ in res]
-    g["jump_utc"] = pd.to_datetime([t for _, t in res], utc=True)
+    starts = out.set_index("game_id").start_utc
+    res = [news_warning(cur, int(r.game_id), r.side, r.flagged_utc if not pd.isna(r.flagged_utc) else now,
+                        starts.get(r.game_id)) for r in g.itertuples()]
+    g["warn"] = [w for w, _, _ in res]
+    g["jump"] = [j for _, j, _ in res]
+    g["jump_utc"] = pd.to_datetime([t for _, _, t in res], utc=True)
     return g
 
 
 def jump_note(r) -> str:
-    """One-line warning when the play followed a sudden DraftKings move against our side."""
-    from cbb.fetch.dk import JUMP_PTS
-    j = getattr(r, "jump", 0.0)
-    if pd.isna(j) or j < JUMP_PTS:
+    """One-line warning when the play may rest on news the model can't see."""
+    w = getattr(r, "warn", "")
+    if not isinstance(w, str) or not w:
         return ""
+    j = r.jump
     when = _et(r.jump_utc) if not pd.isna(r.jump_utc) else "recently"
-    return (f"⚠ Sudden move: DraftKings jumped {j:g} pt{'' if j == 1 else 's'} against this side ({when} ET). Likely news "
-            "(injury, suspension) the model can't see: check before betting. Plays after a jump have kept "
-            "about a third of the usual line value.")
+    if w == "jump":
+        return (f"⚠ Sudden move: DraftKings jumped {j:g} pts against this side at once ({when} ET). Likely news "
+                "(injury, suspension) the model can't see: check before betting.")
+    return (f"⚠ Late move: this play appeared close to tip because DraftKings moved {j:g} against this side "
+            f"({when} ET). Likely late news (lineups, injury): check before betting.")
 
 
 def first_flagged(g: pd.DataFrame) -> pd.DataFrame:
@@ -317,7 +322,7 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
             units = f"{r.units:g}" if with_units else "-"
             if with_units and not pd.isna(r.ny_units) and r.ny_units != r.units:
                 units += f" ({r.ny_units:g} at best NY)"
-            jmp = f" ⚠ jumped {r.jump:g} against" if r.jump >= 1.0 else ""
+            jmp = {"jump": f" ⚠ jumped {r.jump:g} against", "late": " ⚠ late move"}.get(getattr(r, "warn", ""), "") if isinstance(getattr(r, "warn", ""), str) else ""
             rows.append(f"| {r.start_et} | **{r.team} {_spread(r.spread)}**{site} vs {r.opp}{ny}{jmp} | "
                         f"{_spread(r.spread)} | {_line(r.ny_book, r.ny_spread, r.ny_price)} | "
                         f"{_line(r.off_book, r.off_spread, r.off_price)} | {_spread(r.take_down_to)} | {units} | {r.edge:.1f} | "
@@ -332,9 +337,11 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
              "fast (about half the line value is gone 12 hours later), so bet soon after the alert. "
              "**Since open**: plays at DraftKings' opener have done best so far (+2.5 pts line value vs "
              "+1.1 once the line moved against the model), as have flags 18+ h before tip; in-sample and "
-             "not yet separate from edge size, so stakes don't change. **⚠ jumped**: DraftKings moved 1+ pt "
+             "not yet separate from edge size, so stakes don't change. **⚠ jumped**: DraftKings moved 2+ pts "
              "against this side in one step in the 6 h before the flag, usually news (injury, suspension) "
-             "the model can't see: check before betting.", "",
+             "the model can't see. **⚠ late move**: the play appeared within 3 h of tip because DraftKings "
+             "moved against this side (late lineup news). Check before betting either. One-point steps are "
+             "ordinary movement and get no warning.", "",
              "## Current plays", ""]
     lines += table(g[g.rule])
     lines += ["## Close: check other books", "",
@@ -416,7 +423,7 @@ def write_flagged(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
     moved toward the model (the bet at the flag beat the market)."""
     cols = ["game_id", "date", "start_utc", "team", "opp", "flagged_utc", "flagged_spread", "flagged_edge",
             "flagged_units", "alerted", "ny_school", "spread_now", "move_since_flag", "qualifies_now",
-            "jump_before_flag", "jump_utc"]
+            "jump_before_flag", "jump_utc", "warn_before_flag"]
     files = sorted((LIVE / "predictions").glob("log_*.csv"))[-2:]
     ids = set(out.game_id.astype(str))
     if not files or not ids:
@@ -454,12 +461,14 @@ def write_flagged(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
                      "side": 1.0 if team == now.home else -1.0})
     f = pd.DataFrame(rows, columns=cols + ["side"])
     if len(f):
-        try:   # sudden-move warning: biggest DraftKings step against this side in the 6 h before the flag
-            from cbb.fetch.dk import biggest_jump
+        try:   # news warning (cbb.fetch.dk.news_warning): big jump before the flag, or a late move-made play
+            from cbb.fetch.dk import news_warning
             cur = dk_current(out)
-            res = [biggest_jump(cur, int(r.game_id), r.side, pd.Timestamp(r.flagged_utc)) for r in f.itertuples()]
-            f["jump_before_flag"] = [j for j, _ in res]
-            f["jump_utc"] = pd.to_datetime([t for _, t in res], utc=True)
+            res = [news_warning(cur, int(r.game_id), r.side, pd.Timestamp(r.flagged_utc), r.start_utc)
+                   for r in f.itertuples()]
+            f["warn_before_flag"] = [w for w, _, _ in res]
+            f["jump_before_flag"] = [j for _, j, _ in res]
+            f["jump_utc"] = pd.to_datetime([t for _, _, t in res], utc=True)
         except Exception as e:  # noqa: BLE001
             print(f"flagged jump check skipped: {type(e).__name__}: {e}")
     f = f[cols]

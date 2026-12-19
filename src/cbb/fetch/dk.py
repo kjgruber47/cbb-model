@@ -47,8 +47,32 @@ def orient(o: pd.DataFrame, ref: pd.DataFrame) -> pd.DataFrame:
     return o[~bad].sort_values("snap")
 
 
-JUMP_PTS = 1.0     # sudden-move warning: one snapshot-to-snapshot move this big against our side
+JUMP_PTS = 2.0     # sudden-move warning: one snapshot-to-snapshot move this big against our side
 JUMP_HOURS = 6.0   # ... within this many hours before the flag
+# (Dec 19: was 1.0. A 1-pt step is ordinary DraftKings movement, often the move that creates the
+# play, and it put a warning on nearly every evening play. Live Nov 6 - Dec 18 rule plays: no step
+# 24-19 +2.35 line value; 1-pt step 20-7 +1.04; 2+ pts 6-6 +0.75.)
+LATE_HOURS = 3.0   # late warning: the play appeared within this many hours of tip ...
+LATE_STEP = 0.5    # ... because DraftKings moved this much against our side ...
+LATE_WINDOW = 0.75 # ... in this many hours before the flag (the snapshot that created it)
+
+
+def news_warning(cur: pd.DataFrame, game_id, side: float, flagged, start) -> tuple[str, float, object]:
+    """Warning for a play that may rest on news the model can't see: ('jump', pts, when) for a
+    JUMP_PTS+ single step against our side in the JUMP_HOURS before the flag; ('late', pts, when)
+    for a play created by a move against us within LATE_HOURS of tip; else ('', 0, NaT)."""
+    j, t = biggest_jump(cur, game_id, side, flagged, JUMP_HOURS)
+    if j >= JUMP_PTS:
+        return "jump", j, t
+    if not (pd.isna(flagged) or pd.isna(start)):
+        f, s0 = pd.Timestamp(flagged), pd.Timestamp(start)
+        f = f.tz_localize("UTC") if f.tzinfo is None else f.tz_convert("UTC")
+        s0 = s0.tz_localize("UTC") if s0.tzinfo is None else s0.tz_convert("UTC")
+        if (s0 - f).total_seconds() / 3600 < LATE_HOURS:
+            j2, t2 = biggest_jump(cur, game_id, side, f, LATE_WINDOW)
+            if j2 >= LATE_STEP:
+                return "late", j2, t2
+    return "", j, t
 
 
 def biggest_jump(cur: pd.DataFrame, game_id, side: float, until, hours: float = JUMP_HOURS):

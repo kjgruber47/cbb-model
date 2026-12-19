@@ -83,7 +83,16 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   (2) 2023-24 history at 17:00/21:00 ET (~3,000 credits) as a third season for the rule at best NY line.
   Kyle's to-do checklist (Claude Sheet, Dec 18): https://claude.ai/artifact/QEdYEwW1c5NNuLNeZBsMtw
   (keep it in step when queued items are done or added).
-- Sudden-move warning (built Dec 18; `cbb.fetch.dk.biggest_jump`, JUMP_PTS 1.0, JUMP_HOURS 6): the
+- News warning, narrowed Dec 19 (Kyle: 1 pt was too drastic; the warning is for a lot of movement at
+  once, or a play created by movement right before tip). `cbb.fetch.dk.news_warning`: 'jump' = one
+  DraftKings step of 2+ pts against our side in the 6 h before the flag; 'late' = flagged within 3 h of
+  tip and created by a 0.5+ move against us in the 45 min before the flag. 1-pt steps (ordinary
+  movement, often the move that creates the play) get no warning. Columns: plays.csv `warn`,
+  flagged.csv `warn_before_flag` (dashboard falls back to jump >= 2). Live Nov 6 - Dec 18 rule plays:
+  none 67, 41-26, +1.91; jump 12, 6-6, +0.75; late 3, 3-0, +0.33. By step size: none 24-19 +2.35;
+  1 pt 20-7 +1.04; 2+ 6-6 +0.75. grades.md splits rule plays by step size (none / 1 pt / 2+).
+  History of the first version below.
+- Sudden-move warning (built Dec 18; `cbb.fetch.dk.biggest_jump`, JUMP_PTS 1.0 until Dec 19, JUMP_HOURS 6): the
   biggest single DraftKings step against our side in the 6 h before the flag. 1+ pt = likely news the
   model can't see (Troy Dec 16, best player ruled out). Live Nov 6 - Dec 17 rule plays: jump 39 plays
   25-14, line value +0.97; no jump 44, 25-19, +2.30. Shown as a warning only (alerts: title "- check
