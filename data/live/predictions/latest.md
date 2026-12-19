@@ -20,9 +20,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-19 | Sat 4:30 PM | Virginia Tech | UCF (N) | -5.3 | -1.5 | -2.5 | -3.8 |  |
 | 12-19 | Sat 4:30 PM | Coastal Carolina | Troy | +5.1 | +1.5 | +2.5 | +3.6 |  |
 | 12-19 | Sat 4:00 PM | App State | Louisiana Tech | -0.0 | +3.5 | +3.5 | -3.5 |  |
-| 12-19 | Sat 7:00 PM | NC State | Ole Miss (N) | +3.0 | +6.5 | +4.5 | -3.5 |  |
 | 12-19 | Sat 2:00 PM | Kennesaw State | South Florida | +12.9 | +9.5 | +9.5 | +3.4 |  |
 | 12-19 | Sat 2:00 PM | Maryland Eastern Shore | Hampton | +10.2 | +13.5 | +14.5 | -3.3 |  |
+| 12-19 | Sat 10:00 PM | Baylor | Washington | -4.2 | -7.5 | -8.5 | +3.3 |  |
 
 ## Top 25 by rating
 
