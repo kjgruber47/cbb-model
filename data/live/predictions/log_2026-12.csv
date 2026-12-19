@@ -8870,3 +8870,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-19T08:51:55Z,401911056,2026-12-19,Bowling Green,Akron,False,10.57,150.10,9.50,150.50,8.50,150.50,Draft Kings,2026-12-19T08:50:51Z
 2026-12-19T08:51:55Z,401925092,2026-12-19,Stephen F. Austin,UT Rio Grande Valley,False,-1.09,143.33,-2.50,141.50,-2.50,141.50,Draft Kings,2026-12-19T08:50:51Z
 2026-12-19T09:21:56Z,401917581,2026-12-19,Cal State Bakersfield,Loyola Marymount,False,8.38,149.62,7.50,151.50,6.50,151.50,Draft Kings,2026-12-19T09:20:51Z
+2026-12-19T09:51:55Z,401912714,2026-12-19,North Carolina,Kentucky,True,0.18,150.49,1.50,150.50,-1.50,152.50,Draft Kings,2026-12-19T09:50:50Z
+2026-12-19T09:51:55Z,401917581,2026-12-19,Cal State Bakersfield,Loyola Marymount,False,8.38,149.62,6.50,150.50,6.50,151.50,Draft Kings,2026-12-19T09:50:50Z
