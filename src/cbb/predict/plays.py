@@ -432,6 +432,10 @@ def write_flagged(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
     log = pd.concat([pd.read_csv(f, dtype={"game_id": str}) for f in files], ignore_index=True)
     log = log[log.game_id.isin(ids) & log.market_margin.notna() & log.pred_margin.notna()].copy()
     now_rows = out.assign(game_id=out.game_id.astype(str)).set_index("game_id")
+    # Pregame rows only: after tip DraftKings' line is an in-game line (Dec 19: Syracuse and Seton Hall
+    # "flagged" 26 min after tip showed as plays on the dashboard; the alert step already skipped them).
+    tip = pd.to_datetime(log.game_id.map(now_rows.start_utc), utc=True)
+    log = log[pd.to_datetime(log.run_utc, utc=True) < tip]
     gp = games_played(season, today)
     ny = ny_teams()
     edge = log.pred_margin - log.market_margin

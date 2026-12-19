@@ -98,6 +98,8 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   25-14, line value +0.97; no jump 44, 25-19, +2.30. Shown as a warning only (alerts: title "- check
   news first" + ntfy warning tag; plays.md; plays.csv `jump`; flagged.csv `jump_before_flag`;
   dashboard cards/table); stakes and the rule unchanged. grades.md splits rule plays jump / no jump.
+  flagged.csv uses pregame log rows only (Dec 19 fix: in-game DraftKings lines had put Syracuse and Seton
+  Hall on the dashboard as PLAY 26 min after tip; alerts and grades were already pregame-only).
   A news feed was judged low value (thin CBB injury data; lines react faster). ntfy titles now go as a
   URL parameter (headers can't carry non-ASCII names).
 - Dashboard (`dashboard/`, Flask, on Kyle's own server; in this repo since Dec 18): pages Today /
