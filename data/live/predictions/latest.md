@@ -14,6 +14,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-19 | Sat 1:00 PM | Tennessee Tech | The Citadel | -7.4 | -11.5 | -11.5 | +4.1 |  |
 | 12-19 | Sat 8:30 PM | Utah State | Tulsa (N) | -16.6 | -12.5 | -13.5 | -4.1 |  |
 | 12-18 | Fri 8:30 PM | Alabama State | Air Force | +6.5 | +10.5 | +8.5 | -4.0 |  |
+| 12-19 | Sat 6:30 PM | Xavier | Marquette | +10.4 | +6.5 | +6.5 | +3.9 |  |
 | 12-19 | Sat 4:30 PM | Virginia Tech | UCF (N) | -5.4 | -1.5 | -2.5 | -3.9 |  |
 | 12-19 | Sat 7:00 PM | Sam Houston | Utah | +0.6 | +4.5 | +4.5 | -3.9 |  |
 | 12-19 | Sat 4:00 PM | App State | Louisiana Tech | -0.1 | +3.5 | +3.5 | -3.6 |  |
@@ -22,7 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-18 | Fri 8:00 PM | Belmont | Bradley | -5.0 | -1.5 | -3.5 | -3.5 |  |
 | 12-19 | Sat 2:00 PM | Kennesaw State | South Florida | +13.0 | +9.5 | +9.5 | +3.5 |  |
 | 12-18 | Fri 8:00 PM | Northern Iowa | Southern Illinois | +5.0 | +8.5 | +7.5 | -3.5 |  |
-| 12-19 | Sat 5:00 PM | Gonzaga | Michigan State (N) | -1.8 | +1.5 | +2.5 | -3.3 |  |
 
 ## Top 25 by rating
 
