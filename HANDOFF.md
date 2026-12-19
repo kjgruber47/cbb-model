@@ -47,8 +47,9 @@ Rule plays get rare in conference play (January on).
 - Other books via The Odds API in plays, alerts and the dashboard (Dec 16); two seasons of every-book
   history bought and analyzed (shopping adds ~0.15 pts a bet; DraftKings trigger kept).
 - v2 research and shadow run (Dec 17); every-game v1 vs v2 table on the grades page.
-- Sudden-move warning (Dec 18): plays after a 1+ pt one-step DraftKings jump against our side (usually
-  news) kept a third of the usual line value; shown as a warning, stakes unchanged.
+- News warning (Dec 18, narrowed Dec 19): flags a 2+ pt one-step DraftKings jump against our side, or a
+  play created by a move within 3 h of tip. 1-pt steps are ordinary movement and get no warning.
+  Warning only; stakes and the rule unchanged.
 - Dashboard moved into this repo with auto-deploy (Dec 18); filters, Table page, v2 totals, reminders.
 - Tested and rejected (details in CLAUDE.md): totals betting (no edge), moneylines, team-specific home
   court, other models as a filter, player availability, BetOnline as an early-warning signal.
