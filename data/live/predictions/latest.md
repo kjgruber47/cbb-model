@@ -9,7 +9,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-19 | Sat 1:00 PM | Tennessee Tech | The Citadel | -7.5 | -14.5 | -11.5 | +7.0 |  |
-| 12-19 | Sat 2:00 PM | West Florida | West Georgia | -1.4 | +3.5 | +2.5 | -4.9 |  |
+| 12-19 | Sat 2:00 PM | West Florida | West Georgia | -1.4 | +4.5 | +2.5 | -5.9 |  |
 | 12-19 | Sat 12:00 PM | Syracuse | Providence (N) | -0.2 | +4.5 | +2.5 | -4.7 |  |
 | 12-19 | Sat 4:00 PM | UAlbany | Drexel | +13.1 | +8.5 | +9.5 | +4.6 |  |
 | 12-19 | Sat 2:00 PM | Wright State | Temple | -3.0 | +1.5 | -1.5 | -4.5 |  |
