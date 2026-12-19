@@ -17,8 +17,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-19 | Sat 8:30 PM | Utah State | Tulsa (N) | -16.5 | -12.5 | -13.5 | -4.0 |  |
 | 12-19 | Sat 6:30 PM | Xavier | Marquette | +10.4 | +6.5 | +6.5 | +3.9 |  |
 | 12-19 | Sat 4:30 PM | Coastal Carolina | Troy | +5.1 | +1.5 | +2.5 | +3.6 |  |
+| 12-19 | Sat 2:00 PM | Coppin State | Saint Joseph's | +21.1 | +24.5 | +22.5 | -3.4 |  |
 | 12-19 | Sat 2:00 PM | Kennesaw State | South Florida | +12.9 | +9.5 | +9.5 | +3.4 |  |
-| 12-19 | Sat 2:00 PM | Tarleton State | Florida Gulf Coast | +2.1 | +5.5 | +1.5 | -3.4 |  |
 | 12-19 | Sat 2:00 PM | Maryland Eastern Shore | Hampton | +10.2 | +13.5 | +14.5 | -3.3 |  |
 | 12-19 | Sat 10:00 PM | Baylor | Washington | -4.2 | -7.5 | -8.5 | +3.3 |  |
 | 12-19 | Sat 5:00 PM | Southeast Missouri State | Lipscomb | +7.7 | +4.5 | +5.5 | +3.2 |  |
