@@ -12,6 +12,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-19 | Sat 2:00 PM | West Florida | West Georgia | -1.4 | +4.5 | +2.5 | -5.9 |  |
 | 12-19 | Sat 2:00 PM | Wright State | Temple | -3.0 | +1.5 | -1.5 | -4.5 |  |
 | 12-19 | Sat 2:00 PM | Maryland Eastern Shore | Hampton | +10.2 | +14.5 | +14.5 | -4.3 |  |
+| 12-19 | Sat 10:00 PM | Baylor | Washington | -4.2 | -8.5 | -8.5 | +4.3 |  |
 | 12-19 | Sat 12:00 PM | Seton Hall | Georgetown | -1.7 | +2.5 | +2.5 | -4.2 |  |
 | 12-19 | Sat 8:30 PM | Utah State | Tulsa (N) | -16.5 | -12.5 | -13.5 | -4.0 |  |
 | 12-19 | Sat 7:00 PM | Sam Houston | Utah | +0.6 | +4.5 | +4.5 | -3.9 |  |
@@ -22,7 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-19 | Sat 4:00 PM | UAlbany | Drexel | +13.1 | +9.5 | +9.5 | +3.6 |  |
 | 12-19 | Sat 4:30 PM | Coastal Carolina | Troy | +5.1 | +1.5 | +2.5 | +3.6 |  |
 | 12-19 | Sat 4:00 PM | App State | Louisiana Tech | -0.0 | +3.5 | +3.5 | -3.5 |  |
-| 12-19 | Sat 7:00 PM | NC State | Ole Miss (N) | +3.0 | +6.5 | +4.5 | -3.5 |  |
 
 ## Top 25 by rating
 
