@@ -13,9 +13,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-18 | Fri 7:30 PM | South Carolina State | Wichita State | +29.5 | +24.5 | +25.5 | +5.0 |  |
 | 12-19 | Sat 2:00 PM | Wright State | Temple | -2.9 | +1.5 | -1.5 | -4.4 |  |
 | 12-19 | Sat 2:00 PM | Maryland Eastern Shore | Hampton | +10.2 | +14.5 | +14.5 | -4.3 |  |
+| 12-19 | Sat 10:00 PM | Baylor | Washington | -4.3 | -8.5 | -8.5 | +4.2 |  |
 | 12-19 | Sat 12:00 PM | Seton Hall | Georgetown | -1.7 | +2.5 | +2.5 | -4.2 |  |
 | 12-19 | Sat 8:30 PM | Utah State | Tulsa (N) | -16.6 | -12.5 | -13.5 | -4.1 |  |
-| 12-19 | Sat 2:00 PM | West Florida | West Georgia | -1.5 | +2.5 | +2.5 | -4.0 |  |
 | 12-19 | Sat 6:30 PM | Xavier | Marquette | +10.4 | +6.5 | +6.5 | +3.9 |  |
 | 12-19 | Sat 4:30 PM | Virginia Tech | UCF (N) | -5.4 | -1.5 | -2.5 | -3.9 |  |
 | 12-19 | Sat 4:30 PM | Sacramento State | Fresno State | +9.4 | +5.5 | +7.5 | +3.9 | yes |
