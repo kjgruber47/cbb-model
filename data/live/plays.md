@@ -1,4 +1,4 @@
-# Plays (updated Sat 12:26 PM ET)
+# Plays (updated Sat 12:56 PM ET)
 
 Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog, both teams 4+ games played. Bet at your best available NY book. **Take it down to**: the worst spread still worth betting (model edge stays 5+). Units by the edge at the line you get: 1 at 5-6 pts, 1.5 at 6-8, 2 at 8+. Most plays appear 6 pm - midnight ET; the edge fades fast (about half the line value is gone 12 hours later), so bet soon after the alert. **Since open**: plays at DraftKings' opener have done best so far (+2.5 pts line value vs +1.1 once the line moved against the model), as have flags 18+ h before tip; in-sample and not yet separate from edge size, so stakes don't change. **⚠ jumped**: DraftKings moved 2+ pts against this side in one step in the 6 h before the flag, usually news (injury, suspension) the model can't see. **⚠ late move**: the play appeared within 3 h of tip because DraftKings moved against this side (late lineup news). Check before betting either. One-point steps are ordinary movement and get no warning.
 
@@ -6,8 +6,8 @@ Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog,
 
 | Tip (ET) | Bet | DraftKings now | Best NY book | Offshore | Take it down to | Units | Model edge | Since open | Flagged | Line then |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sat 1:00 PM | **The Citadel +14.5** (home) vs Tennessee Tech | +14.5 | Bally Bet +14.5 (-107) | BetOnline +14.5 (-114) | +12.5 | 1.5 | 7.0 | opened +11.5, 3 against model | Fri 9:19 PM | +12.5 |
-| Sat 2:00 PM | **West Florida +6.5** (away) vs West Georgia | +6.5 | DraftKings +6.5 (-113) | BetOnline +6 (-103) | +4 | 1.5 | 7.9 | opened +2.5, 4 against model | Fri 11:49 PM | +3.5 |
+| Sat 1:00 PM | **The Citadel +14.5** (home) vs Tennessee Tech | +14.5 | Bally Bet +14.5 (-108) | BetOnline +14 (-110) | +12.5 | 1.5 | 7.0 | opened +11.5, 3 against model | Fri 9:19 PM | +12.5 |
+| Sat 2:00 PM | **West Florida +6.5** (away) vs West Georgia | +6.5 | Caesars +6.5 (-110) | BetOnline +6 (+100) | +4 | 1.5 | 7.9 | opened +2.5, 4 against model | Fri 11:49 PM | +3.5 |
 
 ## Close: check other books
 
