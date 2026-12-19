@@ -9,7 +9,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-19 | Sat 1:00 PM | Tennessee Tech | The Citadel | -7.4 | -13.5 | -11.5 | +6.1 |  |
-| 12-19 | Sat 2:00 PM | West Florida | West Georgia | -1.5 | +3.5 | +2.5 | -5.0 |  |
+| 12-19 | Sat 2:00 PM | West Florida | West Georgia | -1.5 | +4.5 | +2.5 | -6.0 |  |
 | 12-19 | Sat 7:00 PM | Sam Houston | Utah | +0.6 | +5.5 | +4.5 | -4.9 |  |
 | 12-19 | Sat 2:00 PM | Wright State | Temple | -2.9 | +1.5 | -1.5 | -4.4 |  |
 | 12-19 | Sat 2:00 PM | Maryland Eastern Shore | Hampton | +10.2 | +14.5 | +14.5 | -4.3 |  |
