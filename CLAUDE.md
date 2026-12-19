@@ -250,6 +250,13 @@ same games, and by month: November is where the market is weakest and the model 
   replayed (Nov 6 - Dec 17): no gain (gap 0.246 -> 0.261; 6+ 32-29 -> 30-27).
   - Logged only from Dec 18 (`daily.shadow_t30`, `model/params_t30.json`); grades.md section from
     T30_START (`paper.t30_report`). v1 and v2 untouched. Plan: judge it after January-February.
+- Offense vs defense (Dec 19; Kyle: losing dogs often look defense-first). v1 weighs O and D equally (same
+  lam_eff). Live rule plays by our dog's def - off (pts/100, that morning's ratings): defense-first 5+ 10
+  plays 4-6, -4.7 vs line; balanced 51, 31-20, +2.4; offense-first 5+ 22, 15-7, +5.1. Line value the same in
+  all three (+1.65 to +1.73): the gap is in results, not the market. Result vs line -0.40/pt of lean (t -1.9,
+  edge fixed). All 1,119 games Nov 20 - Dec 18: model error vs (home lean - away lean) -0.03/pt, t -0.7, so
+  no broad overrating of defense-first teams. Queued: a stronger prior pull for D than O, tuned on
+  2012-19 (v2's 3P luck removal already takes out opponents' hot/cold shooting).
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%
