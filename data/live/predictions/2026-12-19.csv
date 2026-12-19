@@ -1,7 +1,7 @@
 date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id,start_utc
 2026-12-19,Sat 10:00 PM,BYU,San Diego State,True,-6.36,-4.50,-4.50,-1.86,-1.86,158.92,157.50,155.50,1.42,72.05,0.28,0.36,10,12,False,Draft Kings,2026-12-19T07:50:51Z,401921677,21,252,2026-12-20T03:00Z
 2026-12-19,Sat 10:00 PM,Baylor,Washington,False,-4.29,-7.50,-8.50,3.21,4.21,149.83,147.50,146.50,2.33,68.23,0.35,0.26,11,10,False,Draft Kings,2026-12-19T06:50:51Z,401909756,264,239,2026-12-20T03:00Z
-2026-12-19,Sat 12:00 PM,Kansas,Ohio State,True,-7.99,-6.50,-7.50,-1.49,-0.49,158.93,160.50,161.50,-1.57,71.09,0.23,0.29,12,11,False,Draft Kings,2026-12-19T07:50:51Z,401909793,194,2305,2026-12-19T17:00Z
+2026-12-19,Sat 12:00 PM,Kansas,Ohio State,True,-7.99,-6.50,-7.50,-1.49,-0.49,158.93,159.50,161.50,-0.57,71.09,0.23,0.29,12,11,False,Draft Kings,2026-12-19T11:20:50Z,401909793,194,2305,2026-12-19T17:00Z
 2026-12-19,Sat 12:00 PM,Seton Hall,Georgetown,False,-1.71,2.50,2.50,-4.21,-4.21,144.65,143.50,142.50,1.15,67.47,0.44,0.57,12,12,False,DraftKings,2026-12-19T01:48:19Z,401920571,46,2550,2026-12-19T17:00Z
 2026-12-19,Sat 12:00 PM,Chicago State,South Dakota,False,7.16,8.50,8.50,-1.34,-1.34,145.36,138.50,138.50,6.86,66.97,0.74,0.76,12,13,False,Draft Kings,2026-12-19T06:50:51Z,401919741,233,2130,2026-12-19T17:00Z
 2026-12-19,Sat 12:00 PM,Mercyhurst,St. Bonaventure,False,15.74,15.50,15.50,0.24,0.24,134.84,133.50,136.50,1.34,63.73,0.92,0.92,12,12,False,Draft Kings,2026-12-19T08:20:50Z,401911268,179,2385,2026-12-19T17:00Z
