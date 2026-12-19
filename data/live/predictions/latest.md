@@ -11,6 +11,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-19 | Sat 1:00 PM | Tennessee Tech | The Citadel | -7.4 | -12.5 | -11.5 | +5.1 |  |
 | 12-18 | Fri 8:30 PM | Alabama State | Air Force | +6.5 | +11.5 | +8.5 | -5.0 |  |
 | 12-18 | Fri 7:30 PM | South Carolina State | Wichita State | +29.5 | +24.5 | +25.5 | +5.0 |  |
+| 12-19 | Sat 2:00 PM | Wright State | Temple | -2.9 | +1.5 | -1.5 | -4.4 |  |
 | 12-19 | Sat 2:00 PM | Maryland Eastern Shore | Hampton | +10.2 | +14.5 | +14.5 | -4.3 |  |
 | 12-19 | Sat 10:00 PM | Baylor | Washington | -4.3 | -8.5 | -8.5 | +4.2 |  |
 | 12-19 | Sat 12:00 PM | Seton Hall | Georgetown | -1.7 | +2.5 | +2.5 | -4.2 |  |
@@ -22,7 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-19 | Sat 4:00 PM | App State | Louisiana Tech | -0.1 | +3.5 | +3.5 | -3.6 |  |
 | 12-19 | Sat 4:30 PM | Coastal Carolina | Troy | +5.1 | +1.5 | +2.5 | +3.6 |  |
 | 12-18 | Fri 7:00 PM | Drake | Davidson (N) | +7.0 | +3.5 | +4.5 | +3.5 |  |
-| 12-18 | Fri 8:00 PM | Belmont | Bradley | -5.0 | -1.5 | -3.5 | -3.5 |  |
 
 ## Top 25 by rating
 
