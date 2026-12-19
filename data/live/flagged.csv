@@ -1,3 +1,5 @@
 game_id,date,start_utc,team,opp,flagged_utc,flagged_spread,flagged_edge,flagged_units,alerted,ny_school,spread_now,move_since_flag,qualifies_now,jump_before_flag,jump_utc,warn_before_flag
+401909540,2026-12-19,2026-12-19T17:00Z,Syracuse,Providence,2026-12-19T17:26:15Z,5.50,5.73,1.00,False,True,5.50,0.00,True,1.00,2026-12-19 17:25:22+00:00,late
+401920571,2026-12-19,2026-12-19T17:00Z,Seton Hall,Georgetown,2026-12-19T17:26:15Z,3.50,5.22,1.00,False,False,3.50,0.00,True,1.00,2026-12-19 17:25:22+00:00,late
 401911825,2026-12-19,2026-12-19T18:00Z,The Citadel,Tennessee Tech,2026-12-19T02:19:32Z,12.50,5.14,1.00,True,False,14.50,2.00,True,1.00,2026-12-19 02:18:20+00:00,
-401917909,2026-12-19,2026-12-19T19:00Z,West Florida,West Georgia,2026-12-19T04:49:30Z,3.50,5.05,1.00,True,False,4.50,1.00,True,1.00,2026-12-19 04:18:19+00:00,
+401917909,2026-12-19,2026-12-19T19:00Z,West Florida,West Georgia,2026-12-19T04:49:30Z,3.50,5.05,1.00,True,False,6.50,3.00,True,1.00,2026-12-19 04:18:19+00:00,

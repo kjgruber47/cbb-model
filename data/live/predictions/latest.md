@@ -8,20 +8,20 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-19 | Sat 2:00 PM | West Florida | West Georgia | -1.4 | +6.5 | +2.5 | -7.9 |  |
 | 12-19 | Sat 1:00 PM | Tennessee Tech | The Citadel | -7.5 | -14.5 | -11.5 | +7.0 |  |
-| 12-19 | Sat 2:00 PM | West Florida | West Georgia | -1.4 | +4.5 | +2.5 | -5.9 |  |
-| 12-19 | Sat 12:00 PM | Syracuse | Providence (N) | -0.2 | +4.5 | +2.5 | -4.7 |  |
+| 12-19 | Sat 12:00 PM | Syracuse | Providence (N) | -0.2 | +5.5 | +2.5 | -5.7 |  |
+| 12-19 | Sat 12:00 PM | Seton Hall | Georgetown | -1.7 | +3.5 | +2.5 | -5.2 |  |
 | 12-19 | Sat 4:00 PM | UAlbany | Drexel | +13.1 | +8.5 | +9.5 | +4.6 |  |
-| 12-19 | Sat 2:00 PM | Wright State | Temple | -3.0 | +1.5 | -1.5 | -4.5 |  |
-| 12-19 | Sat 12:00 PM | Seton Hall | Georgetown | -1.7 | +2.5 | +2.5 | -4.2 |  |
+| 12-19 | Sat 2:00 PM | Kennesaw State | South Florida | +12.9 | +8.5 | +9.5 | +4.4 |  |
 | 12-19 | Sat 8:30 PM | Utah State | Tulsa (N) | -16.5 | -12.5 | -13.5 | -4.0 |  |
 | 12-19 | Sat 7:00 PM | Sam Houston | Utah | +0.6 | +4.5 | +4.5 | -3.9 |  |
 | 12-19 | Sat 6:30 PM | Xavier | Marquette | +10.4 | +6.5 | +6.5 | +3.9 |  |
 | 12-19 | Sat 4:30 PM | Coastal Carolina | Troy | +5.1 | +1.5 | +2.5 | +3.6 |  |
-| 12-19 | Sat 2:00 PM | Kennesaw State | South Florida | +12.9 | +9.5 | +9.5 | +3.4 |  |
 | 12-19 | Sat 2:00 PM | Maryland Eastern Shore | Hampton | +10.2 | +13.5 | +14.5 | -3.3 |  |
 | 12-19 | Sat 10:00 PM | Baylor | Washington | -4.2 | -7.5 | -8.5 | +3.3 |  |
 | 12-19 | Sat 5:00 PM | Southeast Missouri State | Lipscomb | +7.7 | +4.5 | +5.5 | +3.2 |  |
+| 12-19 | Sat 3:00 PM | Morgan State | Longwood | +15.6 | +12.5 | +14.5 | +3.1 |  |
 | 12-19 | Sat 4:00 PM | Marshall | Louisiana | -5.5 | -2.5 | -3.5 | -3.0 |  |
 
 ## Top 25 by rating
