@@ -18,8 +18,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-20 | Sun 2:00 PM | Sacred Heart | Dartmouth | +6.4 | +3.5 | +3.5 | +2.9 |  |
 | 12-20 | Sun 12:00 PM | New Haven | Boston College | +21.7 | +24.5 | +25.5 | -2.8 |  |
 | 12-20 | Sun 1:00 PM | Houston | Florida State (N) | -15.3 | -12.5 | -11.5 | -2.8 |  |
+| 12-20 | Sun 1:00 PM | Northwestern | Oklahoma State (N) | +13.7 | +16.5 | +13.5 | -2.8 |  |
 | 12-20 | Sun 1:00 PM | Manhattan | New Hampshire | +4.2 | +1.5 | +1.5 | +2.7 |  |
-| 12-20 | Sun 1:00 PM | Delaware | Bryant | -5.1 | -2.5 | -1.5 | -2.6 |  |
 | 12-20 | Sun 10:00 PM | UC Irvine | Hawai'i | -1.0 | +1.5 | -1.5 | -2.5 |  |
 | 12-20 | Sun 4:30 PM | Portland State | Oregon | +15.8 | +13.5 | +14.5 | +2.3 |  |
 | 12-20 | Sun 2:00 PM | Idaho State | North Dakota State | +5.2 | +7.5 | +8.5 | -2.3 |  |

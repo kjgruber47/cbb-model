@@ -17,9 +17,9 @@ The first time the model is N+ pts off DraftKings' then-current line, bet the mo
 | Rule play involving a NY school (not bettable in NY) | 2 | 2-0 (100.0%) | +1.50 | 55.0% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 4 | 3-1 (75.0%) | +2.25 | 57.5% |
 | Underdog, 5+ pts, a team with under 4 games | 0 | - | - | - |
-| All 4+ flags | 53 | 21-32 (39.6%) | +0.68 | 52.3% |
+| All 4+ flags | 54 | 21-33 (38.9%) | +0.69 | 52.3% |
 | Underdog, 4+ pts (first candidate) | 38 | 16-22 (42.1%) | +0.76 | 52.6% |
-| Favorite, 4+ pts | 15 | 5-10 (33.3%) | +0.47 | 51.6% |
+| Favorite, 4+ pts | 16 | 5-11 (31.2%) | +0.50 | 51.7% |
 | Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 2 | 0-2 (0.0%) | +1.50 | 55.1% |
 | Rule, 2026-12 | 11 | 4-7 (36.4%) | +0.09 | 50.3% |
 
