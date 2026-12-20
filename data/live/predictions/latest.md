@@ -14,6 +14,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-21 | Mon 7:00 PM | Bradley | Northern Iowa | +8.8 | +4.5 | +5.5 | +4.3 |  |
 | 12-21 | Mon 7:00 PM | Jacksonville State | Wichita State | +20.8 | +16.5 | +15.5 | +4.3 |  |
 | 12-21 | Mon 3:00 PM | Eastern Kentucky | Air Force | +3.4 | +7.5 | +5.5 | -4.1 |  |
+| 12-21 | Mon 6:00 PM | VMI | Virginia Tech | +29.3 | +25.5 | +24.5 | +3.8 |  |
 | 12-20 | Sun 2:00 PM | Vermont | Robert Morris | +2.1 | -1.5 | -1.5 | +3.6 |  |
 | 12-21 | Mon 3:00 PM | UIC | Missouri State | -4.9 | -8.5 | -9.5 | +3.6 | yes |
 | 12-21 | Mon 7:00 PM | Texas Tech | Duke (N) | -0.1 | +3.5 | +1.5 | -3.6 |  |
@@ -22,7 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-20 | Sun 6:00 PM | North Dakota | Montana State | +13.4 | +10.5 | +9.5 | +2.9 |  |
 | 12-20 | Sun 2:00 PM | Sacred Heart | Dartmouth | +6.4 | +3.5 | +3.5 | +2.9 |  |
 | 12-20 | Sun 12:00 PM | New Haven | Boston College | +21.7 | +24.5 | +25.5 | -2.8 |  |
-| 12-20 | Sun 1:00 PM | Northwestern | Oklahoma State (N) | +13.7 | +16.5 | +13.5 | -2.8 |  |
 
 ## Top 25 by rating
 
