@@ -18,11 +18,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-19 | Sat 4:00 PM | UAlbany | Drexel | +13.1 | +8.5 | +9.5 | +4.6 |  |
 | 12-19 | Sat 4:30 PM | Sacramento State | Fresno State | +9.4 | +5.5 | +7.5 | +3.9 | yes |
 | 12-19 | Sat 6:30 PM | Xavier | Marquette | +10.4 | +6.5 | +6.5 | +3.9 |  |
-| 12-20 | Sun 12:00 PM | New Haven | Boston College | +21.8 | +25.5 | +25.5 | -3.7 |  |
 | 12-20 | Sun 7:00 PM | Omaha | Kent State (N) | +5.9 | +9.5 | +9.5 | -3.6 |  |
 | 12-19 | Sat 4:30 PM | Coastal Carolina | Troy | +5.1 | +1.5 | +2.5 | +3.6 |  |
 | 12-19 | Sat 4:00 PM | App State | Louisiana Tech | -0.0 | +3.5 | +3.5 | -3.5 |  |
 | 12-20 | Sun 2:00 PM | Vermont | Robert Morris | +2.0 | -1.5 | -1.5 | +3.5 |  |
+| 12-19 | Sat 2:00 PM | Coppin State | Saint Joseph's | +21.1 | +24.5 | +22.5 | -3.4 |  |
 
 ## Top 25 by rating
 
