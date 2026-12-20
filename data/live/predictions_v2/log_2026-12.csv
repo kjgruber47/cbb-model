@@ -2108,3 +2108,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-20T22:07:40Z,401909805,2026-12-21,Lindenwood,Kansas State,False,21.73,152.65,18.50,154.50,18.50,155.50,Draft Kings,2026-12-20T22:06:46Z
 2026-12-20T22:07:40Z,401922517,2026-12-21,Belmont,Illinois State,False,8.44,141.91,7.50,139.50,7.50,138.50,Draft Kings,2026-12-20T22:06:46Z
 2026-12-20T22:37:46Z,401920347,2026-12-21,California Baptist,Purdue,False,21.08,133.65,24.50,135.50,23.50,135.50,Draft Kings,2026-12-20T22:36:45Z
+2026-12-20T23:07:41Z,401923266,2026-12-20,Colorado State,Florida Atlantic,True,-5.50,157.76,-4.50,157.50,-4.50,157.50,Draft Kings,2026-12-20T23:06:45Z
