@@ -8,21 +8,21 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-20 | Sun 4:00 PM | Bethune-Cookman | North Texas | +6.7 | +11.5 | +11.5 | -4.8 |  |
-| 12-20 | Sun 12:00 PM | Siena | Colgate | +1.1 | -3.5 | -4.5 | +4.6 |  |
+| 12-20 | Sun 12:00 PM | Siena | Colgate | +1.1 | -4.5 | -4.5 | +5.6 |  |
+| 12-20 | Sun 7:00 PM | Omaha | Kent State (N) | +6.0 | +10.5 | +9.5 | -4.5 |  |
+| 12-20 | Sun 12:00 PM | Army | Rutgers | +25.4 | +21.5 | +25.5 | +3.9 |  |
+| 12-20 | Sun 4:00 PM | Bethune-Cookman | North Texas | +6.7 | +10.5 | +11.5 | -3.8 |  |
 | 12-20 | Sun 2:00 PM | Vermont | Robert Morris | +2.1 | -1.5 | -1.5 | +3.6 |  |
-| 12-20 | Sun 7:00 PM | Omaha | Kent State (N) | +6.0 | +9.5 | +9.5 | -3.5 |  |
 | 12-20 | Sun 1:00 PM | Boston University | UMass Lowell | +1.5 | -1.5 | -1.5 | +3.0 |  |
 | 12-20 | Sun 6:00 PM | North Dakota | Montana State | +13.4 | +10.5 | +9.5 | +2.9 |  |
-| 12-20 | Sun 12:00 PM | Army | Rutgers | +25.4 | +22.5 | +25.5 | +2.9 |  |
 | 12-20 | Sun 2:00 PM | Sacred Heart | Dartmouth | +6.4 | +3.5 | +3.5 | +2.9 |  |
 | 12-20 | Sun 12:00 PM | New Haven | Boston College | +21.7 | +24.5 | +25.5 | -2.8 |  |
 | 12-20 | Sun 1:00 PM | Houston | Florida State (N) | -15.3 | -12.5 | -11.5 | -2.8 |  |
 | 12-20 | Sun 1:00 PM | Manhattan | New Hampshire | +4.2 | +1.5 | +1.5 | +2.7 |  |
+| 12-20 | Sun 2:00 PM | Lehigh | Florida International | +8.8 | +11.5 | +11.5 | -2.7 |  |
 | 12-20 | Sun 1:00 PM | Delaware | Bryant | -5.1 | -2.5 | -1.5 | -2.6 |  |
 | 12-20 | Sun 2:00 PM | Central Connecticut | Fordham | +16.9 | +19.5 | +17.5 | -2.6 |  |
-| 12-20 | Sun 4:30 PM | Portland State | Oregon | +15.8 | +13.5 | +14.5 | +2.3 |  |
-| 12-20 | Sun 2:00 PM | Idaho State | North Dakota State | +5.2 | +7.5 | +8.5 | -2.3 |  |
+| 12-20 | Sun 10:00 PM | UC Irvine | Hawai'i | -1.0 | +1.5 | -1.5 | -2.5 |  |
 
 ## Top 25 by rating
 
