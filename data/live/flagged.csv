@@ -1,4 +1,4 @@
 game_id,date,start_utc,team,opp,flagged_utc,flagged_spread,flagged_edge,flagged_units,alerted,ny_school,spread_now,move_since_flag,qualifies_now,jump_before_flag,jump_utc,warn_before_flag
 401911825,2026-12-19,2026-12-19T18:00Z,The Citadel,Tennessee Tech,2026-12-19T02:19:32Z,12.50,5.14,1.00,True,False,14.50,2.00,True,1.00,2026-12-19 02:18:20+00:00,
 401917909,2026-12-19,2026-12-19T19:00Z,West Florida,West Georgia,2026-12-19T04:49:30Z,3.50,5.05,1.00,True,False,5.50,2.00,True,1.00,2026-12-19 04:18:19+00:00,
-401920779,2026-12-20,2026-12-20T17:00Z,Colgate,Siena,2026-12-19T23:28:19Z,4.50,5.39,1.00,False,True,3.50,-1.00,False,0.00,,
+401920779,2026-12-20,2026-12-20T17:00Z,Colgate,Siena,2026-12-19T23:28:19Z,4.50,5.39,1.00,False,True,2.50,-2.00,False,0.00,,
