@@ -12,6 +12,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-20 | Sun 12:00 PM | Siena | Colgate | +1.1 | -3.5 | -4.5 | +4.6 |  |
 | 12-20 | Sun 7:00 PM | Omaha | Kent State (N) | +6.0 | +10.5 | +9.5 | -4.5 |  |
 | 12-20 | Sun 2:00 PM | Vermont | Robert Morris | +2.1 | -1.5 | -1.5 | +3.6 |  |
+| 12-21 | Mon 7:00 PM | Texas Tech | Duke (N) | -0.1 | +3.5 | +1.5 | -3.6 |  |
+| 12-21 | Mon 7:00 PM | Quinnipiac | Pepperdine | +12.2 | +15.5 | +15.5 | -3.3 |  |
 | 12-20 | Sun 1:00 PM | Boston University | UMass Lowell | +1.5 | -1.5 | -1.5 | +3.0 |  |
 | 12-20 | Sun 6:00 PM | North Dakota | Montana State | +13.4 | +10.5 | +9.5 | +2.9 |  |
 | 12-20 | Sun 2:00 PM | Sacred Heart | Dartmouth | +6.4 | +3.5 | +3.5 | +2.9 |  |
@@ -19,10 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-20 | Sun 1:00 PM | Northwestern | Oklahoma State (N) | +13.7 | +16.5 | +13.5 | -2.8 |  |
 | 12-20 | Sun 4:00 PM | Bethune-Cookman | North Texas | +6.7 | +9.5 | +11.5 | -2.8 |  |
 | 12-20 | Sun 1:00 PM | Manhattan | New Hampshire | +4.2 | +1.5 | +1.5 | +2.7 |  |
+| 12-21 | Mon 7:00 PM | Alabama | Iowa (N) | +0.1 | -2.5 | -2.5 | +2.6 |  |
 | 12-20 | Sun 1:00 PM | Delaware | Bryant | -5.1 | -2.5 | -1.5 | -2.6 |  |
-| 12-20 | Sun 10:00 PM | UC Irvine | Hawai'i | -1.0 | +1.5 | -1.5 | -2.5 |  |
-| 12-20 | Sun 4:30 PM | Portland State | Oregon | +15.8 | +13.5 | +14.5 | +2.3 |  |
-| 12-20 | Sun 2:00 PM | Idaho State | North Dakota State | +5.2 | +7.5 | +8.5 | -2.3 |  |
 
 ## Top 25 by rating
 
