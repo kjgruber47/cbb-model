@@ -1582,3 +1582,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-20T18:05:16Z,401920910,2026-12-20,Delaware,Bryant,False,-5.10,128.72,-2.50,135.50,-1.50,135.50,DraftKings,2026-12-20T18:04:08Z
 2026-12-20T18:05:16Z,401926760,2026-12-20,Lehigh,Florida International,False,8.81,157.68,11.50,155.50,11.50,156.50,DraftKings,2026-12-20T18:04:08Z
 2026-12-20T18:05:16Z,401911259,2026-12-20,Jackson State,Saint Louis,False,31.05,157.22,30.50,156.50,30.50,160.50,DraftKings,2026-12-20T18:04:08Z
+2026-12-20T18:07:41Z,401911259,2026-12-20,Jackson State,Saint Louis,False,31.05,157.22,29.50,156.50,30.50,160.50,Draft Kings,2026-12-20T18:06:46Z
