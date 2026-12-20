@@ -8,10 +8,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-20 | Sun 12:00 PM | Siena | Colgate | +0.9 | -3.5 | -4.5 | +4.4 |  |
 | 12-20 | Sun 4:00 PM | Bethune-Cookman | North Texas | +6.7 | +10.5 | +11.5 | -3.8 |  |
 | 12-20 | Sun 7:00 PM | Omaha | Kent State (N) | +5.9 | +9.5 | +9.5 | -3.6 |  |
 | 12-20 | Sun 2:00 PM | Vermont | Robert Morris | +2.0 | -1.5 | -1.5 | +3.5 |  |
-| 12-20 | Sun 12:00 PM | Siena | Colgate | +0.9 | -2.5 | -4.5 | +3.4 |  |
 | 12-20 | Sun 1:00 PM | Delaware | Bryant | -4.7 | -1.5 | -1.5 | -3.2 |  |
 | 12-20 | Sun 1:00 PM | Boston University | UMass Lowell | +1.6 | -1.5 | -1.5 | +3.1 |  |
 | 12-20 | Sun 12:00 PM | Army | Rutgers | +25.4 | +22.5 | +25.5 | +2.9 |  |

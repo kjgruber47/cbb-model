@@ -1,2 +1,2 @@
 game_id,date,start_utc,team,opp,flagged_utc,flagged_spread,flagged_edge,flagged_units,alerted,ny_school,spread_now,move_since_flag,qualifies_now,jump_before_flag,jump_utc,warn_before_flag
-401920779,2026-12-20,2026-12-20T17:00Z,Colgate,Siena,2026-12-19T23:28:19Z,4.50,5.39,1.00,False,True,2.50,-2.00,False,0.00,,
+401920779,2026-12-20,2026-12-20T17:00Z,Colgate,Siena,2026-12-19T23:28:19Z,4.50,5.39,1.00,False,True,3.50,-1.00,False,0.00,,
