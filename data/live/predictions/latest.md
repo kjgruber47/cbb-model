@@ -19,10 +19,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-21 | Mon 3:00 PM | UIC | Missouri State | -4.9 | -8.5 | -9.5 | +3.6 | yes |
 | 12-21 | Mon 7:00 PM | Texas Tech | Duke (N) | -0.1 | +3.5 | +1.5 | -3.6 |  |
 | 12-20 | Sun 7:00 PM | Omaha | Kent State (N) | +6.0 | +9.5 | +9.5 | -3.5 |  |
+| 12-21 | Mon 6:00 PM | California Baptist | Purdue | +21.3 | +24.5 | +23.5 | -3.2 |  |
 | 12-20 | Sun 1:00 PM | Boston University | UMass Lowell | +1.5 | -1.5 | -1.5 | +3.0 |  |
 | 12-20 | Sun 6:00 PM | North Dakota | Montana State | +13.4 | +10.5 | +9.5 | +2.9 |  |
 | 12-20 | Sun 2:00 PM | Sacred Heart | Dartmouth | +6.4 | +3.5 | +3.5 | +2.9 |  |
-| 12-20 | Sun 12:00 PM | New Haven | Boston College | +21.7 | +24.5 | +25.5 | -2.8 |  |
 
 ## Top 25 by rating
 
