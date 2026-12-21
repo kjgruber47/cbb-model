@@ -15,13 +15,13 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-21 | Mon 7:00 PM | Texas Tech | Duke (N) | -0.3 | +3.5 | +1.5 | -3.8 |  |
 | 12-21 | Mon 6:30 PM | Utah State | George Washington (N) | -13.2 | -9.5 | -8.5 | -3.7 |  |
 | 12-21 | Mon 3:00 PM | Eastern Kentucky | Air Force | +3.3 | +6.5 | +5.5 | -3.2 |  |
-| 12-21 | Mon 5:00 PM | Milwaukee | Vanderbilt | +34.4 | +31.5 | +32.5 | +2.9 |  |
 | 12-21 | Mon 8:00 PM | Prairie View A&M | Texas | +35.7 | +38.5 | +39.5 | -2.8 |  |
 | 12-21 | Mon 7:00 PM | Quinnipiac | Pepperdine | +12.0 | +14.5 | +15.5 | -2.5 |  |
 | 12-21 | Mon 7:00 PM | West Florida | North Alabama | +1.1 | +3.5 | +4.5 | -2.4 |  |
 | 12-21 | Mon 4:00 PM | Tulsa | San Francisco (N) | -5.8 | -3.5 | -3.5 | -2.3 |  |
 | 12-21 | Mon 7:00 PM | Cornell | Monmouth | -0.5 | +1.5 | -1.5 | -2.0 |  |
 | 12-21 | Mon 4:00 PM | Detroit Mercy | Michigan | +36.4 | +34.5 | +37.5 | +1.9 |  |
+| 12-21 | Mon 5:00 PM | Milwaukee | Vanderbilt | +34.4 | +32.5 | +32.5 | +1.9 |  |
 | 12-21 | Mon 7:00 PM | Cleveland State | Pittsburgh | +27.3 | +25.5 | +25.5 | +1.8 |  |
 
 ## Top 25 by rating
