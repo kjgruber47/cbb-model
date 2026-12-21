@@ -9,20 +9,20 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-20 | Sun 12:00 PM | Army | Rutgers | +25.4 | +20.5 | +25.5 | +4.9 |  |
-| 12-21 | Mon 6:30 PM | Utah State | George Washington (N) | -13.3 | -8.5 | -8.5 | -4.8 |  |
 | 12-20 | Sun 12:00 PM | Siena | Colgate | +1.1 | -3.5 | -4.5 | +4.6 |  |
+| 12-21 | Mon 7:00 PM | Bucknell | Hofstra | +10.9 | +6.5 | +7.5 | +4.4 |  |
 | 12-21 | Mon 7:00 PM | Bradley | Northern Iowa | +8.8 | +4.5 | +5.5 | +4.3 |  |
 | 12-21 | Mon 3:00 PM | UNC Asheville | UAB | +9.2 | +13.5 | +11.5 | -4.3 |  |
 | 12-21 | Mon 3:00 PM | Eastern Kentucky | Air Force | +3.4 | +7.5 | +5.5 | -4.1 |  |
-| 12-21 | Mon 8:00 PM | Prairie View A&M | Texas | +35.6 | +39.5 | +39.5 | -3.9 |  |
+| 12-21 | Mon 6:30 PM | Utah State | George Washington (N) | -13.3 | -9.5 | -8.5 | -3.8 |  |
 | 12-20 | Sun 2:00 PM | Vermont | Robert Morris | +2.1 | -1.5 | -1.5 | +3.6 |  |
 | 12-21 | Mon 3:00 PM | UIC | Missouri State | -4.9 | -8.5 | -9.5 | +3.6 | yes |
 | 12-21 | Mon 7:00 PM | Texas Tech | Duke (N) | -0.1 | +3.5 | +1.5 | -3.6 |  |
 | 12-20 | Sun 7:00 PM | Kent State | Omaha (N) | -6.0 | -9.5 | -9.5 | +3.5 |  |
-| 12-21 | Mon 7:00 PM | Bucknell | Hofstra | +10.9 | +7.5 | +7.5 | +3.4 |  |
 | 12-21 | Mon 7:00 PM | West Florida | North Alabama | +1.2 | +4.5 | +4.5 | -3.3 |  |
 | 12-21 | Mon 7:00 PM | Quinnipiac | Pepperdine | +12.2 | +15.5 | +15.5 | -3.3 |  |
 | 12-21 | Mon 7:00 PM | Jacksonville State | Wichita State | +20.8 | +17.5 | +15.5 | +3.3 |  |
+| 12-21 | Mon 6:00 PM | California Baptist | Purdue | +21.3 | +24.5 | +23.5 | -3.2 |  |
 
 ## Top 25 by rating
 
