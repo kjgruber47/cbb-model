@@ -9,11 +9,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-21 | Mon 7:00 PM | Jacksonville State | Wichita State | +20.8 | +15.5 | +15.5 | +5.3 |  |
+| 12-21 | Mon 3:00 PM | UIC | Missouri State | -4.8 | -9.5 | -9.5 | +4.7 | yes |
 | 12-21 | Mon 7:00 PM | Bucknell | Hofstra | +11.1 | +6.5 | +7.5 | +4.6 |  |
 | 12-21 | Mon 7:00 PM | Bradley | Northern Iowa | +8.8 | +4.5 | +5.5 | +4.3 |  |
 | 12-21 | Mon 7:00 PM | Texas Tech | Duke (N) | -0.3 | +3.5 | +1.5 | -3.8 |  |
 | 12-21 | Mon 6:30 PM | Utah State | George Washington (N) | -13.2 | -9.5 | -8.5 | -3.7 |  |
-| 12-21 | Mon 3:00 PM | UIC | Missouri State | -4.8 | -8.5 | -9.5 | +3.7 | yes |
 | 12-21 | Mon 3:00 PM | Eastern Kentucky | Air Force | +3.3 | +6.5 | +5.5 | -3.2 |  |
 | 12-21 | Mon 5:00 PM | Milwaukee | Vanderbilt | +34.4 | +31.5 | +32.5 | +2.9 |  |
 | 12-21 | Mon 8:00 PM | Prairie View A&M | Texas | +35.7 | +38.5 | +39.5 | -2.8 |  |
