@@ -2519,3 +2519,6 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-21T12:44:28Z,401911194,2026-12-23,SE Louisiana,Dayton,False,14.23,142.83,,,,,,
 2026-12-21T12:44:28Z,401920577,2026-12-23,St. John's,Seton Hall,False,-6.13,142.44,,,,,,
 2026-12-21T12:44:28Z,401921738,2026-12-23,Idaho,Arizona State,False,17.42,145.50,,,,,,
+2026-12-21T13:14:25Z,401928392,2026-12-21,App State,Grambling,False,-3.23,135.18,-3.50,137.50,-4.50,134.50,Draft Kings,2026-12-21T13:13:37Z
+2026-12-21T13:14:25Z,401919027,2026-12-21,UNC Asheville,UAB,False,9.53,149.45,12.50,150.50,11.50,151.50,Draft Kings,2026-12-21T13:13:37Z
+2026-12-21T13:14:25Z,401920420,2026-12-21,Loyola Maryland,High Point,False,29.26,143.27,31.50,148.50,31.50,144.50,Draft Kings,2026-12-21T13:13:37Z
