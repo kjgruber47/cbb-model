@@ -9,20 +9,20 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-21 | Mon 7:00 PM | Jacksonville State | Wichita State | +20.8 | +14.5 | +15.5 | +6.3 |  |
+| 12-22 | Tue 8:00 PM | Little Rock | Memphis | +22.1 | +16.5 | +16.5 | +5.6 |  |
 | 12-21 | Mon 7:00 PM | Bradley | Northern Iowa | +8.8 | +3.5 | +5.5 | +5.3 |  |
+| 12-22 | Tue 7:00 PM | Central Michigan | Arkansas | +24.7 | +29.5 | +29.5 | -4.8 |  |
 | 12-21 | Mon 3:00 PM | UIC | Missouri State | -4.8 | -9.5 | -9.5 | +4.7 | yes |
+| 12-22 | Tue 7:00 PM | Saint Joseph's | Penn State (N) | +3.2 | -1.5 | -1.5 | +4.7 |  |
 | 12-21 | Mon 7:00 PM | Bucknell | Hofstra | +11.1 | +6.5 | +7.5 | +4.6 |  |
+| 12-22 | Tue 6:00 PM | Indiana State | Kansas | +34.7 | +30.5 | +30.5 | +4.2 |  |
 | 12-21 | Mon 8:00 PM | Prairie View A&M | Texas | +35.7 | +39.5 | +39.5 | -3.8 |  |
 | 12-21 | Mon 7:00 PM | Texas Tech | Duke (N) | -0.3 | +3.5 | +1.5 | -3.8 |  |
 | 12-22 | Tue 8:30 PM | Creighton | Xavier | -0.3 | +3.5 | +3.5 | -3.8 |  |
 | 12-21 | Mon 6:30 PM | Utah State | George Washington (N) | -13.2 | -9.5 | -8.5 | -3.7 |  |
-| 12-21 | Mon 3:00 PM | Eastern Kentucky | Air Force | +3.3 | +6.5 | +5.5 | -3.2 |  |
-| 12-21 | Mon 7:00 PM | Quinnipiac | Pepperdine | +12.0 | +14.5 | +15.5 | -2.5 |  |
-| 12-21 | Mon 7:00 PM | West Florida | North Alabama | +1.1 | +3.5 | +4.5 | -2.4 |  |
-| 12-21 | Mon 4:00 PM | Tulsa | San Francisco (N) | -5.8 | -3.5 | -3.5 | -2.3 |  |
-| 12-21 | Mon 7:00 PM | Cornell | Monmouth | -0.5 | +1.5 | -1.5 | -2.0 |  |
-| 12-21 | Mon 4:00 PM | Detroit Mercy | Michigan | +36.4 | +34.5 | +37.5 | +1.9 |  |
-| 12-21 | Mon 5:00 PM | Milwaukee | Vanderbilt | +34.4 | +32.5 | +32.5 | +1.9 |  |
+| 12-22 | Tue 4:00 PM | UC Riverside | UCLA | +33.2 | +29.5 | +29.5 | +3.7 |  |
+| 12-22 | Tue 7:00 PM | South Florida | Charleston | -5.0 | -1.5 | -1.5 | -3.5 |  |
+| 12-22 | Tue 9:00 PM | Southern Utah | Utah | +13.3 | +16.5 | +16.5 | -3.2 |  |
 
 ## Top 25 by rating
 
