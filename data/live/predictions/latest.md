@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-20 | Sun 7:00 PM | Kent State | Omaha (N) | -6.0 | -9.5 | -9.5 | +3.5 |  |
 | 12-21 | Mon 7:00 PM | Bucknell | Hofstra | +10.9 | +7.5 | +7.5 | +3.4 |  |
 | 12-21 | Mon 7:00 PM | West Florida | North Alabama | +1.2 | +4.5 | +4.5 | -3.3 |  |
+| 12-21 | Mon 7:00 PM | Quinnipiac | Pepperdine | +12.2 | +15.5 | +15.5 | -3.3 |  |
 | 12-21 | Mon 7:00 PM | Jacksonville State | Wichita State | +20.8 | +17.5 | +15.5 | +3.3 |  |
-| 12-21 | Mon 6:00 PM | California Baptist | Purdue | +21.3 | +24.5 | +23.5 | -3.2 |  |
 
 ## Top 25 by rating
 
