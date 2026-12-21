@@ -1,6 +1,6 @@
 date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id,start_utc
 2026-12-21,Mon 12:00 PM,LSU New Orleans,Incarnate Word,False,2.25,2.50,2.50,-0.25,-0.25,145.89,144.50,143.50,1.39,69.92,0.58,,12,10,False,DraftKings,2026-12-21T04:11:20Z,401924996,2916,2443,2026-12-21T17:00Z
-2026-12-21,Mon 1:00 PM,South Carolina Upstate,Miami,False,42.01,41.50,41.50,0.51,0.51,146.24,151.50,149.50,-5.26,70.55,1.00,,13,12,False,DraftKings,2026-12-21T04:11:20Z,401921726,2390,2908,2026-12-21T18:00Z
+2026-12-21,Mon 1:00 PM,South Carolina Upstate,Miami,False,42.01,41.50,41.50,0.51,0.51,146.24,151.50,149.50,-5.26,70.55,1.00,,13,12,False,DraftKings,2026-12-21T07:41:19Z,401921726,2390,2908,2026-12-21T18:00Z
 2026-12-21,Mon 2:00 PM,North Florida,Texas A&M,False,31.04,31.50,32.50,-0.46,-1.46,172.53,179.50,179.50,-6.97,79.63,1.00,,12,11,False,DraftKings,2026-12-21T07:11:20Z,401920814,245,2454,2026-12-21T19:00Z
 2026-12-21,Mon 2:00 PM,App State,Grambling,False,-5.17,-4.50,-4.50,-0.67,-0.67,134.88,138.50,134.50,-3.62,64.31,0.32,0.38,10,11,False,DraftKings,2026-12-21T04:41:20Z,401928392,2755,2026,2026-12-21T19:00Z
 2026-12-21,Mon 2:00 PM,Merrimack,Maine,False,-4.66,-6.50,-6.50,1.84,1.84,127.34,127.50,129.50,-0.16,62.60,0.34,,13,12,False,DraftKings,2026-12-21T04:41:20Z,401923310,311,2771,2026-12-21T19:00Z
@@ -41,7 +41,7 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-21,Mon 8:00 PM,New Mexico,Oregon State,True,-0.86,-1.50,-1.50,0.64,0.64,166.42,166.50,167.50,-0.08,72.36,0.47,0.48,13,11,False,DraftKings,2026-12-21T04:11:20Z,401929194,204,167,2026-12-22T01:00Z
 2026-12-21,Mon 8:00 PM,Green Bay,South Dakota State,False,5.50,5.50,8.50,0.00,-3.00,146.57,145.50,143.50,1.07,64.95,0.69,0.68,11,11,False,DraftKings,2026-12-21T06:41:20Z,401928810,2571,2739,2026-12-22T01:00Z
 2026-12-21,Mon 8:00 PM,Stephen F. Austin,Texas A&M-Corpus Christi,False,0.45,-1.50,-1.50,1.95,1.95,146.53,143.50,146.50,3.03,68.43,0.52,,10,10,False,DraftKings,2026-12-21T06:41:20Z,401925093,357,2617,2026-12-22T01:00Z
-2026-12-21,Mon 8:00 PM,Lipscomb,Austin Peay,False,4.05,5.50,5.50,-1.45,-1.45,155.96,162.50,160.50,-6.54,72.93,0.64,0.66,9,13,False,DraftKings,2026-12-21T06:11:20Z,401917958,2046,288,2026-12-22T01:00Z
+2026-12-21,Mon 8:00 PM,Lipscomb,Austin Peay,False,4.05,5.50,5.50,-1.45,-1.45,155.96,161.50,160.50,-5.54,72.93,0.64,0.66,9,13,False,DraftKings,2026-12-21T07:41:19Z,401917958,2046,288,2026-12-22T01:00Z
 2026-12-21,Mon 8:00 PM,The Citadel,North Carolina,False,26.64,27.50,27.50,-0.86,-0.86,147.25,150.50,152.50,-3.25,68.84,0.99,0.97,12,11,False,DraftKings,2026-12-21T04:11:20Z,401913103,153,2643,2026-12-22T01:00Z
 2026-12-21,Mon 8:00 PM,Lindenwood,Kansas State,False,20.16,17.50,18.50,2.66,1.66,151.46,152.50,155.50,-1.04,74.11,0.97,0.93,12,9,False,DraftKings,2026-12-21T04:41:20Z,401909805,2306,2815,2026-12-22T01:00Z
 2026-12-21,Mon 9:00 PM,Northern Illinois,Arizona,False,26.93,26.50,28.50,0.43,-1.57,156.23,151.50,150.50,4.73,67.87,0.99,0.97,12,12,False,DraftKings,2026-12-21T05:11:19Z,401909748,12,2459,2026-12-22T02:00Z
