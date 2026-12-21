@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-21 | Mon 7:00 PM | West Florida | North Alabama | +1.2 | +4.5 | +4.5 | -3.3 |  |
 | 12-21 | Mon 7:00 PM | Quinnipiac | Pepperdine | +12.2 | +15.5 | +15.5 | -3.3 |  |
 | 12-21 | Mon 3:00 PM | UNC Asheville | UAB | +9.2 | +12.5 | +11.5 | -3.3 |  |
-| 12-21 | Mon 6:00 PM | California Baptist | Purdue | +21.3 | +24.5 | +23.5 | -3.2 |  |
 | 12-21 | Mon 3:00 PM | Eastern Kentucky | Air Force | +3.4 | +6.5 | +5.5 | -3.1 |  |
+| 12-20 | Sun 1:00 PM | Boston University | UMass Lowell | +1.5 | -1.5 | -1.5 | +3.0 |  |
 
 ## Top 25 by rating
 
