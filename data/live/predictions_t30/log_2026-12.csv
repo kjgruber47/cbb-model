@@ -1902,3 +1902,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-21T05:12:10Z,401920577,2026-12-23,St. John's,Seton Hall,False,-4.67,142.01,,,,,,
 2026-12-21T05:12:10Z,401921738,2026-12-23,Idaho,Arizona State,False,17.16,147.02,,,,,,
 2026-12-21T05:42:10Z,401919027,2026-12-21,UNC Asheville,UAB,False,9.23,148.76,11.50,151.50,11.50,151.50,DraftKings,2026-12-21T05:41:20Z
+2026-12-21T06:12:10Z,401920814,2026-12-21,North Florida,Texas A&M,False,31.04,174.34,32.50,180.50,32.50,179.50,DraftKings,2026-12-21T06:11:20Z
+2026-12-21T06:12:10Z,401917958,2026-12-21,Lipscomb,Austin Peay,False,4.05,156.33,5.50,162.50,5.50,160.50,DraftKings,2026-12-21T06:11:20Z
