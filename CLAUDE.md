@@ -269,6 +269,12 @@ same games, and by month: November is where the market is weakest and the model 
   before noon 50.3% (n=949), 12-2 pm 50.8% (6,328), 2-4 51.1% (9,132), 4-6 49.5%, 6-8 49.8% (30,301), 8-10
   48.7% (7,379). Local before 2 pm by season 47.4-54.7%, no steady lean. Live this season vs DK close: before
   2 pm ET 77-80, 2-6 pm 237-229, 6 pm+ 578-582.
+  Model unders 4+ in early games (Kyle, Dec 21; under when model total 4+ below the line; early = local tip
+  before 2 pm, live/replay = before 2 pm ET): backtest 2020-26 v1 vs close early 182-184 (49.7%) vs other
+  1366-1399; v2 totals fit (t_lt3r) early 116-98 (54.2%) vs other 907-841 (51.9%); vs ESPN openers 2024-26
+  v2 early 51-45, line value +3.06 vs other 339-294, +1.72. Replay this season vs DK open: v2 early 6-3, other
+  83-67. Live v1 first 4+ under flag: early 20-13 (+0.42 line value) vs other 273-242 (+0.08); v2 live (from
+  Dec 17) early 4-1, other 5-6. Leans the right way for v2 but within noise (215 games ~1 sd); watch only.
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%
