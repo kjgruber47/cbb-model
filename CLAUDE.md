@@ -265,6 +265,10 @@ same games, and by month: November is where the market is weakest and the model 
   releases (espn_mens_college_basketball_pbp, play_by_play_YYYY.parquet; download checked). Not worth it from
   that sheet: away-from-home split (= team home court, rejected Dec 13), momentum, points off steals /
   second chances, consistency (maybe for moneylines/staking only).
+- Totals by tip time (Dec 21): nothing. Over rate vs consensus close, D-I games 2014-26, by venue-local tip:
+  before noon 50.3% (n=949), 12-2 pm 50.8% (6,328), 2-4 51.1% (9,132), 4-6 49.5%, 6-8 49.8% (30,301), 8-10
+  48.7% (7,379). Local before 2 pm by season 47.4-54.7%, no steady lean. Live this season vs DK close: before
+  2 pm ET 77-80, 2-6 pm 237-229, 6 pm+ 578-582.
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%
