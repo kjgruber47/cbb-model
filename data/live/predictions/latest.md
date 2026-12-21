@@ -16,13 +16,13 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-21 | Mon 3:00 PM | UIC | Missouri State | -4.9 | -8.5 | -9.5 | +3.6 | yes |
 | 12-21 | Mon 7:00 PM | West Florida | North Alabama | +1.2 | +4.5 | +4.5 | -3.3 |  |
 | 12-21 | Mon 7:00 PM | Quinnipiac | Pepperdine | +12.2 | +15.5 | +15.5 | -3.3 |  |
-| 12-21 | Mon 3:00 PM | UNC Asheville | UAB | +9.2 | +12.5 | +11.5 | -3.3 |  |
 | 12-21 | Mon 3:00 PM | Eastern Kentucky | Air Force | +3.4 | +6.5 | +5.5 | -3.1 |  |
 | 12-21 | Mon 8:00 PM | Prairie View A&M | Texas | +35.6 | +38.5 | +39.5 | -2.9 |  |
 | 12-21 | Mon 6:00 PM | VMI | Virginia Tech | +29.3 | +26.5 | +24.5 | +2.8 |  |
 | 12-21 | Mon 8:00 PM | Lindenwood | Kansas State | +20.2 | +17.5 | +18.5 | +2.7 |  |
 | 12-21 | Mon 7:30 PM | SE Louisiana | Northwestern State | +5.1 | +2.5 | +2.5 | +2.6 |  |
 | 12-21 | Mon 4:00 PM | Tulsa | San Francisco (N) | -5.9 | -3.5 | -3.5 | -2.4 |  |
+| 12-21 | Mon 3:00 PM | UNC Asheville | UAB | +9.2 | +11.5 | +11.5 | -2.3 |  |
 
 ## Top 25 by rating
 
