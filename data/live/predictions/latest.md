@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-21 | Mon 7:00 PM | West Florida | North Alabama | +1.1 | +3.5 | +4.5 | -2.4 |  |
 | 12-21 | Mon 4:00 PM | Tulsa | San Francisco (N) | -5.8 | -3.5 | -3.5 | -2.3 |  |
 | 12-21 | Mon 7:00 PM | Cornell | Monmouth | -0.5 | +1.5 | -1.5 | -2.0 |  |
+| 12-21 | Mon 4:00 PM | Detroit Mercy | Michigan | +36.4 | +34.5 | +37.5 | +1.9 |  |
 | 12-21 | Mon 7:00 PM | Cleveland State | Pittsburgh | +27.3 | +25.5 | +25.5 | +1.8 |  |
-| 12-21 | Mon 6:00 PM | VMI | Virginia Tech | +29.3 | +27.5 | +24.5 | +1.8 |  |
 
 ## Top 25 by rating
 

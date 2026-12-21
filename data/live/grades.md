@@ -66,7 +66,7 @@ v2 = half of each team's 3-point shooting luck removed + a back-to-back rest ter
 | Rule plays, v2 (shadow) | 3 | 0-3 (0.0%) | +0.00 | 50.0% |
 |   v2 only (v1 didn't flag) | 1 | 0-1 (0.0%) | +1.00 | 53.4% |
 |   v1 only (v2 didn't flag) | 2 | 1-1 (50.0%) | +1.50 | 55.0% |
-| Totals 6+ off DraftKings, v1 | 25 | 13-12 (52.0%) | +1.04 | 52.4% |
+| Totals 6+ off DraftKings, v1 | 25 | 13-12 (52.0%) | +1.12 | 52.6% |
 | Totals 6+ off DraftKings, v2 | 13 | 5-8 (38.5%) | +0.92 | 52.2% |
 
 Every finished game since v2 started, each model's last pregame number (same games). Lower is better; positive difference = v2 better; t of 2+ is a clear difference.
@@ -86,7 +86,7 @@ Same 116 finished games for all three, last pregame number. Lower is better.
 
 | Totals | Distance to DraftKings close | Extra error vs the close | 6+ off DraftKings | Line moved our way (pts) |
 | --- | --- | --- | --- | --- |
-| v1 | 2.51 | +0.42 | 10-12 (45.5%) | +1.36 |
+| v1 | 2.51 | +0.42 | 10-12 (45.5%) | +1.45 |
 | v2 | 1.99 | +0.47 | 3-8 (27.3%) | +1.27 |
 | 30-day tempo | 1.99 | +0.52 | 2-6 (25.0%) | +1.62 |
 
