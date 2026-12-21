@@ -259,6 +259,12 @@ same games, and by month: November is where the market is weakest and the model 
   edge fixed). All 1,119 games Nov 20 - Dec 18: model error vs (home lean - away lean) -0.03/pt, t -0.7, so
   no broad overrating of defense-first teams. Queued: a stronger prior pull for D than O, tuned on
   2012-19 (v2's 3P luck removal already takes out opponents' hot/cold shooting).
+- Queued from Haslametrics' team sheet (Dec 21): (1) garbage-time cut from play-by-play (games count until
+  "analytically final"; our `blowout_cap` is the crude version, off); (2) shot-location luck by zone (rim /
+  mid / three; mix is skill, make % mostly luck), extending v2's luck_3p. Play-by-play: same sportsdataverse
+  releases (espn_mens_college_basketball_pbp, play_by_play_YYYY.parquet; download checked). Not worth it from
+  that sheet: away-from-home split (= team home court, rejected Dec 13), momentum, points off steals /
+  second chances, consistency (maybe for moneylines/staking only).
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%
