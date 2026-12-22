@@ -307,6 +307,16 @@ same games, and by month: November is where the market is weakest and the model 
   Rule-type plays vs ESPN openers (2014-17, 2024-26): our star missed last game 19 plays 7-11, +1.20 vs played
   255, 176-75, +3.34. Live this season: only 3 rule plays (2-1), our star played last game 50, 34-16, +2.08; no
   qualifying star 29, 14-15, +1.17. Player box for the current season updates daily on sportsdataverse.
+  LIVE (Dec 22): `cbb.model.stars` (same definitions as the study; matches it 2,033/2,033 team-games). daily.py runs
+  stars.refresh(season) each loop (player box re-downloaded at most every 3 h) -> data/live/stars.csv (each team's
+  current star, missed_last, box_through) + data/live/star_games.csv (per team-game missed_prev). Warning only
+  (rule and stakes unchanged): plays.csv star_out/star_share (and `warn`, now written too), flagged.csv
+  star_out_before_flag, alert line + "- check news first" title + warning tag (via jump_note), plays.md tag,
+  dashboard card bar for our side + amber line for any team whose star missed its last game + Table tags.
+  Player box lags ~a day (box_through), so a game played last night may not count yet.
+  grades.md: rule-play row "our side's star missed its last game", and a WATCH section (paper.star_report,
+  STAR_START 2026-12-23): fade the team whose star missed its last game, vs DK open and close, 27%+ stars and all.
+  Look back this season (before Dec 23): all stars 62 fades 27-35 vs open, 32-30 vs close; 27%+ only 3 (1-2).
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%

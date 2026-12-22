@@ -272,6 +272,11 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
         print(fetch_current(season))
     except Exception as e:  # noqa: BLE001
         print(f"tracker fetch skipped: {e}")
+    try:  # star availability from the daily player box (cbb.model.stars); never fail the run over it
+        from cbb.model.stars import refresh as refresh_stars
+        print(refresh_stars(season))
+    except Exception as e:  # noqa: BLE001
+        print(f"stars skipped: {type(e).__name__}: {e}")
     try:  # play list + alerts (cbb.predict.plays); never fail the run over it
         from cbb.predict.plays import write as write_plays
         write_plays(out, season, today)

@@ -233,12 +233,12 @@ def add_jumps(g: pd.DataFrame, out: pd.DataFrame) -> pd.DataFrame:
     g = g.copy()
     g["jump"], g["jump_utc"], g["warn"] = 0.0, pd.NaT, ""
     if not len(g):
-        return g
+        return add_stars(g)
     try:
         cur = dk_current(out)
     except Exception as e:  # noqa: BLE001  context only: never block a play
         print(f"jump check skipped: {type(e).__name__}: {e}")
-        return g
+        return add_stars(g)
     now = pd.Timestamp.now(tz="UTC")
     starts = out.set_index("game_id").start_utc
     res = [news_warning(cur, int(r.game_id), r.side, r.flagged_utc if not pd.isna(r.flagged_utc) else now,
@@ -246,21 +246,48 @@ def add_jumps(g: pd.DataFrame, out: pd.DataFrame) -> pd.DataFrame:
     g["warn"] = [w for w, _, _ in res]
     g["jump"] = [j for _, j, _ in res]
     g["jump_utc"] = pd.to_datetime([t for _, _, t in res], utc=True)
+    return add_stars(g)
+
+
+def add_stars(g: pd.DataFrame) -> pd.DataFrame:
+    """star_out / star_share: our side's star if he missed the team's last game (cbb.model.stars).
+    2014-26: the model overrates such teams by ~2 pts and they covered 47.5% vs the close."""
+    g = g.copy()
+    g["star_out"], g["star_share"] = "", np.nan
+    try:
+        from cbb.model.stars import read_live, star_out
+        live = read_live()
+        for i, r in g.iterrows():
+            ours = r.home_id if r.side > 0 else r.away_id
+            s = star_out(live, r.game_id, ours)
+            if s:
+                g.at[i, "star_out"], g.at[i, "star_share"] = s["name"], s["share"]
+    except Exception as e:  # noqa: BLE001  context only: never block a play
+        print(f"star check skipped: {type(e).__name__}: {e}")
     return g
 
 
 def jump_note(r) -> str:
-    """One-line warning when the play may rest on news the model can't see."""
+    """Warning lines when the play may rest on something the model can't see: a big or late
+    DraftKings move (news), or our side's star having missed its last game."""
+    notes = []
     w = getattr(r, "warn", "")
-    if not isinstance(w, str) or not w:
-        return ""
-    j = r.jump
-    when = _et(r.jump_utc) if not pd.isna(r.jump_utc) else "recently"
-    if w == "jump":
-        return (f"⚠ Sudden move: DraftKings jumped {j:g} pts against this side at once ({when} ET). Likely news "
-                "(injury, suspension) the model can't see: check before betting.")
-    return (f"⚠ Late move: this play appeared close to tip because DraftKings moved {j:g} against this side "
-            f"({when} ET). Likely late news (lineups, injury): check before betting.")
+    if isinstance(w, str) and w:
+        j = r.jump
+        when = _et(r.jump_utc) if not pd.isna(r.jump_utc) else "recently"
+        if w == "jump":
+            notes.append(f"⚠ Sudden move: DraftKings jumped {j:g} pts against this side at once ({when} ET). Likely "
+                         "news (injury, suspension) the model can't see: check before betting.")
+        else:
+            notes.append(f"⚠ Late move: this play appeared close to tip because DraftKings moved {j:g} against this "
+                         f"side ({when} ET). Likely late news (lineups, injury): check before betting.")
+    so = getattr(r, "star_out", "")
+    if isinstance(so, str) and so:
+        sh = getattr(r, "star_share", np.nan)
+        share = f", {100 * sh:.0f}% of their points" if not pd.isna(sh) else ""
+        notes.append(f"⚠ Star out last game: {so}{share}. The model can't see it; teams in this spot "
+                     "have covered well below normal. Check whether he plays.")
+    return "\n".join(notes)
 
 
 def first_flagged(g: pd.DataFrame) -> pd.DataFrame:
@@ -305,7 +332,7 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
             "edge", "pred_margin", "market_margin", "others", "min_games", "ny_school", "rule", "near", "tracked_fav",
             "flagged_utc", "flagged_spread", "odds_as_of",
             "ny_book", "ny_spread", "ny_price", "ny_edge", "ny_units", "off_book", "off_spread", "off_price",
-            "jump", "jump_utc"]
+            "jump", "jump_utc", "warn", "star_out", "star_share"]
     g = g.sort_values("start_utc")
     g[cols].to_csv(LIVE / "plays.csv", index=False, float_format="%.2f")
 
@@ -323,6 +350,9 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
             if with_units and not pd.isna(r.ny_units) and r.ny_units != r.units:
                 units += f" ({r.ny_units:g} at best NY)"
             jmp = {"jump": f" ⚠ jumped {r.jump:g} against", "late": " ⚠ late move"}.get(getattr(r, "warn", ""), "") if isinstance(getattr(r, "warn", ""), str) else ""
+            so = getattr(r, "star_out", "")
+            if isinstance(so, str) and so:
+                jmp += f" ⚠ star out last game ({so})"
             rows.append(f"| {r.start_et} | **{r.team} {_spread(r.spread)}**{site} vs {r.opp}{ny}{jmp} | "
                         f"{_spread(r.spread)} | {_line(r.ny_book, r.ny_spread, r.ny_price)} | "
                         f"{_line(r.off_book, r.off_spread, r.off_price)} | {_spread(r.take_down_to)} | {units} | {r.edge:.1f} | "
@@ -339,7 +369,9 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
              "+1.1 once the line moved against the model), as have flags 18+ h before tip; in-sample and "
              "not yet separate from edge size, so stakes don't change. **⚠ jumped**: DraftKings moved 2+ pts "
              "against this side in one step in the 6 h before the flag, usually news (injury, suspension) "
-             "the model can't see. **⚠ late move**: the play appeared within 3 h of tip because DraftKings "
+             "the model can't see. **⚠ star out last game**: our side's top player (28+ mpg, 18%+ of its points) "
+             "missed its last game; the model doesn't know (2014-26: such teams covered 47.5% vs the close). "
+             "**⚠ late move**: the play appeared within 3 h of tip because DraftKings "
              "moved against this side (late lineup news). Check before betting either. One-point steps are "
              "ordinary movement and get no warning.", "",
              "## Current plays", ""]
@@ -423,7 +455,7 @@ def write_flagged(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
     moved toward the model (the bet at the flag beat the market)."""
     cols = ["game_id", "date", "start_utc", "team", "opp", "flagged_utc", "flagged_spread", "flagged_edge",
             "flagged_units", "alerted", "ny_school", "spread_now", "move_since_flag", "qualifies_now",
-            "jump_before_flag", "jump_utc", "warn_before_flag"]
+            "jump_before_flag", "jump_utc", "warn_before_flag", "star_out_before_flag"]
     files = sorted((LIVE / "predictions").glob("log_*.csv"))[-2:]
     ids = set(out.game_id.astype(str))
     if not files or not ids:
@@ -475,6 +507,15 @@ def write_flagged(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
             f["jump_utc"] = pd.to_datetime([t for _, _, t in res], utc=True)
         except Exception as e:  # noqa: BLE001
             print(f"flagged jump check skipped: {type(e).__name__}: {e}")
+        try:   # our side's star missed the team's previous game (cbb.model.stars)
+            from cbb.model.stars import read_live, star_out
+            live = read_live()
+            ids = now_rows[["home_id", "away_id"]]
+            f["star_out_before_flag"] = [
+                (star_out(live, r.game_id, ids.loc[r.game_id, "home_id" if r.side > 0 else "away_id"]) or {}).get("name", "")
+                for r in f.itertuples()]
+        except Exception as e:  # noqa: BLE001
+            print(f"flagged star check skipped: {type(e).__name__}: {e}")
     f = f[cols]
     if len(f):
         al = _alerted()

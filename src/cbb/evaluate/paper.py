@@ -85,6 +85,7 @@ def dk_lines() -> pd.DataFrame:
 PRED_DIR = LIVE / "predictions"
 V2_START = "2026-12-17"   # shadow model v2 logging began (params_v2.json)
 T30_START = "2026-12-19"  # 30-day tempo totals: first full day logged (params_t30.json)
+STAR_START = "2026-12-23"  # star-out fade watch: tracked from here (found Dec 22 on 2014-26)
 
 
 def model_numbers(pred_dir=None) -> pd.DataFrame:
@@ -269,6 +270,13 @@ def flagged_bets(seasons: list[int], since: str | None = None, until: str | None
     cur = _dk_rows()
     cur = cur[cur.phase == "current"][["game_id", "snap", "margin"]]
     b["jump"] = [biggest_jump(cur, gid, sd, run)[0] for gid, sd, run in zip(b.game_id, b.side, b.run)] if len(b) else []
+    try:   # our side's star missed the team's previous game (cbb.model.stars; needs data/live/star_games.csv)
+        from cbb.model.stars import read_live, star_out
+        live = read_live()
+        b["star_out"] = [bool(star_out(live, gid, ch if sd > 0 else ca))
+                         for gid, sd, ch, ca in zip(b.game_id, b.side, b.c_home, b.c_away)] if len(b) else []
+    except Exception as e:  # noqa: BLE001
+        print(f"star column skipped: {type(e).__name__}: {e}")
     return b
 
 
@@ -358,6 +366,44 @@ def shadow_report(seasons: list[int]) -> list[str]:
             row("Totals 6+ off DraftKings, v1", t1), row("Totals 6+ off DraftKings, v2", t2)] + games
 
 
+def star_report(seasons: list[int]) -> list[str]:
+    """Watch (not played): bet AGAINST a team whose star missed its previous game (cbb.model.stars),
+    at DraftKings' opener and at the close. 2014-26: 27%+ stars 64.5% vs the open, 58.8% vs the close."""
+    f = LIVE / "star_games.csv"
+    if not f.exists():
+        return []
+    from cbb.model.stars import FADE_SHARE
+    st = pd.read_csv(f)
+    st = st[st.missed_prev.astype(bool)]
+    can = canonical(seasons)[["game_id", "c_home", "c_away"]]
+    g = (st.merge(can, on="game_id").merge(dk_lines(), on="game_id").merge(results(seasons), on="game_id")
+         .dropna(subset=["actual_margin"]))
+    g["sgn"] = np.where(g.team_id == g.c_home, 1, np.where(g.team_id == g.c_away, -1, 0))
+    g = g[g.sgn != 0]
+    g["date"] = pd.to_datetime(g.start, utc=True).dt.tz_convert("America/New_York").dt.strftime("%Y-%m-%d")
+
+    def rec(x, line):
+        x = x.dropna(subset=[line])
+        r = -x.sgn * (x.actual_margin - x[line])          # + = the fade covered
+        w, l = int((r > 0).sum()), int((r < 0).sum())
+        return f"{w}-{l} ({100 * w / max(w + l, 1):.1f}%)" if w + l else "-"
+
+    def row(lab, x):
+        lv = (-x.sgn * (x.close_margin - x.open_margin)).mean()
+        return (f"| {lab} | {len(x)} | {rec(x, 'open_margin')} | {rec(x, 'close_margin')} | "
+                f"{lv:+.2f} |" if len(x) else f"| {lab} | 0 | - | - | - |")
+    big = g[g.share >= FADE_SHARE]
+    return ["", "### Watch: fade the team whose star missed its last game (not played)", "",
+            f"Star = top player by minutes, 28+ mpg, 18%+ of team points; bet against his team at DraftKings' "
+            f"opener / close. 2014-26: {100 * FADE_SHARE:.0f}%+ stars 64.5% vs the open, 58.8% vs the close "
+            "(all stars 54.7% / 52.5%). Tracked from " + STAR_START + "; earlier games are a look back.", "",
+            "| Games | Fades | vs DK open | vs DK close | Close moved toward the fade |", "| --- | --- | --- | --- | --- |",
+            row(f"From {STAR_START}, star {100 * FADE_SHARE:.0f}%+ of points", big[big.date >= STAR_START]),
+            row(f"From {STAR_START}, all stars", g[g.date >= STAR_START]),
+            row(f"Look back (before {STAR_START}), star {100 * FADE_SHARE:.0f}%+", big[big.date < STAR_START]),
+            row(f"Look back (before {STAR_START}), all stars", g[g.date < STAR_START])]
+
+
 def t30_report(seasons: list[int]) -> list[str]:
     """Totals only: v1, v2 and the 30-day tempo version on the same games, from T30_START."""
     dirs = {"v1": None, "v2": LIVE / "predictions_v2", "30-day tempo": LIVE / "predictions_t30"}
@@ -423,6 +469,7 @@ def flagged_report(b4: pd.DataFrame, b5: pd.DataFrame, b45: pd.DataFrame | None 
            row("  of which: biggest step against was 1 pt (ordinary movement)",
                rule[(rule.jump >= 1.0) & (rule.jump < 2.0)] if "jump" in rule else rule.iloc[:0]),
            row("  of which: no step against", rule[rule.jump < 1.0] if "jump" in rule else rule.iloc[:0]),
+           row("  of which: our side's star missed its last game", rule[rule.star_out.astype(bool)] if "star_out" in rule else rule.iloc[:0]),
            row("Rule play involving a NY school (not bettable in NY)", b5[b5.on_dog & seasoned & is_ny]),
            row(f"Favorite, {RULE_PTS:g}+ pts, both teams {RULE_MIN_GAMES}+ games (tracked)", b5[~b5.on_dog & seasoned & ~is_ny]),
            row(f"Underdog, {RULE_PTS:g}+ pts, a team with under {RULE_MIN_GAMES} games", b5[b5.on_dog & ~seasoned]),
@@ -467,6 +514,10 @@ def main(argv: list[str] | None = None) -> int:
         bets += shadow_report(seasons)
     except Exception as e:  # noqa: BLE001  never let the shadow break the grades
         print(f"shadow report skipped: {type(e).__name__}: {e}")
+    try:
+        bets += star_report(seasons) + [""]
+    except Exception as e:  # noqa: BLE001  never let the watch break the grades
+        print(f"star report skipped: {type(e).__name__}: {e}")
     try:
         bets += t30_report(seasons) + [""]
     except Exception as e:  # noqa: BLE001  never let the shadow break the grades
