@@ -1,0 +1,69 @@
+{
+ "_note": "Dec 22, 2026. Learned on 2012-19 (scripts/player_values/). weights = points per 40 min per unit of each per-40 stat, last = per minute per game. scale = share of a player's value that shows up when his absence is already known. expected_minutes = share of usual minutes expected, rows = games missed in a row 0,1,2,3,4-5,6-9,10+, columns = 8-14, 14-20, 20-26, 26+ mpg.",
+ "weights": [
+  0.06258,
+  0.1583,
+  -0.06222,
+  0.25144,
+  0.08987,
+  0.08134,
+  0.11611,
+  0.33391,
+  0.05929,
+  0.75184,
+  0.58973,
+  1.00454,
+  -0.57259,
+  0.55277,
+  0.16383
+ ],
+ "scale": 0.6939,
+ "expected_minutes": [
+  [
+   0.9316,
+   0.9898,
+   1.0074,
+   1.0022
+  ],
+  [
+   0.415,
+   0.3956,
+   0.3919,
+   0.4466
+  ],
+  [
+   0.2622,
+   0.2439,
+   0.2356,
+   0.2661
+  ],
+  [
+   0.203,
+   0.1452,
+   0.1559,
+   0.1829
+  ],
+  [
+   0.1351,
+   0.0913,
+   0.0969,
+   0.1093
+  ],
+  [
+   0.0614,
+   0.0483,
+   0.0479,
+   0.0603
+  ],
+  [
+   0.0121,
+   0.0094,
+   0.0128,
+   0.0115
+  ]
+ ],
+ "L": 16.0,
+ "K": 150.0,
+ "prev_w": 0.5,
+ "prev_cap": 600.0
+}

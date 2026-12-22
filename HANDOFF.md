@@ -54,6 +54,10 @@ Rule plays get rare in conference play (January on).
 - Tested and rejected (details in CLAUDE.md): totals betting (no edge), moneylines, team-specific home
   court, other models as a filter, player availability, BetOnline as an early-warning signal.
 
+- Dec 21-22: garbage-time cut (no gain), shot-zone luck (small gain, held for v2), star-out warning on plays and
+  a fade watch in the grades, and player values (`cbb.model.players`, not live): knowing who actually plays closes
+  two-thirds of the gap to the closing line; guessing from missed games closes little. Next lever: availability timing.
+
 ## Open items (see the checklist for the live list)
 
 - Before Jan 1: Kyle's decision on a conference-play rule (option discussed: 5+ on either side).

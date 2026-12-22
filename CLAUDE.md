@@ -317,6 +317,32 @@ same games, and by month: November is where the market is weakest and the model 
   grades.md: rule-play row "our side's star missed its last game", and a WATCH section (paper.star_report,
   STAR_START 2026-12-23): fade the team whose star missed its last game, vs DK open and close, 27%+ stars and all.
   Look back this season (before Dec 23): all stars 62 fades 27-35 vs open, 32-30 vs close; 27%+ only 3 (1-2).
+- Player values (Dec 22; Kyle's player-ratings project, step 1; `cbb.model.players` + players.json, study in
+  scripts/player_values/): value = points per 40 min on the floor from shrunk per-40 box rates (K 150 min, last
+  season's minutes count half up to 600) + minutes. Weights learned on 2012-19 from games whose lineup differed from
+  the one the rating reflects: v2's miss ~ 5 x sum(share expected - share in the rating) x value (ridge 2000; L=16
+  games of prior weight; settings barely matter). Learned weights beat points, minutes or game score alone.
+  - Held-out 2020-26, 32,742 games, gap to close: v2 0.098; + the lineup that ACTUALLY played 0.034 (gain 0.064,
+    t 10.3, slope 1.03); + only what's known before the game (who missed recent games, scale 0.69) 0.091 (gain 0.007,
+    t 2.1, better in 6 of 7 seasons). So knowing who plays is worth ~9x guessing from missed games: availability
+    TIMING (part 3) is the big lever. Bet-time |adj| 2+ (n 247): model missed by 3.4, close by 1.3.
+  - Return rates, stable 2012-19 vs 2020-26: a 20+ mpg regular who missed 1 game plays the next 48-50%, 2 games ~33%,
+    3 games ~23%, 4-5 ~15%, 6-9 ~9%; back at 85-90% of his minutes after one miss.
+  - Rule plays: no real change. ESPN openers 2024-26 v1 74, +1.52 -> 85, +1.35; v2 91, 56-35, +1.63 -> 109, 68-41,
+    +1.46; tracker 2021-26 v2 227, +1.02 -> 231, +0.97. Betting the adjustment alone vs close: |adj| 1.5+ 2012-19
+    343-267 (56.2%), 2020-26 476-430 (52.5%); 2+ 102-81, 138-107 (56.3%). Watch-sized, not a bet.
+  - Season ratings (season_ratings: value + team constant so 5 x share x rating sums to the team's net per 40):
+    comparable across teams. 2024 Edey, 2025 Flagg, 2026 Fears / Boozer on top. Some non-D-I box scores list one
+    player (minutes share 1.0): capped.
+  - Next-season test (walk-forward, net rating, teams with a prior season): current roster prior mean abs error 2020-26
+    5.160 -> 5.096 adding returning / incoming / lost rating (t 3.1), 5.064 adding top-5 and depth too (t 3.8; better
+    in 5 of 7 seasons). Real but small (1-2%); the current prior already had most of it. Teams with no prior season
+    (new_d1) are badly missed in 2021, 2022, 2025: worth a look before next fall.
+  - NOT LIVE. scenarios() gives a game's edge with recent absentees in vs out. Needs last season's player totals in the
+    live job (player box 2026 is ~100 MB; commit a small totals file instead).
+  - Lineups: play-by-play has substitutions in 0% of games through 2023-24, 26% in 2024-25, 100% from 2025-26, so
+    lineup-based ratings (step 2, EvanMiya style: box value as each player's prior) only have ~1.5 seasons.
+  - Star-fade note: 'above 50% in 11 of 13 seasons' vs the close is right, but only 7 of 13 beat the 52.4% break-even.
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%
