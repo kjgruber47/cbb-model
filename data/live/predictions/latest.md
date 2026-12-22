@@ -8,8 +8,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-22 | Tue 4:00 PM | Maryland Eastern Shore | Liberty | +20.1 | +26.5 | +25.5 | -6.4 |  |
 | 12-22 | Tue 8:00 PM | Little Rock | Memphis | +22.1 | +16.5 | +16.5 | +5.6 |  |
-| 12-22 | Tue 4:00 PM | Maryland Eastern Shore | Liberty | +20.1 | +25.5 | +25.5 | -5.4 |  |
 | 12-22 | Tue 6:00 PM | Bethune-Cookman | Florida State | +17.1 | +22.5 | +22.5 | -5.4 |  |
 | 12-22 | Tue 11:59 PM | Alabama State | Hawai'i | +17.6 | +22.5 | +20.5 | -4.9 |  |
 | 12-22 | Tue 7:00 PM | Saint Joseph's | Penn State (N) | +3.2 | -1.5 | -1.5 | +4.7 |  |
