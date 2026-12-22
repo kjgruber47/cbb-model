@@ -9,6 +9,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-22 | Tue 4:00 PM | Maryland Eastern Shore | Liberty | +20.1 | +26.5 | +25.5 | -6.4 |  |
+| 12-22 | Tue 6:00 PM | Norfolk State | Drexel | +12.1 | +6.5 | +8.5 | +5.6 |  |
 | 12-22 | Tue 8:00 PM | Little Rock | Memphis | +22.0 | +16.5 | +16.5 | +5.5 |  |
 | 12-23 | Wed 1:00 PM | NJIT | Wagner | +7.7 | +2.5 | +1.5 | +5.2 |  |
 | 12-23 | Wed 8:00 PM | Idaho | Arizona State | +17.4 | +22.5 | +22.5 | -5.1 |  |
@@ -17,7 +18,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-22 | Tue 7:00 PM | Central Michigan | Arkansas | +24.7 | +29.5 | +29.5 | -4.8 |  |
 | 12-22 | Tue 4:00 PM | UC Riverside | UCLA | +33.2 | +28.5 | +29.5 | +4.7 |  |
 | 12-22 | Tue 7:00 PM | Saint Joseph's | Penn State (N) | +3.2 | -1.5 | -1.5 | +4.7 |  |
-| 12-22 | Tue 6:00 PM | Norfolk State | Drexel | +12.1 | +7.5 | +8.5 | +4.6 |  |
 | 12-22 | Tue 6:00 PM | Western Carolina | Wofford | +3.0 | -1.5 | +1.5 | +4.5 |  |
 | 12-22 | Tue 6:00 PM | Bethune-Cookman | Florida State | +17.2 | +21.5 | +22.5 | -4.3 |  |
 | 12-22 | Tue 7:00 PM | UC Santa Barbara | Fresno State | -8.4 | -4.5 | -6.5 | -3.9 |  |

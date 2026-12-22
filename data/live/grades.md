@@ -17,9 +17,9 @@ The first time the model is N+ pts off DraftKings' then-current line, bet the mo
 | Rule play involving a NY school (not bettable in NY) | 4 | 3-1 (75.0%) | +1.50 | 55.0% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 6 | 3-3 (50.0%) | +1.33 | 54.4% |
 | Underdog, 5+ pts, a team with under 4 games | 0 | - | - | - |
-| All 4+ flags | 66 | 26-40 (39.4%) | +0.73 | 52.4% |
+| All 4+ flags | 65 | 26-39 (40.0%) | +0.72 | 52.4% |
 | Underdog, 4+ pts (first candidate) | 45 | 20-25 (44.4%) | +0.87 | 52.9% |
-| Favorite, 4+ pts | 21 | 6-15 (28.6%) | +0.43 | 51.4% |
+| Favorite, 4+ pts | 20 | 6-14 (30.0%) | +0.40 | 51.3% |
 | Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 3 | 0-3 (0.0%) | +1.00 | 53.4% |
 | Rule, 2026-12 | 11 | 4-7 (36.4%) | +0.09 | 50.3% |
 
@@ -41,8 +41,8 @@ Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings l
 | Rule play involving a NY school (not bettable in NY) | 8 | 6-2 (75.0%) | +1.88 | 56.2% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 33 | 15-18 (45.5%) | -0.15 | 49.5% |
 | Underdog, 5+ pts, a team with under 4 games | 62 | 30-32 (48.4%) | +0.90 | 53.0% |
-| All 4+ flags | 366 | 191-175 (52.2%) | +0.78 | 52.6% |
-| Underdog, 4+ pts (first candidate) | 238 | 128-110 (53.8%) | +1.08 | 53.6% |
+| All 4+ flags | 367 | 191-176 (52.0%) | +0.78 | 52.6% |
+| Underdog, 4+ pts (first candidate) | 239 | 128-111 (53.6%) | +1.08 | 53.6% |
 | Favorite, 4+ pts | 128 | 63-65 (49.2%) | +0.23 | 50.7% |
 | Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 7 | 2-5 (28.6%) | +0.43 | 51.4% |
 | Rule, 2026-11 | 53 | 29-24 (54.7%) | +1.92 | 56.4% |
@@ -66,7 +66,7 @@ v2 = half of each team's 3-point shooting luck removed + a back-to-back rest ter
 | Rule plays, v2 (shadow) | 3 | 0-3 (0.0%) | +0.00 | 50.0% |
 |   v2 only (v1 didn't flag) | 1 | 0-1 (0.0%) | +1.00 | 53.4% |
 |   v1 only (v2 didn't flag) | 2 | 1-1 (50.0%) | +1.50 | 55.0% |
-| Totals 6+ off DraftKings, v1 | 32 | 17-15 (53.1%) | +1.12 | 52.6% |
+| Totals 6+ off DraftKings, v1 | 32 | 17-15 (53.1%) | +1.06 | 52.5% |
 | Totals 6+ off DraftKings, v2 | 17 | 5-12 (29.4%) | +0.82 | 51.9% |
 
 Every finished game since v2 started, each model's last pregame number (same games). Lower is better; positive difference = v2 better; t of 2+ is a clear difference.
@@ -86,7 +86,7 @@ Same 163 finished games for all three, last pregame number. Lower is better.
 
 | Totals | Distance to DraftKings close | Extra error vs the close | 6+ off DraftKings | Line moved our way (pts) |
 | --- | --- | --- | --- | --- |
-| v1 | 2.56 | +0.31 | 14-15 (48.3%) | +1.38 |
+| v1 | 2.56 | +0.31 | 14-15 (48.3%) | +1.31 |
 | v2 | 1.98 | +0.41 | 3-12 (20.0%) | +1.07 |
 | 30-day tempo | 2.01 | +0.43 | 5-8 (38.5%) | +1.23 |
 
