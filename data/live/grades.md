@@ -14,12 +14,13 @@ The first time the model is N+ pts off DraftKings' then-current line, bet the mo
 |   of which: DraftKings jumped 2+ pts against our side in one step (6 h before the flag) | 3 | 2-1 (66.7%) | +0.67 | 52.2% |
 |   of which: biggest step against was 1 pt (ordinary movement) | 6 | 2-4 (33.3%) | -0.50 | 48.3% |
 |   of which: no step against | 2 | 0-2 (0.0%) | +1.00 | 53.4% |
+|   of which: our side's star missed its last game | 2 | 1-1 (50.0%) | +0.00 | 50.0% |
 | Rule play involving a NY school (not bettable in NY) | 4 | 3-1 (75.0%) | +1.50 | 55.0% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 6 | 3-3 (50.0%) | +1.33 | 54.4% |
 | Underdog, 5+ pts, a team with under 4 games | 0 | - | - | - |
-| All 4+ flags | 65 | 26-39 (40.0%) | +0.72 | 52.4% |
+| All 4+ flags | 66 | 26-40 (39.4%) | +0.73 | 52.4% |
 | Underdog, 4+ pts (first candidate) | 45 | 20-25 (44.4%) | +0.87 | 52.9% |
-| Favorite, 4+ pts | 20 | 6-14 (30.0%) | +0.40 | 51.3% |
+| Favorite, 4+ pts | 21 | 6-15 (28.6%) | +0.43 | 51.4% |
 | Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 3 | 0-3 (0.0%) | +1.00 | 53.4% |
 | Rule, 2026-12 | 11 | 4-7 (36.4%) | +0.09 | 50.3% |
 
@@ -34,25 +35,26 @@ Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings l
 
 | Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |
 | --- | --- | --- | --- | --- |
-| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 76 | 47-29 (61.8%) | +1.80 | 56.0% |
-|   of which: DraftKings jumped 2+ pts against our side in one step (6 h before the flag) | 11 | 6-5 (54.5%) | +1.45 | 54.9% |
-|   of which: biggest step against was 1 pt (ordinary movement) | 23 | 17-6 (73.9%) | +1.04 | 53.5% |
-|   of which: no step against | 42 | 24-18 (57.1%) | +2.31 | 57.6% |
+| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 76 | 47-29 (61.8%) | +1.82 | 56.0% |
+|   of which: DraftKings jumped 2+ pts against our side in one step (6 h before the flag) | 10 | 4-6 (40.0%) | +1.10 | 53.7% |
+|   of which: biggest step against was 1 pt (ordinary movement) | 24 | 18-6 (75.0%) | +1.12 | 53.8% |
+|   of which: no step against | 42 | 25-17 (59.5%) | +2.38 | 57.9% |
+|   of which: our side's star missed its last game | 2 | 1-1 (50.0%) | +1.50 | 55.0% |
 | Rule play involving a NY school (not bettable in NY) | 8 | 6-2 (75.0%) | +1.88 | 56.2% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 33 | 15-18 (45.5%) | -0.15 | 49.5% |
 | Underdog, 5+ pts, a team with under 4 games | 62 | 30-32 (48.4%) | +0.90 | 53.0% |
-| All 4+ flags | 367 | 191-176 (52.0%) | +0.78 | 52.6% |
-| Underdog, 4+ pts (first candidate) | 239 | 128-111 (53.6%) | +1.08 | 53.6% |
-| Favorite, 4+ pts | 128 | 63-65 (49.2%) | +0.23 | 50.7% |
+| All 4+ flags | 367 | 192-175 (52.3%) | +0.78 | 52.6% |
+| Underdog, 4+ pts (first candidate) | 240 | 129-111 (53.8%) | +1.07 | 53.5% |
+| Favorite, 4+ pts | 127 | 63-64 (49.6%) | +0.25 | 50.8% |
 | Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 7 | 2-5 (28.6%) | +0.43 | 51.4% |
-| Rule, 2026-11 | 53 | 29-24 (54.7%) | +1.92 | 56.4% |
+| Rule, 2026-11 | 53 | 29-24 (54.7%) | +1.94 | 56.4% |
 | Rule, 2026-12 | 23 | 18-5 (78.3%) | +1.52 | 55.1% |
 
 Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings line when flagged), at -110. Expected = what the closing line implies.
 
 | Units | Risked | Won | Expected if close is right |
 | --- | --- | --- | --- |
-| Rule plays | 92.5u | +14.4u (+15.6%) | +7.2u (+7.7%) |
+| Rule plays | 92.5u | +14.4u (+15.6%) | +7.2u (+7.8%) |
 | Tracked favorites, same filters | 35u | -4.5u (-12.7%) | -1.9u (-5.5%) |
 
 
@@ -66,7 +68,7 @@ v2 = half of each team's 3-point shooting luck removed + a back-to-back rest ter
 | Rule plays, v2 (shadow) | 3 | 0-3 (0.0%) | +0.00 | 50.0% |
 |   v2 only (v1 didn't flag) | 1 | 0-1 (0.0%) | +1.00 | 53.4% |
 |   v1 only (v2 didn't flag) | 2 | 1-1 (50.0%) | +1.50 | 55.0% |
-| Totals 6+ off DraftKings, v1 | 32 | 17-15 (53.1%) | +1.06 | 52.5% |
+| Totals 6+ off DraftKings, v1 | 32 | 16-16 (50.0%) | +0.97 | 52.3% |
 | Totals 6+ off DraftKings, v2 | 17 | 5-12 (29.4%) | +0.82 | 51.9% |
 
 Every finished game since v2 started, each model's last pregame number (same games). Lower is better; positive difference = v2 better; t of 2+ is a clear difference.
@@ -78,6 +80,18 @@ Every finished game since v2 started, each model's last pregame number (same gam
 | Total: model to DraftKings close | 209 | 2.52 | 1.99 | +0.53 (t 5.7) |
 | Total: model to final total | 209 | 13.90 | 13.87 | +0.03 (t 0.3) |
 
+### Watch: fade the team whose star missed its last game (not played)
+
+Star = top player by minutes, 28+ mpg, 18%+ of team points; bet against his team at DraftKings' opener / close. 2014-26: 27%+ stars 64.5% vs the open, 58.8% vs the close (all stars 54.7% / 52.5%). Tracked from 2026-12-23; earlier games are a look back.
+
+| Games | Fades | vs DK open | vs DK close | Close moved toward the fade |
+| --- | --- | --- | --- | --- |
+| From 2026-12-23, star 27%+ of points | 0 | - | - | - |
+| From 2026-12-23, all stars | 0 | - | - | - |
+| Look back (before 2026-12-23), star 27%+ | 4 | 2-2 (50.0%) | 2-2 (50.0%) | +0.50 |
+| Look back (before 2026-12-23), all stars | 77 | 37-40 (48.1%) | 41-36 (53.2%) | +0.44 |
+
+
 ### 30-day tempo totals (games from 2026-12-19; logged only, never alerted)
 
 v2's totals with faster-fading tempo: a game's weight halves every 30 days, last season counts as 2.5 games (params_t30.json). Backtest 2020-26: extra totals error vs the close 0.156 -> 0.130 pts/game; no gain in November, most from January on. Spreads are not affected.
@@ -86,9 +100,9 @@ Same 163 finished games for all three, last pregame number. Lower is better.
 
 | Totals | Distance to DraftKings close | Extra error vs the close | 6+ off DraftKings | Line moved our way (pts) |
 | --- | --- | --- | --- | --- |
-| v1 | 2.56 | +0.31 | 14-15 (48.3%) | +1.31 |
+| v1 | 2.56 | +0.31 | 13-16 (44.8%) | +1.21 |
 | v2 | 1.98 | +0.41 | 3-12 (20.0%) | +1.07 |
-| 30-day tempo | 2.01 | +0.43 | 5-8 (38.5%) | +1.23 |
+| 30-day tempo | 2.01 | +0.43 | 4-9 (30.8%) | +0.85 |
 
 30-day tempo better than v2 by -0.019 pts/game (t -0.2; 2+ is a clear difference).
 

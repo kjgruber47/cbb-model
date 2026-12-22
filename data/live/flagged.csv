@@ -1,5 +1,5 @@
-game_id,date,start_utc,team,opp,flagged_utc,flagged_spread,flagged_edge,flagged_units,alerted,ny_school,spread_now,move_since_flag,qualifies_now,jump_before_flag,jump_utc,warn_before_flag
-401925844,2026-12-22,2026-12-22T21:00Z,Maryland Eastern Shore,Liberty,2026-12-22T03:51:54Z,25.50,5.41,1.00,True,False,26.50,1.00,True,0.00,,
-401909704,2026-12-22,2026-12-22T23:00Z,Bethune-Cookman,Florida State,2026-12-22T03:51:54Z,22.50,5.40,1.00,True,False,21.50,-1.00,False,0.00,,
-401925666,2026-12-22,2026-12-23T04:59Z,Alabama State,Hawai'i,2026-12-22T05:21:33Z,23.50,5.87,1.00,True,False,22.50,-1.00,False,3.00,2026-12-22 05:20:56+00:00,jump
-401921738,2026-12-23,2026-12-24T01:00Z,Idaho,Arizona State,2026-12-22T21:29:15Z,22.50,5.14,1.00,True,False,22.50,0.00,True,0.00,,
+game_id,date,start_utc,team,opp,flagged_utc,flagged_spread,flagged_edge,flagged_units,alerted,ny_school,spread_now,move_since_flag,qualifies_now,jump_before_flag,jump_utc,warn_before_flag,star_out_before_flag
+401925844,2026-12-22,2026-12-22T21:00Z,Maryland Eastern Shore,Liberty,2026-12-22T03:51:54Z,25.50,5.41,1.00,True,False,26.50,1.00,True,0.00,,,Bobby Gardner
+401909704,2026-12-22,2026-12-22T23:00Z,Bethune-Cookman,Florida State,2026-12-22T03:51:54Z,22.50,5.40,1.00,True,False,21.50,-1.00,False,0.00,,,
+401925666,2026-12-22,2026-12-23T04:59Z,Alabama State,Hawai'i,2026-12-22T05:21:33Z,23.50,5.87,1.00,True,False,22.50,-1.00,False,3.00,2026-12-22 05:20:56+00:00,jump,Paul McMillan IV
+401921738,2026-12-23,2026-12-24T01:00Z,Idaho,Arizona State,2026-12-22T21:29:15Z,22.50,5.14,1.00,True,False,22.50,0.00,True,0.00,,,Kase Wynott
