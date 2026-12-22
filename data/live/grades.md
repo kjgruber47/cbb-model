@@ -17,9 +17,9 @@ The first time the model is N+ pts off DraftKings' then-current line, bet the mo
 | Rule play involving a NY school (not bettable in NY) | 3 | 3-0 (100.0%) | +1.00 | 53.3% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 6 | 3-3 (50.0%) | +1.33 | 54.4% |
 | Underdog, 5+ pts, a team with under 4 games | 0 | - | - | - |
-| All 4+ flags | 64 | 25-39 (39.1%) | +0.67 | 52.2% |
+| All 4+ flags | 65 | 26-39 (40.0%) | +0.69 | 52.3% |
 | Underdog, 4+ pts (first candidate) | 44 | 20-24 (45.5%) | +0.82 | 52.7% |
-| Favorite, 4+ pts | 20 | 5-15 (25.0%) | +0.35 | 51.2% |
+| Favorite, 4+ pts | 21 | 6-15 (28.6%) | +0.43 | 51.4% |
 | Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 3 | 0-3 (0.0%) | +1.00 | 53.4% |
 | Rule, 2026-12 | 11 | 4-7 (36.4%) | +0.09 | 50.3% |
 
@@ -35,14 +35,14 @@ Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings l
 | Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |
 | --- | --- | --- | --- | --- |
 | **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 76 | 47-29 (61.8%) | +1.82 | 56.0% |
-|   of which: DraftKings jumped 2+ pts against our side in one step (6 h before the flag) | 9 | 4-5 (44.4%) | +1.11 | 53.7% |
-|   of which: biggest step against was 1 pt (ordinary movement) | 25 | 18-7 (72.0%) | +1.12 | 53.7% |
+|   of which: DraftKings jumped 2+ pts against our side in one step (6 h before the flag) | 10 | 5-5 (50.0%) | +1.30 | 54.3% |
+|   of which: biggest step against was 1 pt (ordinary movement) | 24 | 17-7 (70.8%) | +1.04 | 53.5% |
 |   of which: no step against | 42 | 25-17 (59.5%) | +2.38 | 57.9% |
 | Rule play involving a NY school (not bettable in NY) | 8 | 6-2 (75.0%) | +1.88 | 56.2% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 33 | 15-18 (45.5%) | -0.15 | 49.5% |
 | Underdog, 5+ pts, a team with under 4 games | 62 | 30-32 (48.4%) | +0.90 | 53.0% |
-| All 4+ flags | 365 | 191-174 (52.3%) | +0.76 | 52.5% |
-| Underdog, 4+ pts (first candidate) | 239 | 129-110 (54.0%) | +1.06 | 53.5% |
+| All 4+ flags | 364 | 191-173 (52.5%) | +0.77 | 52.5% |
+| Underdog, 4+ pts (first candidate) | 238 | 129-109 (54.2%) | +1.06 | 53.5% |
 | Favorite, 4+ pts | 126 | 62-64 (49.2%) | +0.21 | 50.7% |
 | Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 7 | 2-5 (28.6%) | +0.43 | 51.4% |
 | Rule, 2026-11 | 53 | 29-24 (54.7%) | +1.94 | 56.4% |
@@ -66,7 +66,7 @@ v2 = half of each team's 3-point shooting luck removed + a back-to-back rest ter
 | Rule plays, v2 (shadow) | 3 | 0-3 (0.0%) | +0.00 | 50.0% |
 |   v2 only (v1 didn't flag) | 1 | 0-1 (0.0%) | +1.00 | 53.4% |
 |   v1 only (v2 didn't flag) | 2 | 1-1 (50.0%) | +1.50 | 55.0% |
-| Totals 6+ off DraftKings, v1 | 32 | 16-16 (50.0%) | +0.97 | 52.3% |
+| Totals 6+ off DraftKings, v1 | 32 | 17-15 (53.1%) | +1.12 | 52.6% |
 | Totals 6+ off DraftKings, v2 | 17 | 5-12 (29.4%) | +0.82 | 51.9% |
 
 Every finished game since v2 started, each model's last pregame number (same games). Lower is better; positive difference = v2 better; t of 2+ is a clear difference.
@@ -86,9 +86,9 @@ Same 163 finished games for all three, last pregame number. Lower is better.
 
 | Totals | Distance to DraftKings close | Extra error vs the close | 6+ off DraftKings | Line moved our way (pts) |
 | --- | --- | --- | --- | --- |
-| v1 | 2.56 | +0.31 | 13-16 (44.8%) | +1.21 |
+| v1 | 2.56 | +0.31 | 14-15 (48.3%) | +1.38 |
 | v2 | 1.98 | +0.41 | 3-12 (20.0%) | +1.07 |
-| 30-day tempo | 2.01 | +0.43 | 4-9 (30.8%) | +0.85 |
+| 30-day tempo | 2.01 | +0.43 | 5-8 (38.5%) | +1.23 |
 
 30-day tempo better than v2 by -0.019 pts/game (t -0.2; 2+ is a clear difference).
 
