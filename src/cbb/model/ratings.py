@@ -70,6 +70,9 @@ class Params:
     # Tempo only (Dec 18, 2026; off by default): a game's weight in the tempo fit halves
     # every this many days, instead of recency_full / recency_floor. Efficiency unaffected.
     tempo_half_life: float | None = None
+    # Garbage-time cut (Dec 21): games carry pre_* stats (cbb.build.garbage) counted up to the play
+    # where the game was decided; the fit uses pre + garbage_w * (full - pre). None = off.
+    garbage_w: float | None = None
 
 
 def drift_terms(games: pd.DataFrame, p: Params) -> tuple[np.ndarray, np.ndarray]:
@@ -169,6 +172,34 @@ def luck_adjust(games: pd.DataFrame, side: str, idx, n: int, p: "Params") -> np.
     return adj
 
 
+GARBAGE_STATS = ["pts", "fga", "fg3a", "fg3m", "fgm", "fta", "ftm", "oreb", "tov"]
+
+
+def garbage_view(games: pd.DataFrame, w: float) -> pd.DataFrame:
+    """Box stats for the fit with garbage time cut (w=0) or down-weighted (0<w<1): for decided games,
+    pre + w * (full - pre); possessions and minutes follow."""
+    g = games
+    cut = g.cut_min.notna() & (g.cut_min < g.minutes)
+    if not cut.any():
+        return g
+    g = g.copy()
+    num = [c for c in g.columns if c in ("minutes", "poss") or any(
+        c == f"{s}_{x}" for s in ("home", "away") for x in GARBAGE_STATS)]
+    g[num] = g[num].astype(float)
+    for side in ("home", "away"):
+        for s in GARBAGE_STATS:
+            full, pre = f"{side}_{s}", f"pre_{side}_{s}"
+            if full not in g or pre not in g:
+                continue
+            pv = g.loc[cut, pre].clip(upper=g.loc[cut, full])
+            g.loc[cut, full] = pv + w * (g.loc[cut, full] - pv)
+    poss_h = g.home_fga - g.home_oreb + g.home_tov + 0.475 * g.home_fta
+    poss_a = g.away_fga - g.away_oreb + g.away_tov + 0.475 * g.away_fta
+    g.loc[cut, "poss"] = ((poss_h + poss_a) / 2)[cut].clip(lower=5)
+    g.loc[cut, "minutes"] = g.loc[cut, "cut_min"] + w * (g.loc[cut, "minutes"] - g.loc[cut, "cut_min"])
+    return g
+
+
 def fit(games: pd.DataFrame, teams: np.ndarray, prior: Prior, p: Params,
         as_of: pd.Timestamp | None = None) -> Ratings:
     """Fit ratings from `games` (D-I vs D-I, completed, before the prediction date)."""
@@ -180,6 +211,8 @@ def fit(games: pd.DataFrame, teams: np.ndarray, prior: Prior, p: Params,
         return Ratings(teams, pO, pD, pT, prior.mu, prior.hca, prior.tmu, np.zeros(n))
 
     games = games.copy()
+    if p.garbage_w is not None and "cut_min" in games:
+        games = garbage_view(games, p.garbage_w)
     games.attrs["idx"] = idx
     hi = games.home_id.map(idx).to_numpy()
     ai = games.away_id.map(idx).to_numpy()

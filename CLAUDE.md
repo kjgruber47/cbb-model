@@ -259,8 +259,17 @@ same games, and by month: November is where the market is weakest and the model 
   edge fixed). All 1,119 games Nov 20 - Dec 18: model error vs (home lean - away lean) -0.03/pt, t -0.7, so
   no broad overrating of defense-first teams. Queued: a stronger prior pull for D than O, tuned on
   2012-19 (v2's 3P luck removal already takes out opponents' hot/cold shooting).
-- Queued from Haslametrics' team sheet (Dec 21): (1) garbage-time cut from play-by-play (games count until
-  "analytically final"; our `blowout_cap` is the crude version, off); (2) shot-location luck by zone (rim /
+- Garbage-time cut (Dec 21; Kyle's pick from Haslametrics' sheet): TESTED, NO GAIN, off. `cbb.build.garbage`
+  reads sportsdataverse play-by-play (play_by_play_YYYY.parquet; coverage 60% in 2012, 92-99% from 2016;
+  the files' own *_seconds_remaining assume 4 x 10-min quarters before 2022-23, so time left comes from
+  period + clock) and writes data/processed/garbage_k{k}.csv.gz: per game, box stats up to the play where
+  the lead first reaches max(10, k x 11.5 x sqrt(share of game left)). Params.garbage_w: fit uses
+  pre + w x (full - pre); backtest --garbage-k/--garbage-w. Train 2012-19 on v2 spread settings, gap vs
+  ESPN close (v2 0.005): full cut k3/k4/k5 0.045/0.034/0.020 (worse); half weight 0.006/0.006/0.002;
+  totals worse every way. k5 w0.5 tested once on 2020-26: spread gap 0.129 -> 0.128, Nov 0.280 -> 0.274,
+  totals 0.197 -> 0.212; rule plays vs ESPN openers 2024-26 91, 56-35, +1.63 -> 65, 41-24, +1.77. A wash:
+  blowout minutes carry real information for this model. No shadow model.
+- Queued from Haslametrics' team sheet (Dec 21): (1) garbage-time cut: done, see above; (2) shot-location luck by zone (rim /
   mid / three; mix is skill, make % mostly luck), extending v2's luck_3p. Play-by-play: same sportsdataverse
   releases (espn_mens_college_basketball_pbp, play_by_play_YYYY.parquet; download checked). Not worth it from
   that sheet: away-from-home split (= team home court, rejected Dec 13), momentum, points off steals /
