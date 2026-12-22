@@ -1,8 +1,8 @@
-last pull: 2026-12-22T01:51:51Z
+last pull: 2026-12-22T02:21:50Z
 status: OK
-credits remaining: 7501
-credits used: 12499
+credits remaining: 7498
+credits used: 12502
 cost of last pull: 3
-events: 52, matched to ESPN: 52, book rows: 425, changed: 133
-books seen: Bally Bet, BetMGM, BetOnline, BetRivers, Caesars, DraftKings, FanDuel, Fanatics, MyBookie, theScore Bet
+events: 74, matched to ESPN: 74, book rows: 466, changed: 206
+books seen: Bally Bet, BetMGM, BetOnline, BetRivers, Caesars, DraftKings, FanDuel, Fanatics, theScore Bet
 unmatched (0):

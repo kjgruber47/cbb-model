@@ -11,18 +11,18 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-22 | Tue 8:00 PM | Little Rock | Memphis | +22.1 | +15.5 | +16.5 | +6.6 |  |
 | 12-21 | Mon 7:00 PM | Jacksonville State | Wichita State | +20.8 | +15.5 | +15.5 | +5.3 |  |
 | 12-21 | Mon 7:00 PM | Bradley | Northern Iowa | +8.8 | +3.5 | +5.5 | +5.3 |  |
-| 12-22 | Tue 7:00 PM | Central Michigan | Arkansas | +24.7 | +29.5 | +29.5 | -4.8 |  |
 | 12-21 | Mon 3:00 PM | UIC | Missouri State | -4.8 | -9.5 | -9.5 | +4.7 | yes |
 | 12-22 | Tue 7:00 PM | Saint Joseph's | Penn State (N) | +3.2 | -1.5 | -1.5 | +4.7 |  |
 | 12-21 | Mon 7:00 PM | Bucknell | Hofstra | +11.1 | +6.5 | +7.5 | +4.6 |  |
 | 12-22 | Tue 6:00 PM | Western Carolina | Wofford | +3.0 | -1.5 | +1.5 | +4.5 |  |
 | 12-22 | Tue 6:00 PM | Indiana State | Kansas | +34.7 | +30.5 | +30.5 | +4.2 |  |
+| 12-22 | Tue 7:00 PM | Central Michigan | Arkansas | +24.7 | +28.5 | +29.5 | -3.8 |  |
 | 12-21 | Mon 7:00 PM | Duke | Texas Tech (N) | +0.3 | -3.5 | -1.5 | +3.8 |  |
 | 12-22 | Tue 8:30 PM | Creighton | Xavier | -0.3 | +3.5 | +3.5 | -3.8 |  |
 | 12-21 | Mon 6:30 PM | George Washington | Utah State (N) | +13.2 | +9.5 | +8.5 | +3.7 |  |
 | 12-22 | Tue 4:00 PM | UC Riverside | UCLA | +33.2 | +29.5 | +29.5 | +3.7 |  |
 | 12-22 | Tue 7:00 PM | South Florida | Charleston | -5.0 | -1.5 | -1.5 | -3.5 |  |
-| 12-22 | Tue 9:00 PM | Southern Utah | Utah | +13.3 | +16.5 | +16.5 | -3.2 |  |
+| 12-22 | Tue 8:00 PM | Canisius | DePaul | +33.2 | +36.5 | +34.5 | -3.3 |  |
 
 ## Top 25 by rating
 
