@@ -272,6 +272,11 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
         print(fetch_current(season))
     except Exception as e:  # noqa: BLE001
         print(f"tracker fetch skipped: {e}")
+    try:  # ESPN's injury list, logged with timestamps (cbb.fetch.injuries); never fail the run over it
+        from cbb.fetch.injuries import refresh as refresh_injuries
+        print(refresh_injuries())
+    except Exception as e:  # noqa: BLE001
+        print(f"injuries skipped: {type(e).__name__}: {e}")
     try:  # star availability from the daily player box (cbb.model.stars); never fail the run over it
         from cbb.model.stars import refresh as refresh_stars
         print(refresh_stars(season))
