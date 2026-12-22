@@ -19,10 +19,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-22 | Tue 7:00 PM | Elon | Radford | +2.8 | -1.5 | -1.5 | +4.3 |  |
 | 12-22 | Tue 7:00 PM | Temple | Princeton | +2.7 | -1.5 | +1.5 | +4.2 |  |
 | 12-22 | Tue 2:00 PM | Texas Southern | Rice | +16.6 | +12.5 | +14.5 | +4.1 |  |
+| 12-22 | Tue 6:00 PM | Oakland | Michigan State | +29.6 | +25.5 | +27.5 | +4.1 |  |
 | 12-22 | Tue 8:30 PM | Creighton | Xavier | -0.3 | +3.5 | +3.5 | -3.8 |  |
 | 12-22 | Tue 7:00 PM | Central Michigan | Arkansas | +24.7 | +28.5 | +29.5 | -3.8 |  |
 | 12-22 | Tue 6:00 PM | Buffalo | Rhode Island | +9.7 | +6.5 | +7.5 | +3.2 |  |
-| 12-22 | Tue 6:00 PM | Oakland | Michigan State | +29.6 | +26.5 | +27.5 | +3.1 |  |
 
 ## Top 25 by rating
 
