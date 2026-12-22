@@ -17,11 +17,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-21 | Mon 7:00 PM | Bucknell | Hofstra | +11.1 | +6.5 | +7.5 | +4.6 |  |
 | 12-22 | Tue 6:00 PM | Western Carolina | Wofford | +3.0 | -1.5 | +1.5 | +4.5 |  |
 | 12-22 | Tue 6:00 PM | Indiana State | Kansas | +34.7 | +30.5 | +30.5 | +4.2 |  |
-| 12-21 | Mon 8:00 PM | Prairie View A&M | Texas | +35.7 | +39.5 | +39.5 | -3.8 |  |
 | 12-21 | Mon 7:00 PM | Duke | Texas Tech (N) | +0.3 | -3.5 | -1.5 | +3.8 |  |
 | 12-22 | Tue 8:30 PM | Creighton | Xavier | -0.3 | +3.5 | +3.5 | -3.8 |  |
 | 12-21 | Mon 6:30 PM | George Washington | Utah State (N) | +13.2 | +9.5 | +8.5 | +3.7 |  |
 | 12-22 | Tue 4:00 PM | UC Riverside | UCLA | +33.2 | +29.5 | +29.5 | +3.7 |  |
+| 12-22 | Tue 7:00 PM | South Florida | Charleston | -5.0 | -1.5 | -1.5 | -3.5 |  |
 | 12-22 | Tue 9:00 PM | Southern Utah | Utah | +13.3 | +16.5 | +16.5 | -3.2 |  |
 
 ## Top 25 by rating
