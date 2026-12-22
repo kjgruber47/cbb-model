@@ -295,6 +295,18 @@ same games, and by month: November is where the market is weakest and the model 
   v2 early 51-45, line value +3.06 vs other 339-294, +1.72. Replay this season vs DK open: v2 early 6-3, other
   83-67. Live v1 first 4+ under flag: early 20-13 (+0.42 line value) vs other 273-242 (+0.08); v2 live (from
   Dec 17) early 4-1, other 5-6. Leans the right way for v2 but within noise (215 games ~1 sd); watch only.
+- Star absences (Dec 22; Kyle's player-ratings question, part 2; scripts/stars.py + scripts/star_eval.py, player box
+  2014-26). Star = top player by season-to-date minutes, 4+ games, 28+ mpg, 18%+ of team points. States: new_out
+  (out, played last game), cont_out (out again), returns, normal. Team-view errors (actual - prediction):
+  normal model +0.10 / close +0.02; new_out model -1.56 / close -0.64 (line moves -0.77); cont_out -2.22 / -0.91
+  (2nd-5th game out -2.3 to -3.0 / -1.0 to -1.5); returns -0.97 / -0.63. Bigger with scoring share (cont_out 27%+:
+  model -3.55, close -1.28). The MARKET UNDER-ADJUSTS TOO. Known at bet time: 'star missed last game' (out again
+  67% of the time). Betting against those teams: all shares 52.5% vs close (n 3,576) / 54.7% vs open (1,861);
+  22-27% share 53.2 / 55.3; 27%+ share 58.8% vs close (248-174) / 64.5% vs open (131-72). By season vs close
+  45.6-57.1% (11 of 13 above 50). When v2 is 4+ above the close on such a team, the team went 99-149 (39.9%).
+  Rule-type plays vs ESPN openers (2014-17, 2024-26): our star missed last game 19 plays 7-11, +1.20 vs played
+  255, 176-75, +3.34. Live this season: only 3 rule plays (2-1), our star played last game 50, 34-16, +2.08; no
+  qualifying star 29, 14-15, +1.17. Player box for the current season updates daily on sportsdataverse.
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%
