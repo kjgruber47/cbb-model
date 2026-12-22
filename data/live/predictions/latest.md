@@ -17,12 +17,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-22 | Tue 7:00 PM | Saint Joseph's | Penn State (N) | +3.2 | -1.5 | -1.5 | +4.7 |  |
 | 12-21 | Mon 7:00 PM | Bucknell | Hofstra | +11.1 | +6.5 | +7.5 | +4.6 |  |
 | 12-22 | Tue 4:00 PM | Mississippi Valley State | Ohio State | +32.0 | +36.5 | +35.5 | -4.5 |  |
+| 12-22 | Tue 7:00 PM | Elon | Radford | +2.9 | -1.5 | -1.5 | +4.4 |  |
 | 12-22 | Tue 7:00 PM | Central Michigan | Arkansas | +24.7 | +28.5 | +29.5 | -3.8 |  |
 | 12-21 | Mon 7:00 PM | Duke | Texas Tech (N) | +0.3 | -3.5 | -1.5 | +3.8 |  |
 | 12-22 | Tue 8:30 PM | Creighton | Xavier | -0.3 | +3.5 | +3.5 | -3.8 |  |
 | 12-21 | Mon 6:30 PM | George Washington | Utah State (N) | +13.2 | +9.5 | +8.5 | +3.7 |  |
 | 12-22 | Tue 4:00 PM | UC Riverside | UCLA | +33.2 | +29.5 | +29.5 | +3.7 |  |
-| 12-22 | Tue 7:00 PM | South Florida | Charleston | -5.0 | -1.5 | -1.5 | -3.5 |  |
 
 ## Top 25 by rating
 
