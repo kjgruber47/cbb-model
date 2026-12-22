@@ -10,9 +10,9 @@ The first time the model is N+ pts off DraftKings' then-current line, bet the mo
 
 | Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |
 | --- | --- | --- | --- | --- |
-| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 11 | 4-7 (36.4%) | +0.09 | 50.3% |
+| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 10 | 4-6 (40.0%) | +0.00 | 50.0% |
 |   of which: DraftKings jumped 2+ pts against our side in one step (6 h before the flag) | 3 | 2-1 (66.7%) | +0.67 | 52.2% |
-|   of which: biggest step against was 1 pt (ordinary movement) | 6 | 2-4 (33.3%) | -0.50 | 48.3% |
+|   of which: biggest step against was 1 pt (ordinary movement) | 5 | 2-3 (40.0%) | -0.80 | 47.3% |
 |   of which: no step against | 2 | 0-2 (0.0%) | +1.00 | 53.4% |
 | Rule play involving a NY school (not bettable in NY) | 3 | 3-0 (100.0%) | +1.00 | 53.3% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 4 | 3-1 (75.0%) | +2.25 | 57.5% |
@@ -21,38 +21,38 @@ The first time the model is N+ pts off DraftKings' then-current line, bet the mo
 | Underdog, 4+ pts (first candidate) | 41 | 19-22 (46.3%) | +0.78 | 52.6% |
 | Favorite, 4+ pts | 17 | 6-11 (35.3%) | +0.59 | 52.0% |
 | Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 2 | 0-2 (0.0%) | +1.50 | 55.0% |
-| Rule, 2026-12 | 11 | 4-7 (36.4%) | +0.09 | 50.3% |
+| Rule, 2026-12 | 10 | 4-6 (40.0%) | +0.00 | 50.0% |
 
 Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings line when flagged), at -110. Expected = what the closing line implies.
 
 | Units | Risked | Won | Expected if close is right |
 | --- | --- | --- | --- |
-| Rule plays | 11.5u | -3.9u (-33.6%) | -0.4u (-3.4%) |
+| Rule plays | 10.5u | -2.9u (-27.3%) | -0.4u (-4.0%) |
 | Tracked favorites, same filters | 5u | +1.7u (+33.6%) | +0.5u (+10.0%) |
 
 ### Nov 6 - Dec 11 (the games the rule was found on: in-sample)
 
 | Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |
 | --- | --- | --- | --- | --- |
-| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 76 | 47-29 (61.8%) | +1.82 | 56.0% |
-|   of which: DraftKings jumped 2+ pts against our side in one step (6 h before the flag) | 10 | 5-5 (50.0%) | +1.00 | 53.3% |
-|   of which: biggest step against was 1 pt (ordinary movement) | 25 | 18-7 (72.0%) | +1.12 | 53.7% |
-|   of which: no step against | 41 | 24-17 (58.5%) | +2.44 | 58.0% |
+| **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 76 | 47-29 (61.8%) | +1.80 | 56.0% |
+|   of which: DraftKings jumped 2+ pts against our side in one step (6 h before the flag) | 11 | 6-5 (54.5%) | +1.18 | 53.9% |
+|   of which: biggest step against was 1 pt (ordinary movement) | 24 | 17-7 (70.8%) | +1.04 | 53.5% |
+|   of which: no step against | 41 | 24-17 (58.5%) | +2.41 | 58.0% |
 | Rule play involving a NY school (not bettable in NY) | 8 | 6-2 (75.0%) | +1.88 | 56.2% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 33 | 15-18 (45.5%) | -0.15 | 49.5% |
 | Underdog, 5+ pts, a team with under 4 games | 62 | 30-32 (48.4%) | +0.90 | 53.0% |
-| All 4+ flags | 364 | 190-174 (52.2%) | +0.76 | 52.5% |
-| Underdog, 4+ pts (first candidate) | 237 | 128-109 (54.0%) | +1.07 | 53.5% |
+| All 4+ flags | 365 | 190-175 (52.1%) | +0.76 | 52.5% |
+| Underdog, 4+ pts (first candidate) | 238 | 128-110 (53.8%) | +1.07 | 53.5% |
 | Favorite, 4+ pts | 127 | 62-65 (48.8%) | +0.18 | 50.6% |
 | Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 7 | 2-5 (28.6%) | +0.43 | 51.4% |
-| Rule, 2026-11 | 53 | 29-24 (54.7%) | +1.94 | 56.4% |
+| Rule, 2026-11 | 53 | 29-24 (54.7%) | +1.92 | 56.4% |
 | Rule, 2026-12 | 23 | 18-5 (78.3%) | +1.52 | 55.1% |
 
 Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings line when flagged), at -110. Expected = what the closing line implies.
 
 | Units | Risked | Won | Expected if close is right |
 | --- | --- | --- | --- |
-| Rule plays | 92.5u | +14.4u (+15.6%) | +7.2u (+7.8%) |
+| Rule plays | 92.5u | +14.4u (+15.6%) | +7.1u (+7.7%) |
 | Tracked favorites, same filters | 35u | -4.5u (-12.7%) | -1.9u (-5.5%) |
 
 
