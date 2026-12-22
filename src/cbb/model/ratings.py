@@ -73,6 +73,12 @@ class Params:
     # Garbage-time cut (Dec 21): games carry pre_* stats (cbb.build.garbage) counted up to the play
     # where the game was decided; the fit uses pre + garbage_w * (full - pre). None = off.
     garbage_w: float | None = None
+    # Shot-zone luck (Dec 21): like luck_3p for two-point shots at the rim (layup/dunk/tip) and from
+    # mid-range (other twos), from play-by-play counts (cbb.build.zones: {side}_rimm/rima/midm/mida).
+    luck_rim: float = 0.0
+    luck_mid: float = 0.0
+    luck_shrink_rim: float = 250.0
+    luck_shrink_mid: float = 250.0
 
 
 def drift_terms(games: pd.DataFrame, p: Params) -> tuple[np.ndarray, np.ndarray]:
@@ -165,6 +171,12 @@ def luck_adjust(games: pd.DataFrame, side: str, idx, n: int, p: "Params") -> np.
         r3 = _rates(games, "fg3m", "fg3a", n, hi, ai, p.luck_shrink_3, side)
         luck = games[f"{side}_fg3m"].to_numpy() - r3[idx] * games[f"{side}_fg3a"].to_numpy()
         adj -= p.luck_3p * 3 * luck
+    for share, made, att, shrink in ((p.luck_rim, "rimm", "rima", p.luck_shrink_rim),
+                                     (p.luck_mid, "midm", "mida", p.luck_shrink_mid)):
+        if share and f"home_{att}" in games:
+            r = _rates(games, made, att, n, hi, ai, shrink, side)
+            luck = games[f"{side}_{made}"].to_numpy() - r[idx] * games[f"{side}_{att}"].to_numpy()
+            adj -= share * 2 * luck
     if p.luck_ft:
         rf = _rates(games, "ftm", "fta", n, hi, ai, p.luck_shrink_ft, side)
         luck = games[f"{side}_ftm"].to_numpy() - rf[idx] * games[f"{side}_fta"].to_numpy()
@@ -221,7 +233,7 @@ def fit(games: pd.DataFrame, teams: np.ndarray, prior: Prior, p: Params,
     t_adj, e_adj = drift_terms(games, p)
     home_pts = games.home_pts.to_numpy().astype(float)
     away_pts = games.away_pts.to_numpy().astype(float)
-    if (p.luck_3p or p.luck_ft) and "home_fg3a" in games:
+    if (p.luck_3p or p.luck_ft or p.luck_rim or p.luck_mid) and "home_fg3a" in games:
         home_pts = home_pts + luck_adjust(games, "home", hi, n, p)
         away_pts = away_pts + luck_adjust(games, "away", ai, n, p)
     ppp_h = 100 * home_pts / poss - e_adj

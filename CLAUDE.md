@@ -269,7 +269,18 @@ same games, and by month: November is where the market is weakest and the model 
   totals worse every way. k5 w0.5 tested once on 2020-26: spread gap 0.129 -> 0.128, Nov 0.280 -> 0.274,
   totals 0.197 -> 0.212; rule plays vs ESPN openers 2024-26 91, 56-35, +1.63 -> 65, 41-24, +1.77. A wash:
   blowout minutes carry real information for this model. No shadow model.
-- Queued from Haslametrics' team sheet (Dec 21): (1) garbage-time cut: done, see above; (2) shot-location luck by zone (rim /
+- Shot-zone luck (Dec 21): `cbb.build.zones` -> data/processed/zones.csv.gz ({side}_rimm/rima/midm/mida per game
+  from play-by-play; rim = layup/dunk/tip, mid = other twos; 2PA match the box 92%, ESPN's labels shift
+  toward 'rim' in 2025-26+ but luck is measured within a season). Params.luck_rim / luck_mid (+ shrink 250),
+  same method as luck_3p (makes vs own shrunk season rate, 2 pts each); backtest --luck-rim/--luck-mid.
+  Train 2012-19 on v2 spread settings (v2 gap 0.005): rim 0.5 0.050 (much worse: finishing at the rim is
+  skill), rim+mid 0.059, mid 0.75 0.017, mid 0.5 0.006, mid 0.25 0.002 (best), mid 0.5 shrink 600 0.008.
+  mid 0.25 tested once on 2020-26: spread gap 0.129 -> 0.123 (paired change -0.006 pts/game, 95% CI -0.009
+  to -0.003; better in 6 of 7 seasons, 2024 tied), Nov 0.280 -> 0.272, totals 0.197 -> 0.195; rule plays vs
+  ESPN openers 2024-26 91, 56-35, +1.63 -> 115, 69-46, +1.45; tracker openers 227, +1.02 -> 251, +1.06.
+  Real but small (v2's 3P luck was ~0.044). Not live: a candidate to fold into v2 if/when v2 is promoted
+  (live use needs the current season's play-by-play file daily; check sportsdataverse's update cadence).
+- Queued from Haslametrics' team sheet (Dec 21): (1) garbage-time cut: done, see above; (2) shot-location luck: done, see above; was: (rim /
   mid / three; mix is skill, make % mostly luck), extending v2's luck_3p. Play-by-play: same sportsdataverse
   releases (espn_mens_college_basketball_pbp, play_by_play_YYYY.parquet; download checked). Not worth it from
   that sheet: away-from-home split (= team home court, rejected Dec 13), momentum, points off steals /

@@ -175,6 +175,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--luck-shrink-3", type=float)
     ap.add_argument("--garbage-k", type=float, help="garbage-time cut file (data/processed/garbage_k{K}.csv.gz)")
     ap.add_argument("--garbage-w", type=float, help="weight on post-cut play (0 = cut it all)")
+    ap.add_argument("--luck-rim", type=float)
+    ap.add_argument("--luck-mid", type=float)
+    ap.add_argument("--luck-shrink-zone", type=float, help="shrink (attempts) for rim and mid rates")
     ap.add_argument("--tag", default="baseline")
     args = ap.parse_args(argv)
 
@@ -190,6 +193,8 @@ def main(argv: list[str] | None = None) -> int:
         "season_drift": None if args.season_drift is None else args.season_drift == "on",
         "luck_3p": args.luck_3p, "luck_ft": args.luck_ft, "rest_b2b": args.rest_b2b,
         "luck_shrink_3": args.luck_shrink_3, "garbage_w": args.garbage_w,
+        "luck_rim": args.luck_rim, "luck_mid": args.luck_mid,
+        "luck_shrink_rim": args.luck_shrink_zone, "luck_shrink_mid": args.luck_shrink_zone,
     }.items() if v is not None}
     if args.nc_home:
         slope, intercept = (float(v) for v in args.nc_home.split(","))
@@ -202,6 +207,12 @@ def main(argv: list[str] | None = None) -> int:
         gb = pd.read_csv(PROCESSED / f"garbage_k{args.garbage_k:g}.csv.gz").drop(columns="season")
         games = games.merge(gb, on="game_id", how="left")
         print(f"garbage k={args.garbage_k:g}: {games.cut_min.notna().sum()} decided games")
+    if p.luck_rim or p.luck_mid:
+        z = pd.read_csv(PROCESSED / "zones.csv.gz")
+        games = games.merge(z, on="game_id", how="left")
+        zc = [c for c in z.columns if c != "game_id"]
+        print(f"zones: {games[zc[0]].notna().sum()} games with play-by-play")
+        games[zc] = games[zc].fillna(0)
     roster = pd.read_csv(PROCESSED / "preseason_features.csv.gz") if args.prior == "roster" else None
     preds = run(games, parse_seasons(args.seasons), p, roster=roster)
     d = attach(preds, games)
