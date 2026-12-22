@@ -35,8 +35,8 @@ Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings l
 | Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |
 | --- | --- | --- | --- | --- |
 | **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 76 | 47-29 (61.8%) | +1.82 | 56.0% |
-|   of which: DraftKings jumped 2+ pts against our side in one step (6 h before the flag) | 10 | 5-5 (50.0%) | +1.30 | 54.3% |
-|   of which: biggest step against was 1 pt (ordinary movement) | 24 | 17-7 (70.8%) | +1.04 | 53.5% |
+|   of which: DraftKings jumped 2+ pts against our side in one step (6 h before the flag) | 9 | 4-5 (44.4%) | +1.11 | 53.7% |
+|   of which: biggest step against was 1 pt (ordinary movement) | 25 | 18-7 (72.0%) | +1.12 | 53.7% |
 |   of which: no step against | 42 | 25-17 (59.5%) | +2.38 | 57.9% |
 | Rule play involving a NY school (not bettable in NY) | 8 | 6-2 (75.0%) | +1.88 | 56.2% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 33 | 15-18 (45.5%) | -0.15 | 49.5% |

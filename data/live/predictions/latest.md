@@ -13,7 +13,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-22 | Tue 6:00 PM | Bethune-Cookman | Florida State | +17.1 | +22.5 | +22.5 | -5.4 |  |
 | 12-22 | Tue 11:59 PM | Alabama State | Hawai'i | +17.6 | +22.5 | +20.5 | -4.9 |  |
 | 12-22 | Tue 7:00 PM | Saint Joseph's | Penn State (N) | +3.2 | -1.5 | -1.5 | +4.7 |  |
-| 12-22 | Tue 4:00 PM | Mississippi Valley State | Ohio State | +32.0 | +36.5 | +35.5 | -4.5 |  |
 | 12-22 | Tue 6:00 PM | Norfolk State | Drexel | +12.0 | +7.5 | +8.5 | +4.5 |  |
 | 12-22 | Tue 7:00 PM | Elon | Radford | +2.9 | -1.5 | -1.5 | +4.4 |  |
 | 12-22 | Tue 7:00 PM | Temple | Princeton | +2.8 | -1.5 | +1.5 | +4.3 |  |
@@ -22,6 +21,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-22 | Tue 7:00 PM | Central Michigan | Arkansas | +24.7 | +28.5 | +29.5 | -3.8 |  |
 | 12-22 | Tue 4:00 PM | UC Riverside | UCLA | +33.2 | +29.5 | +29.5 | +3.7 |  |
 | 12-22 | Tue 7:00 PM | South Florida | Charleston | -5.0 | -1.5 | -1.5 | -3.5 |  |
+| 12-22 | Tue 4:00 PM | Mississippi Valley State | Ohio State | +32.0 | +35.5 | +35.5 | -3.5 |  |
 | 12-22 | Tue 8:00 PM | Canisius | DePaul | +33.2 | +36.5 | +34.5 | -3.3 |  |
 
 ## Top 25 by rating
