@@ -1,6 +1,6 @@
 game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_missed,theirs_out,edge_theirs_in,edge_theirs_out,theirs_missed,box_through
 401926775,Western Michigan,USC,0.57,1.29,,,,0,"Rodney Rice (34 mpg, missed 1)",0.70,2.60,1,2026-12-21
-401920127,UNLV,Cal Poly,0.56,-0.56,"Tyrin Jones (32 mpg, missed 1), Sebastian Mack (27 mpg, missed 1)",0.75,-1.43,1,,,,0,2026-12-21
+401920127,UNLV,Cal Poly,1.56,0.44,"Tyrin Jones (32 mpg, missed 1), Sebastian Mack (27 mpg, missed 1)",1.75,-0.43,1,,,,0,2026-12-21
 401911529,UC Davis,Seattle U,2.55,1.98,,,,0,"Junseok Yeo (24 mpg, missed 4)",2.43,1.36,4,2026-12-21
 401925666,Alabama State,Hawai'i,4.92,3.90,"Paul McMillan IV (31 mpg, missed 1)",4.21,3.25,1,,,,0,2026-12-21
 401911387,Charleston Southern,IU Indianapolis,2.45,2.30,"Lase Olalere (24 mpg, missed 3), Alex Harper (20 mpg, missed 1)",2.86,2.09,3,,,,0,2026-12-21
