@@ -1,0 +1,28 @@
+game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_missed,theirs_out,edge_theirs_in,edge_theirs_out,theirs_missed,box_through
+401926775,USC,Western Michigan,0.43,-0.29,"Rodney Rice (34 mpg, missed 1)",0.30,-1.60,1,,,,0,2026-12-21
+401920127,UNLV,Cal Poly,0.56,-0.56,"Tyrin Jones (32 mpg, missed 1), Sebastian Mack (27 mpg, missed 1)",0.75,-1.43,1,,,,0,2026-12-21
+401911529,UC Davis,Seattle U,1.55,0.98,,,,0,"Junseok Yeo (24 mpg, missed 4)",1.43,0.36,4,2026-12-21
+401925666,Alabama State,Hawai'i,4.92,3.90,"Paul McMillan IV (31 mpg, missed 1)",4.21,3.25,1,,,,0,2026-12-21
+401911387,Charleston Southern,IU Indianapolis,2.45,2.30,"Lase Olalere (24 mpg, missed 3), Alex Harper (20 mpg, missed 1)",2.86,2.09,3,,,,0,2026-12-21
+401918965,Alabama A&M,NC State,2.57,0.78,"Sami Pissis (31 mpg, missed 1), Bilal Abdur-Rahman (22 mpg, missed 3)",2.09,-0.95,3,,,,0,2026-12-21
+401921103,Rice,Texas Southern,3.13,2.64,"Jacob Dar (28 mpg, missed 3)",3.75,2.79,3,,,,0,2026-12-21
+401918082,Colgate,Clemson,1.80,1.30,"Andrew Alekseyenko (29 mpg, missed 3)",2.58,1.45,3,,,,0,2026-12-21
+401926139,UCLA,UC Riverside,4.74,3.55,"Trent Perry (28 mpg, missed 1)",3.87,2.68,1,,,,0,2026-12-21
+401929376,Southern Miss,Ole Miss,0.22,-1.22,"Isaac Taveras (26 mpg, missed 2)",0.06,-1.86,2,,,,0,2026-12-21
+401925844,Maryland Eastern Shore,Liberty,6.39,5.75,"Bobby Gardner (31 mpg, missed 1)",7.17,5.06,1,,,,0,2026-12-21
+401909724,Binghamton,Syracuse,0.42,0.48,,,,0,"Gavin Doty (27 mpg, missed 5), Aiden Tobiason (20 mpg, missed 2)",0.91,-0.43,5,2026-12-21
+401909794,Kansas,Indiana State,2.00,3.63,,,,0,"Karmani Gregory (33 mpg, missed 2)",2.23,4.05,2,2026-12-21
+401925903,Drexel,Norfolk State,5.56,6.35,,,,0,"Jordan Skyers (31 mpg, missed 1), Keon Mitchell (21 mpg, missed 6)",5.70,7.85,6,2026-12-21
+401919814,Long Island University,San Diego State,2.12,2.23,"Daquan Davis (32 mpg, missed 1)",3.53,2.72,1,,,,0,2026-12-21
+401921147,Radford,Elon,1.26,1.17,"Frederik Erichsen (26 mpg, missed 3)",2.32,1.18,3,,,,0,2026-12-21
+401920208,VCU,Morgan State,0.03,-0.58,,,,0,"John Awoke (22 mpg, missed 4)",-0.64,-1.50,4,2026-12-21
+401920082,Bryant,George Mason,0.63,0.94,,,,0,"Emmanuel Kanga (22 mpg, missed 3)",-0.14,0.65,3,2026-12-21
+401911063,Central Michigan,Arkansas,2.77,2.16,"Conrad Luczynski (20 mpg, missed 4)",2.94,1.88,4,,,,0,2026-12-21
+401911478,UC San Diego,San José State,2.90,1.28,"Rahmir Barno (28 mpg, missed 4), Treysen Eaglestaff (25 mpg, missed 2), Tom Beattie (22 mpg, missed 2)",3.04,0.29,4,,,,0,2026-12-21
+401920854,Stanford,St. Thomas,0.32,-0.17,"Austin Maurer (23 mpg, missed 2)",0.69,-0.25,2,,,,0,2026-12-21
+401920574,Creighton,Xavier,4.83,3.61,"BJ Davis (28 mpg, missed 1)",5.31,2.62,1,,,,0,2026-12-21
+401906813,Oklahoma,SMU,0.87,-0.04,"Xzayvier Brown (32 mpg, missed 1)",0.59,-1.04,1,,,,0,2026-12-21
+401922520,Evansville,Valparaiso,2.63,2.96,"Max Langenfeld (29 mpg, missed 1)",3.85,4.67,1,,,,0,2026-12-21
+401921745,BYU,La Salle,0.54,0.16,"Collin Chandler (28 mpg, missed 4)",1.83,0.65,4,,,,0,2026-12-21
+401917589,Santa Clara,Oregon State,1.65,0.74,"Sash Gavalyugov (27 mpg, missed 6)",1.70,0.82,6,,,,0,2026-12-21
+401921738,Idaho,Arizona State,4.14,3.43,"Kase Wynott (32 mpg, missed 1)",4.25,2.44,1,,,,0,2026-12-21
