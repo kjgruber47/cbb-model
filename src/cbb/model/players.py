@@ -8,6 +8,8 @@ with only what is known before the game (who missed recent games), 0.098 -> 0.09
 
   scenarios(pg, prev, team_id, outs=None) -> margin adjustments for a team's next game:
        'expected' (known absences, scaled), 'in' (everyone back) and 'out' (recent absentees sit again)
+  edges(out, pg, prev_tot)                -> per priced game: the model's edge with each side's missing regulars in / out
+  refresh(out, season)                    -> the live job: writes data/live/player_edges.csv (display only)
   season_ratings(pg, prev, team_net)      -> every player, comparable across teams (team net split by value)
 
 pg / prev = player-game rows of the season / the one before (see load()). Study: scripts/player_values/.
@@ -19,7 +21,7 @@ import json
 import numpy as np
 import pandas as pd
 
-from cbb.paths import RAW, ROOT
+from cbb.paths import EXTERNAL, LIVE, RAW, ROOT
 
 STATS = ["pts", "fgm", "fga", "fg3m", "fg3a", "ftm", "fta", "oreb", "dreb", "ast", "stl", "blk", "tov", "pf"]
 RAW_NAMES = {"minutes": "min", "points": "pts", "field_goals_made": "fgm", "field_goals_attempted": "fga",
@@ -96,6 +98,69 @@ def scenarios(s: pd.DataFrame, min_mpg: float = 20.0, max_missed: int = 9) -> di
         return {"expected": exp, "in": exp, "out": exp, "who": []}
     return {"expected": exp, "in": _adj(s, back), "out": _adj(s, sit),
             "who": s[reg][["athlete_id", "name", "typ", "missed", "value"]].to_dict("records")}
+
+
+# How often a 20+ mpg regular plays the next game after missing this many in a row (stable 2012-19 vs 2020-26).
+BACK = {1: "about 1 in 2", 2: "about 1 in 3", 3: "about 1 in 4", 4: "about 1 in 7", 5: "about 1 in 7"}   # 6-9: ~9%
+MIN_SWING = 0.75           # points between 'in' and 'out' worth showing
+
+
+def prev_totals(season: int) -> pd.DataFrame:
+    """Season totals per player: the small committed file if there (the live job), else the raw player box."""
+    f = EXTERNAL / f"player_totals_{season}.csv.gz"
+    return pd.read_csv(f).set_index("athlete_id") if f.exists() else totals(load(season))
+
+
+def _who(s: dict) -> str:
+    """'BJ Davis (34 mpg, missed 1)', biggest swing first."""
+    w = sorted(s["who"], key=lambda x: -x["typ"])
+    return ", ".join(f"{x['name']} ({x['typ'] * 200:.0f} mpg, missed {int(x['missed'])})" for x in w)
+
+
+def edges(out: pd.DataFrame, pg: pd.DataFrame, prev_tot: pd.DataFrame) -> pd.DataFrame:
+    """For each priced game with a recently missing regular on either side: the model's edge (from the side it is on
+    now) if that team's absentees are back ('in') or sit again ('out'), the other team at its expected lineup.
+    BEFORE each team's next game, so only right for games whose teams' last games are in the player box."""
+    lg, by, memo = league_rate(pg), {t: g for t, g in pg.groupby("team_id")}, {}
+
+    def sc(t):
+        if t not in memo:
+            memo[t] = scenarios(team_state(by[t], prev_tot, lg)) if t in by else {"expected": 0., "in": 0., "out": 0., "who": []}
+        return memo[t]
+
+    rows = []
+    for r in out.dropna(subset=["pred_margin", "market_margin"]).itertuples():
+        e = r.pred_margin - r.market_margin
+        side = 1.0 if e >= 0 else -1.0
+        ours, theirs = (r.home_id, r.away_id) if side > 0 else (r.away_id, r.home_id)
+        u, t = sc(int(ours)), sc(int(theirs))
+        show_u, show_t = abs(u["in"] - u["out"]) >= MIN_SWING, abs(t["in"] - t["out"]) >= MIN_SWING
+        if not (show_u or show_t):
+            continue
+        e = abs(e)
+        rows.append({"game_id": r.game_id, "team": r.home if side > 0 else r.away, "opp": r.away if side > 0 else r.home,
+                     "edge": e, "edge_expected": e + u["expected"] - t["expected"],
+                     "ours_out": _who(u) if show_u else "", "edge_ours_in": e + u["in"] - t["expected"] if show_u else np.nan,
+                     "edge_ours_out": e + u["out"] - t["expected"] if show_u else np.nan,
+                     "ours_missed": max((int(w["missed"]) for w in u["who"]), default=0) if show_u else 0,
+                     "theirs_out": _who(t) if show_t else "", "edge_theirs_in": e + u["expected"] - t["in"] if show_t else np.nan,
+                     "edge_theirs_out": e + u["expected"] - t["out"] if show_t else np.nan,
+                     "theirs_missed": max((int(w["missed"]) for w in t["who"]), default=0) if show_t else 0,
+                     "box_through": pg.game_date.max()})
+    return pd.DataFrame(rows, columns=EDGE_COLS)
+
+
+EDGE_COLS = ["game_id", "team", "opp", "edge", "edge_expected", "ours_out", "edge_ours_in", "edge_ours_out", "ours_missed",
+             "theirs_out", "edge_theirs_in", "edge_theirs_out", "theirs_missed", "box_through"]
+
+
+def refresh(out: pd.DataFrame, season: int) -> str:
+    """Write data/live/player_edges.csv for the play list, alerts and dashboard. Uses the player box that
+    cbb.model.stars.refresh downloads."""
+    pg = load(season)
+    e = edges(out, pg, prev_totals(season - 1))
+    e.to_csv(LIVE / "player_edges.csv", index=False, float_format="%.2f")
+    return f"player edges: {len(e)} games with a missing regular worth {MIN_SWING:g}+ pts (box through {pg.game_date.max()})"
 
 
 def season_ratings(pg: pd.DataFrame, prev_tot: pd.DataFrame, net40: pd.Series) -> pd.DataFrame:

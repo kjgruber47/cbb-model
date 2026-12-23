@@ -267,6 +267,42 @@ def add_stars(g: pd.DataFrame) -> pd.DataFrame:
     return g
 
 
+def add_players(g: pd.DataFrame) -> pd.DataFrame:
+    """The edge with each side's recently missing regulars in and out (data/live/player_edges.csv, written just
+    before the play list by cbb.model.players.refresh). Display only: rule and stakes don't use it."""
+    cols = ["ours_out", "edge_ours_in", "edge_ours_out", "ours_missed", "theirs_out", "edge_theirs_in", "edge_theirs_out",
+            "theirs_missed"]
+    f = LIVE / "player_edges.csv"
+    try:
+        e = pd.read_csv(f).drop_duplicates("game_id").set_index("game_id")
+        g = g.copy()
+        same = g.game_id.map(e.team) == g.team            # the model still on the side the file was written for
+        for c in cols:
+            g[c] = g.game_id.map(e[c]).where(same)
+    except Exception as x:  # noqa: BLE001  context only: never block a play
+        print(f"player edges not added: {type(x).__name__}: {x}")
+        g = g.assign(**{c: np.nan for c in cols})
+    for c in ("ours_out", "theirs_out"):
+        g[c] = g[c].astype(object).where(g[c].notna(), "")
+    return g
+
+
+def player_note(r) -> str:
+    """'Our side, out last game: BJ Davis (28 mpg, missed 1). Edge 5.3 if back, 2.6 if out.' per side with a missing regular."""
+    from cbb.model.players import BACK
+    notes = []
+    for who, back, sit, missed, label in (
+            (getattr(r, "ours_out", ""), "edge_ours_in", "edge_ours_out", "ours_missed", "Our side"),
+            (getattr(r, "theirs_out", ""), "edge_theirs_in", "edge_theirs_out", "theirs_missed", "Opponent")):
+        if not isinstance(who, str) or not who:
+            continue
+        odds = ""
+        if who.count("missed ") == 1:               # one player: how often he'd be expected back
+            odds = f" Players in his spot return for the next game {BACK.get(int(getattr(r, missed)), 'about 1 in 11')} times."
+        notes.append(f"{label}, out last game: {who}. Edge {getattr(r, back):.1f} if back, {getattr(r, sit):.1f} if out.{odds}")
+    return "\n".join(notes)
+
+
 def jump_note(r) -> str:
     """Warning lines when the play may rest on something the model can't see: a big or late
     DraftKings move (news), or our side's star having missed its last game."""
@@ -326,13 +362,14 @@ def _et(ts) -> str:
 
 
 def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
-    g = add_jumps(best_lines(first_flagged(candidates(out, season, today))), out)
+    g = add_players(add_jumps(best_lines(first_flagged(candidates(out, season, today))), out))
     now = pd.Timestamp.now(tz="UTC")
     cols = ["game_id", "date", "start_et", "team", "opp", "neutral", "spread", "take_down_to", "units",
             "edge", "pred_margin", "market_margin", "others", "min_games", "ny_school", "rule", "near", "tracked_fav",
             "flagged_utc", "flagged_spread", "odds_as_of",
             "ny_book", "ny_spread", "ny_price", "ny_edge", "ny_units", "off_book", "off_spread", "off_price",
-            "jump", "jump_utc", "warn", "star_out", "star_share"]
+            "jump", "jump_utc", "warn", "star_out", "star_share",
+            "ours_out", "edge_ours_in", "edge_ours_out", "theirs_out", "edge_theirs_in", "edge_theirs_out"]
     g = g.sort_values("start_utc")
     g[cols].to_csv(LIVE / "plays.csv", index=False, float_format="%.2f")
 
@@ -376,6 +413,10 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
              "ordinary movement and get no warning.", "",
              "## Current plays", ""]
     lines += table(g[g.rule])
+    pn = [f"- **{r.team}**: " + player_note(r).replace("\n", " ") for r in g[g.rule | g.near].itertuples() if player_note(r)]
+    if pn:
+        lines += ["## Missing regulars: the edge with them in and out", "",
+                  "From box scores (who missed the last game), not news; the rule and stakes don't use it.", "", *pn, ""]
     lines += ["## Close: check other books", "",
               f"DraftKings is {NEAR_PTS:g}-{RULE_PTS:g} pts off the model. A play at 1 unit if another NY book "
               "has the **Need** line or better.", ""]
@@ -563,7 +604,8 @@ def _alert(plays: pd.DataFrame, out: pd.DataFrame) -> None:
             body = (f"{r.units:g}u · take it down to {_spread(r.take_down_to)}\n"
                     f"vs {r.opp} ({site}) · tip {r.start_et} ET\n"
                     f"Model edge {r.edge:.1f} pts at DraftKings {_spread(r.spread)}\n"
-                    + (jump_note(r) + "\n" if jump_note(r) else "") + f"{_books_note(r)}{context(r)}")
+                    + (jump_note(r) + "\n" if jump_note(r) else "") + (player_note(r) + "\n" if player_note(r) else "")
+                    + f"{_books_note(r)}{context(r)}")
             prio = "high"
         else:
             found = not pd.isna(r.ny_edge) and r.ny_edge >= RULE_PTS
@@ -574,7 +616,8 @@ def _alert(plays: pd.DataFrame, out: pd.DataFrame) -> None:
             body = (f"DraftKings {_spread(r.spread)} is {r.edge:.1f} pts off the model.\n"
                     f"1u if another NY book has {_spread(r.take_down_to)} or better.\n"
                     f"vs {r.opp} ({site}) · tip {r.start_et} ET\n"
-                    + (jump_note(r) + "\n" if jump_note(r) else "") + f"{_books_note(r)}{context(r)}")
+                    + (jump_note(r) + "\n" if jump_note(r) else "") + (player_note(r) + "\n" if player_note(r) else "")
+                    + f"{_books_note(r)}{context(r)}")
             prio = "high" if found else "default"
         tags = "basketball,warning" if jump_note(r) else "basketball"
         if ntfy(title, body, priority=prio, tags=tags):

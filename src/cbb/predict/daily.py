@@ -287,6 +287,12 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
         print(refresh_stars(season))
     except Exception as e:  # noqa: BLE001
         print(f"stars skipped: {type(e).__name__}: {e}")
+    try:  # edge with missing regulars in / out (cbb.model.players), display only; never fail the run over it
+        from cbb.model.players import refresh as refresh_player_edges
+        print(refresh_player_edges(out, season))
+    except Exception as e:  # noqa: BLE001
+        (LIVE / "player_edges.csv").unlink(missing_ok=True)      # never show an old one
+        print(f"player edges skipped: {type(e).__name__}: {e}")
     try:  # play list + alerts (cbb.predict.plays); never fail the run over it
         from cbb.predict.plays import write as write_plays
         write_plays(out, season, today)
