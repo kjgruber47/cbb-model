@@ -32,7 +32,7 @@ work (cron, services, secrets); hand it short paste-ready instructions when need
 ## The betting rule (fixed Dec 11; forward test from Dec 12)
 
 First time the model is **5+ points off DraftKings' current line, on the underdog, both teams with 4+
-games played**, no NY schools. Stakes: 1u at 5-6 pts edge, 1.5u at 6-8, 2u at 8+. Bet at the best NY
+games played**, no NY schools. Stakes: a flat 1 unit (since Dec 22; was 1 / 1.5 / 2 by edge). Bet at the best NY
 book (best line = points + cents/20, i.e. a half point = 10 cents). DraftKings triggers plays; other
 books only improve the price (and a 4.5-5 "near" play qualifies if another NY book has the number).
 Favorites are tracked, not played. Don't change the model during the forward test.

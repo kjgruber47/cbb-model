@@ -2,8 +2,7 @@
 
 Rule (fixed Dec 11, 2026; see cbb.evaluate.paper RULE_*): the model is RULE_PTS+ off
 DraftKings' current line, the model's side is the underdog, and both teams have played
-RULE_MIN_GAMES+ games. Stake by the edge at the line actually bet:
-1 unit at 5-6 pts, 1.5 at 6-8, 2 at 8+.
+RULE_MIN_GAMES+ games. Stake: 1 unit on every play (flat since Dec 22, 2026).
 
 Writes every pass:
   data/live/plays.md   current plays (not yet tipped); near plays, where DraftKings is NEAR_PTS
@@ -31,7 +30,9 @@ from cbb.paths import EXTERNAL, LIVE
 RULE_PTS = 5.0
 RULE_MIN_GAMES = 4
 NEAR_PTS = 4.5      # "check other books": DraftKings 4.5-5 off; another book may have the qualifying line
-STAKES = [(8.0, 2.0), (6.0, 1.5), (5.0, 1.0)]   # (edge at least, units)
+# (edge at least, units). Flat 1 unit since Dec 22, 2026 (how Kyle bets). Until then 1 at 5-6, 1.5 at 6-8, 2 at 8+; three
+# seasons of corrected lines gave the tiers no real gain (+2.1% vs +1.8% flat, 140 plays; only 7 at 8+).
+STAKES = [(5.0, 1.0)]
 
 
 def stake(edge: float) -> float:
@@ -399,12 +400,12 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
     lines = [f"# Plays (updated {_et(now)} ET)", "",
              "Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog, both teams "
              "4+ games played. Bet at your best available NY book. **Take it down to**: the worst spread "
-             "still worth betting (model edge stays 5+). Units by the edge at the line you get: "
-             "1 at 5-6 pts, 1.5 at 6-8, 2 at 8+. Most plays appear 6 pm - midnight ET; the edge fades "
+             "still worth betting (model edge stays 5+). Every play is 1 unit. "
+             "Most plays appear 6 pm - midnight ET; the edge fades "
              "fast (about half the line value is gone 12 hours later), so bet soon after the alert. "
              "**Since open**: plays at DraftKings' opener have done best so far (+2.5 pts line value vs "
              "+1.1 once the line moved against the model), as have flags 18+ h before tip; in-sample and "
-             "not yet separate from edge size, so stakes don't change. **⚠ jumped**: DraftKings moved 2+ pts "
+             "not yet separate from edge size. **⚠ jumped**: DraftKings moved 2+ pts "
              "against this side in one step in the 6 h before the flag, usually news (injury, suspension) "
              "the model can't see. **⚠ star out last game**: our side's top player (28+ mpg, 18%+ of its points) "
              "missed its last game; the model doesn't know (2014-26: such teams covered 47.5% vs the close). "

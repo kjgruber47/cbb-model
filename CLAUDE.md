@@ -199,7 +199,9 @@ same games, and by month: November is where the market is weakest and the model 
   2024-26 vs ESPN openers: 62, 36-26, +1.05 (74, 44-30, +1.52 before home/away swaps were removed, Dec 22). Underdog-only is this season's evidence: favorite
   5+ flags lost live (16-22, -0.21) but were positive in 2020-26 (+1.1 to +1.3); tracked too.
   Line value per bet has sd ~2 pts, so ~50 forward bets separate this from break-even.
-- Staking (Dec 11): 1u at 5-6 pts, 1.5u at 6-8, 2u at 8+. A Kelly sizer fit on 2024-26 did worse
+- Staking: FLAT 1 unit since Dec 22 (`plays.STAKES`; Kyle was already betting 1u on nearly everything). Three corrected seasons:
+  flat +1.8%, old tiers about +2.1% (140 plays, 7 at 8+), i.e. no real difference. Alerts still show the edge. Before (Dec 11): 1u at
+  5-6 pts, 1.5u at 6-8, 2u at 8+. A Kelly sizer fit on 2024-26 did worse
   live (it backed favorites, which flipped this season). Timing: plays mostly appear 6 pm -
   midnight ET; line value left if bet 0/1/3/6/12 h after the flag: +1.8/+1.5/+1.3/+1.1/+0.8.
 - Improvement checks (Dec 12, live Nov 6 - Dec 11 unless noted):

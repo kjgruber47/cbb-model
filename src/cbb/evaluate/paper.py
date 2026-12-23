@@ -457,8 +457,8 @@ def flagged_report(b4: pd.DataFrame, b5: pd.DataFrame, b45: pd.DataFrame | None 
         pay = np.where(x.won == 1, 0.909, np.where(x.won == -1, -1.0, 0.0))
         won, ev = float((u * pay).sum()), float((u * (x.implied * 1.909 - 1)).sum())
         return f"| {label} | {u.sum():g}u | {won:+.1f}u ({100 * won / u.sum():+.1f}%) | {ev:+.1f}u ({100 * ev / u.sum():+.1f}%) |"
-    staking = ["", "Stakes: 1 unit at 5-6 pts of edge, 1.5 at 6-8, 2 at 8+ (edge at the DraftKings line "
-               "when flagged), at -110. Expected = what the closing line implies.", "",
+    staking = ["", "Stakes: a flat 1 unit on every play, at the DraftKings line when flagged, at -110. (Until Dec 22 this table used "
+               "1.5 units at 6-8 pts of edge and 2 at 8+.) Expected = what the closing line implies.", "",
                "| Units | Risked | Won | Expected if close is right |", "| --- | --- | --- | --- |",
                units("Rule plays", rule), units("Tracked favorites, same filters", b5[~b5.on_dog & seasoned & ~is_ny])]
     out = ["| Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |",
