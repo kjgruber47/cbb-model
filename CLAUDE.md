@@ -87,6 +87,10 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   plan.csv at 11:00/17:00/21:00 ET (458 snapshots, 4,580 credits). For December only the live reserve is 200 (else 3,000) and
   the history floor 1,500 (else 5,000), both date-switched in code. Fixed the same day: the reserve check read last month's
   credit count, so a pull it had stopped would have stayed off after the reset (`odds_api._previous_remaining`).
+  Credits reset on the 1st of every month whatever the billing day (Kyle is billed ~the 17th; the-odds-api.com FAQ, checked Dec 23).
+  Dec 23: under the reserve, each pass now re-checks the count with the free /sports call (`_free_check`), in case the reset runs late.
+  Plans checked Dec 23: stay on $30. January's 20,000 covers live (~3,400), evening pulls (~2,200) and 2021-22 + 2022-23 at 3 lines a
+  day (~8,800); $59/100K only makes sense for one month of 30-minute history (~57,000 a season); $119/5M is for constant polling.
   Kyle's to-do checklist (Claude Sheet, Dec 18): https://claude.ai/artifact/QEdYEwW1c5NNuLNeZBsMtw
   (keep it in step when queued items are done or added).
 - News warning, narrowed Dec 19 (Kyle: 1 pt was too drastic; the warning is for a lot of movement at

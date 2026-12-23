@@ -181,6 +181,16 @@ def _previous_remaining(now: dt.datetime) -> int | None:
     return None
 
 
+def _free_check(key: str, requests) -> int | None:
+    """Credits left right now, from the /sports list (free). Used only when the last count was under the reserve, so a
+    reset that comes late on the 1st, or a plan change, can't leave the pulls switched off for the month."""
+    try:
+        r = requests.get("https://api.the-odds-api.com/v4/sports/", params={"apiKey": key}, timeout=30)
+        return int(float(r.headers["x-requests-remaining"])) if r.status_code == 200 else None
+    except (requests.RequestException, KeyError, ValueError):     # never print the error: its URL has the key
+        return None
+
+
 def main(argv: list[str] | None = None) -> int:
     import argparse
     import requests
@@ -199,8 +209,10 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     left = _previous_remaining(now)
     if left is not None and left < reserve(now):
-        print(f"odds api: {left} credits left (< {reserve(now)} reserve), skipped")
-        return 0
+        left = _free_check(key, requests) or left      # the count may have been reset (or topped up) since
+        if left < reserve(now):
+            print(f"odds api: {left} credits left (< {reserve(now)} reserve), skipped")
+            return 0
     slate_f = LIVE / "slate_latest.csv"
     slate = pd.read_csv(slate_f, dtype={"game_id": str}) if slate_f.exists() else pd.DataFrame()
     if len(slate):
