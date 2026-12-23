@@ -15,12 +15,12 @@ The first time the model is N+ pts off DraftKings' then-current line, bet the mo
 |   of which: biggest step against was 1 pt (ordinary movement) | 6 | 2-4 (33.3%) | -0.50 | 48.3% |
 |   of which: no step against | 2 | 0-2 (0.0%) | +1.00 | 53.4% |
 |   of which: our side's star missed its last game | 2 | 1-1 (50.0%) | +0.00 | 50.0% |
-| Rule play involving a NY school (not bettable in NY) | 3 | 3-0 (100.0%) | +1.00 | 53.3% |
+| Rule play involving a NY school (not bettable in NY) | 4 | 3-1 (75.0%) | +1.50 | 55.0% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 6 | 3-3 (50.0%) | +1.33 | 54.4% |
 | Underdog, 5+ pts, a team with under 4 games | 0 | - | - | - |
-| All 4+ flags | 64 | 25-39 (39.1%) | +0.70 | 52.4% |
-| Underdog, 4+ pts (first candidate) | 44 | 20-24 (45.5%) | +0.82 | 52.7% |
-| Favorite, 4+ pts | 20 | 5-15 (25.0%) | +0.45 | 51.5% |
+| All 4+ flags | 66 | 26-40 (39.4%) | +0.73 | 52.4% |
+| Underdog, 4+ pts (first candidate) | 45 | 20-25 (44.4%) | +0.87 | 52.9% |
+| Favorite, 4+ pts | 21 | 6-15 (28.6%) | +0.43 | 51.4% |
 | Watch: home underdog, 4.5-5 pts, both teams 4+ games (not played) | 3 | 0-3 (0.0%) | +1.00 | 53.4% |
 | Rule, 2026-12 | 11 | 4-7 (36.4%) | +0.09 | 50.3% |
 

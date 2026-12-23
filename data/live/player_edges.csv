@@ -1,7 +1,7 @@
 game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_missed,theirs_out,edge_theirs_in,edge_theirs_out,theirs_missed,box_through
 401926775,Western Michigan,USC,0.57,1.29,,,,0,"Rodney Rice (34 mpg, missed 1)",0.70,2.60,1,2026-12-21
 401920127,UNLV,Cal Poly,0.56,-0.56,"Tyrin Jones (32 mpg, missed 1), Sebastian Mack (27 mpg, missed 1)",0.75,-1.43,1,,,,0,2026-12-21
-401911529,UC Davis,Seattle U,1.55,0.98,,,,0,"Junseok Yeo (24 mpg, missed 4)",1.43,0.36,4,2026-12-21
+401911529,UC Davis,Seattle U,2.55,1.98,,,,0,"Junseok Yeo (24 mpg, missed 4)",2.43,1.36,4,2026-12-21
 401925666,Alabama State,Hawai'i,4.92,3.90,"Paul McMillan IV (31 mpg, missed 1)",4.21,3.25,1,,,,0,2026-12-21
 401911387,Charleston Southern,IU Indianapolis,2.45,2.30,"Lase Olalere (24 mpg, missed 3), Alex Harper (20 mpg, missed 1)",2.86,2.09,3,,,,0,2026-12-21
 401918965,Alabama A&M,NC State,2.57,0.78,"Sami Pissis (31 mpg, missed 1), Bilal Abdur-Rahman (22 mpg, missed 3)",2.09,-0.95,3,,,,0,2026-12-21
@@ -23,6 +23,6 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401920574,Creighton,Xavier,4.83,3.61,"BJ Davis (28 mpg, missed 1)",5.31,2.62,1,,,,0,2026-12-21
 401906813,Oklahoma,SMU,0.87,-0.04,"Xzayvier Brown (32 mpg, missed 1)",0.59,-1.04,1,,,,0,2026-12-21
 401922520,Evansville,Valparaiso,2.63,2.96,"Max Langenfeld (29 mpg, missed 1)",3.85,4.67,1,,,,0,2026-12-21
-401921745,BYU,La Salle,0.54,0.16,"Collin Chandler (28 mpg, missed 4)",1.83,0.65,4,,,,0,2026-12-21
+401921745,La Salle,BYU,0.46,0.84,,,,0,"Collin Chandler (28 mpg, missed 4)",-0.83,0.35,4,2026-12-21
 401917589,Santa Clara,Oregon State,1.65,0.74,"Sash Gavalyugov (27 mpg, missed 6)",1.70,0.82,6,,,,0,2026-12-21
 401921738,Idaho,Arizona State,4.14,3.43,"Kase Wynott (32 mpg, missed 1)",4.25,2.44,1,,,,0,2026-12-21
