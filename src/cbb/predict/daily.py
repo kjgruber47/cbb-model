@@ -277,6 +277,11 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
         print(refresh_injuries())
     except Exception as e:  # noqa: BLE001
         print(f"injuries skipped: {type(e).__name__}: {e}")
+    try:  # the conferences' official availability reports (cbb.fetch.availability); never fail the run over it
+        from cbb.fetch.availability import refresh as refresh_availability
+        print(refresh_availability())
+    except Exception as e:  # noqa: BLE001
+        print(f"availability skipped: {type(e).__name__}: {e}")
     try:  # star availability from the daily player box (cbb.model.stars); never fail the run over it
         from cbb.model.stars import refresh as refresh_stars
         print(refresh_stars(season))
