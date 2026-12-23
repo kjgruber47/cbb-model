@@ -152,6 +152,10 @@ same games, and by month: November is where the market is weakest and the model 
   by its own home_id; wrong-side rows dropped; opener = first recording). Bracket placeholders
   (TBD, ids -1/-2) are not priced. Until Dec 11, 2026 this caused false 10-20 pt live edges and
   mis-graded results (some losses counted as wins).
+- ESPN gives two DraftKings readings per snapshot ('scoreboard' and 'core'); they differ in ~3% (605 of 18,612). Live lines and
+  alerts use core only; the grader broke the tie at random until Dec 22, so a play could drop in and out between passes (Milwaukee
+  +5.5, Dec 15) and records moved by a game. `dk.orient` now keeps core. After the fix: in-sample rule plays 75, 46-29, +1.75;
+  forward test 11, 4-7, +0.09.
 
 ## Known results and caveats (updated Dec 11, 2026, evening; held-out seasons 2020-26)
 - Roster prior: 0.15 pts/game behind the market line overall, 0.25 in November.

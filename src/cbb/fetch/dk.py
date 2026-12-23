@@ -44,7 +44,14 @@ def orient(o: pd.DataFrame, ref: pd.DataFrame) -> pd.DataFrame:
     pre = o[(o.phase == "current") & (o.snap < o.start)]
     med = o.game_id.map(pre.groupby("game_id").margin.median())
     bad = (med.abs() >= 2) & (o.margin.abs() >= 2) & (np.sign(o.margin) == -np.sign(med))
-    return o[~bad].sort_values("snap")
+    o = o[~bad]
+    # ESPN gives two DraftKings readings per snapshot, 'scoreboard' and 'core', which can differ. Keep core where both have a
+    # number: it is what the live alerts use. (Until Dec 22 the order was left to an unstable sort, so a play could drop in
+    # and out of the grades between passes: Milwaukee +5.5, Dec 15, read as 4.5 or 5.5.)
+    core = o.source.eq("core") if "source" in o else pd.Series(True, index=o.index)
+    o = o.assign(_has=o.margin.notna(), _core=core).sort_values(["snap", "game_id", "phase", "_has", "_core"], kind="stable")
+    twin = o.duplicated(["snap", "game_id", "phase"], keep="last") & o._has
+    return o[~twin].drop(columns=["_has", "_core"])
 
 
 JUMP_PTS = 2.0     # sudden-move warning: one snapshot-to-snapshot move this big against our side
