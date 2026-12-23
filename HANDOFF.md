@@ -55,11 +55,15 @@ Rule plays get rare in conference play (January on).
   court, other models as a filter, player availability, BetOnline as an early-warning signal.
 
 - Dec 21-22: garbage-time cut (no gain), shot-zone luck (small gain, held for v2), star-out warning on plays and
-  a fade watch in the grades, and player values (`cbb.model.players`, not live): knowing who actually plays closes
-  two-thirds of the gap to the closing line; guessing from missed games closes little. Next lever: availability timing.
+  a fade watch in the grades, and player values (`cbb.model.players`): knowing who actually plays closes
+  two-thirds of the gap to the closing line; guessing from missed games closes little.
+- Dec 22: each play's edge with a missing regular back / out again, in alerts, plays.md and dashboard cards (display only).
+  The loop also logs the official availability reports of six conferences (`cbb.fetch.availability`; league games only,
+  resuming Dec 29 - Jan 2). ESPN's college injury list is empty.
 
 ## Open items (see the checklist for the live list)
 
+- Dec 29: check the first live availability reports, then use Out / Available in the in/out edges.
 - Before Jan 1: Kyle's decision on a conference-play rule (option discussed: 5+ on either side).
 - ~Jan 1: book-lag study (how long other books trail DraftKings; needs ~2 weeks of book data).
 - January (new credits): faster evening pulls 4-10 pm ET (~70 credits/day; Kyle sleeps ~10 pm), and

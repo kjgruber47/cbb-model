@@ -35,6 +35,8 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/plays_alerted.csv` | scheduled job: plays already posted to the alert issue | yes |
 | `data/live/predictions_v2/` | scheduled job (`daily.shadow_v2`, Dec 17): shadow model v2's numbers per game (v1's alongside) + append-only log; never alerted | yes |
 | `data/live/predictions_t30/` | scheduled job (`daily.shadow_t30`, Dec 18): 30-day tempo totals per game + append-only log; margins there are v1's; never alerted | yes |
+| `data/live/player_edges.csv` | scheduled job (`cbb.model.players.refresh`, Dec 22): the model's edge with each side's missing regulars in and out | yes |
+| `data/live/availability/`, `injuries*` | scheduled job (`cbb.fetch.availability`, `cbb.fetch.injuries`, Dec 22): conference availability reports, ESPN's injury list | yes |
 | `data/live/flagged.csv` | scheduled job (`plays.write_flagged`): every slate game that qualified as a rule play at ANY point, with flag time, line/edge/units then, alerted, DraftKings now, move since (for the dashboard) | yes |
 | `data/live/books/YYYY-MM.csv`, `books_latest.csv` | scheduled job (`cbb.fetch.odds_api`): every NY book + offshore books from The Odds API, ESPN home view, matched to ESPN game ids | yes |
 | `data/live/oddsapi_status.txt` | The Odds API: last pull, credits left, unmatched games | yes |
@@ -338,11 +340,28 @@ same games, and by month: November is where the market is weakest and the model 
     5.160 -> 5.096 adding returning / incoming / lost rating (t 3.1), 5.064 adding top-5 and depth too (t 3.8; better
     in 5 of 7 seasons). Real but small (1-2%); the current prior already had most of it. Teams with no prior season
     (new_d1) are badly missed in 2021, 2022, 2025: worth a look before next fall.
-  - NOT LIVE. scenarios() gives a game's edge with recent absentees in vs out. Needs last season's player totals in the
-    live job (player box 2026 is ~100 MB; commit a small totals file instead).
+  - LIVE, display only (Dec 22): `players.refresh(out, season)` runs in daily.py after the star refresh and writes
+    data/live/player_edges.csv: per priced game with a missing regular (20+ mpg, missed the last 1-9 games) worth 0.75+
+    pts on either side, the model's edge if he's back / sits again. Shown in alerts and plays.md (`plays.player_note`)
+    and on dashboard cards; plays.csv gets ours_out, edge_ours_in/out, theirs_*. Rule and stakes don't use it. Last
+    season's totals: data/external/player_totals_2026.csv.gz (make the next one with players.totals(load(season))).
   - Lineups: play-by-play has substitutions in 0% of games through 2023-24, 26% in 2024-25, 100% from 2025-26, so
     lineup-based ratings (step 2, EvanMiya style: box value as each player's prior) only have ~1.5 seasons.
   - Star-fade note: 'above 50% in 11 of 13 seasons' vs the close is right, but only 7 of 13 beat the 52.4% break-even.
+- Availability sources (Dec 22; part 3 of the player project):
+  - ESPN's league injury list (`cbb.fetch.injuries` -> injuries_latest.csv, injuries/log_*, injuries_status.txt): answers
+    but holds 0 college players in mid-season. Kept (one call a loop); drop it if still empty in February.
+  - Conference availability reports (`cbb.fetch.availability` -> data/live/availability/): SEC, ACC, Big 12, Big Ten, MAC,
+    American via the public viewer their sites embed (app.hdintelligence.com, two JSON calls, no login; robots.txt is
+    checked every run, 404 = none). Conference games only. First report the night before (Big Ten: morning of), game-day
+    update ~90 min - 2 h before tip. log_YYYY-MM.csv has the time WE first saw each version; archive_ORG_SEASON.csv the
+    vendor's own season archive (no 2025-26 there). ACC/Big Ten/MAC/American resume Dec 29-30, SEC/Big 12 Jan 2. The
+    Mountain West posts its own on themw.com (not read). Never seen live in basketball yet: check parse_current then.
+  - How good (Big Ten, 36 team-games Dec 1-13): final 'Out' 46, played 0; 'Questionable' 14, 6 played; 'Available' 6, 5
+    played. Of 28 absences by 10+ mpg players 22 were listed; of the 13 who had played the game before (invisible to box
+    scores) 8 were.
+  - Reach: only 3 of 74 rule plays (ESPN openers 2024-26) were SEC/ACC/Big 12/Big Ten conference games, so for our plays
+    the box-score in/out numbers matter more. NEXT: use Out / Available from the reports in players.edges.
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%
