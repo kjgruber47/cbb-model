@@ -50929,3 +50929,4 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-23T09:32:28Z,401920578,2026-12-23,2026-12-23T20:00Z,STATUS_SCHEDULED,False,41,UConn Huskies,46,Georgetown Hoyas,0,0,core,100,DraftKings,current,-15.5,148.5,-1420,930,-108.0,-112.0,-109.0,-111.0,CONN -15.5
 2026-12-23T10:32:29Z,401929173,2026-12-23,2026-12-23T20:30Z,STATUS_SCHEDULED,True,68,Boise State Broncos,167,New Mexico Lobos,0,0,scoreboard,100,DraftKings,close,2.5,163.5,124.0,-150.0,-108.0,-112.0,-110.0,-110.0,UNM -2.5
 2026-12-23T10:32:29Z,401929173,2026-12-23,2026-12-23T20:30Z,STATUS_SCHEDULED,True,68,Boise State Broncos,167,New Mexico Lobos,0,0,core,100,DraftKings,current,2.5,163.5,124,-150,-108.0,-112.0,-110.0,-110.0,UNM -2.5
+2026-12-23T11:34:12Z,401920577,2026-12-23,2026-12-24T01:00Z,STATUS_SCHEDULED,False,2550,Seton Hall Pirates,2599,St. John's Red Storm,0,0,scoreboard,100,DraftKings,close,8.5,142.5,271.0,-339.0,-112.0,-108.0,-110.0,-110.0,SJU -8.5
