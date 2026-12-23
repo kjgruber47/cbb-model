@@ -91,6 +91,13 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   Dec 23: under the reserve, each pass now re-checks the count with the free /sports call (`_free_check`), in case the reset runs late.
   Plans checked Dec 23: stay on $30. January's 20,000 covers live (~3,400), evening pulls (~2,200) and 2021-22 + 2022-23 at 3 lines a
   day (~8,800); $59/100K only makes sense for one month of 30-minute history (~57,000 a season); $119/5M is for constant polling.
+  First-half lines / team totals (Kyle asked Dec 23; costs only, nothing pulled): history is per game, 10 credits x market returned x region
+  (`/historical/.../events/{id}/odds`, empty answers free, from May 2023, so 2023-24 on; our stored event_ids work). ~5,790 games a season: one
+  look at 1H spread + 1H total + team totals = ~174,000 a season, ~521,000 for three. So $119/5M for one month is the tier for a full study;
+  $59/100K doesn't cover one season. Live: 3 credits a game (~4,600/month at one look a day). Their docs don't list college basketball for
+  these markets: check coverage on a few dozen games first. 1H scores are free (schedule files' home/away_linescores, 2022-23 on).
+  If books just scale the full-game line, our edge is worth less there (2023-26, 22,925 games): 1H margin = 0.56 x close, sd 9.1 (full 11.2);
+  team points sd 10.0. A true 1-pt spread edge = 53.6% full game, 52.4% 1H, 52.0% team total. Only worth it if those lines are softer.
   Kyle's to-do checklist (Claude Sheet, Dec 18): https://claude.ai/artifact/QEdYEwW1c5NNuLNeZBsMtw
   (keep it in step when queued items are done or added).
 - News warning, narrowed Dec 19 (Kyle: 1 pt was too drastic; the warning is for a lot of movement at
