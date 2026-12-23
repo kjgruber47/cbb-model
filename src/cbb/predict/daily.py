@@ -298,6 +298,11 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
         write_plays(out, season, today)
     except Exception as e:  # noqa: BLE001
         print(f"play list skipped: {e}")
+    try:  # watch-only notification: a 27%+ star missed his last game (cbb.predict.watch); never fail the run over it
+        from cbb.predict.watch import notify as notify_watch
+        print(notify_watch(out, season))
+    except Exception as e:  # noqa: BLE001
+        print(f"star watch skipped: {type(e).__name__}: {e}")
     try:  # shadow model v2: logged only, never alerted; never fail the run over it
         shadow_v2(season, today, prev, d1, teams, start, train, games, out)
     except Exception as e:  # noqa: BLE001

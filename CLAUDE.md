@@ -331,6 +331,9 @@ same games, and by month: November is where the market is weakest and the model 
   Player box lags ~a day (box_through), so a game played last night may not count yet.
   grades.md: rule-play row "our side's star missed its last game", and a WATCH section (paper.star_report,
   STAR_START 2026-12-23): fade the team whose star missed its last game, vs DK open and close, 27%+ stars and all.
+  Watch-only notification (Dec 22, `cbb.predict.watch`, run at the end of the play step in daily.py): one silent (low-priority) ntfy
+  push per game when a 27%+ star missed the last game; waits if the team has played since the last box score. Remembered in
+  data/live/watch_alerted.csv, NOT plays_alerted.csv (dashboard/remind.py reads that one and would nag about unlogged bets).
   Look back this season (before Dec 23): all stars 62 fades 27-35 vs open, 32-30 vs close; 27%+ only 3 (1-2).
 - Player values (Dec 22; Kyle's player-ratings project, step 1; `cbb.model.players` + players.json, study in
   scripts/player_values/): value = points per 40 min on the floor from shrunk per-40 box rates (K 150 min, last
