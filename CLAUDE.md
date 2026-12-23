@@ -362,6 +362,20 @@ same games, and by month: November is where the market is weakest and the model 
     scores) 8 were.
   - Reach: only 3 of 74 rule plays (ESPN openers 2024-26) were SEC/ACC/Big 12/Big Ten conference games, so for our plays
     the box-score in/out numbers matter more. NEXT: use Out / Available from the reports in players.edges.
+- Conference-play rule options (Dec 22; scripts/conference_rule.py + _detail.py; league games Dec 26 - early March, no neutral
+  sites, both teams 4+ games, v1). CORRECTS the Dec 12 note that rule plays drop to ~5-9 a season: that counted openers
+  only. On DraftKings at 4 snapshots a day (2024-25, 2025-26) dog 5+ came up 43 times (~21 a season; only 10 of 43 at the
+  first line), vs ~50 a season non-league. The 30-min loop should see somewhat more.
+  - DraftKings trigger, best NY line, no NY schools: dog 5+ 38, 23-15, +1.68 (+-0.39), return +15.6% (+-15; 2025 6-7
+    +0.35, 2026 17-8 +2.38); fav 5+ 25, 9-16, +1.08, -31.5%; either side 5+ 63, 32-31, +1.45, -3.2%; dog 4-5 126, 67-57,
+    +0.69, +3.0% (+-8); fav 4-5 81, 42-39, +0.43, -1.1%.
+  - Unique games 2020-26 across DK snapshots / ESPN openers / tracker openers: dog 5+ 109, 68-36, +1.75 (fair 56.0%; 25-11
+    of it is the 2020-21 COVID season); fav 5+ 76, 38-37, +1.42 (fair 54.9%); dog 4-5 239, 129-106, +0.92 (fair 53.2%).
+    ESPN openers 2014-17: dog 5+ 21, 10-11, +0.68; fav 5+ 25, 10-14, +1.39.
+  - v2, same games: dog 5+ 153, 99-50, +1.89; but at DK 2025-26 27-27 (+1.60).
+  - Conference tournaments: 0-6 rule plays per source, too few to say anything.
+  - Read: keep dog 5+; favorites have line value but have not won anywhere but the tracker, so keep tracking them; 4-5 pt dogs
+    are about break-even. Recommended to Kyle: no separate conference rule. His call.
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%
