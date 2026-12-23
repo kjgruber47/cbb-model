@@ -436,6 +436,14 @@ same games, and by month: November is where the market is weakest and the model 
     better than this. Compare the forward test with about +1, not +1.8.
   - Triggering on the best NY line instead of DK: 263 plays; the 95 extra went 49-46 (-3.2%), line value +2.34 (stale lone quotes).
     Kept as is: DK triggers; near-play alert at 1u when another NY book has it; no alerts off a lone book when DK is far away.
+  - Other tests on the three seasons (Dec 22; scripts/book_lines_tests.py; NY schools out, line value vs the ESPN close):
+    - One NY book off the others' median, no model: 1.5+ pts better 1,384 games, 726-651, about -2% return (better numbers come
+      with worse prices). The other books then move 0.5 pt TOWARD the odd one: it's often first, not asleep. No bet, no alert.
+    - Near plays (DK 4.5-5, another NY book 5+): 52, 25-27, +0.97 (+-0.17), close-implied 53.3% vs 52.9% needed: break-even. Kept.
+    - Star fade (star missed last game) at the first best-NY line: 27%+ stars 86, 55-30, +0.81, return +23% (+-10); by season 29-16,
+      18-11, 8-3. 22-27% 182-176, 18-22% 249-213: nothing. NOT an independent test: these games are part of the 2014-26 study that
+      picked the 27% cut (the rest of it: ~193-143 vs the close). The line hardly moves, so it needs the CLOSE to be wrong. ~12-45 a
+      season. Stays on watch in grades.md (live from Dec 23); worth betting only if live results agree.
   - Who posts first: BetOnline first (or tied) in 84% of games, ~22 h before tip; FanDuel 64%,
     DraftKings 51%, BetRivers/Bally 18% (~15 h). First lines' distance from the close: BetOnline 0.92,
     FanDuel/DK 0.88, Caesars/BetRivers/Bally ~0.70 (later = closer). BetOnline as an early warning:
