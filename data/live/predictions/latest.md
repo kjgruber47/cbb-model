@@ -1,4 +1,4 @@
-# Predictions for Tuesday, December 22, 2026
+# Predictions for Wednesday, December 23, 2026
 
 Ratings fit on 2161 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -8,21 +8,15 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-22 | Tue 8:00 PM | Little Rock | Memphis | +22.0 | +15.5 | +16.5 | +6.5 |  |
-| 12-22 | Tue 4:00 PM | Maryland Eastern Shore | Liberty | +20.1 | +26.5 | +25.5 | -6.4 |  |
-| 12-22 | Tue 6:00 PM | Norfolk State | Drexel | +12.1 | +6.5 | +8.5 | +5.6 |  |
 | 12-23 | Wed 1:00 PM | NJIT | Wagner | +7.7 | +2.5 | +1.5 | +5.2 |  |
-| 12-22 | Tue 11:59 PM | Alabama State | Hawai'i | +17.6 | +22.5 | +20.5 | -4.9 |  |
-| 12-22 | Tue 8:30 PM | Creighton | Xavier | -0.3 | +4.5 | +3.5 | -4.8 |  |
-| 12-22 | Tue 4:00 PM | UC Riverside | UCLA | +33.2 | +28.5 | +29.5 | +4.7 |  |
-| 12-22 | Tue 7:00 PM | Saint Joseph's | Penn State (N) | +3.2 | -1.5 | -1.5 | +4.7 |  |
-| 12-22 | Tue 6:00 PM | Western Carolina | Wofford | +3.0 | -1.5 | +1.5 | +4.5 |  |
-| 12-22 | Tue 6:00 PM | Bethune-Cookman | Florida State | +17.2 | +21.5 | +22.5 | -4.3 |  |
 | 12-23 | Wed 8:00 PM | Idaho | Arizona State | +17.4 | +21.5 | +22.5 | -4.1 |  |
-| 12-22 | Tue 7:00 PM | UC Santa Barbara | Fresno State | -8.4 | -4.5 | -6.5 | -3.9 |  |
 | 12-23 | Wed 8:00 PM | St. John's | Seton Hall | -4.7 | -8.5 | -8.5 | +3.8 |  |
-| 12-22 | Tue 6:00 PM | Buffalo | Rhode Island | +9.7 | +6.5 | +7.5 | +3.2 |  |
-| 12-22 | Tue 2:00 PM | Texas Southern | Rice | +16.6 | +13.5 | +14.5 | +3.1 |  |
+| 12-23 | Wed 3:00 PM | Georgetown | UConn | +17.1 | +14.5 | +14.5 | +2.6 |  |
+| 12-23 | Wed 3:30 PM | New Mexico | Boise State (N) | -0.4 | -2.5 | -2.5 | +2.1 |  |
+| 12-23 | Wed 7:00 PM | SE Louisiana | Dayton | +15.6 | +17.5 | +17.5 | -1.9 |  |
+| 12-23 | Wed 6:00 PM | Santa Clara | Oregon State (N) | +0.8 | +2.5 | +1.5 | -1.7 |  |
+| 12-23 | Wed 6:00 PM | Marquette | Butler | -8.9 | -8.5 | -7.5 | -0.4 |  |
+| 12-23 | Wed 2:00 PM | Ohio | Robert Morris | -5.5 | -5.5 | -6.5 | +0.0 |  |
 
 ## Top 25 by rating
 
@@ -30,7 +24,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Illinois | +40.8 | +28.8 | +12.0 | 72.3 | 12 |
 | 2 | Houston | +32.5 | +16.7 | +15.8 | 65.2 | 13 |
-| 3 | Duke | +29.7 | +13.7 | +16.0 | 68.4 | 13 |
+| 3 | Duke | +29.7 | +13.7 | +16.0 | 68.3 | 13 |
 | 4 | Vanderbilt | +29.2 | +16.4 | +12.8 | 69.2 | 13 |
 | 5 | Florida | +29.0 | +20.3 | +8.7 | 67.3 | 13 |
 | 6 | Miami | +28.3 | +15.1 | +13.2 | 69.5 | 14 |
@@ -50,6 +44,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 20 | Marquette | +23.8 | +10.2 | +13.5 | 66.3 | 13 |
 | 21 | West Virginia | +23.3 | +14.0 | +9.3 | 64.4 | 14 |
 | 22 | Ole Miss | +23.3 | +10.6 | +12.7 | 67.7 | 12 |
-| 23 | BYU | +22.9 | +14.0 | +8.9 | 70.7 | 13 |
-| 24 | Cincinnati | +22.5 | +11.3 | +11.2 | 67.8 | 12 |
-| 25 | Michigan State | +22.2 | +12.5 | +9.7 | 67.4 | 12 |
+| 23 | BYU | +22.9 | +13.9 | +8.9 | 70.7 | 13 |
+| 24 | Cincinnati | +22.5 | +11.4 | +11.2 | 67.8 | 12 |
+| 25 | Michigan State | +22.2 | +12.5 | +9.6 | 67.4 | 12 |
