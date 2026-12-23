@@ -3519,3 +3519,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-23T21:06:26Z,401920576,2026-12-23,Marquette,Butler,False,-8.47,146.82,-8.50,145.50,-7.50,145.50,DraftKings,2026-12-23T21:06:05Z
 2026-12-23T22:08:04Z,401920576,2026-12-23,Marquette,Butler,False,-8.47,146.82,-7.50,145.50,-7.50,145.50,DraftKings,2026-12-23T22:07:47Z
 2026-12-23T23:08:05Z,401917589,2026-12-23,Santa Clara,Oregon State,True,2.06,168.50,2.50,168.50,1.50,169.50,DraftKings,2026-12-23T23:07:48Z
+2026-12-23T23:38:04Z,401920576,2026-12-23,Marquette,Butler,False,-8.47,146.82,-7.50,144.50,-7.50,145.50,DraftKings,2026-12-23T23:37:47Z
