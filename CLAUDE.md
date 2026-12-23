@@ -207,8 +207,8 @@ same games, and by month: November is where the market is weakest and the model 
     right, but rule plays on +16 or bigger dogs have the best line value (n=28, 18-10, +3.07):
     DraftKings opens big lines too far and they come back. Don't 'fix' compression blindly.
   - Model's extra error vs the close: Nov +0.41, Dec +0.13 pts/game.
-  - Conference play (Jan-Mar): rule plays get rare (2024-26 ESPN openers ~5/season; tracker
-    2020-26 ~9/season) but line value holds or improves (+2.48, n=15; +1.59, n=62).
+  - Conference play (Jan-Mar): at the opener only, few rule plays (2024-26 ESPN openers ~5/season; tracker
+    2020-26 ~9/season; ~21/season on DraftKings through the day, see Dec 22 below) but line value holds or improves (+2.48, n=15; +1.59, n=62).
   - Don't change the model during the forward test: it would invalidate the test.
 - Other models as a filter (Dec 16; tracker systems BPI, Massey, Dokter Entropy, TeamRankings, Sagarin,
   Moore, Pugh, Talisman, Donchess, Dunkel; "agree" = system on our side of the line we bet):
@@ -375,7 +375,7 @@ same games, and by month: November is where the market is weakest and the model 
   - v2, same games: dog 5+ 153, 99-50, +1.89; but at DK 2025-26 27-27 (+1.60).
   - Conference tournaments: 0-6 rule plays per source, too few to say anything.
   - Read: keep dog 5+; favorites have line value but have not won anywhere but the tracker, so keep tracking them; 4-5 pt dogs
-    are about break-even. Recommended to Kyle: no separate conference rule. His call.
+    are about break-even. DECIDED (Kyle, Dec 22): no separate conference rule; dog 5+ stays.
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%
