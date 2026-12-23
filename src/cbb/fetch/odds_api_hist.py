@@ -7,7 +7,8 @@ credits a snapshot.
 
 Plan: data/external/oddsapi_hist/plan.csv (built from the ESPN schedules): for each day with
 games (and the day before), snapshots at 11:00, 17:00, 21:00 and 00:30 (next day) ET.
-2025-26 first, then 2024-25: ~1,190 snapshots, ~11,900 credits.
+2025-26 first, then 2024-25: ~1,190 snapshots, ~11,900 credits. 2023-24 (added Dec 22) at 11:00, 17:00 and
+21:00 ET only: ~460 snapshots, ~4,600 credits.
 
 Writes data/external/oddsapi_hist/{season}/{day}.csv.gz (the API's own team names; matched to
 ESPN ids at analysis time) and status.csv (one row per finished snapshot), committing as it
@@ -28,7 +29,9 @@ URL = f"https://api.the-odds-api.com/v4/historical/sports/{SPORT}/odds/"
 DIR = EXTERNAL / "oddsapi_hist"
 PLAN = DIR / "plan.csv"
 STATUS = DIR / "status.csv"
-FLOOR = 5000          # leave this many credits for the live loop (+ its own 3,000 reserve)
+# Leave this many credits for the live loop. Dec 2026: only ~1,000 were needed to the Jan 1 reset (~110 a day), and
+# unused credits expire, so 2023-24 was bought with the rest (Kyle, Dec 22). Back to 5,000 from January.
+FLOOR = 1500 if time.time() < 1798761600 else 5000          # 1798761600 = 2027-01-01T00:00Z
 MAX_COST = 10
 
 COLS = ["date_req", "snapshot_ts", "event_id", "commence_time", "home_team", "away_team", "book_key",

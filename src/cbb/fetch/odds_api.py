@@ -34,7 +34,14 @@ from cbb.paths import LIVE, ensure
 SPORT = "basketball_ncaab"
 URL = f"https://api.the-odds-api.com/v4/sports/{SPORT}/odds/"
 MARKETS = "spreads,h2h,totals"
-RESERVE = 3000           # stop pulling with fewer credits than this left
+RESERVE = 3000           # stop pulling with fewer credits than this left ...
+RESERVE_DEC = 200        # ... but not in Dec 2026: the rest went to the 2023-24 history (Kyle, Dec 22)
+
+
+def reserve(now: dt.datetime) -> int:
+    return RESERVE_DEC if (now.year, now.month) == (2026, 12) else RESERVE
+
+
 QUIET_ET = range(1, 8)   # no pulls 1:00-7:59 am ET (lines barely move)
 
 NY_BOOKS = {
@@ -163,10 +170,14 @@ def _status(lines: list[str]) -> None:
     STATUS.write_text("\n".join(lines) + "\n")
 
 
-def _previous_remaining() -> int | None:
+def _previous_remaining(now: dt.datetime) -> int | None:
+    """Credits left after the last pull, or None if that was before the monthly reset (1st, 00:00 UTC):
+    without that check a pull stopped by the reserve would never start again."""
     if STATUS.exists():
-        m = re.search(r"credits remaining: (\d+)", STATUS.read_text())
-        return int(m.group(1)) if m else None
+        text = STATUS.read_text()
+        m, d = re.search(r"credits remaining: (\d+)", text), re.search(r"last pull: (\d{4}-\d{2})", text)
+        if m and d and d.group(1) == now.strftime("%Y-%m"):
+            return int(m.group(1))
     return None
 
 
@@ -186,9 +197,9 @@ def main(argv: list[str] | None = None) -> int:
     if et_hour in QUIET_ET and not args.force:
         print("odds api: quiet hours, skipped")
         return 0
-    left = _previous_remaining()
-    if left is not None and left < RESERVE:
-        print(f"odds api: {left} credits left (< {RESERVE} reserve), skipped")
+    left = _previous_remaining(now)
+    if left is not None and left < reserve(now):
+        print(f"odds api: {left} credits left (< {reserve(now)} reserve), skipped")
         return 0
     slate_f = LIVE / "slate_latest.csv"
     slate = pd.read_csv(slate_f, dtype={"game_id": str}) if slate_f.exists() else pd.DataFrame()

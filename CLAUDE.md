@@ -82,7 +82,11 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   Manual "Check Odds API key" workflow: free /sports call, writes the same status file.
   Ideas Kyle chose to hold (Dec 16): (1) faster pulls 4-10 pm ET (Kyle asleep ~10 pm), every 10 min
   for the ESPN snapshot + model refresh + Odds API (~70 credits/day); revisit with January's credits.
-  (2) 2023-24 history at 17:00/21:00 ET (~3,000 credits) as a third season for the rule at best NY line.
+  (2) 2023-24 history as a third season for the rule at best NY line: moved up to Dec 22 (Kyle), since December's unused
+  credits expire at the reset (1st, 00:00 UTC = 7 pm ET the day before) and the live loop needs only ~110 a day. Added to
+  plan.csv at 11:00/17:00/21:00 ET (458 snapshots, 4,580 credits). For December only the live reserve is 200 (else 3,000) and
+  the history floor 1,500 (else 5,000), both date-switched in code. Fixed the same day: the reserve check read last month's
+  credit count, so a pull it had stopped would have stayed off after the reset (`odds_api._previous_remaining`).
   Kyle's to-do checklist (Claude Sheet, Dec 18): https://claude.ai/artifact/QEdYEwW1c5NNuLNeZBsMtw
   (keep it in step when queued items are done or added).
 - News warning, narrowed Dec 19 (Kyle: 1 pt was too drastic; the warning is for a lot of movement at
