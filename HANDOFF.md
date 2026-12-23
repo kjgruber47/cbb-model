@@ -39,7 +39,8 @@ Favorites are tracked, not played. Don't change the model during the forward tes
 
 Where it stands (Dec 18): in-sample Nov 6 - Dec 11: 83 plays 52-31, +1.8 pts line value. Forward test:
 8 graded, 4-4, +0.6. Line value (how far the close moved our way) is the main yardstick, not the record.
-Dec 22: forward test 11 graded, 4-7, +0.09. League play (January on): expect ~20+ rule plays a season, not ~5 (that
+Dec 22, three past seasons at lines you could bet (corrected for a home/away swap bug in the history): 74-65, +0.9 line value,
++1.8% return; 2023-24 alone 14-14, +0.4. A thin edge: judge the forward test against about +1, not +1.8. Dec 22: forward test 11 graded, 4-7, +0.09. League play (January on): expect ~20+ rule plays a season, not ~5 (that
 counted openers only); see 'Conference-play rule options' in CLAUDE.md. Kyle decided Dec 22: same rule in league play, favorites tracked only.
 
 ## Recent work (Dec 11-18)
@@ -66,8 +67,7 @@ counted openers only); see 'Conference-play rule options' in CLAUDE.md. Kyle dec
 
 - Dec 29: check the first live availability reports, then use Out / Available in the in/out edges.
 - ~Jan 1: book-lag study (how long other books trail DraftKings; needs ~2 weeks of book data).
-- January (new credits): faster evening pulls 4-10 pm ET (~70 credits/day; Kyle sleeps ~10 pm), and
-  2023-24 every-book history (~3,000 credits) as a third season.
+- January (new credits): faster evening pulls 4-10 pm ET (~70 credits/day; Kyle sleeps ~10 pm). 2023-24 history: done Dec 22.
 - Watching: v1 vs v2 (grades page), t30 totals, jump vs no-jump plays.
 - Later: stake adjustments (line movement, timing, jumps), conference-tournament rest angle (March),
   bankroll simulation before sizing up, next season's preseason prior.

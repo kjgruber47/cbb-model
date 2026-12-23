@@ -1,4 +1,4 @@
-"""Odds API history (2024-25, 2025-26): match to ESPN games, then
+"""Odds API history (2023-24 at 3 snapshots a day; 2024-25, 2025-26 at 4): match to ESPN games, then
 A) which books post first / how soft their first lines are,
 B) the rule (5+ dog vs DraftKings, both teams 4+ games) bet at DraftKings vs best NY vs best incl. offshore,
 C) how much shopping adds."""
@@ -14,12 +14,13 @@ from cbb.fetch.odds_api import match, NY_BOOKS, BOOKS  # noqa: E402
 
 H = "data/external/oddsapi_hist"
 raw = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(f"{H}/20*/*.csv.gz"))], ignore_index=True)
-raw["season"] = np.where(pd.to_datetime(raw.commence_time) < "2025-07-01", 2025, 2026)
+_t = pd.to_datetime(raw.commence_time, utc=True)
+raw["season"] = _t.dt.year + (_t.dt.month >= 7)
 print("rows", len(raw), "events", raw.event_id.nunique())
 
 # --- match events to ESPN games
 sch = []
-for s in (2025, 2026):
+for s in (2024, 2025, 2026):
     d = pd.read_csv(f"data/raw/espn/mbb_schedule_{s}.csv", low_memory=False,
                     usecols=["id", "date", "home_id", "away_id", "home_display_name", "away_display_name"])
     sch.append(d)
@@ -36,12 +37,22 @@ for day, grp in pd.DataFrame(ev).groupby(pd.to_datetime(pd.DataFrame(ev).commenc
 print(f"matched {len(m)} of {len(ev)} events")
 raw = raw[raw.event_id.isin(m)].copy()
 raw["game_id"] = raw.event_id.map(lambda e: m[e][0])
-same = raw.event_id.map(lambda e: m[e][1])
+# The API swaps home/away for some neutral-site events between snapshots (45 of 17,374): m[e][1] is for the names in the
+# event's first row, so rows with the names the other way round flip. (Until Dec 22, 2026 one orientation was used for all
+# of an event's rows, which made ~18 false plays with 5-30 pt "edges" and mis-graded results.)
+first_home = {e["id"]: e["home_team"] for e in ev}
+same = pd.Series([m[e][1] == (h == first_home[e]) for e, h in zip(raw.event_id, raw.home_team)], index=raw.index)
 raw["home_spread"] = np.where(same, raw.home_point, raw.away_point)        # ESPN-home view
 raw["home_price"] = np.where(same, raw.home_price, raw.away_price)
 raw["away_price"] = np.where(same, raw.away_price, raw.home_price)
 raw = raw.dropna(subset=["home_spread"])
 raw["snap"] = pd.to_datetime(raw.snapshot_ts, utc=True)
+# A book whose line is 5+ pts from the median of the others at the same time is a broken quote, not an offer: drop it.
+_med = raw.groupby(["game_id", "snap"]).home_spread.transform("median")
+_n = raw.groupby(["game_id", "snap"]).home_spread.transform("size")
+_bad = (_n >= 3) & ((raw.home_spread - _med).abs() >= 5)
+print(f"broken quotes dropped: {_bad.sum()} of {len(raw)}")
+raw = raw[~_bad]
 raw["tip"] = pd.to_datetime(raw.commence_time, utc=True)
 raw = raw[raw.snap < raw.tip]                                              # pregame only
 raw["book"] = raw.book_key.map(BOOKS)
@@ -49,8 +60,8 @@ raw["ny"] = raw.book_key.isin(NY_BOOKS)
 raw.to_csv("/home/claude/work/oa_hist_matched.csv.gz", index=False)
 
 # --- results and model
-hist = pd.read_csv("data/backtests/hist.csv.gz", dtype={"game_id": str})
-hist = hist[hist.season.isin([2025, 2026])]
+hist = pd.read_csv("data/backtests/v1.csv.gz", dtype={"game_id": str})
+hist = hist[hist.season.isin([2024, 2025, 2026])]
 el = pd.read_csv("data/processed/espn_lines.csv.gz", dtype={"game_id": str})[["game_id", "close_margin"]]
 g = hist.merge(el, on="game_id", how="left")
 g = g[g.game_id.isin(raw.game_id)]
@@ -128,9 +139,9 @@ ny = best_at(flag, list(NY_BOOKS))
 allb = best_at(flag, list(BOOKS))
 flag["ny_spread"], flag["ny_price"], flag["ny_book"] = zip(*ny)
 flag["all_spread"], flag["all_price"], flag["all_book"] = zip(*allb)
-for s in (None, 2025, 2026):
+for s in (None, 2024, 2025, 2026):
     f = flag if s is None else flag[flag.s == s]
-    print(f"-- {'both seasons' if s is None else s}")
+    print(f"-- {'all three seasons' if s is None else s}")
     grade(f, f.dk_spread, f.dk_price, "bet at DraftKings")
     grade(f, f.ny_spread, f.ny_price, "bet at best NY book")
     grade(f, f.all_spread, f.all_price, "bet at best incl. offshore")

@@ -40,7 +40,7 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/flagged.csv` | scheduled job (`plays.write_flagged`): every slate game that qualified as a rule play at ANY point, with flag time, line/edge/units then, alerted, DraftKings now, move since (for the dashboard) | yes |
 | `data/live/books/YYYY-MM.csv`, `books_latest.csv` | scheduled job (`cbb.fetch.odds_api`): every NY book + offshore books from The Odds API, ESPN home view, matched to ESPN game ids | yes |
 | `data/live/oddsapi_status.txt` | The Odds API: last pull, credits left, unmatched games | yes |
-| `data/external/oddsapi_hist/` | manual "Odds API history backfill" (`cbb.fetch.odds_api_hist`, Dec 16): the same 10 books' spreads at 11:00/17:00/21:00/00:30 ET for 2025-26 and 2024-25 (`plan.csv`, ~11,900 credits; `status.csv`, `progress.txt`). API team names, not yet matched to ESPN ids | yes |
+| `data/external/oddsapi_hist/` | manual "Odds API history backfill" (`cbb.fetch.odds_api_hist`, Dec 16): the same 10 books' spreads at 11:00/17:00/21:00/00:30 ET for 2025-26 and 2024-25, and 2023-24 without 00:30 (`plan.csv`, ~16,500 credits; `status.csv`, `progress.txt`). API team names; home/away can swap between snapshots of one event, so orient every row by its own home_team | yes |
 | `data/external/ny_teams.csv` | 22 D-I schools with NY home venues (NY law bars betting games with a NY college team) | yes |
 
 ## What runs where
@@ -196,7 +196,7 @@ same games, and by month: November is where the market is weakest and the model 
 - Candidate rule (fixed Dec 11, forward test from Dec 12, `cbb.evaluate.paper` RULE_*): first time
   the model is 5+ off DraftKings' line on offer, on the underdog, both teams 4+ games played.
   In-sample Nov 6 - Dec 10: 83 bets, 52-31, +1.83 pts line value, fair ~56% (~17 bets/week).
-  2024-26 vs ESPN openers: 74, 44-30, +1.52. Underdog-only is this season's evidence: favorite
+  2024-26 vs ESPN openers: 62, 36-26, +1.05 (74, 44-30, +1.52 before home/away swaps were removed, Dec 22). Underdog-only is this season's evidence: favorite
   5+ flags lost live (16-22, -0.21) but were positive in 2020-26 (+1.1 to +1.3); tracked too.
   Line value per bet has sd ~2 pts, so ~50 forward bets separate this from break-even.
 - Staking (Dec 11): 1u at 5-6 pts, 1.5u at 6-8, 2u at 8+. A Kelly sizer fit on 2024-26 did worse
@@ -377,6 +377,8 @@ same games, and by month: November is where the market is weakest and the model 
   sites, both teams 4+ games, v1). CORRECTS the Dec 12 note that rule plays drop to ~5-9 a season: that counted openers
   only. On DraftKings at 4 snapshots a day (2024-25, 2025-26) dog 5+ came up 43 times (~21 a season; only 10 of 43 at the
   first line), vs ~50 a season non-league. The 30-min loop should see somewhat more.
+  With 2023-24 added and home/away swaps fixed (Dec 22): dog 5+ 55, 33-22, +1.25, return +14.7% (+-13); fav 5+ 30, 11-19, +0.94,
+  -30.2%; dog 4-5 177, 90-86, +0.63, -2.7%. Same conclusion. (These exclude neutral sites, so the swap bug hardly touched them.)
   - DraftKings trigger, best NY line, no NY schools: dog 5+ 38, 23-15, +1.68 (+-0.39), return +15.6% (+-15; 2025 6-7
     +0.35, 2026 17-8 +2.38); fav 5+ 25, 9-16, +1.08, -31.5%; either side 5+ 63, 32-31, +1.45, -3.2%; dog 4-5 126, 67-57,
     +0.69, +3.0% (+-8); fav 4-5 81, 42-39, +0.43, -1.1%.
@@ -410,25 +412,28 @@ same games, and by month: November is where the market is weakest and the model 
   - Travel under-priced ~0.4 pts per 1,000 miles (t~4); altitude +0.5 (t~1.8): small.
   - Candidates for after the forward test: a rest/back-to-back term in the model (matters most in
     March), and a conference-tournament rest angle tracked live in March 2027.
-- Multi-book history (Dec 16; Odds API snapshots 4x/day, 2024-25 + 2025-26, 11,475 of 11,601 events
-  matched; script scripts/analysis_oddsapi_hist.py). Coarse timing: flags only at 11/17/21/00:30 ET and
+- Multi-book history (Dec 16, corrected Dec 22; Odds API snapshots 4x/day for 2024-25 + 2025-26, 3x/day for 2023-24; script scripts/analysis_oddsapi_hist.py). Coarse timing: flags only at 11/17/21/00:30 ET and
   the "close" = median of books at the last pregame snapshot, so line value here understates live.
-  - Rule (DK-triggered, 156 plays): at DraftKings 90-65, CLV +0.79, ROI +10.2%; at best NY line
-    (points + cents/20) 91-63, +0.94, +12.6%; incl. offshore +0.96, +12.8%. Shopping adds ~+0.15 pts
-    and ~3 cents a bet. By season: 2025 26-27 (CLV +0.24, ~break-even), 2026 64-38 (+1.08).
-  - Triggering on the best NY line instead of DK: 228 plays; the 73 extra went 38-35 (ROI -2.6%), CLV
-    +3.3. Split by DK's edge at that snapshot: DK 4.5-5 (= the live "near play" alert) 29 plays,
-    12-17 but CLV +1.22 (fair ~54%: the record looks like bad luck); DK 4-4.5: 17, 10-7, +1.47;
-    DK under 4 or not posted: 27, 16-11, CLV +5.9 to +7.6 (implausible = lone stale/outlier quotes).
-    Too few to conclude. Kept as is: DK triggers; near-play alert at 1u when another NY book has it;
-    no alerts off a lone book when DK is far away.
-  - Retests on this data (dog flags, both teams 4+ games, first time 4+ at DK; bet at best NY):
-    edge 4-4.9 n=309 line value +0.57 fair 52.0% ROI +2.4% (still ~break-even: keep 5+); 5-5.9 n=66
-    +0.97; 6-7.9 n=34 +1.13; 8+ n=18 +1.42 (bigger edge = more value: staking tiers hold). DK 4-4.9
-    but best NY 5+: 29, 13-16, +1.22. 5+ by site: home dog +2.09 (n=22), neutral +1.07 (29), road
-    +0.76 (67). +16 dogs +0.55 (45) vs smaller +1.41 (73): opposite of live (+3.07, n=28), so mixed.
-    Timing (5+ rule flags): flagged under 6 h before tip +0.25 (47) vs 6-18 h +1.13 (63), 18 h+ +0.87.
-    Nothing changed (forward test); home dogs and late flags are the threads to watch.
+  - CORRECTED Dec 22 (2023-24 added; 17,204 of 17,374 events matched). BUG until then: The Odds API swaps home/away between
+    snapshots for some neutral-site events (45), and the script used one orientation per event, so ~18 of the rule's "plays" were
+    lines that never existed (many graded as wins). The Dec 16 figures (156 plays, 90-65, +10.2%) are void. Live is not affected:
+    `odds_api.match` runs on team names every pull (checked: 338 December games; 2 disagreements, both ESPN mid-swap, which
+    dk.orient handles). ESPN/tracker openers had the same thing: 12 of 74 ESPN rule plays; compare_versions.py now drops them.
+  - The rule, all slots, NY schools included, best NY line: 169 plays, 94-73, +0.77 vs our last-snapshot close, return +7.3%; by
+    season 2023-24 15-14 +0.22, 2024-25 23-24 +0.41, 2025-26 56-35 +1.14.
+  - On equal terms (scripts/rule_three_seasons.py: 11 am / 5 pm / 9 pm ET each season, no NY schools, best NY line, vs the ESPN
+    close): 140 plays, 74-65 (53.2%), line value +0.89 (+-0.16), return +1.8% (+-8); close-implied 53.0% vs 52.3% needed.
+    2023-24 (never looked at before) 14-14, +0.38 (+-0.18); 2024-25 22-21, +0.71; 2025-26 38-30, +1.21.
+    By edge 5-6: 84, 43-40, +0.65 (about break-even); 6-8: 49, 28-21, +0.99; 8+: 7, 3-4 (too few to support 2u).
+    Home dog 31, 13-18, +1.12; road 86, 49-37, +0.60; neutral 23, 12-10, +1.65. +16 or more 51, 30-21, +0.87; smaller 89, 44-44,
+    +0.90. <6 h to tip 52, 31-21, +0.97; earlier 88, 43-44, +0.84. None of these splits is solid.
+    Dogs at 4-5: 355, 188-165, +0.53, return +1.6% (close-implied 51.9%: just under break-even). Favorites 5+: 87, 44-43, +0.93.
+    v2: rule 177, 92-84, +1.00, return 0.0%; dogs 4-5 377, 208-169, +0.72, +5.3%.
+  - READ: the rule's edge is real in line value but thin: expect ~53%, not the 60%+ of this season's in-sample run. Snapshots 4-8 h
+    apart catch plays late (value left after 3/6 h: +1.3/+1.1 vs +1.8 at once), so live bets made at the alert should do somewhat
+    better than this. Compare the forward test with about +1, not +1.8.
+  - Triggering on the best NY line instead of DK: 263 plays; the 95 extra went 49-46 (-3.2%), line value +2.34 (stale lone quotes).
+    Kept as is: DK triggers; near-play alert at 1u when another NY book has it; no alerts off a lone book when DK is far away.
   - Who posts first: BetOnline first (or tied) in 84% of games, ~22 h before tip; FanDuel 64%,
     DraftKings 51%, BetRivers/Bally 18% (~15 h). First lines' distance from the close: BetOnline 0.92,
     FanDuel/DK 0.88, Caesars/BetRivers/Bally ~0.70 (later = closer). BetOnline as an early warning:

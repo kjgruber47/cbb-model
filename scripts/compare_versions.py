@@ -21,6 +21,8 @@ el = pd.read_csv("data/processed/espn_lines.csv.gz",
 
 def rule(x, open_col, close_col):
     y = x.dropna(subset=[open_col, close_col, "pred_margin"])
+    # opener ~ minus the close = the source swapped home/away between the two (neutral sites), not a real move (Dec 22)
+    y = y[~(((y[open_col] + y[close_col]).abs() <= 1) & (y[open_col].abs() >= 1.5))]
     y = y[(y[open_col] != 0) & ((y[open_col] - y[close_col]).abs() <= 6)
           & (np.minimum(y.home_games, y.away_games) >= 4)]
     side = np.sign(y.pred_margin - y[open_col])

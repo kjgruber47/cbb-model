@@ -8,6 +8,7 @@ import pandas as pd
 from scipy.stats import norm
 
 SD = 11.4
+SNAP_SEASONS = [2024, 2025, 2026]          # 2023-24 has 3 snapshots a day, the others 4
 el = pd.read_csv("data/processed/espn_lines.csv.gz", usecols=["game_id", "open_margin", "close_margin"])
 RULES = [("dog 5+ (current rule)", "dog", 5, 99), ("fav 5+", "fav", 5, 99), ("either side 5+", "any", 5, 99),
          ("dog 4-5", "dog", 4, 5), ("fav 4-5", "fav", 4, 5), ("dog 4+", "dog", 4, 99), ("either side 4+", "any", 4, 99),
@@ -50,7 +51,7 @@ def openers(tag, o, c, seasons, which):
     d = pd.read_csv(f"data/backtests/{tag}.csv.gz").merge(el, on="game_id", how="left")
     d = d[d.season.isin(seasons)].dropna(subset=[o, c, "pred_margin"])
     d = d.assign(o=d[o], c=d[c])
-    d = d[(d.o - d.c).abs() <= 6]
+    d = d[((d.o - d.c).abs() <= 6) & ~(((d.o + d.c).abs() <= 1) & (d.o.abs() >= 1.5))]      # second part: home/away swapped
     return d[part(d) == which]
 
 
@@ -58,7 +59,7 @@ def snapshots(tag, which, lo=3):
     """First DraftKings snapshot where the model is `thr`+ off, for each threshold separately."""
     raw = pd.read_csv("/home/claude/work/oa_hist_matched.csv.gz", low_memory=False)
     d = pd.read_csv(f"data/backtests/{tag}.csv.gz").merge(el[["game_id", "close_margin"]], on="game_id", how="left")
-    d = d[d.season.isin([2025, 2026])]
+    d = d[d.season.isin(SNAP_SEASONS)]
     d = d[part(d) == which]
     raw = raw[raw.game_id.isin(d.game_id)]
     last = raw[raw.snap == raw.groupby("game_id").snap.transform("max")].groupby("game_id").home_spread.median()
@@ -68,13 +69,13 @@ def snapshots(tag, which, lo=3):
     x = x[(x.o != 0) & (np.minimum(x.home_games, x.away_games) >= 4)].dropna(subset=["pred_margin", "c"]).sort_values("snap")
     x["edge"] = (x.pred_margin - x.o).abs()
     x["dog"] = np.sign(x.pred_margin - x.o) * np.sign(x.o) < 0
-    print(f"DraftKings snapshots 2025-26, {tag}, {which}  [{x.game_id.nunique()} games]")
+    print(f"DraftKings snapshots 2024-26, {tag}, {which}  [{x.game_id.nunique()} games]")
     for lab, s, lo, hi in RULES:
         k = x.edge >= lo
         if s != "any":
             k &= x.dog == (s == "dog")
         y = x[k].groupby("game_id").first()          # first time it reaches the lower bound
-        print(line(y[y.edge < hi], lab, 2))
+        print(line(y[y.edge < hi], lab, 3))
 
 
 if __name__ == "__main__":

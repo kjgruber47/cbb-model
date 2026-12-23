@@ -7,7 +7,7 @@ raw=pd.read_csv("/home/claude/work/oa_hist_matched.csv.gz",low_memory=False)
 ny=set(pd.read_csv('data/external/ny_teams.csv').team_id)
 def snap(tag,which='league'):
     d=pd.read_csv(f"data/backtests/{tag}.csv.gz").merge(C.el[["game_id","close_margin"]],on="game_id",how="left")
-    d=d[d.season.isin([2025,2026])]; d=d[C.part(d)==which]
+    d=d[d.season.isin([2024,2025,2026])]; d=d[C.part(d)==which]
     r=raw[raw.game_id.isin(d.game_id)]
     last=r[r.snap==r.groupby("game_id").snap.transform("max")].groupby("game_id").home_spread.median()
     d["c"]=(-d.game_id.map(last)).fillna(d.close_margin)
@@ -35,7 +35,7 @@ for tag in ('v1','v2'):
         y=x[k].groupby('game_id',as_index=False).first(); y=y[y.edge<hi]; y=y[~(y.home_id.isin(ny)|y.away_id.isin(ny))]
         y=best(y,r).dropna(subset=['sp']); show(y,lab)
         if lab.startswith(('dog 5','fav 5','dog 4-5')):
-            for s_ in (2025,2026): show(y[y.season==s_],f'   {s_}')
+            for s_ in (2024,2025,2026): show(y[y.season==s_],f'   {s_}')
             for m in ('12','01','02','03'): show(y[y.date.str[5:7]==m],f'   month {m}')
     y=x[(x.edge>=5)&x.dog].groupby('game_id',as_index=False).first(); h=(pd.to_datetime(y.tip)-pd.to_datetime(y.snap)).dt.total_seconds()/3600
     fst=x.groupby('game_id').snap.first(); print('  dog 5+ qualified at first DK line:',(y.snap==y.game_id.map(fst)).sum(),'of',len(y))
