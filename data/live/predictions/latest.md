@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-22 | Tue 7:00 PM | UC Santa Barbara | Fresno State | -8.4 | -4.5 | -6.5 | -3.9 |  |
 | 12-23 | Wed 8:00 PM | St. John's | Seton Hall | -4.7 | -8.5 | -8.5 | +3.8 |  |
 | 12-22 | Tue 6:00 PM | Buffalo | Rhode Island | +9.7 | +6.5 | +7.5 | +3.2 |  |
-| 12-22 | Tue 2:00 PM | Texas Southern | Rice | +16.6 | +13.5 | +14.5 | +3.1 |  |
+| 12-23 | Wed 3:30 PM | New Mexico | Boise State (N) | -0.4 | -3.5 | -2.5 | +3.1 |  |
 
 ## Top 25 by rating
 
