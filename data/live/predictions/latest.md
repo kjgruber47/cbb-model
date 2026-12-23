@@ -10,9 +10,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-23 | Wed 8:00 PM | Idaho | Arizona State | +17.2 | +21.5 | +22.5 | -4.3 |  |
 | 12-23 | Wed 3:00 PM | Georgetown | UConn | +17.1 | +13.5 | +14.5 | +3.6 |  |
+| 12-23 | Wed 1:00 PM | NJIT | Wagner | +7.7 | +4.5 | +1.5 | +3.2 |  |
 | 12-23 | Wed 3:30 PM | New Mexico | Boise State (N) | -0.4 | -3.5 | -2.5 | +3.1 |  |
 | 12-23 | Wed 8:00 PM | St. John's | Seton Hall | -4.7 | -7.5 | -8.5 | +2.8 |  |
-| 12-23 | Wed 1:00 PM | NJIT | Wagner | +7.7 | +5.5 | +1.5 | +2.2 |  |
 | 12-23 | Wed 7:00 PM | SE Louisiana | Dayton | +15.7 | +17.5 | +17.5 | -1.8 |  |
 | 12-23 | Wed 6:00 PM | Santa Clara | Oregon State (N) | +0.9 | +2.5 | +1.5 | -1.6 |  |
 | 12-23 | Wed 2:00 PM | Ohio | Robert Morris | -5.3 | -6.5 | -6.5 | +1.2 |  |
