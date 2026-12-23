@@ -50943,3 +50943,5 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-23T13:04:13Z,401920874,2026-12-23,2026-12-23T18:00Z,STATUS_SCHEDULED,False,2681,Wagner Seahawks,2885,NJIT Highlanders,0,0,scoreboard,100,DraftKings,current,-2.5,130.5,,,,,,,WAG -2.5
 2026-12-23T13:04:13Z,401920874,2026-12-23,2026-12-23T18:00Z,STATUS_SCHEDULED,False,2681,Wagner Seahawks,2885,NJIT Highlanders,0,0,scoreboard,100,DraftKings,close,-2.5,130.5,-154.0,127.0,-117.0,-103.0,-112.0,-108.0,WAG -2.5
 2026-12-23T13:04:13Z,401920874,2026-12-23,2026-12-23T18:00Z,STATUS_SCHEDULED,False,2681,Wagner Seahawks,2885,NJIT Highlanders,0,0,core,100,DraftKings,current,-2.5,130.5,-154,127,-117.0,-103.0,-112.0,-108.0,WAG -2.5
+2026-12-23T13:34:13Z,401920577,2026-12-23,2026-12-24T01:00Z,STATUS_SCHEDULED,False,2550,Seton Hall Pirates,2599,St. John's Red Storm,0,0,scoreboard,100,DraftKings,close,8.5,142.5,294.0,-370.0,-112.0,-108.0,-110.0,-110.0,SJU -8.5
+2026-12-23T13:34:13Z,401920577,2026-12-23,2026-12-24T01:00Z,STATUS_SCHEDULED,False,2550,Seton Hall Pirates,2599,St. John's Red Storm,0,0,core,100,DraftKings,current,8.5,142.5,294,-370,-112.0,-108.0,-110.0,-110.0,SJU -8.5
