@@ -1,4 +1,4 @@
-# Plays (updated Tue 10:31 PM ET)
+# Plays (updated Tue 11:01 PM ET)
 
 Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog, both teams 4+ games played. Bet at your best available NY book. **Take it down to**: the worst spread still worth betting (model edge stays 5+). Every play is 1 unit. Most plays appear 6 pm - midnight ET; the edge fades fast (about half the line value is gone 12 hours later), so bet soon after the alert. **Since open**: plays at DraftKings' opener have done best so far (+2.5 pts line value vs +1.1 once the line moved against the model), as have flags 18+ h before tip; in-sample and not yet separate from edge size. **⚠ jumped**: DraftKings moved 2+ pts against this side in one step in the 6 h before the flag, usually news (injury, suspension) the model can't see. **⚠ star out last game**: our side's top player (28+ mpg, 18%+ of its points) missed its last game; the model doesn't know (2014-26: such teams covered 47.5% vs the close). **⚠ late move**: the play appeared within 3 h of tip because DraftKings moved against this side (late lineup news). Check before betting either. One-point steps are ordinary movement and get no warning.
 
@@ -18,7 +18,7 @@ DraftKings is 4.5-5 pts off the model. A play at 1 unit if another NY book has t
 
 | Tip (ET) | Team | DraftKings now | Need | Best NY book | Offshore | Model edge at DraftKings | Since open |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Tue 11:59 PM | **Alabama State** (away) vs Hawai'i | +22.5 | +23 or better | DraftKings +22.5 (-104) | BetOnline +23 (-110) | 4.9 | opened +20.5, 2 against model |
+| Tue 11:59 PM | **Alabama State** (away) vs Hawai'i | +22.5 | +23 or better | Caesars +23 (-110) **(qualifies)** | BetOnline +23 (-110) | 4.9 | opened +20.5, 2 against model |
 
 ## Tracked, not played: favorite side, same filters
 
