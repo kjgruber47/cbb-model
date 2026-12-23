@@ -93,7 +93,7 @@ def run(games: pd.DataFrame, seasons: list[int], p: Params, verbose: bool = True
         # Season-end fit for next year's prior: light shrinkage, no recency decay,
         # so shrinkage does not compound from one season to the next.
         p_final = replace(p, lam_eff=p.lam_final, lam_tempo=p.lam_final, recency_floor=1.0,
-                          tempo_half_life=None)
+                          tempo_half_life=None, lam_def=None)
         final = fit(sg, teams, season_prior, p_final, as_of=sg.date.max() + pd.Timedelta(days=1))
         prior = Prior.from_ratings(final, p)
         if verbose:
@@ -157,6 +157,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--recency-full", type=float)
     ap.add_argument("--recency-floor", type=float)
     ap.add_argument("--lam-eff", type=float)
+    ap.add_argument("--lam-def", type=float, help="prior strength for defense only (default: lam_eff)")
     ap.add_argument("--lam-final", type=float)
     ap.add_argument("--lam-tempo", type=float)
     ap.add_argument("--tempo-half-life", type=float,
@@ -187,7 +188,7 @@ def main(argv: list[str] | None = None) -> int:
     p = Params(**json.loads(open(pfile).read())) if pfile else Params()
     overrides = {k: v for k, v in {
         "recency_full": args.recency_full, "recency_floor": args.recency_floor,
-        "lam_eff": args.lam_eff, "lam_final": args.lam_final, "lam_tempo": args.lam_tempo,
+        "lam_eff": args.lam_eff, "lam_def": args.lam_def, "lam_final": args.lam_final, "lam_tempo": args.lam_tempo,
         "tempo_half_life": args.tempo_half_life,
         "regress": args.regress, "blowout_cap": args.blowout_cap,
         "season_drift": None if args.season_drift is None else args.season_drift == "on",

@@ -79,6 +79,8 @@ class Params:
     luck_mid: float = 0.0
     luck_shrink_rim: float = 250.0
     luck_shrink_mid: float = 250.0
+    # Separate prior strength for defense (Dec 22; None = lam_eff for both). Games of evidence the prior counts for.
+    lam_def: float | None = None
 
 
 def drift_terms(games: pd.DataFrame, p: Params) -> tuple[np.ndarray, np.ndarray]:
@@ -264,7 +266,8 @@ def fit(games: pd.DataFrame, teams: np.ndarray, prior: Prior, p: Params,
           np.concatenate([np.zeros(2 * m, int), np.ones(2 * m, int), 2 + off_team, 2 + n + def_team]))),
         shape=(2 * m, k),
     )
-    lam = np.concatenate([[p.lam_mu, p.lam_hca], np.full(2 * n, p.lam_eff)])
+    lam_def = p.lam_eff if p.lam_def is None else p.lam_def
+    lam = np.concatenate([[p.lam_mu, p.lam_hca], np.full(n, p.lam_eff), np.full(n, lam_def)])
     prior_vec = np.concatenate([[prior.mu, prior.hca], pO, pD])
     XtW = X.T.multiply(w)
     A = (XtW @ X).toarray() + np.diag(lam)

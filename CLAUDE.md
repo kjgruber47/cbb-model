@@ -259,8 +259,15 @@ same games, and by month: November is where the market is weakest and the model 
   plays 4-6, -4.7 vs line; balanced 51, 31-20, +2.4; offense-first 5+ 22, 15-7, +5.1. Line value the same in
   all three (+1.65 to +1.73): the gap is in results, not the market. Result vs line -0.40/pt of lean (t -1.9,
   edge fixed). All 1,119 games Nov 20 - Dec 18: model error vs (home lean - away lean) -0.03/pt, t -0.7, so
-  no broad overrating of defense-first teams. Queued: a stronger prior pull for D than O, tuned on
-  2012-19 (v2's 3P luck removal already takes out opponents' hot/cold shooting).
+  no broad overrating of defense-first teams.
+  - Separate prior pull for D (Dec 22; Params.lam_def, backtest --lam-def; None = lam_eff; scripts/defense_pull.py): NO GAIN, off.
+    If ever used live, set lam_def=None in the lam_final fits (daily.py, preseason.py, drift.py), as backtest.run does.
+    On v2 spread settings, train 2012-19 change in gap vs 6/6 (minus = better): D pulled harder 6/8 +0.0055, 6/10 +0.0134,
+    6/14 +0.0315 (all worse, 2-7 se); O harder 8/6 +0.0091; best 4/5 (O 4, D 5) -0.0044 (+-0.0024). 4/5 tested once on 2020-26:
+    0.129 -> 0.131 (+0.0020 +-0.0023, better in 3 of 7 seasons), totals worse, rule plays the same.
+  - Defense-first teams over 65,922 games (scripts/defense_lean_fit.py, _eval.py; v2 settings): model miss per pt of defensive lean
+    +0.004 (t 0.4) in 2013-19, +0.008 (t 0.8) in 2020-26: no bias. Dogs 4+ off the opener, defense-first by 5+: 28-18 and 18-12
+    (46-30), no worse than balanced or offense-first. The 4-6 live start was noise.
 - Garbage-time cut (Dec 21; Kyle's pick from Haslametrics' sheet): TESTED, NO GAIN, off. `cbb.build.garbage`
   reads sportsdataverse play-by-play (play_by_play_YYYY.parquet; coverage 60% in 2012, 92-99% from 2016;
   the files' own *_seconds_remaining assume 4 x 10-min quarters before 2022-23, so time left comes from
