@@ -15,8 +15,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-23 | Wed 7:00 PM | SE Louisiana | Dayton | +15.6 | +17.5 | +17.5 | -1.9 |  |
 | 12-23 | Wed 6:00 PM | Santa Clara | Oregon State (N) | +0.8 | +2.5 | +1.5 | -1.7 |  |
 | 12-23 | Wed 3:00 PM | Georgetown | UConn | +17.1 | +15.5 | +14.5 | +1.6 |  |
+| 12-23 | Wed 2:00 PM | Ohio | Robert Morris | -5.5 | -6.5 | -6.5 | +1.0 |  |
 | 12-23 | Wed 6:00 PM | Marquette | Butler | -8.9 | -8.5 | -7.5 | -0.4 |  |
-| 12-23 | Wed 2:00 PM | Ohio | Robert Morris | -5.5 | -5.5 | -6.5 | +0.0 |  |
 
 ## Top 25 by rating
 
