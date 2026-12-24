@@ -51156,3 +51156,4 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-24T03:39:32Z,401920577,2026-12-23,2026-12-24T01:00Z,STATUS_FINAL,False,2550,Seton Hall Pirates,2599,St. John's Red Storm,68,75,core,200,DraftKings - Live Odds,current,,141.5,,,,,,,
 2026-12-24T03:39:32Z,401921738,2026-12-23,2026-12-24T01:00Z,STATUS_FINAL,False,9,Arizona State Sun Devils,70,Idaho Vandals,72,60,core,200,DraftKings - Live Odds,current,-11.5,132.5,,,,,,,ASU -11.5
 2026-12-24T03:39:32Z,401921738,2026-12-23,2026-12-24T01:00Z,STATUS_FINAL,False,9,Arizona State Sun Devils,70,Idaho Vandals,72,60,core,200,DraftKings - Live Odds,close,-11.5,132.5,-100000.0,4000.0,-166.0,130.0,,,ASU -11.5
+2026-12-24T04:09:32Z,401920577,2026-12-23,2026-12-24T01:00Z,STATUS_FINAL,False,2550,Seton Hall Pirates,2599,St. John's Red Storm,68,75,core,200,DraftKings - Live Odds,close,7.5,141.5,10000.0,-10000.0,-460.0,329.0,,,
