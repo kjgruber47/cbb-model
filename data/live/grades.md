@@ -92,6 +92,13 @@ Star = top player by minutes, 28+ mpg, 18%+ of team points; bet against his team
 | Look back (before 2026-12-23), all stars | 87 | 42-45 (48.3%) | 46-41 (52.9%) | +0.48 |
 
 
+### Play score: which plays are best (games from 2026-12-24; information only)
+
+Top group = underdogs 4-5 pts off that score 0.9+ (v1 and v2 agree, found early, nobody important missing). On seasons the score hadn't seen: top group 68-46 (+1.04 line value), other 4-5s 163-166 (+0.35). About 0.7 is needed to beat -110.
+
+No finished games yet.
+
+
 ### 30-day tempo totals (games from 2026-12-19; logged only, never alerted)
 
 v2's totals with faster-fading tempo: a game's weight halves every 30 days, last season counts as 2.5 games (params_t30.json). Backtest 2020-26: extra totals error vs the close 0.156 -> 0.130 pts/game; no gain in November, most from January on. Spreads are not affected.
