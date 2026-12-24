@@ -30,6 +30,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401921736,9,5174955,Paulius Murauskas,0.336,38.222,False,True
 401921737,9,5174955,Paulius Murauskas,0.332,37.800,False,True
 401917582,9,5174955,Paulius Murauskas,0.330,37.727,False,True
+401921738,9,5174955,Paulius Murauskas,0.324,37.750,False,True
 401909742,12,5311896,Ivan Kharchenkov,0.266,33.750,False,True
 401909743,12,5311896,Ivan Kharchenkov,0.260,34.800,False,True
 401921710,12,5311896,Ivan Kharchenkov,0.258,34.667,False,True
@@ -119,6 +120,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920687,41,5054083,Silas Demary Jr.,0.196,31.833,False,True
 401920689,41,5196916,Braylon Mullins,0.212,28.300,False,True
 401920433,41,5196916,Braylon Mullins,0.215,28.182,False,True
+401920578,41,5054083,Silas Demary Jr.,0.187,32.083,False,False
 401924744,43,5177185,Trevor Mullin,0.214,33.500,False,True
 401920694,43,5177185,Trevor Mullin,0.198,30.400,False,True
 401929286,43,5177185,Trevor Mullin,0.209,31.833,False,True
@@ -148,6 +150,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401909520,46,4684270,Jaland Lowe,0.205,35.000,False,True
 401909521,46,4684270,Jaland Lowe,0.213,35.364,False,True
 401920571,46,4684270,Jaland Lowe,0.202,35.083,False,True
+401920578,46,4684270,Jaland Lowe,0.204,35.308,False,True
 401925774,47,5176075,Cam Gillus,0.193,35.250,False,True
 401925782,47,5192142,Cedric Taylor III,0.244,33.400,False,True
 401932055,47,5192142,Cedric Taylor III,0.255,34.000,False,False
@@ -247,6 +250,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401925101,68,5240935,Dovydas Butka,0.192,29.800,False,True
 401920437,68,5240935,Dovydas Butka,0.191,29.364,False,True
 401917583,68,5240935,Dovydas Butka,0.193,29.167,False,True
+401929173,68,5240935,Dovydas Butka,0.195,29.462,False,True
 401911456,70,5241074,Kase Wynott,0.214,29.000,False,True
 401920137,70,5241074,Kase Wynott,0.205,29.400,False,True
 401922263,70,5241074,Kase Wynott,0.194,30.167,False,True
@@ -256,6 +260,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401922265,70,5241074,Kase Wynott,0.243,30.700,False,True
 401922266,70,5241074,Kase Wynott,0.254,31.091,False,True
 401922267,70,5241074,Kase Wynott,0.259,31.917,False,False
+401921738,70,5241074,Kase Wynott,0.259,31.917,True,True
 401920074,71,5185598,Trevon Payton,0.231,31.500,False,True
 401927357,71,5185598,Trevon Payton,0.227,29.200,False,True
 401917537,71,5185598,Trevon Payton,0.225,28.000,False,True
@@ -554,6 +559,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401924900,167,5254338,Jake Hall,0.318,32.111,False,True
 401929626,167,5254338,Jake Hall,0.309,31.400,False,True
 401929194,167,5254338,Jake Hall,0.296,31.909,False,True
+401929173,167,5254338,Jake Hall,0.297,32.417,False,True
 401924707,171,5241712,Gerard O'Keefe,0.190,28.100,False,True
 401912236,171,5241712,Gerard O'Keefe,0.185,28.455,False,True
 401911021,179,5458304,Zach Philipkoski,0.198,28.250,False,True
@@ -583,6 +589,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401911038,195,5107317,Jackson Paveletzke,0.208,32.667,False,True
 401911043,195,5107317,Jackson Paveletzke,0.189,32.857,False,True
 401928846,195,5107317,Jackson Paveletzke,0.184,32.875,False,True
+401928827,195,5108006,Javan Simmons,0.195,28.545,False,True
 401929359,198,5308430,Boden Williams,0.184,32.667,False,True
 401928624,198,5308430,Boden Williams,0.192,33.286,False,True
 401929374,198,5308430,Boden Williams,0.188,33.750,False,True
@@ -793,6 +800,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920862,276,5313147,Noah Otshudi,0.256,32.000,False,True
 401911947,276,5313147,Noah Otshudi,0.250,31.727,False,True
 401911955,276,5313147,Noah Otshudi,0.260,32.000,False,True
+401920863,276,5313147,Noah Otshudi,0.255,31.615,False,True
 401920517,277,5210795,Miles Sadler,0.253,28.000,False,True
 401912711,277,5210795,Miles Sadler,0.253,28.833,False,True
 401919830,277,5210795,Miles Sadler,0.247,29.429,False,True
@@ -1135,6 +1143,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920465,2086,5107876,Jalen Jackson,0.222,32.000,False,True
 401902285,2086,5107876,Jalen Jackson,0.208,29.455,False,False
 401902286,2086,5107876,Jalen Jackson,0.208,29.455,True,False
+401920576,2086,5107876,Jalen Jackson,0.208,29.455,True,True
 401906805,2097,5458720,Rashawn Inglemon,0.278,36.250,False,True
 401909799,2097,5107275,Lance Waddles,0.262,36.400,False,True
 401920742,2097,5458720,Rashawn Inglemon,0.285,35.667,False,True
@@ -1745,6 +1754,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401921688,2523,5312312,KJ Garris Jr.,0.227,31.429,True,False
 401926832,2523,5312312,KJ Garris Jr.,0.227,31.429,True,True
 401920699,2523,5312312,KJ Garris Jr.,0.196,29.875,False,True
+401928827,2523,5312312,KJ Garris Jr.,0.191,28.333,False,True
 401909535,2529,5239673,Jaylen Robinson,0.189,29.750,False,True
 401924877,2529,5239673,Jaylen Robinson,0.195,29.000,False,False
 401920869,2529,5239673,Jaylen Robinson,0.195,29.000,True,True
@@ -1781,6 +1791,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401929007,2545,4845370,Tyler Rolison,0.256,31.909,False,True
 401920822,2545,4845370,Tyler Rolison,0.249,31.333,False,True
 401920823,2545,4845370,Tyler Rolison,0.235,30.846,False,True
+401911194,2545,4845370,Tyler Rolison,0.240,31.071,False,False
 401926153,2546,5462445,Fontaine Williams Jr.,0.191,28.750,False,True
 401920956,2546,5462445,Fontaine Williams Jr.,0.185,28.000,False,True
 401921014,2546,5462445,Fontaine Williams Jr.,0.187,28.250,False,True
@@ -1847,6 +1858,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920684,2599,5075625,Keyshawn Hall,0.202,29.900,False,True
 401906765,2599,5075625,Keyshawn Hall,0.205,29.818,False,True
 401920466,2599,5075625,Keyshawn Hall,0.227,30.500,False,True
+401920577,2599,5075625,Keyshawn Hall,0.226,30.462,False,True
 401920194,2603,5239676,Khaafiq Myers,0.273,33.250,False,True
 401920195,2603,5239676,Khaafiq Myers,0.258,32.000,False,True
 401920196,2603,5239676,Khaafiq Myers,0.253,32.500,False,False

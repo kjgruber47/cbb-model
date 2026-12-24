@@ -87,7 +87,7 @@ Star = top player by minutes, 28+ mpg, 18%+ of team points; bet against his team
 | Games | Fades | vs DK open | vs DK close | Close moved toward the fade |
 | --- | --- | --- | --- | --- |
 | From 2026-12-23, star 27%+ of points | 0 | - | - | - |
-| From 2026-12-23, all stars | 0 | - | - | - |
+| From 2026-12-23, all stars | 2 | 0-2 (0.0%) | 0-2 (0.0%) | -0.50 |
 | Look back (before 2026-12-23), star 27%+ | 4 | 2-2 (50.0%) | 2-2 (50.0%) | +0.50 |
 | Look back (before 2026-12-23), all stars | 87 | 42-45 (48.3%) | 46-41 (52.9%) | +0.48 |
 
