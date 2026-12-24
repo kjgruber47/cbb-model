@@ -427,6 +427,23 @@ same games, and by month: November is where the market is weakest and the model 
   - 12 other traits (two scorers, best player's rating, standout vs teammates, short bench, threes, pace, rank, the favorite's versions), top vs bottom
     fifth, both halves: only pace repeats (slow dogs 50.7% / 51.2% vs fast 49.0% / 49.7% vs the close, t 2.0 / 2.6): too small to bet, and not in our
     plays (live slow 8-15, book lines 25-19).
+- Which plays are best (Dec 23; Kyle: use the data fully; scripts/play_quality_rows.py -> play_quality_eval.py). Every moment the model liked a dog by 2+
+  at DraftKings, 2023-24 to 2025-26 book lines + this season's 30-min log (to Dec 16, v2 replay), target = line value, scores fitted without the
+  season they are judged on. NOT LIVE; the rule is unchanged.
+  - HINDSIGHT TRAP: backtest ratings use all games before the game's DATE, so a line seen the night before is judged with that night's results.
+    First pass looked twice as good (5+: +1.13 -> +1.51). Use game-day lines only, or ratings as of the snapshot. It touches the Dec 22 three-season
+    rule test too: game-day lines only (12:30 am slot in) it is 75-68, about +0.8, so still thin.
+  - score = -0.557 + 0.158 x edge + 0.154 x (v2 edge - v1 edge) + 0.304 x ln(1 + hours to tip) + 0.152 x known absences (dog's view, pts; 0 if unknown).
+    All four hold up on game-day lines (t 4.5 / 5.7 / 11.8 / 4.5); v2 - v1 also predicts results (+0.82 pts per pt, t 3.4) and holds live with no
+    leak (t 6.7). Movement, spread size, site, conference, games played, rank: nothing steady. DraftKings off the other books predicts line value but not
+    results (return goes negative): left out, same as the outlier test.
+  - Same number of plays as the rule (228): line value +1.10 -> +1.27 (95% of the change -0.02 to +0.37), 124-103 -> 125-103. At v1 4+ size (615): +0.71 ->
+    +0.93 (+0.12 to +0.32), 315-296 -> 332-278 (win-rate change -1.0 to +6.9). Better or equal line value in 7 of 8 season cells.
+  - 4-5 pt plays (first moment at 4+, still under 5; 446, 231-212, +0.53): score 0.9+ 114, 68-46, +1.05 (seasons 9-8, 24-9, 13-13, 22-16) vs the rest 332,
+    163-166, +0.35. So about a quarter of them look like rule plays: e.g. 4.5 off with v2 equal needs ~11+ h to tip, with v2 a point higher ~6 h.
+    The 0.9 cut was read off this table, so it needs a live test.
+  - Rule plays by score: 1.2+ 45, 26-19, +2.11; 0.9-1.2 87, 45-41, +1.02; 0.6-0.9 61, 31-30, +0.95; under 0.6 35, 22-13, +0.24. Orders line value, not
+    wins: don't skip low ones. By time to tip: 12+ h +1.61, 4-12 h +0.80, under 4 h +0.37.
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%
