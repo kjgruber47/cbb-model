@@ -86,6 +86,7 @@ PRED_DIR = LIVE / "predictions"
 V2_START = "2026-12-17"   # shadow model v2 logging began (params_v2.json)
 T30_START = "2026-12-19"  # 30-day tempo totals: first full day logged (params_t30.json)
 STAR_START = "2026-12-23"  # star-out fade watch: tracked from here (found Dec 22 on 2014-26)
+SCORE_START = "2026-12-24"   # play score live test (cbb.predict.score); fitted on games through Dec 16
 
 
 def model_numbers(pred_dir=None) -> pd.DataFrame:
@@ -404,6 +405,38 @@ def star_report(seasons: list[int]) -> list[str]:
             row(f"Look back (before {STAR_START}), all stars", g[g.date < STAR_START])]
 
 
+def score_report(seasons: list[int]) -> list[str]:
+    """Play score live test (cbb.predict.score): the top group of 4-5 pt underdogs vs the other 4-5s, and rule plays by score,
+    each at DraftKings' line the first time it got there. No NY schools. From SCORE_START."""
+    from cbb.predict.score import TOP
+    head = ["", f"### Play score: which plays are best (games from {SCORE_START}; information only)", "",
+            f"Top group = underdogs 4-5 pts off that score {TOP:g}+ (v1 and v2 agree, found early, nobody important missing). On seasons the "
+            "score hadn't seen: top group 68-46 (+1.04 line value), other 4-5s 163-166 (+0.35). About 0.7 is needed to beat -110.", ""]
+    f = LIVE / "score_log.csv"
+    if not f.exists():
+        return head + ["No finished games yet."]
+    b = pd.read_csv(f)
+    b = b[(b.date >= SCORE_START) & (b.ny_school.astype(str) != "True")]
+    b = (b.merge(canonical(seasons)[["game_id", "c_home", "c_away"]], on="game_id").merge(dk_lines()[["game_id", "close_margin"]], on="game_id")
+         .merge(results(seasons), on="game_id").dropna(subset=["actual_margin", "close_margin"]))
+    b["sgn"] = np.where(b.team_id == b.c_home, 1, np.where(b.team_id == b.c_away, -1, 0))
+    b = b[b.sgn != 0]
+    if not len(b):
+        return head + ["No finished games yet."]
+    b["won"] = np.sign(b.sgn * b.actual_margin + b.spread)
+    b["clv"] = b.sgn * b.close_margin + b.spread
+    top = b[b.kind == "top"]
+    rest = b[(b.kind == "first") & ~b.game_id.isin(top.game_id)]
+    rule = b[b.kind == "rule"]
+
+    def row(lab, x):
+        return f"| {lab} | {len(x)} | {record(x.won.replace(0, np.nan))} | {x.clv.mean():+.2f} |" if len(x) else f"| {lab} | 0 | - | - |"
+    return head + ["| Underdogs | n | Record | Line moved our way (pts) |", "| --- | --- | --- | --- |",
+                   row("**Top group, 4-5 pts off**", top), row("Other 4-5 pts off", rest),
+                   row("Rule plays scoring 1.2+", rule[rule.score >= 1.2]), row("Rule plays scoring 0.6-1.2", rule[(rule.score >= .6) & (rule.score < 1.2)]),
+                   row("Rule plays scoring under 0.6", rule[rule.score < .6])]
+
+
 def t30_report(seasons: list[int]) -> list[str]:
     """Totals only: v1, v2 and the 30-day tempo version on the same games, from T30_START."""
     dirs = {"v1": None, "v2": LIVE / "predictions_v2", "30-day tempo": LIVE / "predictions_t30"}
@@ -518,6 +551,10 @@ def main(argv: list[str] | None = None) -> int:
         bets += star_report(seasons) + [""]
     except Exception as e:  # noqa: BLE001  never let the watch break the grades
         print(f"star report skipped: {type(e).__name__}: {e}")
+    try:
+        bets += score_report(seasons) + [""]
+    except Exception as e:  # noqa: BLE001  never let the watch break the grades
+        print(f"score report skipped: {type(e).__name__}: {e}")
     try:
         bets += t30_report(seasons) + [""]
     except Exception as e:  # noqa: BLE001  never let the shadow break the grades

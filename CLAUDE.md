@@ -36,6 +36,7 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/predictions_v2/` | scheduled job (`daily.shadow_v2`, Dec 17): shadow model v2's numbers per game (v1's alongside) + append-only log; never alerted | yes |
 | `data/live/predictions_t30/` | scheduled job (`daily.shadow_t30`, Dec 18): 30-day tempo totals per game + append-only log; margins there are v1's; never alerted | yes |
 | `data/live/player_edges.csv` | scheduled job (`cbb.model.players.refresh`, Dec 22): the model's edge with each side's missing regulars in and out | yes |
+| `data/live/play_scores.csv`, `score_log.csv`, `score_alerted.csv`, `player_adj.csv` | scheduled job (`cbb.predict.score`, Dec 23): play score of every upcoming underdog 4+ off; first time each game was 4-5 off / top group / a rule play; silent pushes sent; known absences as a home-margin number per game | yes |
 | `data/live/availability/`, `injuries*` | scheduled job (`cbb.fetch.availability`, `cbb.fetch.injuries`, Dec 22): conference availability reports, ESPN's injury list | yes |
 | `data/live/flagged.csv` | scheduled job (`plays.write_flagged`): every slate game that qualified as a rule play at ANY point, with flag time, line/edge/units then, alerted, DraftKings now, move since (for the dashboard) | yes |
 | `data/live/books/YYYY-MM.csv`, `books_latest.csv` | scheduled job (`cbb.fetch.odds_api`): every NY book + offshore books from The Odds API, ESPN home view, matched to ESPN game ids | yes |
@@ -429,7 +430,7 @@ same games, and by month: November is where the market is weakest and the model 
     plays (live slow 8-15, book lines 25-19).
 - Which plays are best (Dec 23; Kyle: use the data fully; scripts/play_quality_rows.py -> play_quality_eval.py). Every moment the model liked a dog by 2+
   at DraftKings, 2023-24 to 2025-26 book lines + this season's 30-min log (to Dec 16, v2 replay), target = line value, scores fitted without the
-  season they are judged on. NOT LIVE; the rule is unchanged.
+  season they are judged on. LIVE as information since Dec 23 (Kyle's yes): see the last bullet. The rule and stakes are unchanged.
   - HINDSIGHT TRAP: backtest ratings use all games before the game's DATE, so a line seen the night before is judged with that night's results.
     First pass looked twice as good (5+: +1.13 -> +1.51). Use game-day lines only, or ratings as of the snapshot. It touches the Dec 22 three-season
     rule test too: game-day lines only (12:30 am slot in) it is 75-68, about +0.8, so still thin.
@@ -444,6 +445,11 @@ same games, and by month: November is where the market is weakest and the model 
     The 0.9 cut was read off this table, so it needs a live test.
   - Rule plays by score: 1.2+ 45, 26-19, +2.11; 0.9-1.2 87, 45-41, +1.02; 0.6-0.9 61, 31-30, +0.95; under 0.6 35, 22-13, +0.24. Orders line value, not
     wins: don't skip low ones. By time to tip: 12+ h +1.61, 4-12 h +0.80, under 4 h +0.37.
+  - LIVE: `cbb.predict.score` (weights above; v2x from the last pass's predictions_v2 file, v2 minus v1 on equal data; absences = players 'expected',
+    matches the study's adj_b). Score on play and near alerts, plays.md, plays.csv, dashboard cards ("Play score") and Table; "TOP 4-5" tag; one silent
+    push per top-group game (4-5 off, score 0.9+, not already a rule play, no NY school), skipped if the near alert already said so. grades.md section
+    `paper.score_report` from SCORE_START 2026-12-24: top group vs other 4-5s, rule plays by score. Expect ~13 top-group games a week at the Nov-Dec
+    pace, over half of the 4-5s, not a quarter: live sees lines the night before, and early counts for a lot. Decide after ~50-100 graded.
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%

@@ -150,6 +150,19 @@ def edges(out: pd.DataFrame, pg: pd.DataFrame, prev_tot: pd.DataFrame) -> pd.Dat
     return pd.DataFrame(rows, columns=EDGE_COLS)
 
 
+def adjustments(out: pd.DataFrame, pg: pd.DataFrame, prev_tot: pd.DataFrame) -> pd.DataFrame:
+    """Known absences as a home-margin adjustment for every priced game (the study's bet-time `adj_b`), for cbb.predict.score."""
+    lg, by, memo = league_rate(pg), {t: g for t, g in pg.groupby("team_id")}, {}
+
+    def exp(t):
+        if t not in memo:
+            memo[t] = scenarios(team_state(by[t], prev_tot, lg))["expected"] if t in by else 0.0
+        return memo[t]
+    g = out.dropna(subset=["pred_margin", "market_margin"])
+    return pd.DataFrame({"game_id": g.game_id, "home_id": g.home_id,
+                         "adj_home": [exp(int(h)) - exp(int(a)) for h, a in zip(g.home_id, g.away_id)]})
+
+
 EDGE_COLS = ["game_id", "team", "opp", "edge", "edge_expected", "ours_out", "edge_ours_in", "edge_ours_out", "ours_missed",
              "theirs_out", "edge_theirs_in", "edge_theirs_out", "theirs_missed", "box_through"]
 
@@ -158,7 +171,9 @@ def refresh(out: pd.DataFrame, season: int) -> str:
     """Write data/live/player_edges.csv for the play list, alerts and dashboard. Uses the player box that
     cbb.model.stars.refresh downloads."""
     pg = load(season)
-    e = edges(out, pg, prev_totals(season - 1))
+    prev_tot = prev_totals(season - 1)
+    adjustments(out, pg, prev_tot).to_csv(LIVE / "player_adj.csv", index=False, float_format="%.3f")
+    e = edges(out, pg, prev_tot)
     e.to_csv(LIVE / "player_edges.csv", index=False, float_format="%.2f")
     return f"player edges: {len(e)} games with a missing regular worth {MIN_SWING:g}+ pts (box through {pg.game_date.max()})"
 

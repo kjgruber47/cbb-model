@@ -60,8 +60,9 @@ def _spread(x: float) -> str:
     return "PK" if x == 0 else f"{x:+g}"
 
 
-def candidates(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
-    """Every priced, not-yet-started game where the model is NEAR_PTS+ off the line."""
+def candidates(out: pd.DataFrame, season: int, today, floor: float = NEAR_PTS) -> pd.DataFrame:
+    """Every priced, not-yet-started game where the model is `floor`+ off the line (NEAR_PTS for the play list;
+    cbb.predict.score looks from 4)."""
     now = pd.Timestamp.now(tz="UTC")
     g = out.dropna(subset=["pred_margin", "market_margin"]).copy()
     g = g[pd.to_datetime(g.start_utc, utc=True) > now]
@@ -69,7 +70,7 @@ def candidates(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
     ny = ny_teams()
     g["side"] = np.sign(g.pred_margin - g.market_margin)            # +1 home, -1 away
     g["edge"] = (g.pred_margin - g.market_margin).abs()
-    g = g[(g.edge >= NEAR_PTS) & (g.market_margin != 0)]
+    g = g[(g.edge >= floor) & (g.market_margin != 0)]
     g["dog"] = (g.side * np.sign(g.market_margin)) < 0
     g["min_games"] = [min(gp.get(h, 0), gp.get(a, 0)) for h, a in zip(g.home_id, g.away_id)]
     g["ny_school"] = g.home_id.isin(ny) | g.away_id.isin(ny)
@@ -363,14 +364,15 @@ def _et(ts) -> str:
 
 
 def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
-    g = add_players(add_jumps(best_lines(first_flagged(candidates(out, season, today))), out))
+    from cbb.predict.score import add as add_score
+    g = add_score(add_players(add_jumps(best_lines(first_flagged(candidates(out, season, today))), out)))
     now = pd.Timestamp.now(tz="UTC")
     cols = ["game_id", "date", "start_et", "team", "opp", "neutral", "spread", "take_down_to", "units",
             "edge", "pred_margin", "market_margin", "others", "min_games", "ny_school", "rule", "near", "tracked_fav",
             "flagged_utc", "flagged_spread", "odds_as_of",
             "ny_book", "ny_spread", "ny_price", "ny_edge", "ny_units", "off_book", "off_spread", "off_price",
             "jump", "jump_utc", "warn", "star_out", "star_share",
-            "ours_out", "edge_ours_in", "edge_ours_out", "theirs_out", "edge_theirs_in", "edge_theirs_out"]
+            "ours_out", "edge_ours_in", "edge_ours_out", "theirs_out", "edge_theirs_in", "edge_theirs_out", "score", "top_group"]
     g = g.sort_values("start_utc")
     g[cols].to_csv(LIVE / "plays.csv", index=False, float_format="%.2f")
 
@@ -435,6 +437,11 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
         lines.append("")
     else:
         lines += ["_None right now._", ""]
+    try:   # 4-5 pt underdogs with a high play score (cbb.predict.score): information only
+        from cbb.predict.score import section, upcoming
+        lines += section(upcoming(out, season, today))
+    except Exception as e:  # noqa: BLE001
+        print(f"top-group list skipped: {type(e).__name__}: {e}")
     lines += ["## Tracked, not played: favorite side, same filters", "",
               "Favorite-side flags lost this season but were positive in 2020-26; listed for the record.", ""]
     lines += table(g[g.tracked_fav], with_units=False)
@@ -591,6 +598,7 @@ def _alert(plays: pd.DataFrame, out: pd.DataFrame) -> None:
     done = _alerted()
     sent = set(zip(done.game_id, done.kind))
     starts = out.set_index("game_id").start_utc
+    from cbb.predict.score import note as score_note
     rows = []
     for r in plays.itertuples():
         kind = "near" if r.near else "play"
@@ -605,6 +613,7 @@ def _alert(plays: pd.DataFrame, out: pd.DataFrame) -> None:
             body = (f"{r.units:g}u · take it down to {_spread(r.take_down_to)}\n"
                     f"vs {r.opp} ({site}) · tip {r.start_et} ET\n"
                     f"Model edge {r.edge:.1f} pts at DraftKings {_spread(r.spread)}\n"
+                    + (score_note(r) + "\n" if score_note(r) else "")
                     + (jump_note(r) + "\n" if jump_note(r) else "") + (player_note(r) + "\n" if player_note(r) else "")
                     + f"{_books_note(r)}{context(r)}")
             prio = "high"
@@ -613,10 +622,12 @@ def _alert(plays: pd.DataFrame, out: pd.DataFrame) -> None:
             title = (f"CBB play at {r.ny_book}: {r.team} {_spread(r.ny_spread)}" if found
                      else f"Check other books: {r.team} {_spread(r.take_down_to)} or better")
             text = (f"{r.team} ({site}) vs {r.opp}, tip {r.start_et} ET: DraftKings {_spread(r.spread)} "
-                    f"(edge {r.edge:.1f}); a 1u play at {_spread(r.take_down_to)} or better elsewhere")
+                    f"(edge {r.edge:.1f}); a 1u play at {_spread(r.take_down_to)} or better elsewhere"
+                    + ("; top group" if getattr(r, "top_group", False) else ""))
             body = (f"DraftKings {_spread(r.spread)} is {r.edge:.1f} pts off the model.\n"
                     f"1u if another NY book has {_spread(r.take_down_to)} or better.\n"
                     f"vs {r.opp} ({site}) · tip {r.start_et} ET\n"
+                    + (score_note(r) + "\n" if score_note(r) else "")
                     + (jump_note(r) + "\n" if jump_note(r) else "") + (player_note(r) + "\n" if player_note(r) else "")
                     + f"{_books_note(r)}{context(r)}")
             prio = "high" if found else "default"

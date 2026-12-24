@@ -291,13 +291,20 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
         from cbb.model.players import refresh as refresh_player_edges
         print(refresh_player_edges(out, season))
     except Exception as e:  # noqa: BLE001
-        (LIVE / "player_edges.csv").unlink(missing_ok=True)      # never show an old one
+        for old in ("player_edges.csv", "player_adj.csv"):       # never show an old one
+            (LIVE / old).unlink(missing_ok=True)
         print(f"player edges skipped: {type(e).__name__}: {e}")
     try:  # play list + alerts (cbb.predict.plays); never fail the run over it
         from cbb.predict.plays import write as write_plays
         write_plays(out, season, today)
     except Exception as e:  # noqa: BLE001
         print(f"play list skipped: {e}")
+    try:  # play score, top-group log and silent pushes (cbb.predict.score), information only; never fail the run over it
+        from cbb.predict.score import refresh as refresh_scores
+        print(refresh_scores(out, season, today))
+    except Exception as e:  # noqa: BLE001
+        (LIVE / "play_scores.csv").unlink(missing_ok=True)       # never show an old one
+        print(f"play scores skipped: {type(e).__name__}: {e}")
     try:  # watch-only notification: a 27%+ star missed his last game (cbb.predict.watch); never fail the run over it
         from cbb.predict.watch import notify as notify_watch
         print(notify_watch(out, season))

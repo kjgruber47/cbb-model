@@ -65,13 +65,16 @@ counted openers only); see 'Conference-play rule options' in CLAUDE.md. Kyle dec
 - Dec 23: kinds of underdogs tested (bottom-100 teams with one big scorer, pace, bench, threes...): nothing to bet; that first kind has
   gone 4-19 on rule plays, watch only. Found switched favorites in the 2012-19 line history (and the tracker's 2020-22) and blanked them;
   the live record, the rule's three-season test and the ESPN 2024-26 numbers don't change. See CLAUDE.md.
+- Dec 23: play score (`cbb.predict.score`) live as information: v2 agreement, time to tip and known absences on top of the edge. The top group of
+  4-5 point underdogs (68-46 on seasons it hadn't seen, vs 163-166 for the rest) gets a silent push and its own table in grades.md from Dec 24.
+  Rule and stakes unchanged; decide after ~50-100 graded games.
 
 ## Open items (see the checklist for the live list)
 
 - Dec 29: check the first live availability reports, then use Out / Available in the in/out edges.
 - ~Jan 1: book-lag study (how long other books trail DraftKings; needs ~2 weeks of book data).
 - January (new credits): faster evening pulls 4-10 pm ET (~70 credits/day; Kyle sleeps ~10 pm). 2023-24 history: done Dec 22.
-- Watching: v1 vs v2 (grades page), t30 totals, jump vs no-jump plays.
+- Watching: v1 vs v2 (grades page), t30 totals, jump vs no-jump plays, play score / top group of 4-5s.
 - Later: stake adjustments (line movement, timing, jumps), conference-tournament rest angle (March),
   bankroll simulation before sizing up, next season's preseason prior.
 

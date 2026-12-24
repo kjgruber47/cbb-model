@@ -128,6 +128,10 @@ def games(d):
         ws = [(x["play"] or {}).get("warn") or "", (x["fl"] or {}).get("warn_before_flag") or ""]
         if not any(ws) and x["jump"] is not None and x["jump"] >= 2: ws = ["jump"]
         x["warn"] = ("jump" if "jump" in ws else "late" if "late" in ws else "") if x["kind"] in ("PLAY", "PLAYED", "CLOSE") else ""
+    ps = {s["game_id"]: s for s in (rows(L + "/play_scores.csv") or [])}      # play score (cbb.predict.score): underdogs 4+ off, information only
+    for x, r in zip(out, pr):
+        s = ps.get(r["game_id"]); v = num((s or {}).get("score"))
+        x["score"] = None if v is None or x["final"] or s.get("team") != x["side"] else {"v": v, "top": s.get("top_group") == "True"}
     pe = {e["game_id"]: e for e in (rows(L + "/player_edges.csv") or [])}     # edge with missing regulars in / out (cbb.model.players)
     for x, r in zip(out, pr):
         e = pe.get(r["game_id"]); x["pe"] = []
@@ -178,11 +182,12 @@ input{background:#1f2530;color:#e6e6e6;border:1px solid #333b4a;border-radius:6p
 SLATE = """<div class="bar"><b>{{ label }}</b> &middot; {{ n }} games{% if nplay %} &middot; <span class="tag p">{{ nplay }} play{{ 's' if nplay > 1 else '' }}</span>{% endif %} &middot; sort: {% for k, t in (('edge', 'edge'), ('tip', 'tip'), ('tedge', 'total edge')) %}<a href="?sort={{ k }}{{ '&emin=' ~ f.emin if f.emin != '' else '' }}{{ '&emax=' ~ f.emax if f.emax != '' else '' }}{{ '&dogs=1' if f.dogs else '' }}">{{ t }}</a>{{ ' | ' if not loop.last else '' }}{% endfor %} &middot; <a href="/cbb/table?day={{ 'tomorrow' if 'Tomorrow' in label else 'today' }}">table view</a></div>
 {% if g is none %}<p>Not posted yet.</p>{% else %}<div class="grid">{% for x in g %}
 <div class="card {{ 'play' if x.kind == 'PLAY' else 'close' if x.kind == 'CLOSE' else 'played' if x.kind == 'PLAYED' else '' }}">
-<div class="top"><span>{{ x.tip }}{% if x.final %} &middot; {{ x.final }}{% endif %}</span><span>{% if x.kind == 'PLAY' %}<span class="tag p">PLAY</span>{% elif x.kind == 'PLAYED' %}<span class="tag pd">PLAYED</span>{% elif x.kind == 'CLOSE' %}<span class="tag c">CLOSE</span>{% elif x.kind == 'TRACKED' %}<span class="tag">tracked, not bet</span>{% endif %}{% if x.ny %}<span class="tag ny">NY school</span>{% endif %}{% if x.early %}<span class="tag e">early</span>{% endif %}{% if x.neutral %}<span class="tag">neutral</span>{% endif %}{% if x.v2 and x.v2.tag %}<span class="tag">{{ x.v2.tag }}</span>{% endif %}{% if x.tedge is not none and x.tedge|abs >= 6 %}<span class="tag">v1 total: {{ 'OVER' if x.tedge > 0 else 'UNDER' }} {{ '%.1f'|format(x.tedge|abs) }}</span>{% endif %}{% if x.v2 and x.v2.tedge is not none and x.v2.tedge|abs >= 6 %}<span class="tag">v2 total: {{ 'OVER' if x.v2.tedge > 0 else 'UNDER' }} {{ '%.1f'|format(x.v2.tedge|abs) }}</span>{% endif %}</span></div>
+<div class="top"><span>{{ x.tip }}{% if x.final %} &middot; {{ x.final }}{% endif %}</span><span>{% if x.kind == 'PLAY' %}<span class="tag p">PLAY</span>{% elif x.kind == 'PLAYED' %}<span class="tag pd">PLAYED</span>{% elif x.kind == 'CLOSE' %}<span class="tag c">CLOSE</span>{% elif x.kind == 'TRACKED' %}<span class="tag">tracked, not bet</span>{% endif %}{% if x.ny %}<span class="tag ny">NY school</span>{% endif %}{% if x.early %}<span class="tag e">early</span>{% endif %}{% if x.neutral %}<span class="tag">neutral</span>{% endif %}{% if x.score and x.score.top %}<span class="tag c">TOP 4-5</span>{% endif %}{% if x.v2 and x.v2.tag %}<span class="tag">{{ x.v2.tag }}</span>{% endif %}{% if x.tedge is not none and x.tedge|abs >= 6 %}<span class="tag">v1 total: {{ 'OVER' if x.tedge > 0 else 'UNDER' }} {{ '%.1f'|format(x.tedge|abs) }}</span>{% endif %}{% if x.v2 and x.v2.tedge is not none and x.v2.tedge|abs >= 6 %}<span class="tag">v2 total: {{ 'OVER' if x.v2.tedge > 0 else 'UNDER' }} {{ '%.1f'|format(x.v2.tedge|abs) }}</span>{% endif %}</span></div>
 <div class="teams">{{ x.away }} @ {{ x.home }}</div>
 <div class="kv"><span>Edge</span><span class="{{ 'pos' if x.kind == 'PLAY' else '' }}">{% if x.edge is none %}-{% else %}{{ '%.1f'|format(x.edge|abs) }} toward {{ x.side }}{% endif %}</span>
 <span>DraftKings</span><span>{{ x.market }}{% if x.move %} <small>(open {{ x.open }}; moved {{ '%.1f'|format(x.move[0]|abs) }} toward {{ x.move[1] }})</small>{% endif %}</span>
 <span>Model</span><span>{{ x.model }}</span>{% if x.v2 %}<span class="dim">v2 (shadow)</span><span class="dim">{{ x.v2.model }}{% if x.v2.side %} &middot; edge {{ '%.1f'|format(x.v2.edge|abs) }} toward {{ x.v2.side }}{% endif %}{% if x.v2.tot is not none %} &middot; total {{ '%.1f'|format(x.v2.tot) }}{% if x.v2.tedge is not none %} ({{ '%+.1f'|format(x.v2.tedge) }}){% endif %}{% endif %}</span>{% endif %}
+{% if x.score %}<span>Play score</span><span>{{ '%.1f'|format(x.score.v) }} <small class="dim">(typical play 1.0){% if x.score.top %} &middot; top group of 4-5s: tracked, not a rule play{% endif %}</small></span>{% endif %}
 {% if x.ny %}<span>NY books</span><span class="dim">not bettable (NY school)</span>{% elif x.books.ny_h %}<span>NY best</span><span>{{ x.books.ny_a }}<br>{{ x.books.ny_h }}</span>{% endif %}
 {% if x.kind in ('PLAY', 'CLOSE') and x.play %}<span>Offshore</span><span>{{ (x.books.off_h if x.play.team == x.home else x.books.off_a) or '-' }}</span>{% endif %}
 <span class="dim">Total</span><span class="dim">DK {{ x.mtot if x.mtot is not none else '-' }} &middot; model {{ '%.1f'|format(x.ptot) if x.ptot is not none else '-' }}{% if x.tedge is not none %} ({{ '%+.1f'|format(x.tedge) }}){% endif %}</span></div>
@@ -205,6 +210,7 @@ SORTS = {   # key -> (label, value used to sort; None sorts last)
     "tedge": ("Total edge", lambda x: abs(x["tedge"]) if x["tedge"] is not None else None),
     "v2edge": ("v2 edge", lambda x: abs(x["v2"]["edge"]) if x.get("v2") and x["v2"]["edge"] is not None else None),
     "v2tedge": ("v2 total edge", lambda x: abs(x["v2"]["tedge"]) if x.get("v2") and x["v2"].get("tedge") is not None else None),
+    "score": ("Play score", lambda x: x["score"]["v"] if x.get("score") else None),
     "dk": ("DraftKings", lambda x: abs(x["mm"]) if x["mm"] is not None else None),
     "total": ("DK total", lambda x: x["mtot"]), "game": ("Game", lambda x: x["away"] + x["home"])}
 def opts():
@@ -253,19 +259,20 @@ TABLE = """<div class="bar"><b>{{ label }}</b> &middot; {{ n }} games{% if nplay
 <td class="{{ 'pos' if x.kind == 'PLAY' else '' }}">{{ '%.1f'|format(x.edge|abs) if x.edge is not none else '-' }}</td>
 <td>{{ x.side or '-' }}{% if x.dog %} <small class="dim">dog</small>{% endif %}</td>
 <td>{% if x.v2 and x.v2.edge is not none %}{{ '%.1f'|format(x.v2.edge|abs) }} <small class="dim">{{ x.v2.side }}</small>{% else %}-{% endif %}</td>
+<td>{% if x.score %}{{ '%.1f'|format(x.score.v) }}{% if x.score.top %} <span class="tag c">TOP 4-5</span>{% endif %}{% else %}-{% endif %}</td>
 <td>{{ x.mtot if x.mtot is not none else '-' }}</td><td>{{ '%.1f'|format(x.ptot) if x.ptot is not none else '-' }}</td>
 <td>{{ '%+.1f'|format(x.tedge) if x.tedge is not none else '-' }}</td>
 <td>{{ '%+.1f'|format(x.v2.tedge) if x.v2 and x.v2.tedge is not none else '-' }}</td>
 <td>{% if x.ny %}<span class="dim">-</span>{% elif x.side %}{{ (x.books.ny_h if x.side == x.home else x.books.ny_a) or '-' }}{% else %}-{% endif %}</td>
 <td><a href="/cbb/bets/new?{{ x.bet|urlencode }}" style="color:#cfd6e4">bet</a></td></tr>{% endfor %}</table></div>
-<p style="font-size:12px;color:#9aa3b2">Edge = model minus DraftKings, toward the team shown. Total edge: + = model over the DraftKings total. Best NY line is for the model's side (points + cents rule). Totals are information only, never plays.</p>{% endif %}"""
+<p style="font-size:12px;color:#9aa3b2">Edge = model minus DraftKings, toward the team shown. Total edge: + = model over the DraftKings total. Play score = points the line should move our way, for underdogs 4+ off (typical play 1.0; information only). Best NY line is for the model's side (points + cents rule). Totals are information only, never plays.</p>{% endif %}"""
 @app.route("/cbb/table")
 def r_table():
     o = opts(); d = today() + timedelta(days=1 if o["day"] == "tomorrow" else 0)
     allg = games(d); g = apply(allg, o)
     q = ("&emin=%s" % o["emin"] if o["emin"] != "" else "") + ("&emax=%s" % o["emax"] if o["emax"] != "" else "") + ("&dogs=1" if o["dogs"] else "")
     cols = [("tip", "Tip"), ("game", "Game"), (None, "Status"), ("dk", "DraftKings"), (None, "Model"), ("edge", "Edge"), (None, "Side"),
-            ("v2edge", "v2 edge"), ("total", "DK total"), (None, "Model total"), ("tedge", "Total edge"), ("v2tedge", "v2 total edge"),
+            ("v2edge", "v2 edge"), ("score", "Play score"), ("total", "DK total"), (None, "Model total"), ("tedge", "Total edge"), ("v2tedge", "v2 total edge"),
             (None, "Best NY (side)"), (None, "")]
     nplay = sum(1 for x in g or [] if x["kind"] == "PLAY")
     n = f"{len(g or [])} of {len(allg)}" if allg is not None and o["active"] else len(g or [])
