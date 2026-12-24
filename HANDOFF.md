@@ -62,6 +62,9 @@ counted openers only); see 'Conference-play rule options' in CLAUDE.md. Kyle dec
 - Dec 22: each play's edge with a missing regular back / out again, in alerts, plays.md and dashboard cards (display only).
   The loop also logs the official availability reports of six conferences (`cbb.fetch.availability`; league games only,
   resuming Dec 29 - Jan 2). ESPN's college injury list is empty.
+- Dec 23: kinds of underdogs tested (bottom-100 teams with one big scorer, pace, bench, threes...): nothing to bet; that first kind has
+  gone 4-19 on rule plays, watch only. Found switched favorites in the 2012-19 line history (and the tracker's 2020-22) and blanked them;
+  the live record, the rule's three-season test and the ESPN 2024-26 numbers don't change. See CLAUDE.md.
 
 ## Open items (see the checklist for the live list)
 

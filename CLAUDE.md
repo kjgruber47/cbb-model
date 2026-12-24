@@ -409,6 +409,24 @@ same games, and by month: November is where the market is weakest and the model 
   - Conference tournaments: 0-6 rule plays per source, too few to say anything.
   - Read: keep dog 5+; favorites have line value but have not won anywhere but the tracker, so keep tracking them; 4-5 pt dogs
     are about break-even. DECIDED (Kyle, Dec 22): no separate conference rule; dog 5+ stays.
+- Switched favorites in the history (found Dec 23): at neutral sites ESPN's history has the two teams swapped for the whole game in 2012-13 to
+  2018-19 (~350 games), and the tracker does in 2020-21 and 2021-22 (~85). A 'line' on the wrong side makes a fake 10-25 pt edge that wins
+  (61-8 in 2013-19). `cbb.build.espn_lines` now blanks the 633 games where the two sources differ by 3+ pts (listed in
+  data/processed/line_conflicts.csv; drop them from tracker tests too) and 172 neutral games through 2018-19 the tracker can't confirm.
+  What changed: TRAIN gaps (2012-19) were flattered: v1 0.042 -> 0.120, v2 0.005 -> 0.083 (now in line with test: 0.177, 0.129, unchanged).
+  Every past pick on train still ranks the same (3P luck 0.5 best, rim luck worst, mid-range 0.25 best, harder D pull worse). Rule plays vs
+  tracker openers 2021-26: v1 167, 102-59 -> 136, 75-55, +0.85; v2 221, 150-67 -> 190, 123-63, +1.16. ESPN openers 2024-26 unchanged (62,
+  36-26). Star fade barely moved (27%+: 246-173 vs close, 125-69 vs open). VOID: any 'rule plays vs ESPN openers 2014-17' record (e.g. 176-75).
+  Not rerun: 'Other models as a filter' (tracker openers), so treat its 83-42 as too high. Conference numbers exclude neutral sites: fine.
+- Kinds of underdogs (Dec 23; Kyle: do bottom-100 teams with one big scorer cover more as dogs?; scripts/team_types_fit.py -> _eval.py, _plays.py;
+  our own v1 rank each day, top scorer = 25%+ of the team's points in games he played, 4+ games in): NO.
+  - All dogs vs the close 2013-26: bottom 100 with a big scorer 1967-1910 (50.7%), bottom 100 without 7724-7499 (50.7%).
+  - Our plays go the other way: rule plays on such dogs 4-19 (live 2-9, five of them Maryland Eastern Shore; book lines 2023-26 2-10) vs 117-84 for
+    all other rule plays; at 4+ 17-33. Not his absence (he played in 20 of 23) and the line still moved our way (+1.24). Holds for cuts 23-27% and
+    bottom 75-125, but NOT in 2013-23 vs openers: 3+ 38-30, 5+ 7-5. WATCH ONLY: no change to the rule or stakes.
+  - 12 other traits (two scorers, best player's rating, standout vs teammates, short bench, threes, pace, rank, the favorite's versions), top vs bottom
+    fifth, both halves: only pace repeats (slow dogs 50.7% / 51.2% vs fast 49.0% / 49.7% vs the close, t 2.0 / 2.6): too small to bet, and not in our
+    plays (live slow 8-15, book lines 25-19).
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%

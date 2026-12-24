@@ -16,8 +16,13 @@ Output: data/processed/espn_lines.csv.gz
   game_id, season, close_margin, close_total, open_margin, open_total,
   home_ml, away_ml, n_books_close, n_books_open
 
+Side conflicts (Dec 23, 2026): at neutral sites one source sometimes has the two teams switched for the whole game
+(ESPN in 2012-13 to 2018-19, the tracker in 2020-22), which makes fake 10-25 pt edges that "win". Games where ESPN's close
+and ThePredictionTracker's line differ by 3+ points are blanked here and listed in data/processed/line_conflicts.csv (drop them
+from tracker-line tests too); so are neutral-site games through 2018-19 that the tracker can't confirm.
+
 Usage:
-    python -m cbb.build.espn_lines
+    python -m cbb.build.espn_lines        (after cbb.build.games and cbb.build.lines)
 """
 from __future__ import annotations
 
@@ -81,6 +86,19 @@ def summarize(d: pd.DataFrame) -> pd.DataFrame:
     return out.reset_index()
 
 
+def drop_conflicts(out: pd.DataFrame) -> pd.DataFrame:
+    """Blank the spreads and moneylines of games whose favorite can't be trusted (see the module notes)."""
+    tr = pd.read_csv(PROCESSED / "lines.csv.gz", usecols=["game_id", "line"]).drop_duplicates("game_id").set_index("game_id").line
+    nt = pd.read_csv(PROCESSED / "games.csv.gz", usecols=["game_id", "neutral"]).drop_duplicates("game_id").set_index("game_id").neutral
+    line, neutral = out.game_id.map(tr), out.game_id.map(nt).fillna(False).astype(bool)
+    conflict = (out.close_margin - line).abs() > 3
+    unsure = line.isna() & neutral & (out.season <= 2019) & out.close_margin.notna()
+    out.loc[conflict, ["game_id", "season"]].to_csv(PROCESSED / "line_conflicts.csv", index=False)
+    out.loc[conflict | unsure, ["close_margin", "open_margin", "home_ml", "away_ml"]] = np.nan
+    print(f"side conflicts with the tracker: {int(conflict.sum())} games blanked; unconfirmed neutral games through 2018-19: {int(unsure.sum())}")
+    return out
+
+
 def main() -> int:
     seasons = sorted(int(p.stem.split("_")[1].split(".")[0])
                      for p in (EXTERNAL / "espn_odds").glob("odds_*.csv.gz"))
@@ -95,6 +113,7 @@ def main() -> int:
     out = pd.concat(frames, ignore_index=True)
     out["game_id"] = out.game_id.astype(int)
     ensure(PROCESSED)
+    out = drop_conflicts(out)
     out.to_csv(PROCESSED / "espn_lines.csv.gz", index=False)
     print(f"wrote {PROCESSED / 'espn_lines.csv.gz'} ({len(out)} games)")
     return 0

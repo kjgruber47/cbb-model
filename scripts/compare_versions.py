@@ -19,7 +19,11 @@ el = pd.read_csv("data/processed/espn_lines.csv.gz",
                  usecols=["game_id", "open_margin", "close_margin", "open_total", "close_total"])
 
 
+CONFLICT = set(pd.read_csv("data/processed/line_conflicts.csv").game_id)     # sources disagree on the favorite (Dec 23)
+
+
 def rule(x, open_col, close_col):
+    x = x[~x.game_id.isin(CONFLICT)]
     y = x.dropna(subset=[open_col, close_col, "pred_margin"])
     # opener ~ minus the close = the source swapped home/away between the two (neutral sites), not a real move (Dec 22)
     y = y[~(((y[open_col] + y[close_col]).abs() <= 1) & (y[open_col].abs() >= 1.5))]
