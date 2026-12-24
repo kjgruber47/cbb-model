@@ -51149,3 +51149,5 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-24T02:07:47Z,401921738,2026-12-23,2026-12-24T01:00Z,STATUS_HALFTIME,False,9,Arizona State Sun Devils,70,Idaho Vandals,26,28,core,200,DraftKings - Live Odds,current,-10.5,127.5,-1150,650,-110.0,-120.0,-120.0,-110.0,ASU -10.5
 2026-12-24T02:07:47Z,401911194,2026-12-23,2026-12-24T00:00Z,STATUS_FINAL,False,2168,Dayton Flyers,2545,SE Louisiana Lions,71,54,core,200,DraftKings - Live Odds,current,,127.5,,,,,,,
 2026-12-24T02:07:47Z,401911194,2026-12-23,2026-12-24T00:00Z,STATUS_FINAL,False,2168,Dayton Flyers,2545,SE Louisiana Lions,71,54,core,200,DraftKings - Live Odds,close,-17.5,127.5,-100000.0,4000.0,-188.0,145.0,,,
+2026-12-24T02:37:47Z,401920577,2026-12-23,2026-12-24T01:00Z,STATUS_IN_PROGRESS,False,2550,Seton Hall Pirates,2599,St. John's Red Storm,42,57,core,200,DraftKings - Live Odds,current,17.5,144.5,4100,,-118.0,-110.0,-109.0,-119.0,SJU -17.5
+2026-12-24T02:37:47Z,401921738,2026-12-23,2026-12-24T01:00Z,STATUS_IN_PROGRESS,False,9,Arizona State Sun Devils,70,Idaho Vandals,55,41,core,200,DraftKings - Live Odds,current,-17.5,127.5,,,100.0,-130.0,-110.0,-120.0,ASU -17.5
