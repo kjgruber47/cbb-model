@@ -438,7 +438,7 @@ same games, and by month: November is where the market is weakest and the model 
     leak (t 6.7). Movement, spread size, site, conference, games played, rank: nothing steady. DraftKings off the other books predicts line value but not
     results (return goes negative): left out, same as the outlier test.
   - Same number of plays as the rule (228): line value +1.10 -> +1.27 (95% of the change -0.02 to +0.37), 124-103 -> 125-103. At v1 4+ size (615): +0.71 ->
-    +0.93 (+0.12 to +0.32), 315-296 -> 332-278 (win-rate change -1.0 to +6.9). Better or equal line value in 7 of 8 season cells.
+    +0.93 (+0.12 to +0.32), 315-296 -> 332-278 (win-rate change -1.0 to +6.9). At 4+ size line value is better in 3 seasons, equal in 1; at 5+ size better in 2 (2025-26, this one), slightly worse in 2.
   - 4-5 pt plays (first moment at 4+, still under 5; 446, 231-212, +0.53): score 0.9+ 114, 68-46, +1.05 (seasons 9-8, 24-9, 13-13, 22-16) vs the rest 332,
     163-166, +0.35. So about a quarter of them look like rule plays: e.g. 4.5 off with v2 equal needs ~11+ h to tip, with v2 a point higher ~6 h.
     The 0.9 cut was read off this table, so it needs a live test.
