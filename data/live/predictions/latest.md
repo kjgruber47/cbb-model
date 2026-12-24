@@ -8,7 +8,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-23 | Wed 8:00 PM | Idaho | Arizona State | +17.2 | +21.5 | +22.5 | -4.3 |  |
+| 12-23 | Wed 8:00 PM | Idaho | Arizona State | +17.2 | +22.5 | +22.5 | -5.3 |  |
 | 12-23 | Wed 8:00 PM | St. John's | Seton Hall | -4.7 | -8.5 | -8.5 | +3.8 |  |
 | 12-23 | Wed 3:00 PM | Georgetown | UConn | +17.1 | +13.5 | +14.5 | +3.6 |  |
 | 12-23 | Wed 1:00 PM | NJIT | Wagner | +7.7 | +4.5 | +1.5 | +3.2 |  |
