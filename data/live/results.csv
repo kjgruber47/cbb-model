@@ -2400,7 +2400,7 @@ game_id,date,home_id,away_id,home,away,home_score,away_score
 401923450,2026-12-16,2349,524,UMass Lowell,Fisher,133,56
 401924708,2026-12-16,171,2450,Columbia,Norfolk State,89,77
 401925834,2026-12-16,249,2737,North Texas,Winthrop,74,67
-401926075,2026-12-16,2483,2582,Oregon,Southern,100,85
+401926075,2026-12-16,2483,2582,Oregon,Southern,100,84
 401926115,2026-12-16,231,2632,Furman,Tennessee Wesleyan,106,67
 401926136,2026-12-16,164,2612,Rutgers,Saint Peter's,85,67
 401926163,2026-12-16,2643,2648,The Citadel,Toccoa Falls,96,57
@@ -2465,7 +2465,7 @@ game_id,date,home_id,away_id,home,away,home_score,away_score
 401925952,2026-12-18,2540,2692,UC Santa Barbara,Weber State,103,79
 401926150,2026-12-18,2674,2565,Valparaiso,SIU Edwardsville,74,70
 401926837,2026-12-18,2619,2441,Stony Brook,New Haven,86,53
-401928401,2026-12-18,2029,3134,Arkansas-Pine Bluff,Champion Christian,109,56
+401928401,2026-12-18,2029,3134,Arkansas-Pine Bluff,Champion Christian,109,54
 401928851,2026-12-18,2711,131625,Western Michigan,Great Lakes Christian,94,50
 401929388,2026-12-18,2198,2571,Eastern Kentucky,South Dakota State,62,69
 401929626,2026-12-18,300,167,UC Irvine,New Mexico,88,79

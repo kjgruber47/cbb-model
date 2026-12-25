@@ -117,7 +117,7 @@ Games graded: 2213 (2026-11-01 to 2026-12-23)
 
 ## Spreads
 
-Mean absolute error, 2213 games: model 9.68, DraftKings close 9.32, open 9.45
+Mean absolute error, 2213 games: model 9.68, DraftKings close 9.31, open 9.45
 Model minus close, average: -0.03
 
 | Disagreement | vs close | vs open | Line moved toward model |
@@ -131,7 +131,7 @@ Model minus close, average: -0.03
 
 ## Totals
 
-Mean absolute error, 2213 games: model 13.59, DraftKings close 13.16, open 13.38
+Mean absolute error, 2213 games: model 13.59, DraftKings close 13.15, open 13.38
 Model minus close, average: -0.42
 
 | Disagreement | vs close | vs open | Line moved toward model |
