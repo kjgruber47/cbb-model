@@ -12,10 +12,10 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401922252,6,5461606,Jalen Langsy,0.253,36.000,False,True
 401929421,6,5461606,Jalen Langsy,0.253,36.000,False,True
 401929181,6,5461606,Jalen Langsy,0.262,35.778,False,True
-401929413,6,5461606,Jalen Langsy,0.258,35.600,False,True
-401929621,6,5461606,Jalen Langsy,0.272,36.000,False,True
-401911948,6,5461606,Jalen Langsy,0.281,36.167,False,True
-401911956,6,5461606,Jalen Langsy,0.269,36.077,False,True
+401929413,6,5461606,Jalen Langsy,0.258,35.400,False,True
+401929621,6,5461606,Jalen Langsy,0.272,35.818,False,True
+401911948,6,5461606,Jalen Langsy,0.281,36.000,False,True
+401911956,6,5461606,Jalen Langsy,0.269,35.923,False,True
 401912712,8,5060732,Billy Richmond III,0.187,30.857,False,True
 401929374,8,5060732,Billy Richmond III,0.194,31.500,False,True
 401928815,8,5060732,Billy Richmond III,0.185,31.889,False,True
@@ -813,13 +813,13 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401911473,278,5105864,Ross Candelino,0.202,37.000,False,True
 401925664,278,5105864,Ross Candelino,0.210,37.200,False,True
 401929181,278,5105864,Ross Candelino,0.217,37.333,False,True
-401929182,278,5105864,Ross Candelino,0.238,37.714,False,True
-401917556,278,5105864,Ross Candelino,0.233,37.625,False,True
-401928362,278,5105864,Ross Candelino,0.236,37.444,False,True
-401920300,278,5105864,Ross Candelino,0.228,36.700,False,True
-401921068,278,5105864,Ross Candelino,0.218,36.545,False,True
-401920353,278,5105864,Ross Candelino,0.214,36.833,False,True
-401928355,278,5105864,Ross Candelino,0.210,36.692,False,True
+401929182,278,5105864,Ross Candelino,0.238,37.571,False,True
+401917556,278,5105864,Ross Candelino,0.233,37.500,False,True
+401928362,278,5105864,Ross Candelino,0.236,37.333,False,True
+401920300,278,5105864,Ross Candelino,0.228,36.600,False,True
+401921068,278,5105864,Ross Candelino,0.218,36.455,False,True
+401920353,278,5105864,Ross Candelino,0.214,36.750,False,True
+401928355,278,5105864,Ross Candelino,0.210,36.615,False,True
 401917534,279,5313563,Adriel Nyorha,0.221,35.250,False,True
 401917537,279,5313563,Adriel Nyorha,0.194,32.200,False,True
 401917544,279,5313563,Adriel Nyorha,0.185,33.333,False,True
@@ -1305,8 +1305,8 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401911265,2226,4683761,Kanaan Carlyle,0.281,36.714,False,True
 401923265,2226,4683761,Kanaan Carlyle,0.266,36.125,False,True
 401920205,2226,4683761,Kanaan Carlyle,0.259,35.000,False,True
-401911235,2226,4683761,Kanaan Carlyle,0.261,34.900,False,True
-401923266,2226,4683761,Kanaan Carlyle,0.255,34.909,False,True
+401911235,2226,4683761,Kanaan Carlyle,0.261,34.800,False,True
+401923266,2226,4683761,Kanaan Carlyle,0.255,34.818,False,True
 401924266,2229,5313292,Tijan Saine Jr.,0.221,32.500,False,True
 401928358,2229,5313292,Tijan Saine Jr.,0.218,33.000,False,True
 401928359,2229,5313292,Tijan Saine Jr.,0.222,32.167,False,True
@@ -1360,7 +1360,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920821,2277,5317514,Max Alexander,0.218,29.222,False,True
 401924957,2277,5317514,Max Alexander,0.223,29.700,False,True
 401924958,2277,5317514,Max Alexander,0.209,29.455,False,True
-401919054,2277,5317514,Max Alexander,0.212,29.417,False,True
+401919054,2277,5317514,Max Alexander,0.214,29.417,False,True
 401921106,2287,5176352,Johnny Kinziger,0.212,37.000,False,True
 401927375,2287,5176352,Johnny Kinziger,0.195,36.600,False,True
 401921666,2287,5105454,Malik Messina-Moore,0.189,29.857,False,True
@@ -1414,8 +1414,9 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920743,2344,5175669,Jaylen Benard,0.197,28.222,False,True
 401922050,2344,5175669,Jaylen Benard,0.191,28.400,False,True
 401922051,2344,5175669,Jaylen Benard,0.182,29.182,False,True
-401921145,2344,5175669,Jaylen Benard,0.191,29.417,False,True
-401922052,2344,5175669,Jaylen Benard,0.188,29.923,False,True
+401921145,2344,5175669,Jaylen Benard,0.192,29.417,False,True
+401922052,2344,5175669,Jaylen Benard,0.189,29.923,False,True
+401920314,2344,5175669,Jaylen Benard,0.180,29.643,False,True
 401926781,2348,5461585,Braylon Wenger,0.247,28.250,False,True
 401919005,2348,5461585,Braylon Wenger,0.259,30.600,False,True
 401925687,2348,5461585,Braylon Wenger,0.264,32.167,False,True
@@ -1471,8 +1472,8 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401925034,2377,5144375,Larry Johnson,0.283,29.286,False,True
 401917571,2377,5144375,Larry Johnson,0.294,29.125,False,True
 401917573,2377,5144375,Larry Johnson,0.304,29.444,False,True
-401925035,2377,5144375,Larry Johnson,0.301,29.600,False,True
-401920987,2377,5144375,Larry Johnson,0.320,29.909,False,True
+401925035,2377,5144375,Larry Johnson,0.302,29.600,False,True
+401920987,2377,5144375,Larry Johnson,0.321,29.909,False,True
 401920064,2379,5459600,Bobby Gardner,0.313,32.250,False,True
 401909504,2379,5459600,Bobby Gardner,0.304,33.400,False,True
 401925841,2379,5459600,Bobby Gardner,0.307,33.167,False,True
@@ -1509,7 +1510,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401926219,2393,5149117,Jahvin Carter,0.185,34.250,False,True
 401920763,2393,5149117,Jahvin Carter,0.184,34.333,False,True
 401920802,2393,5149117,Jahvin Carter,0.184,34.300,False,True
-401919026,2393,5149117,Jahvin Carter,0.184,33.636,False,True
+401919026,2393,5149117,Jahvin Carter,0.184,33.545,False,True
 401926014,2393,5460082,Quintero Barnett,0.238,30.385,False,True
 401925734,2400,5462515,Tymias Williams,0.194,34.667,False,True
 401925833,2400,5462515,Tymias Williams,0.187,34.429,False,True
@@ -1817,11 +1818,10 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401923319,2561,5455090,Pace Prosser,0.185,34.818,False,True
 401924885,2561,5455089,Tim Ibukunoluwa,0.261,32.917,False,True
 401920779,2561,5455090,Pace Prosser,0.180,34.923,False,True
-401926146,2565,5177364,Jordan Pickett,0.184,28.222,False,True
-401926147,2565,5177364,Jordan Pickett,0.190,28.400,False,True
-401926148,2565,5314331,Tyler King,0.212,28.000,False,True
-401926149,2565,5314331,Tyler King,0.208,28.600,False,True
-401921016,2565,5177364,Jordan Pickett,0.180,28.143,False,True
+401926146,2565,5177364,Jordan Pickett,0.181,28.222,False,True
+401926147,2565,5177364,Jordan Pickett,0.187,28.400,False,True
+401926148,2565,5314331,Tyler King,0.224,28.000,False,True
+401926149,2565,5314331,Tyler King,0.218,28.600,False,True
 401909508,2567,5105642,Oziyah Sellers,0.194,29.333,False,True
 401918974,2567,5105642,Oziyah Sellers,0.200,29.900,False,True
 401916309,2567,5105642,Oziyah Sellers,0.196,29.455,False,True
