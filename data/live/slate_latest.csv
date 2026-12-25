@@ -1,5 +1,5 @@
 game_id,game_date,start_utc,status,neutral_site,home_id,home,away_id,away,home_score,away_score,home_location,away_location,snapshot_utc
-401925784,2026-12-27,2026-12-27T19:00Z,STATUS_SCHEDULED,False,2184,Duquesne Dukes,128438,Cleary University Cougars,0,0,Duquesne,Cleary University,2026-12-25T10:49:18Z
-401911260,2026-12-27,2026-12-27T20:00Z,STATUS_SCHEDULED,False,139,Saint Louis Billikens,2880,Missouri Baptist Spartans,0,0,Saint Louis,Missouri Baptist,2026-12-25T10:49:18Z
-401928799,2026-12-27,2026-12-27T20:30Z,STATUS_SCHEDULED,False,2534,Sam Houston Bearkats,3158,Our Lady of the Lake Saints,0,0,Sam Houston,Our Lady of the Lake,2026-12-25T10:49:18Z
-401920083,2026-12-27,2026-12-27T21:00Z,STATUS_SCHEDULED,False,2244,George Mason Patriots,14632,McDaniel Green Terror,0,0,George Mason,McDaniel,2026-12-25T10:49:18Z
+401925784,2026-12-27,2026-12-27T19:00Z,STATUS_SCHEDULED,False,2184,Duquesne Dukes,128438,Cleary University Cougars,0,0,Duquesne,Cleary University,2026-12-25T11:19:18Z
+401911260,2026-12-27,2026-12-27T20:00Z,STATUS_SCHEDULED,False,139,Saint Louis Billikens,2880,Missouri Baptist Spartans,0,0,Saint Louis,Missouri Baptist,2026-12-25T11:19:18Z
+401928799,2026-12-27,2026-12-27T20:30Z,STATUS_SCHEDULED,False,2534,Sam Houston Bearkats,3158,Our Lady of the Lake Saints,0,0,Sam Houston,Our Lady of the Lake,2026-12-25T11:19:18Z
+401920083,2026-12-27,2026-12-27T21:00Z,STATUS_SCHEDULED,False,2244,George Mason Patriots,14632,McDaniel Green Terror,0,0,George Mason,McDaniel,2026-12-25T11:19:18Z
