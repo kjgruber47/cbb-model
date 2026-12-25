@@ -1,8 +1,8 @@
-last pull: 2026-12-24T01:07:51Z
+last pull: 2026-12-25T05:17:35Z
 status: OK
 credits remaining: 2705
 credits used: 17295
-cost of last pull: 3
+cost of last pull: 0
 events: 0, matched to ESPN: 0, book rows: 0, changed: 0
 books seen: 
 unmatched (0):

@@ -1,4 +1,4 @@
-# Predictions for Thursday, December 24, 2026
+# Predictions for Friday, December 25, 2026
 
 Ratings fit on 2245 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -18,19 +18,19 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 2 | Houston | +32.3 | +16.6 | +15.7 | 65.2 | 13 |
 | 3 | Duke | +29.8 | +13.8 | +16.1 | 68.3 | 13 |
 | 4 | Vanderbilt | +29.3 | +16.5 | +12.7 | 69.2 | 13 |
-| 5 | Florida | +29.0 | +20.4 | +8.7 | 67.3 | 13 |
-| 6 | Miami | +28.2 | +15.0 | +13.2 | 69.5 | 14 |
+| 5 | Florida | +29.0 | +20.4 | +8.6 | 67.3 | 13 |
+| 6 | Miami | +28.2 | +15.1 | +13.2 | 69.5 | 14 |
 | 7 | Kansas | +27.4 | +14.9 | +12.4 | 70.4 | 13 |
 | 8 | UCLA | +27.2 | +15.6 | +11.6 | 67.2 | 13 |
-| 9 | Texas Tech | +27.1 | +9.5 | +17.6 | 65.3 | 12 |
+| 9 | Texas Tech | +27.0 | +9.5 | +17.6 | 65.3 | 12 |
 | 10 | Arizona | +26.8 | +16.7 | +10.1 | 70.8 | 13 |
 | 11 | UConn | +26.5 | +15.1 | +11.5 | 65.7 | 13 |
 | 12 | Nebraska | +26.4 | +16.0 | +10.4 | 67.8 | 13 |
-| 13 | Texas | +26.3 | +15.6 | +10.7 | 69.0 | 13 |
-| 14 | Utah State | +25.8 | +18.6 | +7.2 | 69.5 | 13 |
-| 15 | Virginia | +25.5 | +14.6 | +11.0 | 67.6 | 13 |
-| 16 | Iowa State | +25.3 | +8.0 | +17.3 | 67.7 | 13 |
-| 17 | St. John's | +24.7 | +13.2 | +11.5 | 70.7 | 14 |
+| 13 | Texas | +26.3 | +15.5 | +10.7 | 69.0 | 13 |
+| 14 | Utah State | +25.8 | +18.6 | +7.3 | 69.5 | 13 |
+| 15 | Virginia | +25.6 | +14.5 | +11.0 | 67.6 | 13 |
+| 16 | Iowa State | +25.3 | +8.1 | +17.3 | 67.7 | 13 |
+| 17 | St. John's | +24.8 | +13.2 | +11.5 | 70.7 | 14 |
 | 18 | Gonzaga | +24.6 | +13.6 | +11.0 | 69.4 | 11 |
 | 19 | Indiana | +23.8 | +16.1 | +7.7 | 67.6 | 14 |
 | 20 | Ole Miss | +23.5 | +10.9 | +12.6 | 67.5 | 13 |
