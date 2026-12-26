@@ -1,8 +1,8 @@
-last_run_utc: 2026-12-26T08:26:31Z
+last_run_utc: 2026-12-26T08:56:32Z
 no robots.txt (404, text/html; charset=utf-8)
-SEC: ok, 0 reports (), 0 players not fully available
-ACC: ok, 0 reports (), 0 players not fully available
-B12: ok, 0 reports (), 0 players not fully available
-B10: ok, 0 reports (), 0 players not fully available
-MAC: ok, 0 reports (), 0 players not fully available
-American: ok, 0 reports (), 0 players not fully available
+SEC: ok, 0 reports (), 0 players not fully available | archive empty
+ACC: ok, 0 reports (), 0 players not fully available | archive empty
+B12: ok, 0 reports (), 0 players not fully available | archive empty
+B10: ok, 0 reports (), 0 players not fully available | archive 2027: 66 rows 2026-12-01..2026-12-13
+MAC: ok, 0 reports (), 0 players not fully available | archive empty
+American: ok, 0 reports (), 0 players not fully available | archive empty
