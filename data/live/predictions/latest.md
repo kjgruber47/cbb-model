@@ -8,7 +8,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | | | No market lines posted yet for these games. | | | | | |
+| 12-28 | Mon 10:00 PM | Cornell | Washington | +14.4 | +12.5 | +12.5 | +1.9 |  |
+| 12-28 | Mon 8:00 PM | Washington State | LSU | +20.8 | +19.5 | +19.5 | +1.3 |  |
+| 12-28 | Mon 8:00 PM | UL Monroe | Oklahoma | +25.7 | +24.5 | +24.5 | +1.2 |  |
+| 12-28 | Mon 7:30 PM | Campbell | Mississippi State | +16.5 | +16.5 | +16.5 | -0.0 |  |
 
 ## Top 25 by rating
 
