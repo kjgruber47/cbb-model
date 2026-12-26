@@ -1,0 +1,13 @@
+date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id,start_utc,v1_pred_margin,v1_pred_total
+2026-12-28,Mon 10:00 PM,Cornell,Washington,False,16.42,,,,,160.23,,,,71.04,0.93,,12,10,False,,,401924726,264,172,2026-12-29T03:00Z,14.39,159.56
+2026-12-28,Mon 2:00 PM,Virginia Lynchburg,South Carolina Upstate,False,46.36,,,,,172.51,,,,79.62,1.00,,13,12,False,,,401922289,2908,3229,2026-12-28T19:00Z,49.92,173.97
+2026-12-28,Mon 5:00 PM,Charleston Southern,Old Dominion,False,12.11,,,,,143.28,,,,66.74,0.86,,12,12,False,,,401911388,295,2127,2026-12-28T22:00Z,11.90,144.93
+2026-12-28,Mon 7:00 PM,Jackson State,Ole Miss,False,33.95,,,,,142.11,,,,69.08,1.00,,13,13,False,,,401921041,145,2296,2026-12-29T00:00Z,35.33,141.54
+2026-12-28,Mon 7:00 PM,Gardner-Webb,Kentucky,False,30.97,,,,,146.03,,,,66.08,1.00,,13,11,False,,,401911400,96,2241,2026-12-29T00:00Z,32.97,147.48
+2026-12-28,Mon 7:30 PM,Mississippi Valley State,Texas Tech,False,35.54,,,,,129.82,,,,64.01,1.00,,12,12,False,,,401921138,2641,2400,2026-12-29T00:30Z,36.97,130.23
+2026-12-28,Mon 7:30 PM,Stetson,Central Arkansas,False,13.64,,,,,152.16,,,,68.32,0.89,,10,11,False,,,401917946,2110,56,2026-12-29T00:30Z,13.95,153.69
+2026-12-28,Mon 7:30 PM,Campbell,Mississippi State,False,15.72,,,,,151.78,,,,66.62,0.92,,13,13,False,,,401906799,344,2097,2026-12-29T00:30Z,16.49,153.96
+2026-12-28,Mon 8:00 PM,Washington State,LSU,False,19.42,,,,,151.00,,,,67.55,0.96,,13,14,False,,,401921814,99,265,2026-12-29T01:00Z,20.77,151.17
+2026-12-28,Mon 8:00 PM,West Florida,Tarleton State,False,6.21,,,,,143.58,,,,66.62,0.71,,10,12,False,,,401922258,2627,2697,2026-12-29T01:00Z,7.25,145.72
+2026-12-28,Mon 8:00 PM,UL Monroe,Oklahoma,False,25.93,,,,,143.08,,,,65.68,0.99,,13,12,False,,,401906814,201,2433,2026-12-29T01:00Z,25.67,143.85
+2026-12-28,Mon 9:00 PM,Incarnate Word,Arizona,False,36.08,,,,,151.40,,,,70.40,1.00,,13,13,False,,,401909749,12,2916,2026-12-29T02:00Z,36.99,150.13
