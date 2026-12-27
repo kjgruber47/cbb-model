@@ -1,0 +1,3 @@
+run_utc,kind,game_id,date,start_utc,team_id,team,opp,spread,edge,v2x,hours_to_tip,absences,score,ny_school
+2026-12-27T00:32:51Z,first,401911388,2026-12-28,2026-12-28T22:00Z,2127,Charleston Southern,Old Dominion,16.500,4.597,-0.210,45.452,-0.074,1.293,False
+2026-12-27T00:32:51Z,top,401911388,2026-12-28,2026-12-28T22:00Z,2127,Charleston Southern,Old Dominion,16.500,4.597,-0.210,45.452,-0.074,1.293,False
