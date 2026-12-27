@@ -51183,3 +51183,8 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-26T23:31:39Z,401906799,2026-12-28,2026-12-29T00:30Z,STATUS_SCHEDULED,False,344,Mississippi State Bulldogs,2097,Campbell Fighting Camels,0,0,scoreboard,100,DraftKings,current,-16.5,153.5,,,,,,,MSST -16.5
 2026-12-26T23:31:39Z,401906799,2026-12-28,2026-12-29T00:30Z,STATUS_SCHEDULED,False,344,Mississippi State Bulldogs,2097,Campbell Fighting Camels,0,0,scoreboard,100,DraftKings,close,-16.5,153.5,,,-105.0,-115.0,-112.0,-108.0,MSST -16.5
 2026-12-26T23:31:39Z,401906814,2026-12-28,2026-12-29T01:00Z,STATUS_SCHEDULED,False,201,Oklahoma Sooners,2433,UL Monroe Warhawks,0,0,core,100,DraftKings,current,-25.5,144.5,,,-106.0,-114.0,-111.0,-108.0,OU -25.5
+2026-12-27T00:01:38Z,401921814,2026-12-28,2026-12-29T01:00Z,STATUS_SCHEDULED,False,99,LSU Tigers,265,Washington State Cougars,0,0,scoreboard,100,DraftKings,current,-20.5,152.5,,,,,,,LSU -20.5
+2026-12-27T00:01:38Z,401921814,2026-12-28,2026-12-29T01:00Z,STATUS_SCHEDULED,False,99,LSU Tigers,265,Washington State Cougars,0,0,scoreboard,100,DraftKings,close,-20.5,152.5,,,-106.0,-114.0,-115.0,-105.0,LSU -20.5
+2026-12-27T00:01:38Z,401921814,2026-12-28,2026-12-29T01:00Z,STATUS_SCHEDULED,False,99,LSU Tigers,265,Washington State Cougars,0,0,core,100,DraftKings,current,-20.5,152.5,,,-106.0,-114.0,-115.0,-105.0,LSU -20.5
+2026-12-27T00:01:38Z,401924726,2026-12-28,2026-12-29T03:00Z,STATUS_SCHEDULED,False,264,Washington Huskies,172,Cornell Big Red,0,0,scoreboard,100,DraftKings,current,-13.5,160.5,,,,,,,WASH -13.5
+2026-12-27T00:01:38Z,401924726,2026-12-28,2026-12-29T03:00Z,STATUS_SCHEDULED,False,264,Washington Huskies,172,Cornell Big Red,0,0,scoreboard,100,DraftKings,close,-13.5,160.5,,,-107.0,-112.0,-112.0,-108.0,WASH -13.5
