@@ -51366,3 +51366,7 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-27T06:05:50Z,401926140,2026-12-29,2026-12-30T03:00Z,STATUS_SCHEDULED,False,26,UCLA Bruins,21,San Diego State Aztecs,0,0,scoreboard,100,Draft Kings,close,-9.5,148.5,,,-108.0,-112.0,-113.0,-107.0,UCLA -9.5
 2026-12-27T06:05:50Z,401926140,2026-12-29,2026-12-30T03:00Z,STATUS_SCHEDULED,False,26,UCLA Bruins,21,San Diego State Aztecs,0,0,core,100,Draft Kings,current,-9.5,148.5,,,-108.0,-112.0,-113.0,-107.0,UCLA -9.5
 2026-12-27T06:05:50Z,401926140,2026-12-29,2026-12-30T03:00Z,STATUS_SCHEDULED,False,26,UCLA Bruins,21,San Diego State Aztecs,0,0,core,100,Draft Kings,open,-9.5,148.5,,,-108.0,-112.0,,,UCLA -9.5
+2026-12-27T06:35:50Z,401921041,2026-12-28,2026-12-29T00:00Z,STATUS_SCHEDULED,False,145,Ole Miss Rebels,2296,Jackson State Tigers,0,0,scoreboard,100,Draft Kings,close,-34.5,142.5,,,-111.0,-109.0,-109.0,-111.0,MISS -34.5
+2026-12-27T06:35:50Z,401909749,2026-12-28,2026-12-29T02:00Z,STATUS_SCHEDULED,False,12,Arizona Wildcats,2916,Incarnate Word Cardinals,0,0,scoreboard,100,Draft Kings,current,-36.5,149.5,,,,,,,ARIZ -36.5
+2026-12-27T06:35:50Z,401909749,2026-12-28,2026-12-29T02:00Z,STATUS_SCHEDULED,False,12,Arizona Wildcats,2916,Incarnate Word Cardinals,0,0,scoreboard,100,Draft Kings,close,-36.5,149.5,,,-111.0,-109.0,-115.0,-105.0,ARIZ -36.5
+2026-12-27T06:35:50Z,401909749,2026-12-28,2026-12-29T02:00Z,STATUS_SCHEDULED,False,12,Arizona Wildcats,2916,Incarnate Word Cardinals,0,0,core,100,Draft Kings,current,-36.5,149.5,,,-111.0,-109.0,-110.0,-110.0,ARIZ -36.5
