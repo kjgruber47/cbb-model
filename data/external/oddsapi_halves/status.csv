@@ -1,0 +1,53 @@
+n,game_id,hours_before,kind,http,cost,credits_left,books,markets
+0,401825566,1,ours,200,30,2651,6,spreads_h1 team_totals totals_h1
+1,401809419,1,top60,200,30,2621,4,spreads_h1 team_totals totals_h1
+2,401829283,1,ours,200,10,2611,1,team_totals
+3,401808218,1,top60,200,30,2581,5,spreads_h1 team_totals totals_h1
+4,401823480,1,ours,200,30,2551,5,spreads_h1 team_totals totals_h1
+5,401825462,1,top60,200,30,2521,4,spreads_h1 team_totals totals_h1
+6,401823567,1,ours,200,30,2491,5,spreads_h1 team_totals totals_h1
+7,401823742,1,ours,200,30,2461,5,spreads_h1 team_totals totals_h1
+8,401820749,1,top60,200,30,2431,5,spreads_h1 team_totals totals_h1
+9,401826924,1,ours,200,30,2401,5,spreads_h1 team_totals totals_h1
+10,401828362,1,top60,200,30,2371,5,spreads_h1 team_totals totals_h1
+11,401817190,1,ours,200,30,2341,5,spreads_h1 team_totals totals_h1
+12,401806426,1,ours,200,30,2311,4,spreads_h1 team_totals totals_h1
+13,401808221,1,top60,200,30,2281,5,spreads_h1 team_totals totals_h1
+14,401808896,1,ours,200,30,2251,3,spreads_h1 team_totals totals_h1
+15,401825491,1,top60,200,30,2221,6,spreads_h1 team_totals totals_h1
+16,401817472,1,ours,200,30,2191,5,spreads_h1 team_totals totals_h1
+17,401826084,1,top60,200,30,2161,2,spreads_h1 team_totals totals_h1
+18,401828686,1,ours,200,30,2131,3,spreads_h1 team_totals totals_h1
+19,401804857,1,ours,200,30,2101,5,spreads_h1 team_totals totals_h1
+20,401817237,1,top60,200,30,2071,5,spreads_h1 team_totals totals_h1
+21,401824871,1,ours,200,30,2041,5,spreads_h1 team_totals totals_h1
+22,401825521,1,top60,200,30,2011,5,spreads_h1 team_totals totals_h1
+23,401829328,1,ours,200,30,1981,4,spreads_h1 team_totals totals_h1
+24,401825566,8,ours,200,30,1951,5,spreads_h1 team_totals totals_h1
+25,401825566,20,ours,200,10,1941,2,team_totals
+26,401809419,8,top60,200,30,1911,4,spreads_h1 team_totals totals_h1
+27,401809419,20,top60,200,0,1911,0,
+28,401829283,8,ours,200,10,1901,1,team_totals
+29,401829283,20,ours,200,10,1891,1,team_totals
+30,401808218,8,top60,200,30,1861,5,spreads_h1 team_totals totals_h1
+31,401808218,20,top60,200,0,1861,0,
+32,401823480,8,ours,200,30,1831,3,spreads_h1 team_totals totals_h1
+33,401823480,20,ours,200,10,1821,1,team_totals
+34,401825462,8,top60,200,30,1791,4,spreads_h1 team_totals totals_h1
+35,401825462,20,top60,200,10,1781,1,team_totals
+36,401823567,8,ours,200,30,1751,5,spreads_h1 team_totals totals_h1
+37,401823567,20,ours,200,10,1741,1,team_totals
+38,401823742,8,ours,200,30,1711,4,spreads_h1 team_totals totals_h1
+39,401823742,20,ours,200,10,1701,1,team_totals
+40,401820749,8,top60,200,30,1671,5,spreads_h1 team_totals totals_h1
+41,401820749,20,top60,200,0,1671,0,
+42,401826924,8,ours,200,30,1641,5,spreads_h1 team_totals totals_h1
+43,401826924,20,ours,404,0,1641,0,
+44,401828362,8,top60,200,30,1611,5,spreads_h1 team_totals totals_h1
+45,401828362,20,top60,200,0,1611,0,
+46,401817190,8,ours,200,30,1581,3,spreads_h1 team_totals totals_h1
+47,401817190,20,ours,200,0,1581,0,
+48,401806426,8,ours,200,30,1551,3,spreads_h1 team_totals totals_h1
+49,401806426,20,ours,200,10,1541,1,team_totals
+50,401808221,8,top60,200,30,1511,3,spreads_h1 team_totals totals_h1
+51,401808221,20,top60,200,10,1501,1,team_totals
