@@ -103,6 +103,12 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   scripts/halves_plan.py): 24 games from 2025-26 (14 of our 4+ dogs, 10 top-60 matchups), looks 1 h before tip, then 8 h and 20 h until 1,200 credits
   are spent (floor 1,000 on the account). Results land in data/external/oddsapi_halves/ (lines.csv, status.csv, progress.txt). Their docs do mention
   halftime markets for college basketball (sports/ncaab-odds.html), history from May 2023.
+  RESULT (Dec 26, 52 looks, 1,180 credits; scripts/halves_read.py): the lines exist for college games but look like a poor place to bet. 1H spread / total: NY
+  books DraftKings, FanDuel, BetMGM only (23 of 24 games 1 h before tip, 13 of 14 at 8 h, 0 of 14 at 20 h, i.e. nothing the night before, when most
+  plays appear). Team totals: DraftKings, FanDuel, Caesars (24/24, 14/14; at 20 h 8 of 14, mostly DraftKings). None at Fanatics, theScore Bet, Bally.
+  Prices: both sides add to 1.069 at DraftKings / BetMGM and 1.056 at FanDuel (full game 1.048), so 53.5% / 52.8% to break even. Lines are the
+  full-game line scaled (1H = 0.53 x) and NY books sit 0.3 pts apart (full game 0.7): no sign of loose lines. A true 1-pt edge wins 52.5% (1H) or 52.0%
+  (team total): below break-even. NOT buying the $119 month for this; better use of January's credits: 2021-22 + 2022-23 full-game lines (~8,800).
   Kyle's to-do checklist (Claude Sheet, Dec 18): https://claude.ai/artifact/QEdYEwW1c5NNuLNeZBsMtw
   (keep it in step when queued items are done or added).
 - News warning, narrowed Dec 19 (Kyle: 1 pt was too drastic; the warning is for a lot of movement at
