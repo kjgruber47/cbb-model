@@ -29450,3 +29450,5 @@ snapshot_utc,game_id,event_id,commence_utc,home_id,away_id,home,away,book_key,bo
 2026-12-27T05:04:05Z,401924726,05df94b23600bcb58539bac252393ba0,2026-12-29T03:00:00Z,264,172,Washington Huskies,Cornell Big Red,draftkings,DraftKings,True,2026-12-27T05:03:36Z,-13.5,-116,-104,,,159.5,-111,-108
 2026-12-27T05:04:05Z,401924726,05df94b23600bcb58539bac252393ba0,2026-12-29T03:00:00Z,264,172,Washington Huskies,Cornell Big Red,williamhill_us,Caesars,True,2026-12-27T05:02:54Z,-14.0,-110,-110,,,160.5,-110,-110
 2026-12-27T05:04:05Z,401924726,05df94b23600bcb58539bac252393ba0,2026-12-29T03:00:00Z,264,172,Washington Huskies,Cornell Big Red,betonlineag,BetOnline,False,2026-12-27T05:03:32Z,-14.0,-110,-110,,,159.0,-110,-110
+2026-12-27T05:34:05Z,401921814,5842eba937740ae02ed257b67881dc26,2026-12-29T01:00:00Z,99,265,LSU Tigers,Washington State Cougars,draftkings,DraftKings,True,2026-12-27T05:33:37Z,-19.5,-115,-105,,,152.5,-109,-111
+2026-12-27T05:34:05Z,401921814,5842eba937740ae02ed257b67881dc26,2026-12-29T01:00:00Z,99,265,LSU Tigers,Washington State Cougars,williamhill_us,Caesars,True,2026-12-27T05:33:21Z,-20.0,-110,-110,,,152.5,-110,-110
