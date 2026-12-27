@@ -1,0 +1,42 @@
+name: First-half and team-total check
+
+# Manual, one-off: do NY books' first-half lines and team totals exist for college games in The Odds API's history, how early,
+# and at what odds (cbb.fetch.odds_api_halves)? 1,200 credits at most; stops itself. Best run before Dec 31, 7 pm ET, when
+# December's unused credits expire. Writes only data/external/oddsapi_halves/, so it can't clash with the live loop.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: oddsapi-halves
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e .
+      - name: Pull the lines and commit them
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: |
+          git config user.name "cbb-model bot"
+          git config user.email "actions@users.noreply.github.com"
+          python -m cbb.fetch.odds_api_halves
+          git add data/external/oddsapi_halves
+          if ! git diff --cached --quiet; then
+            git commit -q -m "First-half and team-total check"
+            for i in 1 2 3 4 5; do
+              git pull -q --rebase origin main && git push -q && break
+              sleep $(( RANDOM % 10 + 5 ))
+            done
+          fi
+          cat data/external/oddsapi_halves/progress.txt

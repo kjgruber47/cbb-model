@@ -99,6 +99,10 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   these markets: check coverage on a few dozen games first. 1H scores are free (schedule files' home/away_linescores, 2022-23 on).
   If books just scale the full-game line, our edge is worth less there (2023-26, 22,925 games): 1H margin = 0.56 x close, sd 9.1 (full 11.2);
   team points sd 10.0. A true 1-pt spread edge = 53.6% full game, 52.4% 1H, 52.0% team total. Only worth it if those lines are softer.
+  Coverage check ready Dec 26 (Kyle starts it: workflow "First-half and team-total check", first-half-check.yml -> cbb.fetch.odds_api_halves; plan from
+  scripts/halves_plan.py): 24 games from 2025-26 (14 of our 4+ dogs, 10 top-60 matchups), looks 1 h before tip, then 8 h and 20 h until 1,200 credits
+  are spent (floor 1,000 on the account). Results land in data/external/oddsapi_halves/ (lines.csv, status.csv, progress.txt). Their docs do mention
+  halftime markets for college basketball (sports/ncaab-odds.html), history from May 2023.
   Kyle's to-do checklist (Claude Sheet, Dec 18): https://claude.ai/artifact/QEdYEwW1c5NNuLNeZBsMtw
   (keep it in step when queued items are done or added).
 - News warning, narrowed Dec 19 (Kyle: 1 pt was too drastic; the warning is for a lot of movement at
