@@ -11,12 +11,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-28 | Mon 5:00 PM | Charleston Southern | Old Dominion | +11.9 | +15.5 | +16.5 | -3.6 |  |
 | 12-28 | Mon 9:00 PM | Incarnate Word | Arizona | +37.0 | +38.5 | +38.5 | -1.5 |  |
 | 12-28 | Mon 7:00 PM | Gardner-Webb | Kentucky | +33.0 | +31.5 | +32.5 | +1.5 |  |
-| 12-28 | Mon 10:00 PM | Cornell | Washington | +14.4 | +13.5 | +12.5 | +0.9 |  |
 | 12-28 | Mon 7:00 PM | Jackson State | Ole Miss | +35.3 | +34.5 | +33.5 | +0.8 |  |
 | 12-28 | Mon 7:30 PM | Mississippi Valley State | Texas Tech | +37.0 | +36.5 | +36.5 | +0.5 |  |
 | 12-28 | Mon 8:00 PM | Washington State | LSU | +20.8 | +20.5 | +19.5 | +0.3 |  |
 | 12-28 | Mon 8:00 PM | West Florida | Tarleton State | +7.2 | +7.5 | +8.5 | -0.3 |  |
 | 12-28 | Mon 8:00 PM | UL Monroe | Oklahoma | +25.7 | +25.5 | +24.5 | +0.2 |  |
+| 12-28 | Mon 10:00 PM | Cornell | Washington | +14.4 | +14.5 | +12.5 | -0.1 |  |
 | 12-28 | Mon 7:30 PM | Campbell | Mississippi State | +16.5 | +16.5 | +16.5 | -0.0 |  |
 
 ## Top 25 by rating
