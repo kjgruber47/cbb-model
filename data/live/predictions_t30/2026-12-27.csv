@@ -1,5 +1,5 @@
 date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id,start_utc,v1_pred_total
-2026-12-28,Mon 10:00 PM,Cornell,Washington,False,14.38,13.50,12.50,0.88,1.88,160.21,159.50,160.50,0.71,71.04,0.90,,12,10,False,Draft Kings,2026-12-27T14:08:15Z,401924726,264,172,2026-12-29T03:00Z,159.56
+2026-12-28,Mon 10:00 PM,Cornell,Washington,False,14.38,14.50,12.50,-0.12,1.88,160.21,159.50,160.50,0.71,71.04,0.90,,12,10,False,Draft Kings,2026-12-27T15:38:15Z,401924726,264,172,2026-12-29T03:00Z,159.56
 2026-12-28,Mon 2:00 PM,Virginia Lynchburg,South Carolina Upstate,False,49.93,,,,,171.83,,,,79.31,1.00,,13,12,False,,,401922289,2908,3229,2026-12-28T19:00Z,173.96
 2026-12-28,Mon 5:00 PM,Charleston Southern,Old Dominion,False,11.90,13.50,16.50,-1.60,-4.60,145.51,144.50,144.50,1.01,67.78,0.86,,12,12,False,Draft Kings,2026-12-27T13:38:14Z,401911388,295,2127,2026-12-28T22:00Z,144.94
 2026-12-28,Mon 7:00 PM,Jackson State,Ole Miss,False,35.33,34.50,33.50,0.83,1.83,140.66,142.50,142.50,-1.84,68.36,1.00,,13,13,False,Draft Kings,2026-12-27T07:05:50Z,401921041,145,2296,2026-12-29T00:00Z,141.55
@@ -49,7 +49,7 @@ date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_
 2026-12-29,Tue 8:00 PM,Pennsylvania,Michigan State,False,21.76,,,,,152.26,,,,69.98,0.98,,13,12,False,,,401921190,127,219,2026-12-30T01:00Z,153.94
 2026-12-29,Tue 8:00 PM,Alcorn State,Vanderbilt,False,51.01,,,,,162.74,,,,74.46,1.00,,13,13,False,,,401921830,238,2016,2026-12-30T01:00Z,159.75
 2026-12-29,Tue 8:00 PM,LSU New Orleans,Kansas,False,37.65,,,,,155.04,,,,71.16,1.00,,13,11,False,,,401909795,2305,2443,2026-12-30T01:00Z,157.43
-2026-12-29,Tue 8:00 PM,NC State,Miami,False,10.13,10.50,10.50,-0.37,-0.37,153.30,156.50,156.50,-3.20,67.29,0.82,,14,14,False,Draft Kings,2026-12-27T06:05:50Z,401918094,2390,152,2026-12-30T01:00Z,155.55
+2026-12-29,Tue 8:00 PM,NC State,Miami,False,10.13,10.50,10.50,-0.37,-0.37,153.30,155.50,156.50,-2.20,67.29,0.82,0.80,14,14,False,Draft Kings,2026-12-27T15:38:15Z,401918094,2390,152,2026-12-30T01:00Z,155.55
 2026-12-29,Tue 8:00 PM,Prairie View A&M,Texas A&M,False,34.81,,,,,161.92,,,,74.70,1.00,,13,9,False,,,401920815,245,2504,2026-12-30T01:00Z,160.68
 2026-12-29,Tue 8:00 PM,UT Rio Grande Valley,Arkansas,False,19.42,,,,,144.28,,,,65.56,0.96,,13,11,False,,,401925111,8,292,2026-12-30T01:00Z,146.09
 2026-12-29,Tue 8:00 PM,UIC,Murray State,False,11.80,,,,,148.60,,,,69.60,0.86,,14,12,False,,,401922523,93,82,2026-12-30T01:00Z,150.84
