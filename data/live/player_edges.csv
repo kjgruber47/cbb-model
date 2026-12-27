@@ -1,5 +1,5 @@
 game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_missed,theirs_out,edge_theirs_in,edge_theirs_out,theirs_missed,box_through
 401922258,West Florida,Tarleton State,0.25,0.03,,,,0,"Adrian Shackleton (23 mpg, missed 1), Trey Harris III (22 mpg, missed 1), Brett Freeman (21 mpg, missed 3)",0.66,-0.83,3,2026-12-23
-401909749,Incarnate Word,Arizona,1.51,2.68,,,,0,"Ivan Kharchenkov (33 mpg, missed 2)",2.01,3.59,2,2026-12-23
+401909749,Arizona,Incarnate Word,0.49,-0.68,"Ivan Kharchenkov (33 mpg, missed 2)",-0.01,-1.59,2,,,,0,2026-12-23
 401926140,UCLA,San Diego State,1.33,0.78,"Trent Perry (28 mpg, missed 2)",1.39,0.25,2,,,,0,2026-12-23
 401918093,Florida State,Syracuse,0.24,-0.89,"Shon Abaev (27 mpg, missed 7), Anthony Robinson II (26 mpg, missed 1)",0.22,-1.80,7,"Gavin Doty (27 mpg, missed 6), Sadiq White Jr. (24 mpg, missed 1), Aiden Tobiason (20 mpg, missed 3)",-0.22,-1.42,6,2026-12-23
