@@ -68,11 +68,12 @@ counted openers only); see 'Conference-play rule options' in CLAUDE.md. Kyle dec
 - Dec 23: play score (`cbb.predict.score`) live as information: v2 agreement, time to tip and known absences on top of the edge. The top group of
   4-5 point underdogs (68-46 on seasons it hadn't seen, vs 163-166 for the rest) gets a silent push and its own table in grades.md from Dec 24.
   Rule and stakes unchanged; decide after ~50-100 graded games.
+- Dec 26: first-half / team-total check (poor prices, game day only: not worth the $119 plan); book lag (BetRivers and Bally Bet are slowest to follow
+  DraftKings); ratings audit ("v3" fixes built, off: roster-based reaction speed, conference shifts, margin weighting; small gain, for the next model).
 
 ## Open items (see the checklist for the live list)
 
 - Dec 29: check the first live availability reports, then use Out / Available in the in/out edges.
-- ~Jan 1: book-lag study (how long other books trail DraftKings; needs ~2 weeks of book data).
 - January (new credits): faster evening pulls 4-10 pm ET (~70 credits/day; Kyle sleeps ~10 pm). 2023-24 history: done Dec 22.
 - Watching: v1 vs v2 (grades page), t30 totals, jump vs no-jump plays, play score / top group of 4-5s.
 - Later: stake adjustments (line movement, timing, jumps), conference-tournament rest angle (March),

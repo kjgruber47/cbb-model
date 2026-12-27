@@ -64,6 +64,16 @@ def roster_prior(base: Prior, data: pd.DataFrame, season: int, min_train: int = 
                  T=base.T, mu=base.mu, tmu=base.tmu, hca=base.hca)
 
 
+def conferences(season: int) -> dict:
+    """team id -> conference id for a season, from ESPN's schedule file (known before the season starts)."""
+    from cbb.paths import RAW_ESPN
+    s = pd.read_csv(RAW_ESPN / f"mbb_schedule_{season}.csv", low_memory=False,
+                    usecols=["home_id", "away_id", "home_conference_id", "away_conference_id"])
+    x = pd.concat([s[["home_id", "home_conference_id"]].set_axis(["t", "c"], axis=1),
+                   s[["away_id", "away_conference_id"]].set_axis(["t", "c"], axis=1)]).dropna()
+    return x.groupby("t").c.agg(lambda v: int(v.mode().iloc[0])).to_dict()
+
+
 def run(games: pd.DataFrame, seasons: list[int], p: Params, verbose: bool = True,
         roster: pd.DataFrame | None = None) -> pd.DataFrame:
     """Walk-forward predictions. Pass `roster` (preseason features with targets) to use
@@ -81,6 +91,11 @@ def run(games: pd.DataFrame, seasons: list[int], p: Params, verbose: bool = True
         teams = np.array(sorted(set(sg.home_id) | set(sg.away_id)))
         t0 = time.time()
         season_prior = roster_prior(prior, roster, season) if roster is not None else prior
+        if p.lam_conf is not None:
+            season_prior = replace(season_prior, conf=conferences(season))
+        if p.lam_ret and roster is not None:
+            rs = roster[(roster.season == season) & (roster.new_d1 != 1)].dropna(subset=["ret_min"])
+            season_prior = replace(season_prior, ret=dict(zip(rs.team_id, rs.ret_min)))
         if season in seasons:
             for d in sg.date.unique():
                 train = sg[sg.date < d]
@@ -93,9 +108,12 @@ def run(games: pd.DataFrame, seasons: list[int], p: Params, verbose: bool = True
         # Season-end fit for next year's prior: light shrinkage, no recency decay,
         # so shrinkage does not compound from one season to the next.
         p_final = replace(p, lam_eff=p.lam_final, lam_tempo=p.lam_final, recency_floor=1.0,
-                          tempo_half_life=None, lam_def=None)
+                          tempo_half_life=None, lam_def=None, lam_ret=0.0)
         final = fit(sg, teams, season_prior, p_final, as_of=sg.date.max() + pd.Timedelta(days=1))
         prior = Prior.from_ratings(final, p)
+        if p.hca_learn:
+            free = fit(sg, teams, season_prior, replace(p_final, lam_hca=1.0), as_of=sg.date.max() + pd.Timedelta(days=1))
+            prior = replace(prior, hca=(1 - p.hca_learn) * final.hca + p.hca_learn * free.hca)
         if verbose:
             print(f"  {season}: {'scored' if season in seasons else 'warm-up'} "
                   f"({len(sg)} games, {time.time() - t0:.1f}s)", flush=True)

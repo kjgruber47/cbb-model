@@ -460,6 +460,30 @@ same games, and by month: November is where the market is weakest and the model 
     push per top-group game (4-5 off, score 0.9+, not already a rule play, no NY school), skipped if the near alert already said so. grades.md section
     `paper.score_report` from SCORE_START 2026-12-24: top group vs other 4-5s, rule plays by score. Expect ~13 top-group games a week at the Nov-Dec
     pace, over half of the 4-5s, not a quarter: live sees lines the night before, and early counts for a lot. Decide after ~50-100 graded.
+- Book lag (Dec 26; scripts/book_lag.py; live every-book lines Dec 16-26, a pull every ~30 min; 718 DraftKings moves in 271 games, nearly all 1 pt).
+  When a DK move shows up, some other NY book still has the old number (or better) 75% of the time; 69% 30 min later, 64% at 1 h, 60% at 2 h. Share of
+  books level with DK before the move that still show the old number then / 1 h / 4 h later: BetRivers 73/60/48%, Bally 73/62/50, FanDuel 62/49/43,
+  BetMGM 32/30/32, theScore 39/33/32, Fanatics 39/20/16, Caesars 12/16/17 (moves with or before DK). BetOnline leads everyone (closes only 6% of its gap
+  to the others per pull). Taking the stale number blindly: 131-109, line value +1.06 (+-0.29), price 0.2 pts worse, return +2.6%: not a bet by itself
+  (and the three-season outlier test lost 2%). Use: if a play's number is gone at DK, look at BetRivers / Bally first, then FanDuel. Nothing to build:
+  alerts and cards already show the best NY line.
+- Ratings audit (Dec 26; Kyle: audit offense, defense, tempo; scripts/ratings_audit_fit.py, ratings_audit.py, ratings_v3.py). The math and inputs are right:
+  possessions agree between the two teams' counts (best FTA weight 0.486 vs our 0.475), offense and defense deserve their weights, adding vs multiplying
+  them makes no steady difference. What v2's misses still show, same sign in 2012-19 and 2020-26:
+  - Reaction speed depends on the roster: miss vs (rating change since preseason) x (returning minutes, per sd) -0.080 (t -6) / -0.130 (t -9). Average
+    returning minutes fell from 57% (2012-19) to 45% (2024), 38%, 27% (2026), so preseason ratings deserve less trust every year.
+  - Whole leagues are mis-rated together (conference mates' non-league misses predict a team's: 0.40 / 0.38, t 7 / 6).
+  - The two teams' scoring misses in a game are correlated (0.24 / 0.21), so the margin deserves more weight than each side's points.
+  - Small, not used: home court 3.3 pts is ~0.1-0.3 high in recent seasons; the slower team sets the pace a bit more; mismatches run a touch faster.
+  - Fixes, all OFF by default (v1, v2 bit-identical): Params.lam_ret (prior strength x exp(lam_ret x z of returning minutes), needs Prior.ret), lam_conf
+    (conference O / D shifts, needs Prior.conf = backtest.conferences), rho_game (margin weight), hca_learn. Picked on train: lam_ret 0.25, lam_conf 80,
+    rho_game 0.2 on v2's spread settings = "v3" (flat optimum; data/backtests/v3.csv.gz).
+  - v3 vs v2, tested once on 2020-26: miss vs results -0.021 pts/game (+-0.009), better in 7 of 7 seasons, but most of it is 2020-21 (-0.089) and 2021-22
+    (-0.053: teams back from a skipped season). Normal seasons (2020, 2023-26) -0.005 (+-0.010); gap to close 0.109 -> 0.108. For scale, v2 vs v1 in the
+    same seasons: -0.047 (+-0.012). Game-day book lines, dogs 5+: v1 75-68 +0.82, v2 90-90 +0.84, v3 73-64 +0.98; ESPN openers v3 42-39 +1.16. No real
+    change in the plays.
+  - READ: ratings are near their ceiling; who actually plays is worth ~10x more (see Player values). No shadow for v3 (too small to see live): use these
+    fixes in whatever replaces v1, and in next season's preseason setup, where trusting rebuilt rosters less matters most.
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%

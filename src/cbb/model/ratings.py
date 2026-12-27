@@ -81,6 +81,19 @@ class Params:
     luck_shrink_mid: float = 250.0
     # Separate prior strength for defense (Dec 22; None = lam_eff for both). Games of evidence the prior counts for.
     lam_def: float | None = None
+    # ---- v3 candidates (Dec 26, 2026 ratings audit; off by default) ----
+    # Conference effects: each conference gets its own O and D shift, pulled toward 0 with this strength (games of evidence), so
+    # non-league results move every team in the league. Needs Prior.conf (team id -> conference id). None = off.
+    lam_conf: float | None = None
+    # Correlation between the two teams' scoring misses in one game (hot rims, whistles, pace of scoring): the fit then trusts
+    # the margin more than each side's points. 0 = off.
+    rho_game: float = 0.0
+    # Prior strength by roster continuity: a team's O and D prior counts for lam_eff * exp(lam_ret * z) games, z = (share of last
+    # season's minutes returning - 0.56) / 0.18, held to [-3, 2.5]; teams without a prior season get z = -3. Needs Prior.ret. 0 = off.
+    lam_ret: float = 0.0
+    # Home court follows the league slowly: next season's fixed value = (1 - hca_learn) x this one + hca_learn x what this season's
+    # games say (used by the season roll-over, cbb.evaluate.backtest.run). 0 = the constant hca_prior.
+    hca_learn: float = 0.0
 
 
 def drift_terms(games: pd.DataFrame, p: Params) -> tuple[np.ndarray, np.ndarray]:
@@ -122,6 +135,8 @@ class Prior:
     mu: float
     tmu: float
     hca: float
+    conf: dict | None = None               # team id -> conference id this season (for Params.lam_conf)
+    ret: dict | None = None                # team id -> share of last season's minutes returning (for Params.lam_ret)
 
     @classmethod
     def flat(cls, mu: float = 103.0, tmu: float = 68.0, hca: float = 1.6) -> "Prior":
@@ -267,13 +282,35 @@ def fit(games: pd.DataFrame, teams: np.ndarray, prior: Prior, p: Params,
         shape=(2 * m, k),
     )
     lam_def = p.lam_eff if p.lam_def is None else p.lam_def
-    lam = np.concatenate([[p.lam_mu, p.lam_hca], np.full(n, p.lam_eff), np.full(n, lam_def)])
+    trust = np.ones(n)
+    if p.lam_ret and prior.ret is not None:
+        trust = np.exp(p.lam_ret * np.clip([(prior.ret[t] - 0.56) / 0.18 if t in prior.ret else -3.0 for t in teams], -3.0, 2.5))
+    lam = np.concatenate([[p.lam_mu, p.lam_hca], p.lam_eff * trust, lam_def * trust])
     prior_vec = np.concatenate([[prior.mu, prior.hca], pO, pD])
+    ci, nc = None, 0
+    if p.lam_conf is not None and prior.conf:
+        ids = sorted({prior.conf[t] for t in teams if t in prior.conf})
+        ci = np.array([ids.index(prior.conf[t]) if t in prior.conf else -1 for t in teams])
+        nc = len(ids)
+        Z = sparse.csr_matrix((np.ones((ci >= 0).sum()), (np.flatnonzero(ci >= 0), ci[ci >= 0])), shape=(n, nc))
+        X = sparse.hstack([X, X[:, 2:2 + n] @ Z, X[:, 2 + n:] @ Z]).tocsr()
+        lam = np.concatenate([lam, np.full(2 * nc, p.lam_conf)])
+        prior_vec = np.concatenate([prior_vec, np.zeros(2 * nc)])
+    if p.rho_game:                       # rows h, a -> (h + a) and (h - a), each scaled to unit noise
+        cs, cd = 1 / np.sqrt(2 * (1 + p.rho_game)), 1 / np.sqrt(2 * (1 - p.rho_game))
+        Xh, Xa, yh, ya = X[:m], X[m:], y[:m], y[m:]
+        X = sparse.vstack([(Xh + Xa) * cs, (Xh - Xa) * cd]).tocsr()
+        y = np.concatenate([(yh + ya) * cs, (yh - ya) * cd])
     XtW = X.T.multiply(w)
     A = (XtW @ X).toarray() + np.diag(lam)
     b = XtW @ y + lam * prior_vec
     beta = np.linalg.solve(A, b)
-    mu, hca, O, D = beta[0], beta[1], beta[2:2 + n], beta[2 + n:]
+    mu, hca, O, D = beta[0], beta[1], beta[2:2 + n], beta[2 + n:2 + 2 * n]
+    if nc:
+        in_c = ci >= 0
+        O, D = O.copy(), D.copy()
+        O[in_c] += beta[2 + 2 * n:2 + 2 * n + nc][ci[in_c]]
+        D[in_c] += beta[2 + 2 * n + nc:][ci[in_c]]
 
     # ---- tempo: params = [tmu, T_0..T_n-1]
     tempo = 40 * poss / games.minutes.to_numpy() - t_adj
