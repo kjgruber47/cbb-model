@@ -14,7 +14,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-29 | Tue 10:00 PM | Samford | Alabama | +24.6 | +27.5 | +27.5 | -2.9 |  |
 | 12-29 | Tue 10:00 PM | South Dakota State | Nevada | +14.9 | +17.5 | +16.5 | -2.6 |  |
 | 12-28 | Mon 7:00 PM | Gardner-Webb | Kentucky | +33.0 | +30.5 | +32.5 | +2.5 |  |
-| 12-28 | Mon 10:00 PM | Cornell | Washington | +14.4 | +16.5 | +12.5 | -2.1 |  |
 | 12-29 | Tue 10:00 PM | Yale | San Francisco | +4.5 | +6.5 | +6.5 | -2.0 |  |
 | 12-28 | Mon 7:30 PM | Campbell | Mississippi State | +16.5 | +18.5 | +16.5 | -2.0 |  |
 | 12-29 | Tue 9:00 PM | Fresno State | UC Irvine | +9.6 | +11.5 | +12.5 | -1.9 |  |
@@ -23,6 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-28 | Mon 8:00 PM | UL Monroe | Oklahoma | +25.7 | +27.5 | +24.5 | -1.8 |  |
 | 12-29 | Tue 8:00 PM | Pennsylvania | Michigan State | +21.8 | +23.5 | +22.5 | -1.7 |  |
 | 12-29 | Tue 8:00 PM | Omaha | Kansas State | +16.8 | +18.5 | +18.5 | -1.7 |  |
+| 12-29 | Tue 10:00 PM | Air Force | Utah | +12.2 | +10.5 | +10.5 | +1.7 |  |
 
 ## Top 25 by rating
 
