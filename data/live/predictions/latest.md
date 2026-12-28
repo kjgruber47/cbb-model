@@ -18,9 +18,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-28 | Mon 8:00 PM | Washington State | LSU | +20.7 | +19.5 | +19.5 | +1.2 |  |
 | 12-28 | Mon 10:00 PM | Cornell | Washington | +14.4 | +15.5 | +12.5 | -1.1 |  |
 | 12-28 | Mon 5:00 PM | Charleston Southern | Old Dominion | +11.9 | +12.5 | +16.5 | -0.6 |  |
-| 12-28 | Mon 7:30 PM | Stetson | Central Arkansas | +13.9 | +14.5 | +13.5 | -0.6 |  |
 | 12-28 | Mon 7:30 PM | Mississippi Valley State | Texas Tech | +37.0 | +37.5 | +36.5 | -0.5 |  |
 | 12-28 | Mon 9:00 PM | Incarnate Word | Arizona | +37.0 | +36.5 | +38.5 | +0.5 |  |
+| 12-28 | Mon 7:30 PM | Stetson | Central Arkansas | +13.9 | +13.5 | +13.5 | +0.4 |  |
 | 12-29 | Tue 8:00 PM | NC State | Miami | +10.1 | +10.5 | +10.5 | -0.4 |  |
 | 12-29 | Tue 6:00 PM | Syracuse | Florida State | -1.3 | -1.5 | +1.5 | +0.2 |  |
 
