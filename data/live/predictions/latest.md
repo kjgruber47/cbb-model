@@ -1,4 +1,4 @@
-# Predictions for Sunday, December 27, 2026
+# Predictions for Monday, December 28, 2026
 
 Ratings fit on 2245 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -20,7 +20,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-28 | Mon 7:30 PM | Mississippi Valley State | Texas Tech | +37.0 | +37.5 | +36.5 | -0.5 |  |
 | 12-28 | Mon 9:00 PM | Incarnate Word | Arizona | +37.0 | +36.5 | +38.5 | +0.5 |  |
 | 12-29 | Tue 8:00 PM | NC State | Miami | +10.1 | +10.5 | +10.5 | -0.4 |  |
-| 12-28 | Mon 8:00 PM | Washington State | LSU | +20.8 | +20.5 | +19.5 | +0.3 |  |
+| 12-28 | Mon 8:00 PM | Washington State | LSU | +20.7 | +20.5 | +19.5 | +0.2 |  |
 | 12-29 | Tue 6:00 PM | Syracuse | Florida State | -1.3 | -1.5 | +1.5 | +0.2 |  |
 | 12-28 | Mon 10:00 PM | Cornell | Washington | +14.4 | +14.5 | +12.5 | -0.1 |  |
 
@@ -28,25 +28,25 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Rank | Team | Net | Off | Def | Tempo | Games |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Illinois | +40.8 | +28.9 | +11.9 | 72.3 | 12 |
+| 1 | Illinois | +40.8 | +28.9 | +11.8 | 72.3 | 12 |
 | 2 | Houston | +32.3 | +16.6 | +15.7 | 65.2 | 13 |
 | 3 | Duke | +29.8 | +13.8 | +16.1 | 68.3 | 13 |
 | 4 | Vanderbilt | +29.3 | +16.5 | +12.7 | 69.2 | 13 |
 | 5 | Florida | +29.0 | +20.4 | +8.6 | 67.3 | 13 |
-| 6 | Miami | +28.2 | +15.1 | +13.2 | 69.5 | 14 |
-| 7 | Kansas | +27.4 | +14.9 | +12.4 | 70.4 | 13 |
+| 6 | Miami | +28.3 | +15.1 | +13.1 | 69.5 | 14 |
+| 7 | Kansas | +27.3 | +14.9 | +12.4 | 70.4 | 13 |
 | 8 | UCLA | +27.2 | +15.6 | +11.6 | 67.2 | 13 |
 | 9 | Texas Tech | +27.0 | +9.5 | +17.5 | 65.3 | 12 |
 | 10 | Arizona | +26.9 | +16.7 | +10.1 | 70.8 | 13 |
 | 11 | UConn | +26.5 | +15.1 | +11.5 | 65.7 | 13 |
 | 12 | Nebraska | +26.4 | +16.3 | +10.2 | 67.7 | 13 |
-| 13 | Texas | +26.3 | +15.5 | +10.7 | 69.0 | 13 |
+| 13 | Texas | +26.2 | +15.5 | +10.7 | 69.0 | 13 |
 | 14 | Utah State | +25.8 | +18.6 | +7.3 | 69.5 | 13 |
 | 15 | Virginia | +25.6 | +14.5 | +11.0 | 67.6 | 13 |
-| 16 | Iowa State | +25.3 | +8.1 | +17.3 | 67.7 | 13 |
+| 16 | Iowa State | +25.4 | +8.1 | +17.3 | 67.7 | 13 |
 | 17 | St. John's | +24.8 | +13.2 | +11.5 | 70.7 | 14 |
 | 18 | Gonzaga | +24.6 | +13.6 | +11.0 | 69.4 | 11 |
-| 19 | Indiana | +23.8 | +16.1 | +7.7 | 67.6 | 14 |
+| 19 | Indiana | +23.9 | +16.1 | +7.7 | 67.6 | 14 |
 | 20 | Ole Miss | +23.5 | +10.9 | +12.6 | 67.5 | 13 |
 | 21 | Marquette | +23.3 | +10.5 | +12.8 | 66.4 | 14 |
 | 22 | West Virginia | +23.3 | +14.0 | +9.3 | 64.3 | 14 |
