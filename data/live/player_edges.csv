@@ -4,3 +4,6 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401909749,Arizona,Incarnate Word,0.48,-0.69,"Ivan Kharchenkov (33 mpg, missed 2)",-0.02,-1.59,2,,,,0,2026-12-27
 401926140,UCLA,San Diego State,1.31,0.77,"Trent Perry (28 mpg, missed 2)",1.38,0.24,2,,,,0,2026-12-27
 401918093,Florida State,Syracuse,0.23,-0.90,"Shon Abaev (27 mpg, missed 7), Anthony Robinson II (26 mpg, missed 1)",0.21,-1.81,7,"Gavin Doty (27 mpg, missed 6), Sadiq White Jr. (24 mpg, missed 1), Aiden Tobiason (20 mpg, missed 3)",-0.22,-1.43,6,2026-12-27
+401913534,Illinois,Seattle U,1.88,1.53,,,,0,"Junseok Yeo (24 mpg, missed 5)",1.10,-0.40,5,2026-12-27
+401922521,Indiana State,Drake,1.59,0.11,"Karmani Gregory (33 mpg, missed 3)",1.09,-0.73,3,,,,0,2026-12-27
+401920929,Marist,Mount St. Mary's,1.31,2.54,,,,0,"Abdou Khadre Kebe (33 mpg, missed 1)",2.06,3.47,1,2026-12-27
