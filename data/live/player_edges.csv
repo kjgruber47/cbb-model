@@ -10,4 +10,4 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401920929,Marist,Mount St. Mary's,1.31,2.54,,,,0,"Abdou Khadre Kebe (33 mpg, missed 1)",2.06,3.47,1,2026-12-27
 401909806,Omaha,Kansas State,1.73,1.20,"Grant Stubblefield (30 mpg, missed 1)",1.93,0.26,1,,,,0,2026-12-27
 401920731,Iowa,South Dakota,0.98,1.23,,,,0,"Josiah Dotzler (25 mpg, missed 1)",0.26,1.11,1,2026-12-27
-401922525,Valparaiso,Bradley,1.00,1.28,,,,0,"Josh Ibukunoluwa (25 mpg, missed 1)",0.44,1.24,1,2026-12-27
+401922525,Valparaiso,Bradley,0.00,0.28,,,,0,"Josh Ibukunoluwa (25 mpg, missed 1)",-0.56,0.24,1,2026-12-27
