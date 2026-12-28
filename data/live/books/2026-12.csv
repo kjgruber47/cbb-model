@@ -30319,3 +30319,5 @@ snapshot_utc,game_id,event_id,commence_utc,home_id,away_id,home,away,book_key,bo
 2026-12-28T17:22:03Z,401918093,32b9775f096e2a7e0f7c41d7e35d20de,2026-12-29T23:00:00Z,52,183,Florida State Seminoles,Syracuse Orange,williamhill_us,Caesars,True,2026-12-28T17:21:11Z,1.5,-110,-110,-105,-115,158.5,-110,-110
 2026-12-28T17:22:03Z,401918093,32b9775f096e2a7e0f7c41d7e35d20de,2026-12-29T23:00:00Z,52,183,Florida State Seminoles,Syracuse Orange,fanatics,Fanatics,True,2026-12-28T17:21:56Z,1.0,-110,-110,-105,-115,158.0,-110,-110
 2026-12-28T17:22:03Z,401918093,32b9775f096e2a7e0f7c41d7e35d20de,2026-12-29T23:00:00Z,52,183,Florida State Seminoles,Syracuse Orange,fanduel,FanDuel,True,2026-12-28T17:21:32Z,1.5,-115,-105,-102,-118,157.5,-110,-110
+2026-12-28T17:24:48Z,401921041,1c01d567fb86e496895ccc9337c1f16f,2026-12-29T00:00:00Z,145,2296,Ole Miss Rebels,Jackson State Tigers,betonlineag,BetOnline,False,2026-12-28T17:24:22Z,-33.0,-107,-113,,,139.5,-113,-107
+2026-12-28T17:24:48Z,401921041,1c01d567fb86e496895ccc9337c1f16f,2026-12-29T00:00:00Z,145,2296,Ole Miss Rebels,Jackson State Tigers,espnbet,theScore Bet,True,2026-12-28T17:24:10Z,-33.5,-105,-115,,,139.5,-115,-105
