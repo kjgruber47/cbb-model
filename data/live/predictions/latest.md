@@ -8,7 +8,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-28 | Mon 7:00 PM | Gardner-Webb | Kentucky | +33.0 | +30.5 | +32.5 | +2.5 |  |
+| 12-28 | Mon 7:00 PM | Gardner-Webb | Kentucky | +33.0 | +29.5 | +32.5 | +3.5 |  |
 | 12-28 | Mon 7:30 PM | Campbell | Mississippi State | +16.5 | +18.5 | +16.5 | -2.0 |  |
 | 12-28 | Mon 7:00 PM | Jackson State | Ole Miss | +35.3 | +33.5 | +33.5 | +1.8 |  |
 | 12-28 | Mon 8:00 PM | UL Monroe | Oklahoma | +25.7 | +27.5 | +24.5 | -1.8 |  |
