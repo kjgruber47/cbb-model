@@ -8,21 +8,21 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-29 | Tue 6:00 PM | Long Island University | Florida | +35.9 | +42.5 | +38.5 | -6.6 |  |
 | 12-29 | Tue 2:00 PM | Texas A&M-Corpus Christi | Houston | +30.4 | +36.5 | +34.5 | -6.1 |  |
-| 12-29 | Tue 6:00 PM | Long Island University | Florida | +35.9 | +40.5 | +38.5 | -4.6 |  |
 | 12-29 | Tue 10:00 PM | Pepperdine | Loyola Marymount | +2.5 | -1.5 | -1.5 | +4.0 |  |
 | 12-29 | Tue 8:00 PM | UTSA | Minnesota | +26.3 | +22.5 | +22.5 | +3.8 |  |
+| 12-28 | Mon 7:00 PM | Gardner-Webb | Kentucky | +33.0 | +29.5 | +32.5 | +3.5 |  |
 | 12-29 | Tue 7:00 PM | Quinnipiac | Rider | -2.6 | -5.5 | -4.5 | +2.9 |  |
 | 12-29 | Tue 10:00 PM | South Dakota State | Nevada | +14.9 | +17.5 | +16.5 | -2.6 |  |
-| 12-28 | Mon 7:00 PM | Gardner-Webb | Kentucky | +33.0 | +30.5 | +32.5 | +2.5 |  |
 | 12-29 | Tue 10:00 PM | Princeton | Saint Mary's | +16.9 | +14.5 | +14.5 | +2.4 |  |
 | 12-28 | Mon 10:00 PM | Cornell | Washington | +14.4 | +16.5 | +12.5 | -2.1 |  |
 | 12-29 | Tue 10:00 PM | Yale | San Francisco | +4.5 | +6.5 | +6.5 | -2.0 |  |
+| 12-28 | Mon 7:30 PM | Campbell | Mississippi State | +16.5 | +18.5 | +16.5 | -2.0 |  |
 | 12-29 | Tue 10:00 PM | Samford | Alabama | +24.6 | +26.5 | +27.5 | -1.9 |  |
 | 12-29 | Tue 9:00 PM | Fresno State | UC Irvine | +9.6 | +11.5 | +12.5 | -1.9 |  |
+| 12-29 | Tue 7:00 PM | Siena | Fairfield | -2.6 | -4.5 | -3.5 | +1.9 |  |
 | 12-29 | Tue 7:00 PM | Seattle U | Illinois | +29.4 | +27.5 | +27.5 | +1.9 |  |
-| 12-29 | Tue 5:00 PM | Bethune-Cookman | Cincinnati | +22.6 | +24.5 | +24.5 | -1.9 |  |
-| 12-28 | Mon 7:00 PM | Jackson State | Ole Miss | +35.3 | +33.5 | +33.5 | +1.8 |  |
 
 ## Top 25 by rating
 

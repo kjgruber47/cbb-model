@@ -1,14 +1,14 @@
 game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_missed,theirs_out,edge_theirs_in,edge_theirs_out,theirs_missed,box_through
 401917946,Central Arkansas,Stetson,0.44,0.81,"Harry Beauchamp (23 mpg, missed 3)",0.90,1.82,3,,,,0,2026-12-27
-401922258,West Florida,Tarleton State,1.25,1.03,,,,0,"Adrian Shackleton (23 mpg, missed 1), Trey Harris III (22 mpg, missed 1), Brett Freeman (21 mpg, missed 3)",1.66,0.17,3,2026-12-27
+401922258,West Florida,Tarleton State,0.25,0.03,,,,0,"Adrian Shackleton (23 mpg, missed 1), Trey Harris III (22 mpg, missed 1), Brett Freeman (21 mpg, missed 3)",0.66,-0.83,3,2026-12-27
 401909749,Arizona,Incarnate Word,0.48,-0.69,"Ivan Kharchenkov (33 mpg, missed 2)",-0.02,-1.59,2,,,,0,2026-12-27
 401926140,UCLA,San Diego State,1.31,0.77,"Trent Perry (28 mpg, missed 2)",1.38,0.24,2,,,,0,2026-12-27
 401921070,Yale,San Francisco,2.04,2.74,,,,0,"Gustav Knudsen (35 mpg, missed 6), Ben Oosterbaan (33 mpg, missed 9), Ndewedo Newbury (21 mpg, missed 1)",1.77,3.08,9,2026-12-27
-401906778,Long Island University,Florida,4.55,3.32,"Daquan Davis (32 mpg, missed 2), Jahki Howard (29 mpg, missed 1), Vasean Allette (27 mpg, missed 1), Justin Johnson (21 mpg, missed 1)",4.44,0.89,2,,,,0,2026-12-27
+401906778,Long Island University,Florida,6.55,5.32,"Daquan Davis (32 mpg, missed 2), Jahki Howard (29 mpg, missed 1), Vasean Allette (27 mpg, missed 1), Justin Johnson (21 mpg, missed 1)",6.44,2.89,2,,,,0,2026-12-27
 401918093,Florida State,Syracuse,0.23,-0.90,"Shon Abaev (27 mpg, missed 7), Anthony Robinson II (26 mpg, missed 1)",0.21,-1.81,7,"Gavin Doty (27 mpg, missed 6), Sadiq White Jr. (24 mpg, missed 1), Aiden Tobiason (20 mpg, missed 3)",-0.22,-1.43,6,2026-12-27
 401913534,Illinois,Seattle U,1.88,1.53,,,,0,"Junseok Yeo (24 mpg, missed 5)",1.10,-0.40,5,2026-12-27
 401922521,Indiana State,Drake,1.59,0.11,"Karmani Gregory (33 mpg, missed 3)",1.09,-0.73,3,,,,0,2026-12-27
 401920929,Marist,Mount St. Mary's,1.31,2.54,,,,0,"Abdou Khadre Kebe (33 mpg, missed 1)",2.06,3.47,1,2026-12-27
 401909806,Omaha,Kansas State,1.73,1.20,"Grant Stubblefield (30 mpg, missed 1)",1.93,0.26,1,,,,0,2026-12-27
 401920731,Iowa,South Dakota,0.98,1.23,,,,0,"Josiah Dotzler (25 mpg, missed 1)",0.26,1.11,1,2026-12-27
-401922525,Valparaiso,Bradley,0.00,0.28,,,,0,"Josh Ibukunoluwa (25 mpg, missed 1)",-0.56,0.24,1,2026-12-27
+401922525,Bradley,Valparaiso,1.00,0.72,"Josh Ibukunoluwa (25 mpg, missed 1)",1.56,0.76,1,,,,0,2026-12-27
