@@ -1,6 +1,6 @@
 game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_missed,theirs_out,edge_theirs_in,edge_theirs_out,theirs_missed,box_through
-401917946,Stetson,Central Arkansas,0.56,0.19,,,,0,"Harry Beauchamp (23 mpg, missed 3)",0.10,-0.82,3,2026-12-23
-401922258,Tarleton State,West Florida,0.75,0.97,"Adrian Shackleton (23 mpg, missed 1), Trey Harris III (22 mpg, missed 1), Brett Freeman (21 mpg, missed 3)",0.34,1.83,3,,,,0,2026-12-23
-401909749,Arizona,Incarnate Word,0.48,-0.69,"Ivan Kharchenkov (33 mpg, missed 2)",-0.02,-1.59,2,,,,0,2026-12-23
-401926140,UCLA,San Diego State,1.31,0.77,"Trent Perry (28 mpg, missed 2)",1.38,0.24,2,,,,0,2026-12-23
-401918093,Florida State,Syracuse,0.23,-0.90,"Shon Abaev (27 mpg, missed 7), Anthony Robinson II (26 mpg, missed 1)",0.21,-1.81,7,"Gavin Doty (27 mpg, missed 6), Sadiq White Jr. (24 mpg, missed 1), Aiden Tobiason (20 mpg, missed 3)",-0.22,-1.43,6,2026-12-23
+401917946,Stetson,Central Arkansas,0.56,0.19,,,,0,"Harry Beauchamp (23 mpg, missed 3)",0.10,-0.82,3,2026-12-27
+401922258,Tarleton State,West Florida,0.75,0.97,"Adrian Shackleton (23 mpg, missed 1), Trey Harris III (22 mpg, missed 1), Brett Freeman (21 mpg, missed 3)",0.34,1.83,3,,,,0,2026-12-27
+401909749,Arizona,Incarnate Word,0.48,-0.69,"Ivan Kharchenkov (33 mpg, missed 2)",-0.02,-1.59,2,,,,0,2026-12-27
+401926140,UCLA,San Diego State,1.31,0.77,"Trent Perry (28 mpg, missed 2)",1.38,0.24,2,,,,0,2026-12-27
+401918093,Florida State,Syracuse,0.23,-0.90,"Shon Abaev (27 mpg, missed 7), Anthony Robinson II (26 mpg, missed 1)",0.21,-1.81,7,"Gavin Doty (27 mpg, missed 6), Sadiq White Jr. (24 mpg, missed 1), Aiden Tobiason (20 mpg, missed 3)",-0.22,-1.43,6,2026-12-27
