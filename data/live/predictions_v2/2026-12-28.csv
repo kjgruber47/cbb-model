@@ -1,5 +1,5 @@
 date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id,start_utc,v1_pred_margin,v1_pred_total
-2026-12-28,Mon 10:00 PM,Cornell,Washington,False,16.41,14.50,12.50,1.91,3.91,160.22,159.50,160.50,0.72,71.05,0.93,0.89,12,10,False,DraftKings,2026-12-28T02:15:46Z,401924726,264,172,2026-12-29T03:00Z,14.38,159.56
+2026-12-28,Mon 10:00 PM,Cornell,Washington,False,16.41,14.50,12.50,1.91,3.91,160.22,159.50,160.50,0.72,71.05,0.93,0.90,12,10,False,DraftKings,2026-12-28T10:18:23Z,401924726,264,172,2026-12-29T03:00Z,14.38,159.56
 2026-12-28,Mon 2:00 PM,Virginia Lynchburg,South Carolina Upstate,False,46.37,,,,,172.49,,,,79.62,1.00,,13,12,False,,,401922289,2908,3229,2026-12-28T19:00Z,49.93,173.94
 2026-12-28,Mon 5:00 PM,Charleston Southern,Old Dominion,False,12.11,12.50,16.50,-0.39,-4.39,143.32,144.50,144.50,-1.18,66.74,0.86,0.87,12,12,False,DraftKings,2026-12-28T04:45:45Z,401911388,295,2127,2026-12-28T22:00Z,11.90,144.95
 2026-12-28,Mon 7:00 PM,Jackson State,Ole Miss,False,33.94,34.50,33.50,-0.56,0.44,142.14,141.50,142.50,0.64,69.07,1.00,,13,13,False,DraftKings,2026-12-28T04:15:46Z,401921041,145,2296,2026-12-29T00:00Z,35.34,141.56
