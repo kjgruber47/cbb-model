@@ -7,6 +7,7 @@ data/live/teams/
                 opponent's (cbb.model.luck); rest of it = beat - luck. off_* / def_* are points per 100 possessions. Blank against non-D-I teams.
   schedule.csv  every game still to come between D-I teams, at today's v1 ratings
   stats.csv     one row per team: ratings and shooting / turnover / rebounding / free-throw numbers against an average opponent, with ranks
+  leagues.csv   one row per team: league record so far, projected league record, chance of finishing first (cbb.predict.leagues)
   players.csv   one row per player: box-score averages, shooting, our player rating (cbb.model.players), games missed in a row
   meta.txt      what the files were made from; nothing is rebuilt until that changes
 Rewritten only when the day, the box scores or the results change.
@@ -22,8 +23,9 @@ from scipy.stats import norm
 from cbb.build.games import build_season
 from cbb.model.luck import game_luck, league_rates
 from cbb.paths import LIVE, RAW, RAW_ESPN, ensure
+from cbb.predict.leagues import league_games, standings
 
-VERSION = "2"
+VERSION = "3"
 DIR = LIVE / "teams"
 MARGIN_SD = 11.0
 # ESPN conference ids -> names, checked against the 2026-27 members
@@ -45,8 +47,9 @@ RIDGE = 3.0          # games of 'average team' mixed into each adjusted stat
 def schedule(season: int) -> pd.DataFrame:
     s = pd.read_csv(RAW_ESPN / f"mbb_schedule_{season}.csv", low_memory=False, usecols=[
         "game_id", "game_date", "start_date", "home_id", "away_id", "home_location", "away_location", "home_score", "away_score", "neutral_site",
-        "conference_competition", "status_type_completed", "status_period", "home_conference_id", "away_conference_id"]).drop_duplicates("game_id", keep="last")
-    s["date"] = s.game_date.astype(str).str[:10]
+        "conference_competition", "status_type_completed", "status_period", "home_conference_id", "away_conference_id",
+        "tournament_id", "notes_headline"]).drop_duplicates("game_id", keep="last")
+    s["date"], s["league"] = s.game_date.astype(str).str[:10], league_games(s)
     return s
 
 
@@ -71,7 +74,7 @@ def game_rows(s: pd.DataFrame, box: pd.DataFrame, luck: pd.DataFrame, close: pd.
     out = []
     for me, op, k in (("home", "away", 1), ("away", "home", -1)):
         r = pd.DataFrame({"game_id": g.game_id, "date": g.date, "team_id": g[f"{me}_id"], "opp_id": g[f"{op}_id"], "opp": g[f"{op}_location"],
-                          "site": np.where(g.neutral_site.fillna(False).astype(bool), "N", "H" if k > 0 else "A"), "conf": g.conference_competition.fillna(False).astype(bool).astype(int),
+                          "site": np.where(g.neutral_site.fillna(False).astype(bool), "N", "H" if k > 0 else "A"), "conf": g.league.astype(int),
                           "pts": g[f"{me}_score"], "opp_pts": g[f"{op}_score"], "ot": (g.status_period.fillna(2) - 2).clip(lower=0).astype(int),
                           "should": (g.pred_total + k * m) / 2, "opp_should": (g.pred_total - k * m) / 2})
         r["beat"] = (r.pts - r.opp_pts) - k * m
@@ -180,15 +183,17 @@ def refresh(season: int, today: dt.date, ratings, p, start, train: pd.DataFrame,
     luck = game_luck(played, league_rates(prev))
     rows = game_rows(s, box, luck, dk_lines()[["game_id", "close_margin"]])
     names = pd.concat([s[["home_id", "home_location"]].set_axis(["team_id", "team"], axis=1), s[["away_id", "away_location"]].set_axis(["team_id", "team"], axis=1)]).drop_duplicates("team_id")
-    team_rows(ratings, names, played, rows, s, luck).to_csv(DIR / "stats.csv", index=False, float_format="%.2f")
+    stats = team_rows(ratings, names, played, rows, s, luck)
+    stats.to_csv(DIR / "stats.csv", index=False, float_format="%.2f")
     rows[rows.team_id.isin(d1)].to_csv(DIR / "games.csv", index=False, float_format="%.1f")
     n = s[(s.status_type_completed != True) & (s.date >= str(today)) & s.home_id.isin(d1) & s.away_id.isin(d1)].copy()  # noqa: E712
     n["neutral"], n["conference_game"], n["dos"] = n.neutral_site.fillna(False).astype(bool), n.conference_competition, days_in(pd.to_datetime(n.date), start)
     q = predict(ratings, n, p)
-    n = n[["game_id", "date", "home_id", "away_id", "home_location", "away_location", "neutral"]].rename(columns={"home_location": "home", "away_location": "away"}).merge(
+    n = n[["game_id", "date", "home_id", "away_id", "home_location", "away_location", "neutral", "league"]].rename(columns={"home_location": "home", "away_location": "away"}).merge(
         q[["game_id", "pred_margin", "pred_total"]], on="game_id")
     n["home_win"] = norm.cdf(n.pred_margin / MARGIN_SD)
     n.sort_values(["date", "game_id"]).to_csv(DIR / "schedule.csv", index=False, float_format="%.2f")
+    standings(stats, n[n.league]).to_csv(DIR / "leagues.csv", index=False, float_format="%.4f")
     pl = player_rows(season, ratings)
     pl.to_csv(DIR / "players.csv", index=False, float_format="%.1f")
     f.write_text(meta + "\n")

@@ -38,7 +38,7 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/player_edges.csv` | scheduled job (`cbb.model.players.refresh`, Dec 22): the model's edge with each side's missing regulars in and out | yes |
 | `data/live/play_scores.csv`, `score_log.csv`, `score_alerted.csv`, `player_adj.csv` | scheduled job (`cbb.predict.score`, Dec 23): play score of every upcoming underdog 4+ off; first time each game was 4-5 off / top group / a rule play; silent pushes sent; known absences as a home-margin number per game | yes |
 | `data/live/luck_log.csv`, `luck_today.csv` | scheduled job (`cbb.predict.luck`, Dec 29): every game with a 4+ shooting-luck gap, once, first pass after 9 am ET on game day, with its signs, DraftKings and best NY line; today's picks for grades.md | yes |
-| `data/live/teams/` | scheduled job (`cbb.predict.teams`, Dec 29), display only: `games.csv` (team-games: should / did / luck split), `schedule.csv` (projections), `stats.csv` (opponent-adjusted team stats, ranks, last 3), `players.csv`; rebuilt only when the day, results or box scores change (`meta.txt`) | yes |
+| `data/live/teams/` | scheduled job (`cbb.predict.teams`, Dec 29), display only: `games.csv` (team-games: should / did / luck split), `schedule.csv` (projections), `stats.csv` (opponent-adjusted team stats, ranks, last 3), `leagues.csv` (standings, projected finish), `players.csv`; rebuilt only when the day, results or box scores change (`meta.txt`) | yes |
 | `data/live/availability/`, `injuries*` | scheduled job (`cbb.fetch.availability`, `cbb.fetch.injuries`, Dec 22): conference availability reports, ESPN's injury list | yes |
 | `data/live/flagged.csv` | scheduled job (`plays.write_flagged`): every slate game that qualified as a rule play at ANY point, with flag time, line/edge/units then, alerted, DraftKings now, move since (for the dashboard) | yes |
 | `data/live/books/YYYY-MM.csv`, `books_latest.csv` | scheduled job (`cbb.fetch.odds_api`): every NY book + offshore books from The Odds API, ESPN home view, matched to ESPN game ids | yes |
@@ -147,9 +147,16 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   shooting / turnovers / boards / FT, every game should vs did (split into hot shooting and the rest), projections, players with our rating. 'Should' = that day's
   own prediction file (no hindsight); Haslametrics uses today's ratings. Table column 'Last 3 vs model' (bracket = without threes / FT luck): the raw number says
   nothing about the next game vs v1 (+0.007 / +0.014 per pt, 2012-19 / 2020-26), the bracket a little (+0.06 / +0.07, t 7.8), and nothing steady vs the close:
-  context, not a signal. Next stages: conference standings, last season's sheets, shot zones from play-by-play.
+  context, not a signal. Next stages: last season's sheets, shot zones from play-by-play.
   Matchup page (Dec 29): `/cbb/game/<ESPN game id>` (links on cards, Table, team schedules): the card, DraftKings' moves, side by side, every book, each offense vs the
   other defense (expected = off + def - average), who's playing (box-score absences + the league's own report, matched by name), last five, common opponents. Display only.
+  Leagues (Dec 29): `/cbb/leagues`, `/cbb/league/<name>` (standings, projected league record, chance of at least a share of first, schedule left, next games), from
+  data/live/teams/leagues.csv (`cbb.predict.leagues`: rest of the league schedule played out 20,000 times at today's v1 ratings). Each run also shifts every team by
+  N(0, 2.5 pts) for the whole rest of the season; without that the favorites look too safe. TAU 2.5 / SD 10.5 fitted on 2014-19 (scripts/standings_check.py), checked on
+  2020-26 as of Jan 1 (2,506 teams): final league wins off by 1.9 on average; 'share of first' said 5 / 16 / 35 / 61% -> happened 6 / 15 / 32 / 57%; 75%+ said 85%,
+  happened 76% (n 34), so big favorites still read a little high. `league_games`: ESPN flags any game between league mates; conference tournaments (tournament id or
+  title from Feb 20) and Nov-Dec neutral-site meetings (e.g. Players Era) are taken out, which also fixed conf_w / conf_l on the team sheets for nine teams.
+  ESPN's schedule has Jackson State - Mississippi Valley State three times (SWAC teams at 17-19 games): left as is.
   RATINGS ARE NOT CENTERED: zero is not the average D-I team (mean net -5.75 on Dec 29, off -1.8, def -3.9; comes with the prior, cancels in every game). For display
   they are centered (`teams.team_rows`, dashboard Ratings page and rank chart); data/live/ratings/ keeps the raw numbers. Centered values match Haslametrics (Kentucky
   121.1 / 99.2 vs 120.1 / 99.1).
