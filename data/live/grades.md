@@ -115,7 +115,6 @@ No finished games yet.
 
 | Tip (ET) | Unlucky team | DraftKings | Best NY line | Luck gap | Why |
 | --- | --- | --- | --- | --- | --- |
-| 2:00 PM | Texas A&M-Corpus Christi (away) vs Houston | +34.5 | BetRivers +34.5 (-109) | 4.9 | v2 is 4.5 pts off the line |
 | 6:00 PM | Delaware State (away) vs Rutgers | +28.5 | Bally Bet +28.5 (-108) | 5.2 | opponent is missing more (0.9 pts) |
 | 6:00 PM | South Carolina State (away) vs South Carolina | +25.5 | Bally Bet +26.5 (-118) | 7.0 | opponent is missing more (0.7 pts) |
 | 7:00 PM | Mississippi Valley State (away) vs Baylor | +36.5 | DraftKings +36.5 (-105) | 9.7 | v2 is 4.1 pts off the line |

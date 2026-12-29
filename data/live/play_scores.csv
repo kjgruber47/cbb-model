@@ -1,4 +1,4 @@
 game_id,date,start_utc,team,opp,spread,edge,v2x,hours_to_tip,absences,score,top_group,ny_school
-401906778,2026-12-29,2026-12-29T23:00Z,Long Island University,Florida,40.50,4.52,0.77,4.36,-1.23,0.60,False,True
-401916302,2026-12-29,2026-12-29T23:30Z,Radford,Maryland,21.50,4.44,-0.42,4.86,-0.24,0.58,False,False
-401917594,2026-12-29,2026-12-30T03:00Z,Loyola Marymount,Pepperdine,2.50,5.01,-0.67,8.36,1.26,1.00,False,False
+401906778,2026-12-29,2026-12-29T23:00Z,Long Island University,Florida,40.50,4.52,0.77,3.86,-1.23,0.57,False,True
+401916302,2026-12-29,2026-12-29T23:30Z,Radford,Maryland,21.50,4.44,-0.42,4.36,-0.24,0.55,False,False
+401917594,2026-12-29,2026-12-30T03:00Z,Loyola Marymount,Pepperdine,2.50,5.01,-0.67,7.86,1.26,0.99,False,False
