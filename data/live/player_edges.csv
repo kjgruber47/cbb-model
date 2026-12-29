@@ -1,19 +1,19 @@
 game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_missed,theirs_out,edge_theirs_in,edge_theirs_out,theirs_missed,box_through
-401926140,UCLA,San Diego State,1.31,0.76,"Trent Perry (28 mpg, missed 2)",1.38,0.24,2,,,,0,2026-12-27
-401921070,Yale,San Francisco,2.04,2.75,,,,0,"Gustav Knudsen (35 mpg, missed 6), Ben Oosterbaan (33 mpg, missed 9), Ndewedo Newbury (21 mpg, missed 1)",1.77,3.08,9,2026-12-27
-401906778,Long Island University,Florida,6.55,5.32,"Daquan Davis (32 mpg, missed 2), Jahki Howard (29 mpg, missed 1), Vasean Allette (27 mpg, missed 1), Justin Johnson (21 mpg, missed 1)",6.43,2.89,2,,,,0,2026-12-27
-401921092,UMBC,Coppin State,0.80,0.18,"Riley Jacobs (26 mpg, missed 1)",0.74,-0.72,1,,,,0,2026-12-27
-401918093,Florida State,Syracuse,1.22,0.10,"Shon Abaev (27 mpg, missed 7), Anthony Robinson II (26 mpg, missed 1)",1.20,-0.82,7,"Gavin Doty (27 mpg, missed 6), Sadiq White Jr. (24 mpg, missed 1), Aiden Tobiason (20 mpg, missed 3)",0.77,-0.44,6,2026-12-27
-401923321,Columbia,UAlbany,2.58,2.01,,,,0,"Abdoulaye Fall (21 mpg, missed 5)",1.88,0.73,5,2026-12-27
-401913534,Illinois,Seattle U,0.85,0.51,,,,0,"Junseok Yeo (24 mpg, missed 5)",0.08,-1.42,5,2026-12-27
-401922521,Indiana State,Drake,1.58,0.11,"Karmani Gregory (33 mpg, missed 3)",1.08,-0.74,3,,,,0,2026-12-27
+401926140,UCLA,San Diego State,1.31,0.76,"Trent Perry (28 mpg, missed 2)",1.37,0.23,2,,,,0,2026-12-27
+401921070,Yale,San Francisco,2.04,2.74,,,,0,"Gustav Knudsen (35 mpg, missed 6), Ben Oosterbaan (33 mpg, missed 9), Ndewedo Newbury (21 mpg, missed 1)",1.77,3.08,9,2026-12-27
+401906778,Long Island University,Florida,6.52,5.29,"Daquan Davis (32 mpg, missed 2), Jahki Howard (29 mpg, missed 1), Vasean Allette (27 mpg, missed 1), Justin Johnson (21 mpg, missed 1)",6.41,2.86,2,,,,0,2026-12-27
+401921092,UMBC,Coppin State,0.80,0.17,"Riley Jacobs (26 mpg, missed 1)",0.73,-0.73,1,,,,0,2026-12-27
+401918093,Florida State,Syracuse,1.31,0.18,"Shon Abaev (27 mpg, missed 7), Anthony Robinson II (26 mpg, missed 1)",1.29,-0.73,7,"Gavin Doty (27 mpg, missed 6), Sadiq White Jr. (24 mpg, missed 1), Aiden Tobiason (20 mpg, missed 3)",0.85,-0.35,6,2026-12-27
+401923321,Columbia,UAlbany,2.61,2.04,,,,0,"Abdoulaye Fall (21 mpg, missed 5)",1.90,0.76,5,2026-12-27
+401913534,Illinois,Seattle U,0.85,0.51,,,,0,"Junseok Yeo (24 mpg, missed 5)",0.08,-1.43,5,2026-12-27
+401922521,Indiana State,Drake,1.58,0.10,"Karmani Gregory (33 mpg, missed 3)",1.08,-0.74,3,,,,0,2026-12-27
 401920929,Marist,Mount St. Mary's,1.31,2.54,,,,0,"Abdou Khadre Kebe (33 mpg, missed 1)",2.06,3.47,1,2026-12-27
-401906875,East Texas A&M,Texas,1.38,1.88,"Gasper Skorjanc (26 mpg, missed 3), Thomas Duchamp (22 mpg, missed 1)",2.17,3.09,3,,,,0,2026-12-27
-401909795,Kansas,LSU New Orleans,0.12,-0.12,"Tyran Stokes (27 mpg, missed 1)",0.37,-0.47,1,,,,0,2026-12-27
-401920815,Prairie View A&M,Texas A&M,1.69,2.15,,,,0,"PJ Haggerty (28 mpg, missed 2)",1.29,2.10,2,2026-12-27
-401925111,UT Rio Grande Valley,Arkansas,4.07,5.31,,,,0,"Jordan Smith Jr. (31 mpg, missed 1)",4.75,6.28,1,2026-12-27
-401919743,Northwestern,Chicago State,1.44,0.88,"Jake West (36 mpg, missed 2)",2.06,-0.23,2,"Mike Price (24 mpg, missed 1), Kameron Foman (21 mpg, missed 1)",0.19,1.51,1,2026-12-27
-401909806,Omaha,Kansas State,0.75,0.22,"Grant Stubblefield (30 mpg, missed 1)",0.95,-0.72,1,,,,0,2026-12-27
-401920731,Iowa,South Dakota,1.98,2.23,,,,0,"Josiah Dotzler (25 mpg, missed 1)",1.26,2.11,1,2026-12-27
-401925019,Lamar,Boise State,2.72,1.86,"Niccolo Moretti (29 mpg, missed 2)",2.72,1.86,2,,,,0,2026-12-27
+401906875,East Texas A&M,Texas,1.26,1.76,"Gasper Skorjanc (26 mpg, missed 3), Thomas Duchamp (22 mpg, missed 1)",2.05,2.97,3,,,,0,2026-12-27
+401909795,Kansas,LSU New Orleans,0.05,-0.20,"Tyran Stokes (27 mpg, missed 1)",0.30,-0.54,1,,,,0,2026-12-27
+401920815,Prairie View A&M,Texas A&M,1.62,2.09,,,,0,"PJ Haggerty (28 mpg, missed 2)",1.23,2.04,2,2026-12-27
+401925111,UT Rio Grande Valley,Arkansas,4.15,5.39,,,,0,"Jordan Smith Jr. (31 mpg, missed 1)",4.83,6.36,1,2026-12-27
+401919743,Northwestern,Chicago State,1.41,0.84,"Jake West (36 mpg, missed 2)",2.03,-0.26,2,"Mike Price (24 mpg, missed 1), Kameron Foman (21 mpg, missed 1)",0.16,1.48,1,2026-12-27
+401909806,Omaha,Kansas State,0.77,0.24,"Grant Stubblefield (30 mpg, missed 1)",0.97,-0.69,1,,,,0,2026-12-27
+401920731,Iowa,South Dakota,1.96,2.22,,,,0,"Josiah Dotzler (25 mpg, missed 1)",1.25,2.09,1,2026-12-27
+401925019,Lamar,Boise State,2.77,1.91,"Niccolo Moretti (29 mpg, missed 2)",2.78,1.92,2,,,,0,2026-12-27
 401922525,Bradley,Valparaiso,1.00,0.72,"Josh Ibukunoluwa (25 mpg, missed 1)",1.56,0.76,1,,,,0,2026-12-27
