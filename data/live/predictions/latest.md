@@ -15,8 +15,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-30 | Wed 2:00 PM | Army | Holy Cross | +1.1 | -3.5 | -3.5 | +4.6 |  |
 | 12-29 | Tue 6:30 PM | Radford | Maryland | +17.1 | +21.5 | +20.5 | -4.4 |  |
 | 12-30 | Wed 7:00 PM | Rhode Island | Saint Joseph's | +2.3 | +6.5 | +6.5 | -4.2 |  |
+| 12-29 | Tue 8:00 PM | UT Rio Grande Valley | Arkansas | +19.3 | +23.5 | +24.5 | -4.2 |  |
 | 12-29 | Tue 7:00 PM | Quinnipiac | Rider | -2.6 | -6.5 | -4.5 | +3.9 |  |
-| 12-29 | Tue 7:00 PM | Mississippi Valley State | Baylor | +32.6 | +36.5 | +37.5 | -3.9 |  |
 | 12-29 | Tue 9:00 PM | Lamar | Boise State | +15.7 | +19.5 | +18.5 | -3.8 |  |
 | 12-30 | Wed 7:00 PM | Green Bay | Oakland | -1.2 | +2.5 | +2.5 | -3.7 |  |
 | 12-30 | Wed 7:00 PM | Wright State | Cleveland State | -14.2 | -10.5 | -10.5 | -3.7 |  |
