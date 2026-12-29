@@ -1,7 +1,6 @@
 game_id,date,start_utc,team,opp,spread,edge,v2x,hours_to_tip,absences,score,top_group,ny_school
-401906778,2026-12-29,2026-12-29T23:00Z,Long Island University,Florida,40.50,4.52,0.77,0.86,-1.23,0.28,False,True
-401916302,2026-12-29,2026-12-29T23:30Z,Radford,Maryland,21.50,4.44,-0.42,1.36,-0.24,0.30,False,False
-401925111,2026-12-29,2026-12-30T01:00Z,UT Rio Grande Valley,Arkansas,23.50,4.15,-0.33,2.86,1.24,0.65,False,False
-401917594,2026-12-29,2026-12-30T03:00Z,Loyola Marymount,Pepperdine,2.50,5.01,-0.67,4.86,1.26,0.86,False,False
-401921291,2026-12-30,2026-12-30T19:00Z,Holy Cross,Army,3.50,4.61,-1.67,20.86,-0.16,0.83,False,True
-401927337,2026-12-30,2026-12-31T00:00Z,Rhode Island,Saint Joseph's,6.50,4.17,-1.64,25.86,-0.08,0.84,False,False
+401906778,2026-12-29,2026-12-29T23:00Z,Long Island University,Florida,40.50,4.52,0.77,0.36,-1.23,0.18,False,True
+401916302,2026-12-29,2026-12-29T23:30Z,Radford,Maryland,21.50,4.44,-0.42,0.86,-0.24,0.23,False,False
+401917594,2026-12-29,2026-12-30T03:00Z,Loyola Marymount,Pepperdine,2.50,5.01,-0.67,4.36,1.26,0.83,False,False
+401921291,2026-12-30,2026-12-30T19:00Z,Holy Cross,Army,3.50,4.61,-1.67,20.36,-0.16,0.82,False,True
+401927337,2026-12-30,2026-12-31T00:00Z,Rhode Island,Saint Joseph's,6.50,4.17,-1.64,25.36,-0.08,0.83,False,False
