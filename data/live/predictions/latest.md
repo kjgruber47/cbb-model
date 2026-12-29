@@ -20,9 +20,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-28 | Mon 7:30 PM | Campbell | Mississippi State | +16.5 | +18.5 | +16.5 | -2.0 |  |
 | 12-29 | Tue 10:00 PM | Samford | Alabama | +24.6 | +26.5 | +27.5 | -1.9 |  |
 | 12-29 | Tue 9:00 PM | Fresno State | UC Irvine | +9.6 | +11.5 | +12.5 | -1.9 |  |
-| 12-29 | Tue 7:00 PM | Siena | Fairfield | -2.6 | -4.5 | -3.5 | +1.9 |  |
 | 12-29 | Tue 7:00 PM | Seattle U | Illinois | +29.4 | +27.5 | +27.5 | +1.9 |  |
 | 12-29 | Tue 5:00 PM | Bethune-Cookman | Cincinnati | +22.6 | +24.5 | +24.5 | -1.9 |  |
+| 12-28 | Mon 7:00 PM | Jackson State | Ole Miss | +35.3 | +33.5 | +33.5 | +1.8 |  |
 
 ## Top 25 by rating
 

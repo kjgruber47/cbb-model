@@ -1,7 +1,7 @@
 game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_missed,theirs_out,edge_theirs_in,edge_theirs_out,theirs_missed,box_through
 401917946,Central Arkansas,Stetson,0.44,0.81,"Harry Beauchamp (23 mpg, missed 3)",0.90,1.82,3,,,,0,2026-12-27
 401922258,West Florida,Tarleton State,0.25,0.03,,,,0,"Adrian Shackleton (23 mpg, missed 1), Trey Harris III (22 mpg, missed 1), Brett Freeman (21 mpg, missed 3)",0.66,-0.83,3,2026-12-27
-401909749,Arizona,Incarnate Word,0.48,-0.69,"Ivan Kharchenkov (33 mpg, missed 2)",-0.02,-1.59,2,,,,0,2026-12-27
+401909749,Incarnate Word,Arizona,0.52,1.69,,,,0,"Ivan Kharchenkov (33 mpg, missed 2)",1.02,2.59,2,2026-12-27
 401926140,UCLA,San Diego State,1.31,0.77,"Trent Perry (28 mpg, missed 2)",1.38,0.24,2,,,,0,2026-12-27
 401921070,Yale,San Francisco,2.04,2.74,,,,0,"Gustav Knudsen (35 mpg, missed 6), Ben Oosterbaan (33 mpg, missed 9), Ndewedo Newbury (21 mpg, missed 1)",1.77,3.08,9,2026-12-27
 401906778,Long Island University,Florida,6.55,5.32,"Daquan Davis (32 mpg, missed 2), Jahki Howard (29 mpg, missed 1), Vasean Allette (27 mpg, missed 1), Justin Johnson (21 mpg, missed 1)",6.44,2.89,2,,,,0,2026-12-27
