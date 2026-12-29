@@ -1,8 +1,8 @@
 game_id,date,start_utc,team,opp,spread,edge,v2x,hours_to_tip,absences,score,top_group,ny_school
-401925102,2026-12-29,2026-12-29T19:00Z,Texas A&M-Corpus Christi,Houston,34.50,4.10,0.45,6.45,-0.36,0.72,False,False
-401906778,2026-12-29,2026-12-29T23:00Z,Long Island University,Florida,42.50,6.52,0.77,10.45,-1.23,1.15,False,True
-401916302,2026-12-29,2026-12-29T23:30Z,Radford,Maryland,21.50,4.44,-0.42,10.95,-0.24,0.80,False,False
-401909758,2026-12-29,2026-12-30T00:00Z,Mississippi Valley State,Baylor,38.50,5.92,0.21,11.45,0.24,1.21,False,False
-401925111,2026-12-29,2026-12-30T01:00Z,UT Rio Grande Valley,Arkansas,23.50,4.15,-0.33,12.45,1.24,1.03,True,False
-401917594,2026-12-29,2026-12-30T03:00Z,Loyola Marymount,Pepperdine,2.50,5.01,-0.67,14.45,1.26,1.15,False,False
-401911464,2026-12-29,2026-12-30T03:00Z,South Dakota State,Nevada,19.50,4.61,0.19,14.45,-0.90,0.90,False,False
+401925102,2026-12-29,2026-12-29T19:00Z,Texas A&M-Corpus Christi,Houston,34.50,4.10,0.45,5.95,-0.36,0.70,False,False
+401906778,2026-12-29,2026-12-29T23:00Z,Long Island University,Florida,42.50,6.52,0.77,9.95,-1.23,1.13,False,True
+401916302,2026-12-29,2026-12-29T23:30Z,Radford,Maryland,21.50,4.44,-0.42,10.45,-0.24,0.78,False,False
+401909758,2026-12-29,2026-12-30T00:00Z,Mississippi Valley State,Baylor,38.50,5.92,0.21,10.95,0.24,1.20,False,False
+401925111,2026-12-29,2026-12-30T01:00Z,UT Rio Grande Valley,Arkansas,23.50,4.15,-0.33,11.95,1.24,1.02,True,False
+401917594,2026-12-29,2026-12-30T03:00Z,Loyola Marymount,Pepperdine,2.50,5.01,-0.67,13.95,1.26,1.14,False,False
+401911464,2026-12-29,2026-12-30T03:00Z,South Dakota State,Nevada,19.50,4.61,0.19,13.95,-0.90,0.89,False,False

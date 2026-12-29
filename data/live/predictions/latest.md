@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-29 | Tue 8:00 PM | Pennsylvania | Michigan State | +21.7 | +24.5 | +22.5 | -2.8 |  |
 | 12-29 | Tue 6:30 PM | Columbia | UAlbany | -10.1 | -7.5 | -6.5 | -2.6 |  |
 | 12-29 | Tue 10:00 PM | Princeton | Saint Mary's | +16.9 | +14.5 | +14.5 | +2.4 |  |
-| 12-29 | Tue 10:00 PM | Yale | San Francisco | +4.5 | +6.5 | +6.5 | -2.0 |  |
+| 12-29 | Tue 9:00 PM | Southern Illinois | Arizona State | +15.2 | +17.5 | +16.5 | -2.3 |  |
 
 ## Top 25 by rating
 

@@ -1,4 +1,4 @@
-# Plays (updated Tue 7:32 AM ET)
+# Plays (updated Tue 8:02 AM ET)
 
 Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog, both teams 4+ games played. Bet at your best available NY book. **Take it down to**: the worst spread still worth betting (model edge stays 5+). Every play is 1 unit. Most plays appear 6 pm - midnight ET; the edge fades fast (about half the line value is gone 12 hours later), so bet soon after the alert. **Since open**: plays at DraftKings' opener have done best so far (+2.5 pts line value vs +1.1 once the line moved against the model), as have flags 18+ h before tip; in-sample and not yet separate from edge size. **⚠ jumped**: DraftKings moved 2+ pts against this side in one step in the 6 h before the flag, usually news (injury, suspension) the model can't see. **⚠ star out last game**: our side's top player (28+ mpg, 18%+ of its points) missed its last game; the model doesn't know (2014-26: such teams covered 47.5% vs the close). **⚠ late move**: the play appeared within 3 h of tip because DraftKings moved against this side (late lineup news). Check before betting either. One-point steps are ordinary movement and get no warning.
 
@@ -6,9 +6,9 @@ Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog,
 
 | Tip (ET) | Bet | DraftKings now | Best NY book | Offshore | Take it down to | Units | Model edge | Since open | Flagged | Line then |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Tue 6:00 PM | **Long Island University +42.5** (away) vs Florida **NY school: not bettable in NY** ⚠ jumped 2 against ⚠ star out last game (Daquan Davis) | +42.5 | - | - | +41 | 1 | 6.5 | opened +38.5, 4 against model | Mon 6:27 PM | +42.5 |
-| Tue 7:00 PM | **Mississippi Valley State +38.5** (away) vs Baylor | +38.5 | - | - | +38 | 1 | 5.9 | opened +37.5, 1 against model | Mon 8:57 PM | +37.5 |
-| Tue 10:00 PM | **Loyola Marymount +2.5** (home) vs Pepperdine | +2.5 | - | - | +2.5 | 1 | 5.0 | opened +1.5, 1 against model | Tue 7:02 AM | +2.5 |
+| Tue 6:00 PM | **Long Island University +42.5** (away) vs Florida **NY school: not bettable in NY** ⚠ jumped 2 against ⚠ star out last game (Daquan Davis) | +42.5 | Caesars +42.5 (-110) | BetOnline +42 (-110) | +41 | 1 | 6.5 | opened +38.5, 4 against model | Mon 6:27 PM | +42.5 |
+| Tue 7:00 PM | **Mississippi Valley State +38.5** (away) vs Baylor | +38.5 | DraftKings +38.5 (-109) | BetOnline +38 (-110) | +38 | 1 | 5.9 | opened +37.5, 1 against model | Mon 8:57 PM | +37.5 |
+| Tue 10:00 PM | **Loyola Marymount +2.5** (home) vs Pepperdine | +2.5 | Fanatics +2.5 (-110) | BetOnline +2 (-110) | +2.5 | 1 | 5.0 | opened +1.5, 1 against model | Tue 7:02 AM | +2.5 |
 
 ## Missing regulars: the edge with them in and out
 
@@ -22,7 +22,7 @@ DraftKings is 4.5-5 pts off the model. A play at 1 unit if another NY book has t
 
 | Tip (ET) | Team | DraftKings now | Need | Best NY book | Offshore | Model edge at DraftKings | Since open |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Tue 10:00 PM | **South Dakota State** (away) vs Nevada | +19.5 | +20 or better | - | - | 4.6 | opened +16.5, 3 against model |
+| Tue 10:00 PM | **South Dakota State** (away) vs Nevada | +19.5 | +20 or better | FanDuel +19.5 (-110) | MyBookie +19.5 (-110) | 4.6 | opened +16.5, 3 against model |
 
 ## Top group, 4-5 points off (tracked, not rule plays)
 
