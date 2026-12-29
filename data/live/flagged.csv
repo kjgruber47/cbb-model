@@ -1,5 +1,5 @@
 game_id,date,start_utc,team,opp,flagged_utc,flagged_spread,flagged_edge,flagged_units,alerted,ny_school,spread_now,move_since_flag,qualifies_now,jump_before_flag,jump_utc,warn_before_flag,star_out_before_flag
-401925102,2026-12-29,2026-12-29T19:00Z,Texas A&M-Corpus Christi,Houston,2026-12-28T22:57:14Z,36.50,6.06,1.00,True,False,34.50,-2.00,False,0.00,,,
+401925102,2026-12-29,2026-12-29T19:00Z,Texas A&M-Corpus Christi,Houston,2026-12-28T22:57:14Z,36.50,6.06,1.00,True,False,33.50,-3.00,False,0.00,,,
 401906778,2026-12-29,2026-12-29T23:00Z,Long Island University,Florida,2026-12-28T23:27:15Z,42.50,6.55,1.00,False,True,40.50,-2.00,False,2.00,2026-12-28 22:56:28+00:00,jump,Daquan Davis
 401909758,2026-12-29,2026-12-30T00:00Z,Mississippi Valley State,Baylor,2026-12-29T01:57:15Z,37.50,5.00,1.00,True,False,36.50,-1.00,False,0.00,,,
 401917594,2026-12-29,2026-12-30T03:00Z,Loyola Marymount,Pepperdine,2026-12-29T12:02:33Z,2.50,5.01,1.00,True,False,2.50,0.00,True,0.00,,,
