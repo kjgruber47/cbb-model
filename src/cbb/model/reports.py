@@ -6,6 +6,8 @@ edges (cbb.model.players) and the dashboard's matchup page read. Six conferences
 """
 from __future__ import annotations
 
+import unicodedata
+
 import numpy as np
 import pandas as pd
 
@@ -20,7 +22,8 @@ SUFFIX = {"jr", "sr", "ii", "iii", "iv", "v"}
 
 
 def words(name: str) -> list[str]:
-    w = "".join(c if c.isalpha() else "" if c in "'.’" else " " for c in str(name).lower()).split()
+    n = "".join(c for c in unicodedata.normalize("NFKD", str(name).lower()) if not unicodedata.combining(c))          # ü -> u
+    w = "".join(c if c.isalpha() else "" if c in "'.’" else " " for c in n).split()
     return w[:-1] if len(w) > 2 and w[-1] in SUFFIX else w
 
 
