@@ -19,7 +19,8 @@ Settings, from the environment (no values here):
   server sets its public address here.
 
 Pages: /cbb (today's cards), /cbb/tomorrow, /cbb/table (spreadsheet view, sortable), /cbb/ratings,
-/cbb/grades, /cbb/bets. Cards and table take filters: `emin`, `emax` (|spread edge|), `dogs=1` (model's
+/cbb/grades, /cbb/bets, /cbb/team/<ESPN team id> (team sheet; /cbb/team?q=name finds one). Team sheets and the Table's
+'Last 3 vs model' read `data/live/teams/` (made by `cbb.predict.teams`) and `data/live/ratings/`. Cards and table take filters: `emin`, `emax` (|spread edge|), `dogs=1` (model's
 side is DraftKings' underdog), `sort`, `dir`.
 
 Deploying (live from Dec 18): every 10 minutes the server pulls this repo; if `app.py` or `bets.py`

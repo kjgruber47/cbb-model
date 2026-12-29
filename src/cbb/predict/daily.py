@@ -264,6 +264,7 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
         prev[["home_id", "home_team"]].set_axis(["team_id", "team"], axis=1),
     ]).drop_duplicates("team_id")
     table = ratings.table().merge(names, on="team_id", how="left").sort_values("net", ascending=False)
+    table = table[(table.team_id > 0) & table.team.notna()]          # no bracket placeholders ("TBD") or teams that dropped out
     table.insert(0, "rank", range(1, len(table) + 1))
     table.to_csv(LIVE / "ratings" / f"{today.isoformat()}.csv", index=False, float_format="%.2f")
     write_markdown(out, table, today, len(train))
@@ -320,6 +321,11 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
     except Exception as e:  # noqa: BLE001
         (LIVE / "luck_today.csv").unlink(missing_ok=True)       # never show an old one
         print(f"luck watch skipped: {type(e).__name__}: {e}")
+    try:  # data for the dashboard's team sheets (cbb.predict.teams), display only; never fail the run over it
+        from cbb.predict.teams import refresh as refresh_teams
+        print(refresh_teams(season, today, ratings, p, start, train, prev, d1))
+    except Exception as e:  # noqa: BLE001
+        print(f"team sheets skipped: {type(e).__name__}: {e}")
     try:  # 30-day tempo totals: logged only, never alerted; never fail the run over it
         shadow_t30(season, today, prev, teams, train, games, out)
     except Exception as e:  # noqa: BLE001

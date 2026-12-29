@@ -20,9 +20,8 @@ def league_rates(prev: pd.DataFrame) -> dict:
             for k, (m, a, _, _) in KINDS.items()}
 
 
-def team_luck(games: pd.DataFrame, rates: dict) -> pd.DataFrame:
-    """One row per team, from this season's finished D-I games: n, own_t (own threes), opp_t (opponents'), own_f, opp_f, luck.
-    Blank under MIN_GAMES games."""
+def game_luck(games: pd.DataFrame, rates: dict) -> pd.DataFrame:
+    """One row per team and finished D-I game: own_t (own threes), opp_t (opponent's), own_f, opp_f, per 69 possessions, and poss."""
     rows = []
     for s, o in (("home", "away"), ("away", "home")):
         q = pd.DataFrame({"game_id": games.game_id, "date": games.date, "team": games[f"{s}_id"], "opp": games[f"{o}_id"], "poss": games.poss})
@@ -34,7 +33,13 @@ def team_luck(games: pd.DataFrame, rates: dict) -> pd.DataFrame:
         extra, att = t["m" + k] - t["a" + k] * rates[k], t["a" + k]
         skill = (extra.groupby(t.team).cumsum() - extra) / (att.groupby(t.team).cumsum() - att + shrink)      # his rate before this game
         t["own_" + k] = 69 * pts * (extra - att * skill) / t.poss
-    t = t.merge(t[["game_id", "team", "own_t", "own_f"]].rename(columns={"team": "opp", "own_t": "opp_t", "own_f": "opp_f"}), on=["game_id", "opp"])
+    return t.merge(t[["game_id", "team", "own_t", "own_f"]].rename(columns={"team": "opp", "own_t": "opp_t", "own_f": "opp_f"}), on=["game_id", "opp"])
+
+
+def team_luck(games: pd.DataFrame, rates: dict) -> pd.DataFrame:
+    """One row per team, from this season's finished D-I games: n, own_t (own threes), opp_t (opponents'), own_f, opp_f, luck.
+    Blank under MIN_GAMES games."""
+    t = game_luck(games, rates)
     c = ["own_t", "opp_t", "own_f", "opp_f"]
     g = t.groupby("team")
     out = g[c].mean()

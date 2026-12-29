@@ -38,6 +38,7 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/player_edges.csv` | scheduled job (`cbb.model.players.refresh`, Dec 22): the model's edge with each side's missing regulars in and out | yes |
 | `data/live/play_scores.csv`, `score_log.csv`, `score_alerted.csv`, `player_adj.csv` | scheduled job (`cbb.predict.score`, Dec 23): play score of every upcoming underdog 4+ off; first time each game was 4-5 off / top group / a rule play; silent pushes sent; known absences as a home-margin number per game | yes |
 | `data/live/luck_log.csv`, `luck_today.csv` | scheduled job (`cbb.predict.luck`, Dec 29): every game with a 4+ shooting-luck gap, once, first pass after 9 am ET on game day, with its signs, DraftKings and best NY line; today's picks for grades.md | yes |
+| `data/live/teams/` | scheduled job (`cbb.predict.teams`, Dec 29), display only: `games.csv` (team-games: should / did / luck split), `schedule.csv` (projections), `stats.csv` (opponent-adjusted team stats, ranks, last 3), `players.csv`; rebuilt only when the day, results or box scores change (`meta.txt`) | yes |
 | `data/live/availability/`, `injuries*` | scheduled job (`cbb.fetch.availability`, `cbb.fetch.injuries`, Dec 22): conference availability reports, ESPN's injury list | yes |
 | `data/live/flagged.csv` | scheduled job (`plays.write_flagged`): every slate game that qualified as a rule play at ANY point, with flag time, line/edge/units then, alerted, DraftKings now, move since (for the dashboard) | yes |
 | `data/live/books/YYYY-MM.csv`, `books_latest.csv` | scheduled job (`cbb.fetch.odds_api`): every NY book + offshore books from The Odds API, ESPN home view, matched to ESPN game ids | yes |
@@ -141,6 +142,12 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   Reminders (Dec 18, `dashboard/remind.py`, server cron every 10 min): one second push for a play
   alerted 4+ h ago, game not started, still a play (plays.csv rule, or ny_edge 5+), and no bet with
   that game_id in the log; due 11 pm - 8 am ET waits until 8 am. Its own state file; stdlib only.
+- Team sheets (Dec 29; Kyle: long-term, something like Haslametrics' and Torvik's team pages; costs no Odds API credits). `/cbb/team/<id>` in dashboard/app.py
+  (the server only redeploys on app.py / bets.py changes, so page code stays there), data from `cbb.predict.teams`. V1 has: tiles, rank by day, adjusted
+  shooting / turnovers / boards / FT, every game should vs did (split into hot shooting and the rest), projections, players with our rating. 'Should' = that day's
+  own prediction file (no hindsight); Haslametrics uses today's ratings. Table column 'Last 3 vs model' (bracket = without threes / FT luck): the raw number says
+  nothing about the next game vs v1 (+0.007 / +0.014 per pt, 2012-19 / 2020-26), the bracket a little (+0.06 / +0.07, t 7.8), and nothing steady vs the close:
+  context, not a signal. Next stages: conference standings, last season's sheets, shot zones from play-by-play, matchup view of two teams.
 - Totals as a filter (Dec 12): no. Underdog cover rate vs the close by third of the total, all
   games 2014-26: 50.3 / 50.7 / 49.6% (low/mid/high). Our 5+ dog plays: 2024-26 line value
   +1.90 / +1.64 / +1.24 (low/mid/high opening total); live this season +2.04 / +1.89 / +2.89.
