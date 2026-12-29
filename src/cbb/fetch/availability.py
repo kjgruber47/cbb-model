@@ -34,7 +34,7 @@ SPORT = "Men's Basketball"
 ORGS = ["SEC", "ACC", "B12", "B10", "MAC", "American"]
 DIR = LIVE / "availability"
 ARCHIVE_HOURS = 20
-NAME = re.compile(r"^\s*([A-Z/]{1,4})\s*#(\d+)\s+(.*?)\s*$")
+NAME = re.compile(r"^\s*([A-Z/]{0,4})\s*#(\d+)\s+(.*?)\s*$")      # 'G #13 Name' (Big Ten) or '#13 Name' (ACC)
 VERSION = ["conf", "report_id", "report_type", "publish_date", "posted_time"]
 LOG = ["seen_utc", *VERSION, "game_date", "game_time", "team", "opponent", "number", "player", "status", "exempt"]
 REP = ["seen_utc", *VERSION, "game_date", "game_time", "teams", "listed", "not_available"]
@@ -116,6 +116,19 @@ def append_new(kind: str, df: pd.DataFrame, key: list[str], now: dt.datetime) ->
     return len(new)
 
 
+def clean_names(now: dt.datetime) -> None:
+    """Rows logged before Dec 29, 2026 kept '#13 ' in front of ACC names: split them, so they aren't logged twice."""
+    f = DIR / f"log_{now:%Y-%m}.csv"
+    if not f.exists():
+        return
+    d = pd.read_csv(f, dtype=str, keep_default_na=False)
+    bad = d.player.str.match(r"^#\d+\s")
+    if bad.any():
+        d.loc[bad, "number"] = d.player[bad].str.extract(r"^#(\d+)", expand=False)
+        d.loc[bad, "player"] = d.player[bad].str.replace(r"^#\d+\s+", "", regex=True)
+        d.to_csv(f, index=False)
+
+
 def save_archive(org: str, payload) -> str:
     rows = payload.get("data") if isinstance(payload, dict) else payload
     if not isinstance(rows, list) or not rows:
@@ -147,6 +160,7 @@ def refresh() -> str:
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
     seen = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     ensure(DIR)
+    clean_names(now)
     s = requests.Session()
     s.headers.update(HEADERS)
     lines = [f"last_run_utc: {seen}"]

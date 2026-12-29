@@ -398,7 +398,8 @@ same games, and by month: November is where the market is weakest and the model 
     checked every run, 404 = none). Conference games only. First report the night before (Big Ten: morning of), game-day
     update ~90 min - 2 h before tip. log_YYYY-MM.csv has the time WE first saw each version; archive_ORG_SEASON.csv the
     vendor's own season archive (no 2025-26 there). ACC/Big Ten/MAC/American resume Dec 29-30, SEC/Big 12 Jan 2. The
-    Mountain West posts its own on themw.com (not read). Never seen live in basketball yet: check parse_current then.
+    Mountain West posts its own on themw.com (not read). Checked live Dec 29: ACC initial reports in 27 min after the 8 pm posting, game-day update 5 min after 10 am (noon game); parses right
+    except '#13 ' stuck to ACC names, fixed the same day (`clean_names` repairs old rows).
   - How good (Big Ten, 36 team-games Dec 1-13): final 'Out' 46, played 0; 'Questionable' 14, 6 played; 'Available' 6, 5
     played. Of 28 absences by 10+ mpg players 22 were listed; of the 13 who had played the game before (invisible to box
     scores) 8 were.
@@ -484,6 +485,24 @@ same games, and by month: November is where the market is weakest and the model 
     change in the plays.
   - READ: ratings are near their ceiling; who actually plays is worth ~10x more (see Player values). No shadow for v3 (too small to see live): use these
     fixes in whatever replaces v1, and in next season's preseason setup, where trusting rebuilt rosters less matters most.
+- Should vs did (Dec 29; Kyle, from Haslametrics' team page: who is playing well vs just shooting well?; scripts/should_vs_did.py, _eval.py, _bets.py).
+  The ratings already are 'did minus should'; what's new is splitting it. Each game's miss vs v2's pregame number = threes / twos / free throws made above
+  the shooter's own rate before that game (own minus opponents'), and the rest (turnovers, boards, shot mix, fouls drawn).
+  - Next game's miss per 1 pt/game of season-to-date surplus, 2012-19 / 2020-26: v1 threes -0.19 / -0.21 (t -12 / -11), FT -0.16 / -0.22, twos +0.14 / +0.15,
+    rest +0.11 / +0.13 (t 7-9). So v1 overrates teams that won with threes and FTs and underrates teams that won any other way. v2 fixes the threes (+0.05 /
+    +0.04), not FT (-0.17 / -0.23) or slow reaction (twos, rest: see Ratings audit). For whatever replaces v1.
+  - THE CLOSE OVERRATES HOT SHOOTING TOO: threes -0.09 / -0.09 (t -4.4 / -4.9), FT -0.14 / -0.16 (t -2.4 / -2.9). Own hot threes and opponents' FT misses are
+    mispriced; opponents' cold threes barely are.
+  - LUCK FADE (scripts/luck_fade.py = strictly pregame version, luck_fade_books.py): luck = season-to-date average of threes + FT surplus, own minus
+    opponents', pts per 69 poss, 3+ games; bet against the luckier team when the gap is 4+. Vs the close: 2012-19 3434-3185 (51.9%), 2020-26 4949-4348
+    (53.2%); gap 6+ 51.9 / 53.7%, at or above 50% in all 14 seasons (above 52.4% in 9). Gaps under 2: 50%. Best NY line at 11 am on game day, no NY schools, 2023-24 to
+    2025-26: 2107-1692 (55.5%), return +5.9% (+-1.5 clustered by team or day), line value +0.46, every season up; gaps under 4 -1.2%. Same for home / away,
+    dog / favorite, each month. v2 4+ or 2-4 on the OTHER side: loses (-11% / -8%, n ~250).
+  - This season (nothing here was picked on it; through Dec 28): DraftKings' first game-day line, gap 4+ 377-341 (52.5%, +0.34), but gaps under 2 went
+    201-166 the same way, so it proves nothing yet. 2023-26 were also its best years: expect ~53-54% at best NY lines, +1 to +3%, not +5.9%.
+    ~1,280 bets a season (~9 a day). NOT a bet and not in the rule: needs a forward test first (offered to Kyle Dec 29: watch section in grades.md + tag).
+  - Our plays (dogs 4+, game-day lines, 3 seasons): dog unluckier by 2+ 54-37, others 179-182; line value the same. The play score's v2 term already carries most
+    of it (v2x +0.075, luck -0.023, neither clear with both in).
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
   2020-23. Same rule-type plays (5+ dog, 4+ games) as moneylines vs spreads, close-implied return:
   2024-26 ESPN BET/DK openers +4.3% vs +4.6% (n=48); live DraftKings at the flag +1.8% vs +3.6%
