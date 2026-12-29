@@ -417,7 +417,12 @@ same games, and by month: November is where the market is weakest and the model 
     played. Of 28 absences by 10+ mpg players 22 were listed; of the 13 who had played the game before (invisible to box
     scores) 8 were.
   - Reach: only 3 of 74 rule plays (ESPN openers 2024-26) were SEC/ACC/Big 12/Big Ten conference games, so for our plays
-    the box-score in/out numbers matter more. NEXT: use Out / Available from the reports in players.edges.
+    the box-score in/out numbers matter more.
+  - USED in the shown edges since Dec 29 (Kyle's yes; `cbb.model.reports`, `players.with_report`; display only). now.csv = everyone on the reports up right now,
+    Available ones too; `resolve` matches them to games and box-score players -> availability/current.csv (also read by the matchup page). For a game with a
+    report, player_edges.csv gets report / ours_rep / theirs_rep / edge_rep (Out = 0, Available = plays, 88% of his minutes if he missed games) and edge_rep_lo / _hi
+    when someone is Doubtful / Questionable / Probable, instead of the back / out-again pair. Chances he plays (PLAYS): 0 / .1 / .5 / .9 / .9, the .1 and Probable's .9 are guesses.
+    player_adj.csv (play score, luck watch) still uses the missed-games guess ON PURPOSE: both are mid-test. Revisit when those tests are decided.
 - Conference-play rule options (Dec 22; scripts/conference_rule.py + _detail.py; league games Dec 26 - early March, no neutral
   sites, both teams 4+ games, v1). CORRECTS the Dec 12 note that rule plays drop to ~5-9 a season: that counted openers
   only. On DraftKings at 4 snapshots a day (2024-25, 2025-26) dog 5+ came up 43 times (~21 a season; only 10 of 43 at the
