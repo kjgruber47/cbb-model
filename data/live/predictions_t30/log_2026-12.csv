@@ -3870,3 +3870,6 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-29T12:02:46Z,401911711,2026-12-31,Tennessee State,Southern Indiana,False,-6.62,147.27,,,,,,
 2026-12-29T12:02:46Z,401917389,2026-12-31,UC Santa Barbara,California Baptist,False,-10.01,140.01,,,,,,
 2026-12-29T12:02:46Z,401913427,2026-12-31,Utah Tech,Idaho,False,5.52,153.06,,,,,,
+2026-12-29T12:32:48Z,401925102,2026-12-29,Texas A&M-Corpus Christi,Houston,False,30.40,141.91,34.50,138.50,34.50,138.50,DraftKings,2026-12-29T12:31:22Z
+2026-12-29T12:32:48Z,401925082,2026-12-29,Northwestern State,Stephen F. Austin,False,7.55,140.19,7.50,138.50,5.50,138.50,DraftKings,2026-12-29T12:31:22Z
+2026-12-29T12:32:48Z,401922522,2026-12-29,Illinois State,Evansville,False,-5.89,147.08,-6.50,146.50,-6.50,147.50,DraftKings,2026-12-29T12:31:22Z
