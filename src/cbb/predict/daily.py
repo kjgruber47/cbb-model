@@ -314,6 +314,12 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
         shadow_v2(season, today, prev, d1, teams, start, train, games, out)
     except Exception as e:  # noqa: BLE001
         print(f"shadow v2 skipped: {type(e).__name__}: {e}")
+    try:  # watch only: fade the luckier shooting team (cbb.predict.luck); after v2, whose numbers it reads; never fail the run over it
+        from cbb.predict.luck import refresh as refresh_luck
+        print(refresh_luck(out, train, prev, today))
+    except Exception as e:  # noqa: BLE001
+        (LIVE / "luck_today.csv").unlink(missing_ok=True)       # never show an old one
+        print(f"luck watch skipped: {type(e).__name__}: {e}")
     try:  # 30-day tempo totals: logged only, never alerted; never fail the run over it
         shadow_t30(season, today, prev, teams, train, games, out)
     except Exception as e:  # noqa: BLE001

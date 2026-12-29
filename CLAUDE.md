@@ -37,6 +37,7 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/predictions_t30/` | scheduled job (`daily.shadow_t30`, Dec 18): 30-day tempo totals per game + append-only log; margins there are v1's; never alerted | yes |
 | `data/live/player_edges.csv` | scheduled job (`cbb.model.players.refresh`, Dec 22): the model's edge with each side's missing regulars in and out | yes |
 | `data/live/play_scores.csv`, `score_log.csv`, `score_alerted.csv`, `player_adj.csv` | scheduled job (`cbb.predict.score`, Dec 23): play score of every upcoming underdog 4+ off; first time each game was 4-5 off / top group / a rule play; silent pushes sent; known absences as a home-margin number per game | yes |
+| `data/live/luck_log.csv`, `luck_today.csv` | scheduled job (`cbb.predict.luck`, Dec 29): every game with a 4+ shooting-luck gap, once, first pass after 9 am ET on game day, with its signs, DraftKings and best NY line; today's picks for grades.md | yes |
 | `data/live/availability/`, `injuries*` | scheduled job (`cbb.fetch.availability`, `cbb.fetch.injuries`, Dec 22): conference availability reports, ESPN's injury list | yes |
 | `data/live/flagged.csv` | scheduled job (`plays.write_flagged`): every slate game that qualified as a rule play at ANY point, with flag time, line/edge/units then, alerted, DraftKings now, move since (for the dashboard) | yes |
 | `data/live/books/YYYY-MM.csv`, `books_latest.csv` | scheduled job (`cbb.fetch.odds_api`): every NY book + offshore books from The Odds API, ESPN home view, matched to ESPN game ids | yes |
@@ -500,7 +501,18 @@ same games, and by month: November is where the market is weakest and the model 
     dog / favorite, each month. v2 4+ or 2-4 on the OTHER side: loses (-11% / -8%, n ~250).
   - This season (nothing here was picked on it; through Dec 28): DraftKings' first game-day line, gap 4+ 377-341 (52.5%, +0.34), but gaps under 2 went
     201-166 the same way, so it proves nothing yet. 2023-26 were also its best years: expect ~53-54% at best NY lines, +1 to +3%, not +5.9%.
-    ~1,280 bets a season (~9 a day). NOT a bet and not in the rule: needs a forward test first (offered to Kyle Dec 29: watch section in grades.md + tag).
+    ~1,280 bets a season (~9 a day). NOT a bet and not in the rule: forward test live, next bullet.
+  - NARROWED (Dec 29; Kyle: 9 a day, filter it down; scripts/luck_filter_rows.py -> _train.py -> _test.py -> _loso.py -> _2027.py, absences_season.py).
+    Pick = gap 4+ AND at least one plain sign: v2 3+ off the line on the unlucky side; known absences cost the lucky team 0.5+ more; the lucky team's OWN
+    threes 6+ pts a game better. Vs the close 2013-19 973-758 (56.2%), 2020-26 1526-1234 (55.3%), above 50% in 14 of 14 seasons (above 52.4% in 13); no sign 50.3 /
+    52.3%; the same signs with a luck gap under 2: 51.4 / 51.2%, so the luck gap matters. Best NY line 11 am 2023-26 690-520 (57.0%), +8.8% (+-2.7), by season +8.6
+    / +1.0 / +16.5; no sign +4.5%. This season, DK's first line after 9 am: 136-109 (55.5%), +0.41; vs the close 124-114. ~5 a day now, ~2-3 in league play (~400 a season).
+    By sign (2013-19 / 2020-26 / NY / this season): v2 57.6 / 54.6 / 57.6 / 57.8%; absences 54.9 / 55.9 / 55.8 / 53.5; own threes 56.2 / 55.0 / 56.3 / 56.4.
+    Every spread size holds, 20+ dogs too. CAVEAT: the three signs were kept because they held in both halves, so these are partly picked on the test: expect ~54%.
+  - What did NOT work: stacking. Win rates of 33 filter pairs on 2013-19 vs 2020-26 correlate -0.01; two or more signs are no better than one. One fitted number (nine
+    inputs, fitted without the season judged) looked good at 1+ (1802-1431, 55.7%; NY +8.1%) and then went 92-90 this season. Don't add filters from the history.
+  - LIVE, watch only (Dec 29, Kyle's yes; `cbb.model.luck`, `cbb.predict.luck`, `paper.luck_report`, LUCK_START): table and today's list in grades.md; no alerts, no
+    stakes. Live luck matches the study exactly (2026) apart from teams new to D-I. Decide after ~150-200 graded picks.
   - Our plays (dogs 4+, game-day lines, 3 seasons): dog unluckier by 2+ 54-37, others 179-182; line value the same. The play score's v2 term already carries most
     of it (v2x +0.075, luck -0.023, neither clear with both in).
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit

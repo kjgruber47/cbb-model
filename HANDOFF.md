@@ -71,15 +71,15 @@ counted openers only); see 'Conference-play rule options' in CLAUDE.md. Kyle dec
 - Dec 26: first-half / team-total check (poor prices, game day only: not worth the $119 plan); book lag (BetRivers and Bally Bet are slowest to follow
   DraftKings); ratings audit ("v3" fixes built, off: roster-based reaction speed, conference shifts, margin weighting; small gain, for the next model).
 - Dec 29: "should vs did" split into shooting luck and the rest: v1 and even the closing line overrate teams on hot three-point / free-throw shooting.
-  Betting against the luckier team: 53% vs the close over 14 seasons, 55.5% at best NY lines 2023-26, 52.5% this season. Not a bet yet: needs a forward
-  test. First live availability reports (ACC) checked; player names fixed.
+  Betting against the luckier team: 53% vs the close over 14 seasons, 55.5% at best NY lines 2023-26, 52.5% this season. Narrowed the
+  same day to ~5 picks a day (gap 4+ and one of three plain signs: 55.6% vs the close over 14 seasons, 136-109 this season); logged live from Dec 29, watch
+  only, on the Grades page. First live availability reports (ACC) checked; player names fixed.
 
 ## Open items (see the checklist for the live list)
 
 - Use Out / Available from the availability reports in the in/out edges (reports checked live Dec 29).
-- Luck fade: forward test (watch section in grades.md) if Kyle says yes.
 - January (new credits): faster evening pulls 4-10 pm ET (~70 credits/day; Kyle sleeps ~10 pm). 2023-24 history: done Dec 22.
-- Watching: v1 vs v2 (grades page), t30 totals, jump vs no-jump plays, play score / top group of 4-5s.
+- Watching: luck fade (`cbb.predict.luck`; decide after ~150-200 graded picks), v1 vs v2 (grades page), t30 totals, jump vs no-jump plays, play score / top group of 4-5s.
 - Later: stake adjustments (line movement, timing, jumps), conference-tournament rest angle (March),
   bankroll simulation before sizing up, next season's preseason prior.
 
