@@ -17,7 +17,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-29 | Tue 6:30 PM | Radford | Maryland | +17.1 | +21.5 | +20.5 | -4.4 |  |
 | 12-29 | Tue 7:00 PM | Norfolk State | Tennessee | +34.6 | +30.5 | +30.5 | +4.1 |  |
 | 12-29 | Tue 8:00 PM | UT Rio Grande Valley | Arkansas | +19.4 | +23.5 | +24.5 | -4.1 |  |
-| 12-29 | Tue 7:00 PM | Quinnipiac | Rider | -2.6 | -5.5 | -4.5 | +2.9 |  |
+| 12-29 | Tue 7:00 PM | Quinnipiac | Rider | -2.6 | -6.5 | -4.5 | +3.9 |  |
 | 12-29 | Tue 8:00 PM | Pennsylvania | Michigan State | +21.7 | +24.5 | +22.5 | -2.8 |  |
 | 12-29 | Tue 9:00 PM | Lamar | Boise State | +15.8 | +18.5 | +18.5 | -2.7 |  |
 | 12-29 | Tue 6:30 PM | Columbia | UAlbany | -10.1 | -7.5 | -6.5 | -2.6 |  |
