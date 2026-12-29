@@ -23,7 +23,7 @@ from cbb.build.games import build_season
 from cbb.model.luck import game_luck, league_rates
 from cbb.paths import LIVE, RAW, RAW_ESPN, ensure
 
-VERSION = "1"
+VERSION = "2"
 DIR = LIVE / "teams"
 MARGIN_SD = 11.0
 # ESPN conference ids -> names, checked against the 2026-27 members
@@ -117,7 +117,11 @@ def team_rows(ratings, names: pd.DataFrame, g: pd.DataFrame, rows: pd.DataFrame,
     t["conf"] = t.team_id.map(conf).map(CONF).fillna("")
     t = t[t.conf != ""].copy()                                                          # drops placeholders (TBD) and non-D-I teams
     t["rank"] = t.net.rank(ascending=False, method="first").astype(int)
-    t["off_eff"], t["def_eff"] = ratings.mu + t.off, ratings.mu - t["def"]               # points per 100 possessions vs an average team
+    # The ratings' zero is not the average team (its net is about -6 this season; it cancels in any game), so center them for display:
+    # off_eff / def_eff = points per 100 possessions against an average D-I team.
+    mo, md = t.off.mean(), t["def"].mean()
+    t["off"], t["def"], t["net"] = t.off - mo, t["def"] - md, t.net - mo - md
+    t["off_eff"], t["def_eff"] = ratings.mu + mo - md + t.off, ratings.mu + mo - md - t["def"]
     t["off_rk"], t["def_rk"], t["tempo_rk"] = (t[c].rank(ascending=False, method="min").astype(int) for c in ("off", "def", "tempo"))
     t["conf_rk"] = t.groupby("conf")["rank"].rank(method="min").astype(int)
     r = rows.assign(w=(rows.pts > rows.opp_pts).astype(int), l=(rows.pts < rows.opp_pts).astype(int))

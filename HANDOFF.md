@@ -74,14 +74,15 @@ counted openers only); see 'Conference-play rule options' in CLAUDE.md. Kyle dec
   Betting against the luckier team: 53% vs the close over 14 seasons, 55.5% at best NY lines 2023-26, 52.5% this season. Narrowed the
   same day to ~5 picks a day (gap 4+ and one of three plain signs: 55.6% vs the close over 14 seasons, 136-109 this season); logged live from Dec 29, watch
   only, on the Grades page. First live availability reports (ACC) checked; player names fixed.
-- Dec 29: team sheets, first version (`/cbb/team/<id>`, data in `data/live/teams/`), and 'Last 3 vs model' on the dashboard Table. Display only.
+- Dec 29: team sheets, first version (`/cbb/team/<id>`, data in `data/live/teams/`), 'Last 3 vs model' on the dashboard Table,
+  and a matchup page per game (`/cbb/game/<id>`), which also shows the leagues' Out / Questionable reports. Display only.
 
 ## Open items (see the checklist for the live list)
 
 - Use Out / Available from the availability reports in the in/out edges (reports checked live Dec 29).
 - January (new credits): faster evening pulls 4-10 pm ET (~70 credits/day; Kyle sleeps ~10 pm). 2023-24 history: done Dec 22.
 - Watching: luck fade (`cbb.predict.luck`; decide after ~150-200 graded picks), v1 vs v2 (grades page), t30 totals, jump vs no-jump plays, play score / top group of 4-5s.
-- Team sheets, next stages: conference standings, matchup view, shot zones, past seasons (Kyle's long-term project).
+- Team sheets, next stages: conference standings, shot zones, past seasons (Kyle's long-term project).
 - Later: stake adjustments (line movement, timing, jumps), conference-tournament rest angle (March),
   bankroll simulation before sizing up, next season's preseason prior.
 

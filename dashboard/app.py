@@ -101,7 +101,7 @@ def games(d):
         s = sl.get(r["game_id"], {}); st = s.get("status", "")
         p = plays.get(r["game_id"]); f = fl.get(r["game_id"])
         if f: f["flagged_when"] = when(f.get("flagged_utc", ""))
-        out.append({"hid": r.get("home_id"), "aid": r.get("away_id"), "tip": r["start_et"], "start": r.get("start_utc") or "", "home": h, "away": a,
+        out.append({"gid": r["game_id"], "date": r.get("date", ""), "hid": r.get("home_id"), "aid": r.get("away_id"), "tip": r["start_et"], "start": r.get("start_utc") or "", "home": h, "away": a,
             "neutral": r.get("neutral") == "True", "early": r.get("early_season") == "True",
             "model": line(h, a, pm), "market": line(h, a, mm), "open": line(h, a, om), "edge": e, "mm": mm, "pm": pm,
             "dog": None if not e or not mm else ((e > 0) == (mm < 0)),   # model's side is DraftKings' underdog
@@ -186,32 +186,34 @@ th:nth-child(-n+2),td:nth-child(-n+2){text-align:left}th a{color:#cfd6e4}.scroll
 table.sheet td,table.sheet th{white-space:nowrap}table.sheet td:nth-child(2){white-space:normal;min-width:180px}
 .teams a,a.tm{color:inherit;text-decoration:none;border-bottom:1px dotted #5a6377}.teams a:hover,a.tm:hover{border-bottom-color:#c9a227}
 main.wide{max-width:1850px}table.ts th:first-child,table.ts td:first-child{text-align:left}table.ts th,table.ts td{text-align:right}table.ts .l{text-align:left}
-@media(max-width:600px){.chart text{font-size:21px}.chart svg [stroke-width="2"]{stroke-width:4}}
+@media(max-width:600px){.sbs small{display:block}table.ts.sbs td{white-space:normal}.chart text{font-size:21px}.chart svg [stroke-width="2"]{stroke-width:4}}
 h1{font-size:22px;margin:4px 0}h2{font-size:15px;margin:18px 0 6px}.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:10px 0}
 .tile{background:#171b22;border:1px solid #262c38;border-radius:8px;padding:8px 10px}.tile small{color:#9aa3b2;display:block;font-size:12px}.tile b{font-size:18px;font-weight:600}
 table.ts td,table.ts th{white-space:nowrap}table.ts tr.fut td{color:#9aa3b2}.note{font-size:12px;color:#9aa3b2;margin:6px 0}
 .chart{position:relative;max-width:860px;background:#171b22;border:1px solid #262c38;border-radius:8px;padding:8px}.chart svg{display:block;width:100%;height:auto}.tip{position:absolute;display:none;pointer-events:none;background:#0f1115;border:1px solid #3a4356;border-radius:6px;padding:4px 8px;font-size:12px;white-space:nowrap}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:4px 22px}.two>div{min-width:0}.mu{max-width:560px}table.ts td.mid{text-align:center;color:#9aa3b2}table.ts tr.b td{color:#7bd389}
 tr.rp td{background:#13261a}tr.rd td{background:#0f2224}
 input{background:#1f2530;color:#e6e6e6;border:1px solid #333b4a;border-radius:6px;padding:5px}
 </style></head><body><nav>{% for k, u, t in nav %}<a href="{{ u }}" class="{{ 'on' if k == title else '' }}">{{ t }}</a>{% endfor %}</nav>
 <main class="{{ 'wide' if title == 'table' else '' }}"><div class="st">Model loop last ran {{ st.last }}{% if st.age is not none %} ({{ st.age|round|int }} min ago){% endif %}, failures {{ st.fails }}{% if st.stale %} <span class="warn">STALE: over 90 min old</span>{% endif %}. Read-only copy of kjgruber47/cbb-model.</div>
 {{ body }}</main></body></html>"""
-SLATE = """<div class="bar"><b>{{ label }}</b> &middot; {{ n }} games{% if nplay %} &middot; <span class="tag p">{{ nplay }} play{{ 's' if nplay > 1 else '' }}</span>{% endif %} &middot; sort: {% for k, t in (('edge', 'edge'), ('tip', 'tip'), ('tedge', 'total edge')) %}<a href="?sort={{ k }}{{ '&emin=' ~ f.emin if f.emin != '' else '' }}{{ '&emax=' ~ f.emax if f.emax != '' else '' }}{{ '&dogs=1' if f.dogs else '' }}">{{ t }}</a>{{ ' | ' if not loop.last else '' }}{% endfor %} &middot; <a href="/cbb/table?day={{ 'tomorrow' if 'Tomorrow' in label else 'today' }}">table view</a></div>
-{% if g is none %}<p>Not posted yet.</p>{% else %}<div class="grid">{% for x in g %}
-<div class="card {{ 'play' if x.kind == 'PLAY' else 'close' if x.kind == 'CLOSE' else 'played' if x.kind == 'PLAYED' else '' }}">
+CARD = """<div class="card {{ 'play' if x.kind == 'PLAY' else 'close' if x.kind == 'CLOSE' else 'played' if x.kind == 'PLAYED' else '' }}">
 <div class="top"><span>{{ x.tip }}{% if x.final %} &middot; {{ x.final }}{% endif %}</span><span>{% if x.kind == 'PLAY' %}<span class="tag p">PLAY</span>{% elif x.kind == 'PLAYED' %}<span class="tag pd">PLAYED</span>{% elif x.kind == 'CLOSE' %}<span class="tag c">CLOSE</span>{% elif x.kind == 'TRACKED' %}<span class="tag">tracked, not bet</span>{% endif %}{% if x.ny %}<span class="tag ny">NY school</span>{% endif %}{% if x.early %}<span class="tag e">early</span>{% endif %}{% if x.neutral %}<span class="tag">neutral</span>{% endif %}{% if x.score and x.score.top %}<span class="tag c">TOP 4-5</span>{% endif %}{% if x.v2 and x.v2.tag %}<span class="tag">{{ x.v2.tag }}</span>{% endif %}{% if x.tedge is not none and x.tedge|abs >= 6 %}<span class="tag">v1 total: {{ 'OVER' if x.tedge > 0 else 'UNDER' }} {{ '%.1f'|format(x.tedge|abs) }}</span>{% endif %}{% if x.v2 and x.v2.tedge is not none and x.v2.tedge|abs >= 6 %}<span class="tag">v2 total: {{ 'OVER' if x.v2.tedge > 0 else 'UNDER' }} {{ '%.1f'|format(x.v2.tedge|abs) }}</span>{% endif %}</span></div>
 <div class="teams"><a href="/cbb/team/{{ x.aid }}">{{ x.away }}</a> @ <a href="/cbb/team/{{ x.hid }}">{{ x.home }}</a></div>
-<div class="kv"><span>Edge</span><span class="{{ 'pos' if x.kind == 'PLAY' else '' }}">{% if x.edge is none %}-{% else %}{{ '%.1f'|format(x.edge|abs) }} toward {{ x.side }}{% endif %}</span>
+<div class="kv"><span>Edge</span><span class="{{ 'pos' if x.kind == 'PLAY' else '' }}">{% if x.edge is none %}-{% elif not x.side %}0.0{% else %}{{ '%.1f'|format(x.edge|abs) }} toward {{ x.side }}{% endif %}</span>
 <span>DraftKings</span><span>{{ x.market }}{% if x.move %} <small>(open {{ x.open }}; moved {{ '%.1f'|format(x.move[0]|abs) }} toward {{ x.move[1] }})</small>{% endif %}</span>
 <span>Model</span><span>{{ x.model }}</span>{% if x.v2 %}<span class="dim">v2 (shadow)</span><span class="dim">{{ x.v2.model }}{% if x.v2.side %} &middot; edge {{ '%.1f'|format(x.v2.edge|abs) }} toward {{ x.v2.side }}{% endif %}{% if x.v2.tot is not none %} &middot; total {{ '%.1f'|format(x.v2.tot) }}{% if x.v2.tedge is not none %} ({{ '%+.1f'|format(x.v2.tedge) }}){% endif %}{% endif %}</span>{% endif %}
 {% if x.score %}<span>Play score</span><span>{{ '%.1f'|format(x.score.v) }} <small class="dim">(typical play 1.0){% if x.score.top %} &middot; top group of 4-5s: tracked, not a rule play{% endif %}</small></span>{% endif %}
 {% if x.ny %}<span>NY books</span><span class="dim">not bettable (NY school)</span>{% elif x.books.ny_h %}<span>NY best</span><span>{{ x.books.ny_a }}<br>{{ x.books.ny_h }}</span>{% endif %}
 {% if x.kind in ('PLAY', 'CLOSE') and x.play %}<span>Offshore</span><span>{{ (x.books.off_h if x.play.team == x.home else x.books.off_a) or '-' }}</span>{% endif %}
 <span class="dim">Total</span><span class="dim">DK {{ x.mtot if x.mtot is not none else '-' }} &middot; model {{ '%.1f'|format(x.ptot) if x.ptot is not none else '-' }}{% if x.tedge is not none %} ({{ '%+.1f'|format(x.tedge) }}){% endif %}</span></div>
-{% if x.fl and x.kind in ('PLAY', 'PLAYED') %}<div class="pl {{ 'play' if x.kind == 'PLAY' else 'played' }}"><b>{{ x.kind }} {{ x.fl.team }} at {{ '%+g'|format(x.fl.flagged_spread|float) }} ({{ x.fl.flagged_units }}u)</b> &middot; flagged {{ x.fl.flagged_when }}{% if x.fl.spread_now %} &middot; now {{ '%+g'|format(x.fl.spread_now|float) }}{% endif %}{% if x.fl.move_since_flag %}{% set mv = x.fl.move_since_flag|float %}{% if mv < 0 %} &middot; <span class="good">line moved {{ '%.1f'|format(-mv) }} our way</span>{% elif mv > 0 %} &middot; <span class="bad">line moved {{ '%.1f'|format(mv) }} against</span>{% endif %}{% endif %}{% if x.kind == 'PLAY' and x.play and x.play.rule == 'True' %}<br>DraftKings now {{ '%+g'|format(x.play.spread|float) }} &middot; {{ x.play.units }}u &middot; take down to {{ '%+g'|format(x.play.take_down_to|float) }}{% if x.play.ny_book %}<br>Best NY: {{ x.play.ny_book }} {{ '%+g'|format(x.play.ny_spread|float) }} ({{ x.play.ny_price }}) &middot; {{ x.play.ny_units }}u{% endif %}{% endif %}{% if x.kind == 'PLAYED' and x.avail %}<br><span class="good">Still available: {{ x.avail }}</span>{% endif %}</div>{% elif x.kind == 'PLAY' %}<div class="pl play"><b>PLAY {{ x.play.team }} {{ '%+g'|format(x.play.spread|float) }}</b> at DraftKings &middot; {{ x.play.units }}u &middot; take down to {{ '%+g'|format(x.play.take_down_to|float) }} &middot; edge {{ x.play.edge }}{% if x.play.ny_book %}<br>Best NY: {{ x.play.ny_book }} {{ '%+g'|format(x.play.ny_spread|float) }} ({{ x.play.ny_price }}) &middot; {{ x.play.ny_units }}u{% endif %}</div>{% elif x.kind == 'CLOSE' %}<div class="pl close">Close: {{ x.play.team }} {{ '%+g'|format(x.play.spread|float) }} at DraftKings, edge {{ x.play.edge }}. 1u if another NY book has {{ '%+g'|format(x.play.take_down_to|float) }} or better.</div>{% endif %}
+{% if x.fl and x.kind in ('PLAY', 'PLAYED') %}<div class="pl {{ 'play' if x.kind == 'PLAY' else 'played' }}"><b>{{ x.kind }} {{ x.fl.team }} at {{ '%+g'|format(x.fl.flagged_spread|float) }} ({{ x.fl.flagged_units }}u)</b> &middot; flagged {{ x.fl.flagged_when }}{% if x.fl.spread_now %} &middot; now {{ '%+g'|format(x.fl.spread_now|float) }}{% endif %}{% if x.fl.move_since_flag %}{% set mv = x.fl.move_since_flag|float %}{% if mv < 0 %} &middot; <span class="good">line moved {{ '%.1f'|format(-mv) }} our way</span>{% elif mv > 0 %} &middot; <span class="bad">line moved {{ '%.1f'|format(mv) }} against</span>{% endif %}{% endif %}{% if x.kind == 'PLAY' and x.play and x.play.rule == 'True' %}<br>DraftKings now {{ '%+g'|format(x.play.spread|float) }} &middot; {{ x.play.units }}u &middot; take down to {{ '%+g'|format(x.play.take_down_to|float) }}{% if x.play.ny_book %}<br>Best NY: {{ x.play.ny_book }} {{ '%+g'|format(x.play.ny_spread|float) }} ({{ '%+.0f'|format(x.play.ny_price|float) if x.play.ny_price else '-110' }}) &middot; {{ x.play.ny_units }}u{% endif %}{% endif %}{% if x.kind == 'PLAYED' and x.avail %}<br><span class="good">Still available: {{ x.avail }}</span>{% endif %}</div>{% elif x.kind == 'PLAY' %}<div class="pl play"><b>PLAY {{ x.play.team }} {{ '%+g'|format(x.play.spread|float) }}</b> at DraftKings &middot; {{ x.play.units }}u &middot; take down to {{ '%+g'|format(x.play.take_down_to|float) }} &middot; edge {{ x.play.edge }}{% if x.play.ny_book %}<br>Best NY: {{ x.play.ny_book }} {{ '%+g'|format(x.play.ny_spread|float) }} ({{ '%+.0f'|format(x.play.ny_price|float) if x.play.ny_price else '-110' }}) &middot; {{ x.play.ny_units }}u{% endif %}</div>{% elif x.kind == 'CLOSE' %}<div class="pl close">Close: {{ x.play.team }} {{ '%+g'|format(x.play.spread|float) }} at DraftKings, edge {{ x.play.edge }}. 1u if another NY book has {{ '%+g'|format(x.play.take_down_to|float) }} or better.</div>{% endif %}
 {% if x.star_ours %}<div class="pl" style="background:#3a1f14">&#9888; {{ x.star_ours.team }}'s star {{ x.star_ours.name }}{% if x.star_ours.share %} ({{ '%.0f'|format(100*x.star_ours.share) }}% of their points){% endif %} missed their last game. The model can't see it; teams in this spot have covered well below normal. Check whether he plays.</div>{% endif %}{% for so in x.stars_out if not x.star_ours or so.team != x.star_ours.team %}<div class="m" style="color:#d9a066">&#9888; Star out last game: {{ so.name }} ({{ so.team }}{% if so.share %}, {{ '%.0f'|format(100*so.share) }}% of pts{% endif %})</div>{% endfor %}{% for q in x.pe %}<div class="m">{{ q.team }} without last game: {{ q.who }}. {{ x.side }}'s edge <b>{{ '%.1f'|format(q['in']) }}</b> if back, <b>{{ '%.1f'|format(q['out']) }}</b> if out</div>{% endfor %}{% if x.warn == 'jump' %}<div class="pl" style="background:#3a1f14">&#9888; DraftKings jumped {{ '%g'|format(x.jump) }} pts against this side at once before the flag: likely news (injury, suspension) the model can't see. Check before betting.</div>{% elif x.warn == 'late' %}<div class="pl" style="background:#3a1f14">&#9888; Late move: this play appeared close to tip because DraftKings moved against this side. Likely late news (lineups, injury): check before betting.</div>{% endif %}
-<a class="btn" href="/cbb/bets/new?{{ x.bet|urlencode }}">I bet this</a>
-</div>{% endfor %}</div>{% endif %}"""
+<a class="btn" href="/cbb/bets/new?{{ x.bet|urlencode }}">I bet this</a>{% if not solo %} <a class="btn" href="/cbb/game/{{ x.gid }}">Matchup</a>{% endif %}
+</div>"""
+SLATE = """<div class="bar"><b>{{ label }}</b> &middot; {{ n }} games{% if nplay %} &middot; <span class="tag p">{{ nplay }} play{{ 's' if nplay > 1 else '' }}</span>{% endif %} &middot; sort: {% for k, t in (('edge', 'edge'), ('tip', 'tip'), ('tedge', 'total edge')) %}<a href="?sort={{ k }}{{ '&emin=' ~ f.emin if f.emin != '' else '' }}{{ '&emax=' ~ f.emax if f.emax != '' else '' }}{{ '&dogs=1' if f.dogs else '' }}">{{ t }}</a>{{ ' | ' if not loop.last else '' }}{% endfor %} &middot; <a href="/cbb/table?day={{ 'tomorrow' if 'Tomorrow' in label else 'today' }}">table view</a></div>
+{% if g is none %}<p>Not posted yet.</p>{% else %}<div class="grid">{% for x in g %}
+""" + CARD + """{% endfor %}</div>{% endif %}"""
 RAT = """<div class="bar"><b>Team ratings</b> &middot; {{ f }} &middot; <form style="display:inline" method="get"><input name="q" value="{{ q }}" placeholder="filter team"><input type="hidden" name="sort" value="{{ sort }}"></form></div>
 <div class="scroll"><table><tr>{% for k, t in cols %}<th><a href="?sort={{ k }}&q={{ q }}">{{ t }}</a></th>{% endfor %}</tr>
 {% for r in rs %}<tr><td>{{ r['rank'] }}</td><td><a class="tm" href="/cbb/team/{{ r['team_id'] }}">{{ r['team'] }}</a>{% if r['ny'] %} <span class="tag ny">NY</span>{% endif %}</td><td>{{ r['off'] }}</td><td>{{ r['def'] }}</td><td>{{ r['net'] }}</td><td>{{ r['tempo'] }}</td><td>{{ r['games'] }}</td></tr>{% endfor %}</table></div>"""
@@ -283,7 +285,7 @@ TABLE = """<div class="bar"><b>{{ label }}</b> &middot; {{ n }} games{% if nplay
 <td>{{ '%+.1f'|format(x.tedge) if x.tedge is not none else '-' }}</td>
 <td>{{ '%+.1f'|format(x.v2.tedge) if x.v2 and x.v2.tedge is not none else '-' }}</td>
 <td>{% if x.ny %}<span class="dim">-</span>{% elif x.side %}{{ (x.books.ny_h if x.side == x.home else x.books.ny_a) or '-' }}{% else %}-{% endif %}</td>
-<td><a href="/cbb/bets/new?{{ x.bet|urlencode }}" style="color:#cfd6e4">bet</a></td></tr>{% endfor %}</table></div>
+<td><a href="/cbb/bets/new?{{ x.bet|urlencode }}" style="color:#cfd6e4">bet</a> &middot; <a href="/cbb/game/{{ x.gid }}" style="color:#cfd6e4">matchup</a></td></tr>{% endfor %}</table></div>
 <p style="font-size:12px;color:#9aa3b2">Edge = model minus DraftKings, toward the team shown. Total edge: + = model over the DraftKings total. Play score = points the line should move our way, for underdogs 4+ off (typical play 1.0; information only). Last 3 vs model = average points better or worse than the model expected over each team's last 3 games; in brackets, the same without hot or cold threes and free throws, which is the part that tends to last (sorting uses it: biggest gap between the two teams first). Best NY line is for the model's side (points + cents rule). Totals are information only, never plays.</p>{% endif %}"""
 @app.route("/cbb/table")
 def r_table():
@@ -304,7 +306,8 @@ def r_ratings():
     if not fs: return page("ratings", "<p>No ratings yet.</p>")
     ny = {x["team_id"] for x in (rows(R + "/data/external/ny_teams.csv") or [])}
     rs = rows(d + "/" + fs[-1]); q = request.args.get("q", "").strip().lower(); s = request.args.get("sort", "rank")
-    for r in rs: r["ny"] = r.get("team_id") in ny
+    mean = {k: sum(num(r[k]) or 0 for r in rs) / len(rs) for k in ("off", "def", "net")}      # show against the average team
+    for r in rs: r.update({k: f"{(num(r[k]) or 0) - mean[k]:+.2f}" for k in mean}); r["ny"] = r.get("team_id") in ny
     if q: rs = [r for r in rs if q in r["team"].lower()]
     if s == "team": rs.sort(key=lambda r: r["team"])
     elif s in ("off", "def", "net", "tempo", "games"): rs.sort(key=lambda r: -(num(r[s]) or 0))
@@ -328,7 +331,7 @@ function out(){t.style.display="none";h.setAttribute("visibility","hidden");d.se
 <p class="note">Adjusted for opponents and home court; ranks out of {{ nt }}, 1st is best (for the share of shots that are threes, 1st is most). Defense shows what opponents do against them.</p>
 <h2>Schedule: what the model expected, and what happened</h2><div class="scroll"><table class="ts"><tr><th>Date</th><th class="l">Opponent</th><th>Should</th><th>Did</th><th>Vs model</th><th>Hot shooting</th><th>Without it</th><th>Offense</th><th>Defense</th><th>DK close</th><th>ATS</th></tr>
 {% for g in gs %}{% if g.did %}<tr><td>{{ g.date }}</td><td class="l">{{ g.at }} {% if g.rk %}<a class="tm" href="/cbb/team/{{ g.opp_id }}">{{ g.opp }}</a> <small class="dim">{{ g.rk }}</small>{% else %}{{ g.opp }}{% endif %}</td><td>{{ g.should or '-' }}</td><td>{{ g.did }}</td>{% for v in (g.beat, g.luck, g.real, g.off, g.dfn) %}<td class="{{ '' if v is none else 'good' if v > 0 else 'bad' if v < 0 else '' }}">{{ '-' if v is none else '%+.1f'|format(v) }}</td>{% endfor %}<td>{{ g.dk }}</td><td>{{ g.ats or '-' }}</td></tr>
-{% else %}<tr class="fut"><td>{{ g.date }}</td><td class="l">{{ g.at }} {% if g.rk %}<a class="tm" href="/cbb/team/{{ g.opp_id }}">{{ g.opp }}</a> <small class="dim">{{ g.rk }}</small>{% else %}{{ g.opp }}{% endif %}</td><td>{{ g.should }}</td><td colspan="8" class="l">{{ g.win }}% to win</td></tr>{% endif %}{% endfor %}</table></div>
+{% else %}<tr class="fut"><td>{{ g.date }}</td><td class="l">{{ g.at }} {% if g.rk %}<a class="tm" href="/cbb/team/{{ g.opp_id }}">{{ g.opp }}</a> <small class="dim">{{ g.rk }}</small>{% else %}{{ g.opp }}{% endif %}</td><td><a class="tm" href="/cbb/game/{{ g.gid }}">{{ g.should }}</a></td><td colspan="8" class="l">{{ g.win }}% to win</td></tr>{% endif %}{% endfor %}</table></div>
 <p class="note">Should = the model's number that morning; games still to come use today's ratings. Vs model = points better or worse than expected. Hot shooting = points from threes and free throws above the shooters' usual rates, minus the opponent's; it mostly doesn't last. Offense and defense = points per 100 possessions better (+) or worse (-) than expected. Small numbers after names are our ranks. No model number against teams outside Division I.</p>
 <h2>Players</h2>{% if ps %}<div class="scroll"><table class="ts"><tr>{% for h in ('Player', '', 'G', 'Min', 'Pts', 'Reb', 'Ast', 'Stl', 'Blk', 'TO', '% of pts', '2P', '3P', 'FT', 'eFG', 'Our rating') %}<th>{{ h }}</th>{% endfor %}</tr>
 {% for p in ps %}<tr><td>{% if p.no != '' %}<small class="dim">#{{ p.no }}</small> {% endif %}{{ p.name }}{% if p.missed %} <span class="tag" style="background:#6b3a1f">missed last {{ p.missed if p.missed > 1 else 'game' }}</span>{% endif %}</td><td class="dim">{{ p.pos }}</td>{% for v in p.cells %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</table></div>
@@ -341,8 +344,8 @@ def ordinal(n):
 def rank_chart(tid):   # our rank by day since Nov 1, from the daily ratings files
     d = L + "/ratings"; h = []
     for fn in sorted(x for x in os.listdir(d) if x.endswith(".csv") and x[5:7] != "10") if os.path.isdir(d) else []:
-        for r in rows(d + "/" + fn) or []:
-            if r["team_id"] == tid: h.append((fn[:-4], int(num(r["rank"]) or 0), num(r["net"]) or 0)); break
+        rs = rows(d + "/" + fn) or []; r = next((q for q in rs if q["team_id"] == tid), None)
+        if r: h.append((fn[:-4], int(num(r["rank"]) or 0), (num(r["net"]) or 0) - sum(num(q["net"]) or 0 for q in rs) / len(rs)))
     if len(h) < 5: return None
     w, H, l, rr, t, b = 760, 200, 48, 690, 14, 168
     lo, hi = min(x[1] for x in h), max(x[1] for x in h); pad = max(4, (hi - lo) * .12); lo, hi = max(1, lo - pad), hi + pad
@@ -365,7 +368,7 @@ def team_games(tid, ts):
         if tid not in (g["home_id"], g["away_id"]) or g["game_id"] in seen: continue
         h = g["home_id"] == tid; m, t = num(g["pred_margin"]) or 0, num(g["pred_total"]) or 0; w = num(g["home_win"]) or 0; o = g["away_id"] if h else g["home_id"]
         a, b = (t + (m if h else -m)) / 2, (t - (m if h else -m)) / 2
-        out.append({"k": g["date"], "date": day(g["date"]), "at": "vs (n)" if g["neutral"] == "True" else "vs" if h else "@", "opp": g["away"] if h else g["home"], "opp_id": o, "rk": rk(o), "should": f"{a:.0f}-{b:.0f}", "did": None,
+        out.append({"gid": g["game_id"], "k": g["date"], "date": day(g["date"]), "at": "vs (n)" if g["neutral"] == "True" else "vs" if h else "@", "opp": g["away"] if h else g["home"], "opp_id": o, "rk": rk(o), "should": f"{a:.0f}-{b:.0f}", "did": None,
                     "win": min(99, max(1, round(100 * (w if h else 1 - w))))})
     return sorted(out, key=lambda g: g["k"])
 @app.route("/cbb/team")
@@ -397,6 +400,94 @@ def r_team(tid):
                       "-" if num(p["rating"]) is None else f"{num(p['rating']) + 0.0:+.1f}"]})
     done = [g for g in gs if g["did"]]
     return page("ratings", render_template_string(TEAM, t=t, tiles=tiles, ch=rank_chart(tid), heads=["Points per 100"] + [l for _, l in ks] + ["FT%"], sides=sides, nt=len(ts), gs=gs, ps=ps, through=done[-1]["date"] if done else "the preseason"))
+GAME = """{% if x %}<div class="two"><div>""" + CARD + """</div>{% if moves %}<div><h2 style="margin-top:0">DraftKings' line so far</h2><div class="scroll"><table class="ts"><tr><th>When</th><th>DraftKings</th><th>Model then</th></tr>{% for m in moves %}<tr><td>{{ m.t }}</td><td>{{ m.dk }}</td><td>{{ m.m }}</td></tr>{% endfor %}</table></div><p class="note">Checked every 30 minutes; one row per change.</p></div>{% endif %}</div>{% else %}<h1>{{ A.team }} {{ 'vs' if neutral else '@' }} {{ H.team }}</h1><p class="note">{{ date }}. No line yet. At today's ratings the model has {{ proj }}.</p>{% endif %}
+{% if luck %}<p class="note">Being tracked (not a play): {{ luck.team }}, because {{ luck.opp }} has been the luckier shooting team by {{ luck.gap }} points a game{{ luck.why }}.</p>{% endif %}
+<div class="two"><div><h2>Side by side</h2><table class="ts sbs"><tr><th></th><th><a class="tm" href="/cbb/team/{{ A.team_id }}">{{ A.team }}</a></th><th><a class="tm" href="/cbb/team/{{ H.team_id }}">{{ H.team }}</a></th></tr>
+{% for n, a, h in side %}<tr><td>{{ n }}</td><td>{{ a }}</td><td>{{ h }}</td></tr>{% endfor %}</table></div>
+{% if bk %}<div><h2>Every book</h2><div class="scroll"><table class="ts"><tr><th>Book</th><th>{{ A.team }}</th><th>{{ H.team }}</th><th>Total</th></tr>{% for b in bk %}<tr><td>{{ b.book }}{% if not b.ny %} <small class="dim">offshore</small>{% endif %}</td><td class="{{ 'good' if b.ba else '' }}">{{ b.a }}</td><td class="{{ 'good' if b.bh else '' }}">{{ b.h }}</td><td>{{ b.t }}</td></tr>{% endfor %}</table></div>
+<p class="note">Green = best NY line for that team (half a point counts the same as 10 cents). As of {{ bkt }}.{% if x and x.ny %} NY books can't take bets on this game (NY school).{% endif %}</p></div>{% endif %}</div>
+{% for t in ball %}<h2>When {{ t.o }} has the ball</h2><div class="scroll"><table class="ts"><tr><th></th><th>{{ t.o }} offense</th><th>{{ t.d }} defense</th><th>Expected</th><th>Average team</th><th>Better by rank</th></tr>
+{% for r in t.rows %}<tr><td>{{ r.n }}</td><td>{{ r.o }} <small class="dim">{{ r.ok|ord }}</small></td><td>{{ r.d }} <small class="dim">{{ r.dk|ord }}</small></td><td>{{ r.e }}</td><td class="dim">{{ r.m }}</td><td>{{ r.w }}</td></tr>{% endfor %}</table></div>{% endfor %}
+<p class="note">Adjusted for opponents. Expected puts this offense and this defense together. Better by rank shows only gaps of 75+ places. The model already counts both teams' overall strength, so this is for seeing how, not extra points to add.</p>
+<h2>Who's playing</h2><div class="two">{% for t in squads %}<div><b>{{ t.team }}</b>{% if t.rep %} <small class="dim">{{ t.rep }}</small>{% endif %}<table class="ts"><tr><th>Player</th><th>Min</th><th>Pts</th><th>Our rating</th></tr>{% for p in t.ps %}<tr><td>{{ p.name }}{% if p.st %} <span class="tag" style="background:{{ '#6b2d2d' if p.st in ('Out', 'Doubtful') else '#6b3a1f' }}">{{ p.st }}</span>{% endif %}{% if p.missed %} <span class="tag" style="background:#6b3a1f">missed last {{ p.missed if p.missed > 1 else 'game' }}</span>{% endif %}</td><td>{{ p.min }}</td><td>{{ p.pts }}</td><td>{{ p.r }}</td></tr>{% endfor %}</table>{% if t.also %}<p class="note">Also on the report: {{ t.also }}</p>{% endif %}</div>{% endfor %}</div>
+<p class="note">Top nine by minutes. Missed games come from box scores, which run about a day behind. Out / Questionable come from the league's own report, when there is one (six leagues, league games only).</p>
+<h2>Last five games</h2><div class="two">{% for t in form %}<div class="scroll"><b>{{ t.team }}</b><table class="ts"><tr><th>Date</th><th class="l">Opponent</th><th>Did</th><th>Vs model</th><th>Without hot shooting</th></tr>{% for g in t.gs %}<tr><td>{{ g.date }}</td><td class="l">{{ g.at }} {{ g.opp }}</td><td>{{ g.did }}</td>{% for v in (g.beat, g.real) %}<td class="{{ '' if v is none else 'good' if v > 0 else 'bad' if v < 0 else '' }}">{{ '-' if v is none else '%+.1f'|format(v) }}</td>{% endfor %}</tr>{% endfor %}</table></div>{% endfor %}</div>
+{% if common %}<h2>Common opponents</h2><div class="scroll"><table class="ts"><tr><th>Opponent</th><th>{{ A.team }}</th><th>Vs model</th><th>{{ H.team }}</th><th>Vs model</th></tr>{% for c in common %}<tr><td>{{ c.opp }}</td>{% for g in (c.a, c.h) %}<td>{{ g.at }} {{ g.did }}</td><td class="{{ '' if g.beat is none else 'good' if g.beat > 0 else 'bad' if g.beat < 0 else '' }}">{{ '-' if g.beat is none else '%+.1f'|format(g.beat) }}</td>{% endfor %}</tr>{% endfor %}</table></div>{% endif %}"""
+def find_game(gid):   # the card's data if the game is on a posted slate, else its row on the season schedule
+    for k in (0, 1, 2, -1):
+        for x in games(today() + timedelta(days=k)) or []:
+            if x["gid"] == gid: return x, None
+    return None, next((g for g in rows(L + "/teams/schedule.csv") or [] if g["game_id"] == gid), None)
+def plain(v):   # 'Sadiq White Jr.' and 'Sadiq White' are the same player
+    w = "".join(c for c in v.lower() if c.isalpha() or c == " ").split()
+    return "".join(w[:-1] if len(w) > 2 and w[-1] in ("jr", "sr", "ii", "iii", "iv", "v") else w)
+def report_status(date, team):   # newest official availability report for this team's game that day: {player: status}, label
+    d = L + "/availability"; fs = sorted(os.listdir(d)) if os.path.isdir(d) else []
+    rp = [r for f in fs if f.startswith("reports_") for r in rows(d + "/" + f) or [] if r["game_date"] == date and team in r["teams"].split(" / ") and r["report_type"] != "Report Pending"]
+    if not rp: return {}, ""
+    r = max(rp, key=lambda q: q["seen_utc"])
+    lg = [q for f in fs if f.startswith("log_") for q in rows(d + "/" + f) or [] if q["report_id"] == r["report_id"] and q["report_type"] == r["report_type"] and q["team"] == team]
+    return {plain(q["player"]): (q["player"], q["status"]) for q in lg}, f"{r['conf']} report, {when(r['seen_utc'])}"
+def squad(tid, team, date):
+    st, lab = report_status(date, team); ps = []
+    for p in rows(L + "/teams/players.csv") or []:
+        if p["team_id"] != tid: continue
+        f = lambda k: "-" if num(p[k]) is None else f"{num(p[k]):.1f}"
+        ps.append({"name": p["name"], "st": st.get(plain(p["name"]), ("", ""))[1], "missed": int(num(p["missed"]) or 0), "min": f("min_g"), "pts": f("pts_g"), "r": "-" if num(p["rating"]) is None else f"{num(p['rating']) + 0.0:+.1f}"})
+    top = {plain(p["name"]) for p in ps[:9]}
+    return {"team": team, "rep": lab, "ps": ps[:9], "also": ", ".join(f"{n} ({s})" for k, (n, s) in st.items() if k not in top)}
+def line_moves(x):   # every change of DraftKings' line for this game, from the prediction log
+    d = datetime.strptime(x["date"], "%Y-%m-%d"); ms = sorted({(d - timedelta(days=4)).strftime("%Y-%m"), d.strftime("%Y-%m")}); out, last = [], None
+    for m in ms:
+        for r in rows(f"{L}/predictions/log_{m}.csv") or []:
+            v = num(r["market_margin"])
+            if r["game_id"] != x["gid"] or v is None or (x["start"] and r["run_utc"][:16] >= x["start"][:16]): continue
+            k = 1 if r["home"] == x["home"] else -1
+            if v * k != last: last = v * k; out.append({"t": when(r["run_utc"]), "dk": line(x["home"], x["away"], last), "m": line(x["home"], x["away"], None if num(r["pred_margin"]) is None else k * num(r["pred_margin"]))})
+    return out
+@app.route("/cbb/game/<gid>")
+def r_game(gid):
+    x, g = find_game(gid); ts = team_stats()
+    if not x and not g: return page("today", "<p>That game isn't on the schedule we have.</p>")
+    aid, hid, date = (x["aid"], x["hid"], x["date"]) if x else (g["away_id"], g["home_id"], g["date"]); A, H = ts.get(aid), ts.get(hid)
+    if not A or not H: return page("today", (render_template_string('<div class="mu">' + CARD + "</div>", x=x, solo=True) if x else "") + "<p>No team numbers for this game yet.</p>")
+    f = lambda t, k, s="{:.1f}": "-" if num(t.get(k)) is None else s.format(num(t[k])); o = lambda t, k: ordinal(t.get(k)); small = lambda a, b: Markup('{} <small class="dim">{}</small>').format(a, b)
+    ga, gh = team_games(aid, ts), team_games(hid, ts); dA, dH = [q for q in ga if q["did"] and q["k"] < date], [q for q in gh if q["did"] and q["k"] < date]
+    def rest(d):
+        if not d: return "-"
+        n = (datetime.strptime(date, "%Y-%m-%d") - datetime.strptime(d[-1]["k"], "%Y-%m-%d")).days
+        return "played yesterday" if n == 1 else f"{n} days since last game"
+    l3 = lambda t: "-" if not last3(t) else small(f"{last3(t)['beat']:+.1f}", "" if last3(t)["real"] is None else f"{last3(t)['real']:+.1f} without hot shooting")
+    pair = lambda n, fn: (n, fn(A), fn(H))
+    side = [pair("Record", lambda t: f"{t['w']}-{t['l']}"), pair("Our rating", lambda t: small(f(t, "net", "{:+.1f}"), o(t, "rank"))), pair("Offense", lambda t: small(f(t, "off_eff"), o(t, "off_rk"))),
+            pair("Defense", lambda t: small(f(t, "def_eff"), o(t, "def_rk"))), pair("Pace", lambda t: small(f(t, "tempo"), o(t, "tempo_rk") + " fastest")), pair("Against the spread", lambda t: f"{t['ats_w']}-{t['ats_l']}" + (f"-{t['ats_p']}" if t["ats_p"] != "0" else "")),
+            pair("Last 3 vs model", l3), pair("Shooting luck, pts a game", lambda t: small(f(t, "luck", "{:+.1f}"), "" if num(t.get("luck_rk")) is None else o(t, "luck_rk") + " luckiest")), ("Rest", rest(dA), rest(dH))]
+    ks = [("efg", "eFG%"), ("fg2", "2P%"), ("fg3", "3P%"), ("r3a", "3s, % of shots"), ("tov", "Turnovers %"), ("orb", "Off. boards %"), ("ftr", "FT per 100 shots")]; ball = []
+    for O, D in ((A, H), (H, A)):
+        rs = []
+        for k, lab in [("eff", "Points per 100")] + ks:
+            a, b = ("off_eff", "def_eff") if k == "eff" else ("o_" + k, "d_" + k); ra, rb = ("off_rk", "def_rk") if k == "eff" else (a + "_rk", b + "_rk")
+            m = [num(t[a]) for t in ts.values() if num(t.get(a)) is not None]; m = sum(m) / len(m); gap = (num(D[rb]) or 0) - (num(O[ra]) or 0)
+            rs.append({"n": lab, "o": f(O, a), "ok": O[ra], "d": f(D, b), "dk": D[rb], "e": f"{num(O[a]) + num(D[b]) - m:.1f}", "m": f"{m:.1f}", "w": "" if k == "r3a" or abs(gap) < 75 else f"{(O if gap > 0 else D)['team']} by {abs(gap):.0f}"})
+        ball.append({"o": O["team"], "d": D["team"], "rows": rs})
+    bs = [b for b in rows(L + "/books_latest.csv") or [] if b["game_id"] == gid]; bk = []
+    if bs:
+        ny = [b for b in bs if b["ny"] == "True"]; ba, bh = best(ny, False), best(ny, True)
+        def cell(b, home):
+            v, p = num(b["home_spread"]), num(b["home_spread_price" if home else "away_spread_price"])
+            top = bh if home else ba; val = lambda pts, pr: round(pts + cents(pr) / 20, 3)
+            return ("-", False) if v is None else (f"{sp(v if home else -v)} ({odds(p) or '-110'})", b["ny"] == "True" and top is not None and val(v if home else -v, p) == val(top[0], top[1]))
+        for b in sorted(bs, key=lambda q: (q["ny"] != "True", q["book"])):
+            (a, ia), (h, ih) = cell(b, False), cell(b, True); bk.append({"book": b["book"], "ny": b["ny"] == "True", "a": a, "h": h, "ba": ia, "bh": ih, "t": "-" if num(b.get("total")) is None else f"{num(b['total']):g}"})
+    lk = next((q for q in rows(L + "/luck_log.csv") or [] if q["game_id"] == gid and (num(q["signs"]) or 0) >= 1 and q["ny_school"] != "True"), None)
+    if lk:
+        w = [t for c, t in (("sign_model", "v2 is 3+ points off the line on that side"), ("sign_out", f"{lk['opp']} is missing more players"), ("sign_threes", f"{lk['opp']}'s own threes are very hot")) if lk[c] == "True"]
+        lk = {"team": lk["team"], "opp": lk["opp"], "gap": f"{num(lk['gap']):.1f}", "why": ", and " + " and ".join(w) if w else ""}
+    ho = {q["opp_id"]: q for q in dH}; common = [{"opp": q["opp"], "a": q, "h": ho[q["opp_id"]]} for q in dA if q["opp_id"] in ho]
+    m = None if x else num(g["pred_margin"]); tt = None if x else num(g["pred_total"])
+    return page("tomorrow" if date == str(today() + timedelta(days=1)) else "today", render_template_string(GAME, x=x, solo=True, A=A, H=H, side=side, ball=ball, bk=bk, bkt=when(max(b["snapshot_utc"] for b in bs)) if bs else "", luck=lk, common=common,
+        moves=line_moves(x) if x else [], squads=[squad(aid, A["team"], date), squad(hid, H["team"], date)], form=[{"team": A["team"], "gs": dA[-5:][::-1]}, {"team": H["team"], "gs": dH[-5:][::-1]}], neutral=g and g["neutral"] == "True",
+        date=datetime.strptime(date, "%Y-%m-%d").strftime("%A, %B %-d"), proj="" if x else f"{line(H['team'], A['team'], m)}, about {(tt + abs(m)) / 2:.0f}-{(tt - abs(m)) / 2:.0f}"))
 @app.route("/cbb/grades")
 def r_grades():
     try: t = open(L + "/grades.md").read()

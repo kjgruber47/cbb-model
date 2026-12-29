@@ -147,7 +147,12 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   shooting / turnovers / boards / FT, every game should vs did (split into hot shooting and the rest), projections, players with our rating. 'Should' = that day's
   own prediction file (no hindsight); Haslametrics uses today's ratings. Table column 'Last 3 vs model' (bracket = without threes / FT luck): the raw number says
   nothing about the next game vs v1 (+0.007 / +0.014 per pt, 2012-19 / 2020-26), the bracket a little (+0.06 / +0.07, t 7.8), and nothing steady vs the close:
-  context, not a signal. Next stages: conference standings, last season's sheets, shot zones from play-by-play, matchup view of two teams.
+  context, not a signal. Next stages: conference standings, last season's sheets, shot zones from play-by-play.
+  Matchup page (Dec 29): `/cbb/game/<ESPN game id>` (links on cards, Table, team schedules): the card, DraftKings' moves, side by side, every book, each offense vs the
+  other defense (expected = off + def - average), who's playing (box-score absences + the league's own report, matched by name), last five, common opponents. Display only.
+  RATINGS ARE NOT CENTERED: zero is not the average D-I team (mean net -5.75 on Dec 29, off -1.8, def -3.9; comes with the prior, cancels in every game). For display
+  they are centered (`teams.team_rows`, dashboard Ratings page and rank chart); data/live/ratings/ keeps the raw numbers. Centered values match Haslametrics (Kentucky
+  121.1 / 99.2 vs 120.1 / 99.1).
 - Totals as a filter (Dec 12): no. Underdog cover rate vs the close by third of the total, all
   games 2014-26: 50.3 / 50.7 / 49.6% (low/mid/high). Our 5+ dog plays: 2024-26 line value
   +1.90 / +1.64 / +1.24 (low/mid/high opening total); live this season +2.04 / +1.89 / +2.89.
