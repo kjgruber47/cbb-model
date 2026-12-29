@@ -9,8 +9,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-29 | Tue 6:00 PM | Long Island University | Florida | +35.9 | +42.5 | +38.5 | -6.6 |  |
+| 12-29 | Tue 7:00 PM | Mississippi Valley State | Baylor | +32.5 | +38.5 | +37.5 | -6.0 |  |
 | 12-29 | Tue 2:00 PM | Texas A&M-Corpus Christi | Houston | +30.4 | +35.5 | +34.5 | -5.1 |  |
-| 12-29 | Tue 7:00 PM | Mississippi Valley State | Baylor | +32.5 | +37.5 | +37.5 | -5.0 |  |
 | 12-29 | Tue 10:00 PM | Pepperdine | Loyola Marymount | +2.5 | -2.5 | -1.5 | +5.0 |  |
 | 12-29 | Tue 8:00 PM | UTSA | Minnesota | +26.3 | +21.5 | +22.5 | +4.8 |  |
 | 12-29 | Tue 10:00 PM | South Dakota State | Nevada | +14.9 | +19.5 | +16.5 | -4.6 |  |

@@ -15,7 +15,7 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401909795,Kansas,LSU New Orleans,0.14,-0.11,"Tyran Stokes (27 mpg, missed 1)",0.39,-0.45,1,,,,0,2026-12-27
 401920815,Prairie View A&M,Texas A&M,1.69,2.15,,,,0,"PJ Haggerty (28 mpg, missed 2)",1.29,2.10,2,2026-12-27
 401925111,UT Rio Grande Valley,Arkansas,4.07,5.31,,,,0,"Jordan Smith Jr. (31 mpg, missed 1)",4.75,6.28,1,2026-12-27
-401919743,Chicago State,Northwestern,0.56,1.13,"Mike Price (24 mpg, missed 1), Kameron Foman (21 mpg, missed 1)",1.81,0.49,1,"Jake West (36 mpg, missed 2)",-0.06,2.23,2,2026-12-27
+401919743,Northwestern,Chicago State,0.44,-0.13,"Jake West (36 mpg, missed 2)",1.06,-1.23,2,"Mike Price (24 mpg, missed 1), Kameron Foman (21 mpg, missed 1)",-0.81,0.51,1,2026-12-27
 401909806,Omaha,Kansas State,0.73,0.20,"Grant Stubblefield (30 mpg, missed 1)",0.93,-0.74,1,,,,0,2026-12-27
 401920731,Iowa,South Dakota,0.98,1.23,,,,0,"Josiah Dotzler (25 mpg, missed 1)",0.26,1.11,1,2026-12-27
 401925019,Lamar,Boise State,2.72,1.86,"Niccolo Moretti (29 mpg, missed 2)",2.72,1.87,2,,,,0,2026-12-27
