@@ -53474,3 +53474,4 @@ snapshot_utc,game_id,game_date,start_utc,status,neutral_site,home_id,home,away_i
 2026-12-29T13:31:21Z,401922525,2026-12-29,2026-12-30T02:00Z,STATUS_SCHEDULED,False,71,Bradley Braves,2674,Valparaiso Beacons,0,0,core,100,DraftKings,current,5.5,138.5,185,-227,-108.0,-111.0,-110.0,-110.0,VAL -5.5
 2026-12-29T13:31:21Z,401920958,2026-12-29,2026-12-30T02:00Z,STATUS_SCHEDULED,False,9,Arizona State Sun Devils,79,Southern Illinois Salukis,0,0,scoreboard,100,DraftKings,current,-16.5,147.5,,,,,,,ASU -16.5
 2026-12-29T13:31:21Z,401920958,2026-12-29,2026-12-30T02:00Z,STATUS_SCHEDULED,False,9,Arizona State Sun Devils,79,Southern Illinois Salukis,0,0,scoreboard,100,DraftKings,close,-16.5,147.5,-2100.0,1220.0,-115.0,-105.0,-114.0,-106.0,ASU -16.5
+2026-12-29T13:33:50Z,401924864,2026-12-29,2026-12-30T00:00Z,STATUS_SCHEDULED,False,2520,Rider Broncs,2514,Quinnipiac Bobcats,0,0,core,100,DraftKings,current,5.5,140.5,208,-256,-103.0,-117.0,-108.0,-111.0,QUIN -5.5
