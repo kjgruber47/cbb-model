@@ -1,5 +1,7 @@
 game_id,date,start_utc,team,opp,spread,edge,v2x,hours_to_tip,absences,score,top_group,ny_school
-401925102,2026-12-29,2026-12-29T19:00Z,Texas A&M-Corpus Christi,Houston,35.50,5.06,0.48,15.50,-0.36,1.11,False,False
-401906778,2026-12-29,2026-12-29T23:00Z,Long Island University,Florida,42.50,6.55,0.75,19.50,-1.23,1.33,False,True
-401925111,2026-12-29,2026-12-30T01:00Z,UT Rio Grande Valley,Arkansas,23.50,4.07,-0.31,21.50,1.24,1.17,True,False
-401911464,2026-12-29,2026-12-30T03:00Z,South Dakota State,Nevada,19.50,4.62,0.18,23.50,-0.90,1.04,True,False
+401925102,2026-12-29,2026-12-29T19:00Z,Texas A&M-Corpus Christi,Houston,35.50,5.06,0.48,15.00,-0.36,1.10,False,False
+401906778,2026-12-29,2026-12-29T23:00Z,Long Island University,Florida,42.50,6.55,0.75,19.00,-1.23,1.32,False,True
+401909758,2026-12-29,2026-12-30T00:00Z,Mississippi Valley State,Baylor,37.50,5.00,0.05,20.00,0.24,1.20,False,False
+401925111,2026-12-29,2026-12-30T01:00Z,UT Rio Grande Valley,Arkansas,23.50,4.07,-0.31,21.00,1.24,1.17,True,False
+401917594,2026-12-29,2026-12-30T03:00Z,Loyola Marymount,Pepperdine,2.50,4.98,-0.63,23.00,1.26,1.29,True,False
+401911464,2026-12-29,2026-12-30T03:00Z,South Dakota State,Nevada,19.50,4.62,0.18,23.00,-0.90,1.03,True,False
