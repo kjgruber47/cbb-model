@@ -11,6 +11,8 @@ robots.txt is read first on every run and obeyed. One polite request per confere
   data/live/availability/log_YYYY-MM.csv       append-only: each not-fully-available player in each report version,
                                                with the time WE first saw it (the feed's own post time beside it)
   data/live/availability/reports_YYYY-MM.csv   append-only: every report version seen (so 'nobody listed' is known)
+  data/live/availability/now.csv               the reports up right now, every listed player with his status, Available ones too
+                                               (rewritten each pass; cbb.model.reports matches it to games and players)
   data/live/availability/archive_ORG_SEASON.csv  the vendor's archive, split by season; never shrinks
   data/live/availability/status.txt            last run: what each conference answered
 
@@ -70,8 +72,9 @@ def _s(x) -> str:
     return "" if x is None else str(x).strip()
 
 
-def parse_current(org: str, payload, seen: str) -> tuple[pd.DataFrame, pd.DataFrame]:
-    log, reps = [], []
+def parse_current(org: str, payload, seen: str) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
+    """(not fully available players, one row per report, every listed player)."""
+    log, reps, full = [], [], []
     for rid, rep in (payload.items() if isinstance(payload, dict) else []):
         if not isinstance(rep, dict) or not isinstance(rep.get("games"), list):
             continue
@@ -88,15 +91,17 @@ def parse_current(org: str, payload, seen: str) -> tuple[pd.DataFrame, pd.DataFr
                     continue
                 listed += 1
                 status = _s(r.get("status"))
+                m = NAME.match(_s(r.get("name")))
+                row = {**head, "team": team, "opponent": " / ".join(n for n in names if n != team),
+                       "number": m.group(2) if m else "", "player": m.group(3) if m else _s(r.get("name")),
+                       "status": status, "exempt": _s(r.get("exemptStatus"))}
+                full.append(row)
                 if status in ("", "Available"):
                     continue
                 out += 1
-                m = NAME.match(_s(r.get("name")))
-                log.append({**head, "team": team, "opponent": " / ".join(n for n in names if n != team),
-                            "number": m.group(2) if m else "", "player": m.group(3) if m else _s(r.get("name")),
-                            "status": status, "exempt": _s(r.get("exemptStatus"))})
+                log.append(row)
         reps.append({**head, "teams": " / ".join(names), "listed": listed, "not_available": out})
-    return pd.DataFrame(log, columns=LOG), pd.DataFrame(reps, columns=REP)
+    return pd.DataFrame(log, columns=LOG), pd.DataFrame(reps, columns=REP), pd.DataFrame(full, columns=LOG)
 
 
 def append_new(kind: str, df: pd.DataFrame, key: list[str], now: dt.datetime) -> int:
@@ -171,10 +176,14 @@ def refresh() -> str:
     lines.append(why if ok else f"STOPPED: {why}")
     arch = ok and archive_due(now)
     n_rows = n_reps = answered = 0
+    now_f = DIR / "now.csv"
+    old = pd.read_csv(now_f, dtype=str, keep_default_na=False) if now_f.exists() else pd.DataFrame(columns=LOG)
+    keep, up = [], []                                  # a conference that doesn't answer keeps its last rows
     for org in ORGS if ok else []:
         try:
             pub, a = call(s, "get-publish-public", org)
-            log, reps = parse_current(org, pub, seen)
+            log, reps, full = parse_current(org, pub, seen)
+            (up.append(full) if a == "ok" else keep.append(org))
             n_rows += append_new("log", log, [*VERSION, "team", "player", "status"], now)
             n_reps += append_new("reports", reps, VERSION, now)
             types = ", ".join(f"{k or 'blank'} {v}" for k, v in reps.report_type.value_counts().items())
@@ -187,8 +196,11 @@ def refresh() -> str:
                 msg += " | " + (save_archive(org, res) if a2 == "ok" else f"archive {a2}")
         except Exception as e:  # noqa: BLE001  one conference's trouble shouldn't lose the others
             msg = f"{org}: {type(e).__name__}: {str(e)[:120]}"
+            keep.append(org)
         lines.append(msg)
         time.sleep(1)
+    if ok:
+        pd.concat([*up, old[old.conf.isin(keep)]], ignore_index=True).to_csv(now_f, index=False)
     if arch and answered:
         (DIR / "archive_checked.txt").write_text(now.isoformat())
     if arch or not ok or not (DIR / "status_archive.txt").exists():

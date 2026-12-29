@@ -100,6 +100,26 @@ def scenarios(s: pd.DataFrame, min_mpg: float = 20.0, max_missed: int = 9) -> di
             "who": s[reg][["athlete_id", "name", "typ", "missed", "value"]].to_dict("records")}
 
 
+def with_report(s: pd.DataFrame, status: dict) -> dict:
+    """Margin adjustments when the team's official report is in (athlete_id -> status): Out sits, Available plays, and the uncertain ones
+    ('in' = they all play, 'out' = they all sit, 'expected' = by the usual odds). A regular back from missed games gets 88% of his minutes."""
+    from cbb.model.reports import PLAYS
+    st = s.athlete_id.map(status).fillna("")
+    reg, away = s.typ * 200 >= 10, s.missed > 0
+    full = np.where(away, .88 * s.typ, s.expected)                                     # his share if he plays
+    on = st.eq("Available") & away & (s.typ * 200 >= 20)                               # a regular who is back
+    sure = np.where(on, PLAYS["Available"] * full, s.expected)
+    sure = np.where(st.eq("Out"), 0.0, sure)
+    unsure = (~st.isin(["", "Available", "Out"])).to_numpy()
+    p = st.map(PLAYS).fillna(.5).to_numpy()
+    who = lambda k: [f"{n} ({t * 200:.0f} mpg)" for n, t in s[k & reg].sort_values("typ", ascending=False)[["name", "typ"]].itertuples(index=False)]
+    said = [f"{lab.lower()} {', '.join(w)}" for lab in ("Out", "Doubtful", "Questionable", "Game Time Decision", "Probable") if (w := who(st.eq(lab)))]
+    if back := who(on):
+        said.append("back " + ", ".join(back))
+    return {"expected": _adj(s, np.where(unsure, p * full, sure)), "in": _adj(s, np.where(unsure, full, sure)), "out": _adj(s, np.where(unsure, 0.0, sure)),
+            "unsure": bool((unsure & reg).any()), "said": "; ".join(said)}
+
+
 # How often a 20+ mpg regular plays the next game after missing this many in a row (stable 2012-19 vs 2020-26).
 BACK = {1: "about 1 in 2", 2: "about 1 in 3", 3: "about 1 in 4", 4: "about 1 in 7", 5: "about 1 in 7"}   # 6-9: ~9%
 MIN_SWING = 0.75           # points between 'in' and 'out' worth showing
@@ -117,10 +137,13 @@ def _who(s: dict) -> str:
     return ", ".join(f"{x['name']} ({x['typ'] * 200:.0f} mpg, missed {int(x['missed'])})" for x in w)
 
 
-def edges(out: pd.DataFrame, pg: pd.DataFrame, prev_tot: pd.DataFrame) -> pd.DataFrame:
+def edges(out: pd.DataFrame, pg: pd.DataFrame, prev_tot: pd.DataFrame, reports: pd.DataFrame | None = None) -> pd.DataFrame:
     """For each priced game with a recently missing regular on either side: the model's edge (from the side it is on
     now) if that team's absentees are back ('in') or sit again ('out'), the other team at its expected lineup.
-    BEFORE each team's next game, so only right for games whose teams' last games are in the player box."""
+    BEFORE each team's next game, so only right for games whose teams' last games are in the player box.
+    When the game's official report is up (`reports`, cbb.model.reports), it replaces the guess: report / ours_rep / theirs_rep say who, and
+    edge_rep is the edge with both teams' reports counted (lo / hi = depending on the doubtful, questionable and probable ones)."""
+    rep = {} if reports is None or not len(reports) else {k: g for k, g in reports.groupby("game_id")}
     lg, by, memo = league_rate(pg), {t: g for t, g in pg.groupby("team_id")}, {}
 
     def sc(t):
@@ -133,6 +156,19 @@ def edges(out: pd.DataFrame, pg: pd.DataFrame, prev_tot: pd.DataFrame) -> pd.Dat
         e = r.pred_margin - r.market_margin
         side = 1.0 if e >= 0 else -1.0
         ours, theirs = (r.home_id, r.away_id) if side > 0 else (r.away_id, r.home_id)
+        g = rep.get(r.game_id)
+        if g is not None and int(ours) in by and int(theirs) in by:
+            a, b = (with_report(team_state(by[int(t)], prev_tot, lg), dict(zip(*g[(g.team_id == t) & g.athlete_id.notna()][["athlete_id", "status"]].astype({"athlete_id": "int64"}).to_numpy().T))
+                                if ((g.team_id == t) & g.athlete_id.notna()).any() else {}) for t in (ours, theirs))
+            if a["said"] or b["said"]:
+                e = abs(e)
+                ends = [e + x - y for x in (a["in"], a["out"]) for y in (b["in"], b["out"])]
+                rows.append({"game_id": r.game_id, "team": r.home if side > 0 else r.away, "opp": r.away if side > 0 else r.home, "edge": e,
+                             "edge_expected": e + a["expected"] - b["expected"], "ours_out": "", "ours_missed": 0, "theirs_out": "", "theirs_missed": 0,
+                             "box_through": pg.game_date.max(), "report": g.conf.iloc[0], "report_utc": g.seen_utc.iloc[0], "ours_rep": a["said"], "theirs_rep": b["said"],
+                             "edge_rep": e + a["expected"] - b["expected"], "edge_rep_lo": min(ends) if a["unsure"] or b["unsure"] else np.nan,
+                             "edge_rep_hi": max(ends) if a["unsure"] or b["unsure"] else np.nan})
+            continue
         u, t = sc(int(ours)), sc(int(theirs))
         show_u, show_t = abs(u["in"] - u["out"]) >= MIN_SWING, abs(t["in"] - t["out"]) >= MIN_SWING
         if not (show_u or show_t):
@@ -164,7 +200,8 @@ def adjustments(out: pd.DataFrame, pg: pd.DataFrame, prev_tot: pd.DataFrame) -> 
 
 
 EDGE_COLS = ["game_id", "team", "opp", "edge", "edge_expected", "ours_out", "edge_ours_in", "edge_ours_out", "ours_missed",
-             "theirs_out", "edge_theirs_in", "edge_theirs_out", "theirs_missed", "box_through"]
+             "theirs_out", "edge_theirs_in", "edge_theirs_out", "theirs_missed", "box_through",
+             "report", "report_utc", "ours_rep", "theirs_rep", "edge_rep", "edge_rep_lo", "edge_rep_hi"]
 
 
 def refresh(out: pd.DataFrame, season: int) -> str:
@@ -173,9 +210,15 @@ def refresh(out: pd.DataFrame, season: int) -> str:
     pg = load(season)
     prev_tot = prev_totals(season - 1)
     adjustments(out, pg, prev_tot).to_csv(LIVE / "player_adj.csv", index=False, float_format="%.3f")
-    e = edges(out, pg, prev_tot)
+    try:  # the leagues' own reports, where there are any; the guesses from missed games stand in without them
+        from cbb.model.reports import resolve
+        rep = resolve(out, season)
+    except Exception as ex:  # noqa: BLE001
+        print(f"availability reports not used: {type(ex).__name__}: {ex}")
+        rep = None
+    e = edges(out, pg, prev_tot, rep)                              # the reports change what is shown; player_adj.csv (play score, luck watch) stays as tested
     e.to_csv(LIVE / "player_edges.csv", index=False, float_format="%.2f")
-    return f"player edges: {len(e)} games with a missing regular worth {MIN_SWING:g}+ pts (box through {pg.game_date.max()})"
+    return f"player edges: {int(e.edge_rep.notna().sum())} games with a league report, {len(e)} games with a missing regular worth {MIN_SWING:g}+ pts (box through {pg.game_date.max()})"
 
 
 def season_ratings(pg: pd.DataFrame, prev_tot: pd.DataFrame, net40: pd.Series) -> pd.DataFrame:

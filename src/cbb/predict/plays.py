@@ -273,18 +273,18 @@ def add_players(g: pd.DataFrame) -> pd.DataFrame:
     """The edge with each side's recently missing regulars in and out (data/live/player_edges.csv, written just
     before the play list by cbb.model.players.refresh). Display only: rule and stakes don't use it."""
     cols = ["ours_out", "edge_ours_in", "edge_ours_out", "ours_missed", "theirs_out", "edge_theirs_in", "edge_theirs_out",
-            "theirs_missed"]
+            "theirs_missed", "report", "ours_rep", "theirs_rep", "edge_rep", "edge_rep_lo", "edge_rep_hi"]
     f = LIVE / "player_edges.csv"
     try:
         e = pd.read_csv(f).drop_duplicates("game_id").set_index("game_id")
         g = g.copy()
         same = g.game_id.map(e.team) == g.team            # the model still on the side the file was written for
         for c in cols:
-            g[c] = g.game_id.map(e[c]).where(same)
+            g[c] = g.game_id.map(e[c]).where(same) if c in e else np.nan
     except Exception as x:  # noqa: BLE001  context only: never block a play
         print(f"player edges not added: {type(x).__name__}: {x}")
         g = g.assign(**{c: np.nan for c in cols})
-    for c in ("ours_out", "theirs_out"):
+    for c in ("ours_out", "theirs_out", "report", "ours_rep", "theirs_rep"):
         g[c] = g[c].astype(object).where(g[c].notna(), "")
     return g
 
@@ -293,6 +293,10 @@ def player_note(r) -> str:
     """'Our side, out last game: BJ Davis (28 mpg, missed 1). Edge 5.3 if back, 2.6 if out.' per side with a missing regular."""
     from cbb.model.players import BACK
     notes = []
+    if isinstance(getattr(r, "report", ""), str) and getattr(r, "report", ""):      # the league's own report is in: no guessing
+        said = [f"{lab}: {t}" for lab, t in (("Our side", r.ours_rep), ("Opponent", r.theirs_rep)) if isinstance(t, str) and t]
+        span = "" if pd.isna(r.edge_rep_lo) else f" ({r.edge_rep_lo:.1f} to {r.edge_rep_hi:.1f} depending on who plays)"
+        return f"{r.report} injury report. {'. '.join(said)}. Edge {r.edge_rep:.1f} with that counted{span}."
     for who, back, sit, missed, label in (
             (getattr(r, "ours_out", ""), "edge_ours_in", "edge_ours_out", "ours_missed", "Our side"),
             (getattr(r, "theirs_out", ""), "edge_theirs_in", "edge_theirs_out", "theirs_missed", "Opponent")):
@@ -372,7 +376,7 @@ def write(out: pd.DataFrame, season: int, today) -> pd.DataFrame:
             "flagged_utc", "flagged_spread", "odds_as_of",
             "ny_book", "ny_spread", "ny_price", "ny_edge", "ny_units", "off_book", "off_spread", "off_price",
             "jump", "jump_utc", "warn", "star_out", "star_share",
-            "ours_out", "edge_ours_in", "edge_ours_out", "theirs_out", "edge_theirs_in", "edge_theirs_out", "score", "top_group"]
+            "ours_out", "edge_ours_in", "edge_ours_out", "theirs_out", "edge_theirs_in", "edge_theirs_out", "report", "ours_rep", "theirs_rep", "edge_rep", "score", "top_group"]
     g = g.sort_values("start_utc")
     g[cols].to_csv(LIVE / "plays.csv", index=False, float_format="%.2f")
 
