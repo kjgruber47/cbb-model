@@ -332,11 +332,15 @@ function out(){t.style.display="none";h.setAttribute("visibility","hidden");d.se
 <h2>Against an average opponent</h2><div class="scroll"><table class="ts"><tr><th></th>{% for l in heads %}<th>{{ l }}</th>{% endfor %}</tr>
 {% for n, cs in sides %}<tr><td><b>{{ n }}</b></td>{% for v, r, c in cs %}<td>{{ v }}{% if r %}<br><small class="{{ 'dim' if not c else 'good' if r <= 60 else 'bad' if r > nt - 60 else 'dim' }}">{{ r|ord }}</small>{% endif %}</td>{% endfor %}</tr>{% endfor %}</table></div>
 <p class="note">Adjusted for opponents and home court; ranks out of {{ nt }}, 1st is best (for the share of shots that are threes, 1st is most). Defense shows what opponents do against them.</p>
+{% if zn %}<h2>Where the shots come from</h2><div class="scroll"><table class="ts zn"><tr><th></th><th>Their shots</th><th>They make</th><th>Shots allowed</th><th>Opponents make</th><th>Average team</th></tr>
+{% for z in zn %}<tr><td>{{ z.n }}</td>{% for v, r, c in z.cells %}<td>{{ v }}<br><small class="{{ 'dim' if not c else 'good' if r <= 60 else 'bad' if r > nt - 60 else 'dim' }}">{{ r|ord }}{{ '' if c else ' most' }}</small></td>{% endfor %}<td class="dim">{{ z.avg }}</td></tr>{% endfor %}
+<tr><td>Shot quality, eFG%</td>{% for v, r in mix %}<td>{{ v }}<br><small class="{{ 'good' if r <= 60 else 'bad' if r > nt - 60 else 'dim' }}">{{ r|ord }}</small></td><td>{{ did[loop.index0][0] }}<br><small class="dim">{{ did[loop.index0][1] }}</small></td>{% endfor %}<td class="dim">{{ mixavg }}</td></tr></table></div>
+<p class="note">At the rim = layups, dunks and tips; mid-range = every other two. Adjusted for opponents, and for how each arena's scorer labels shots. Shot quality = the eFG% an average team would shoot from the same spots; next to it, what they really shoot. Making shots at the rim is a skill. Mid-range and three-point percentages bounce around a lot, so trust the shares more.</p>{% endif %}
 <h2>Schedule: what the model expected, and what happened</h2><div class="scroll"><table class="ts"><tr><th>Date</th><th class="l">Opponent</th><th>Should</th><th>Did</th><th>Vs model</th><th>Hot shooting</th><th>Without it</th><th>Offense</th><th>Defense</th><th>DK close</th><th>ATS</th></tr>
 {% for g in gs %}{% if g.did %}<tr><td>{{ g.date }}</td><td class="l">{{ g.at }} {% if g.rk %}<a class="tm" href="/cbb/team/{{ g.opp_id }}">{{ g.opp }}</a> <small class="dim">{{ g.rk }}</small>{% else %}{{ g.opp }}{% endif %}</td><td>{{ g.should or '-' }}</td><td>{{ g.did }}</td>{% for v in (g.beat, g.luck, g.real, g.off, g.dfn) %}<td class="{{ '' if v is none else 'good' if v > 0 else 'bad' if v < 0 else '' }}">{{ '-' if v is none else '%+.1f'|format(v) }}</td>{% endfor %}<td>{{ g.dk }}</td><td>{{ g.ats or '-' }}</td></tr>
 {% else %}<tr class="fut"><td>{{ g.date }}</td><td class="l">{{ g.at }} {% if g.rk %}<a class="tm" href="/cbb/team/{{ g.opp_id }}">{{ g.opp }}</a> <small class="dim">{{ g.rk }}</small>{% else %}{{ g.opp }}{% endif %}</td><td><a class="tm" href="/cbb/game/{{ g.gid }}">{{ g.should }}</a></td><td colspan="8" class="l">{{ g.win }}% to win</td></tr>{% endif %}{% endfor %}</table></div>
 <p class="note">Should = the model's number that morning; games still to come use today's ratings. Vs model = points better or worse than expected. Hot shooting = points from threes and free throws above the shooters' usual rates, minus the opponent's; it mostly doesn't last. Offense and defense = points per 100 possessions better (+) or worse (-) than expected. Small numbers after names are our ranks. No model number against teams outside Division I.</p>
-<h2>Players</h2>{% if ps %}<div class="scroll"><table class="ts"><tr>{% for h in ('Player', '', 'G', 'Min', 'Pts', 'Reb', 'Ast', 'Stl', 'Blk', 'TO', '% of pts', '2P', '3P', 'FT', 'eFG', 'Our rating') %}<th>{{ h }}</th>{% endfor %}</tr>
+<h2>Players</h2>{% if ps %}<div class="scroll"><table class="ts"><tr>{% for h in ('Player', '', 'G', 'Min', 'Pts', 'Reb', 'Ast', 'Stl', 'Blk', 'TO', '% of pts') + (('At rim', 'Mid-range') if zn else ('2P',)) + ('3P', 'FT', 'eFG', 'Our rating') %}<th>{{ h }}</th>{% endfor %}</tr>
 {% for p in ps %}<tr><td>{% if p.no != '' %}<small class="dim">#{{ p.no }}</small> {% endif %}{{ p.name }}{% if p.missed %} <span class="tag" style="background:#6b3a1f">missed last {{ p.missed if p.missed > 1 else 'game' }}</span>{% endif %}</td><td class="dim">{{ p.pos }}</td>{% for v in p.cells %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</table></div>
 <p class="note">Per game, except shooting. Our rating = points per 40 minutes better than an average Division I player, from box scores and the team's rating.</p>{% else %}<p>No player numbers yet.</p>{% endif %}"""
 @app.template_filter("ord")
@@ -395,16 +399,22 @@ def r_team(tid):
     ks = [("efg", "eFG%"), ("fg2", "2P%"), ("fg3", "3P%"), ("r3a", "3s, % of shots"), ("tov", "Turnovers %"), ("orb", "Off. boards %"), ("ftr", "FT per 100 shots")]
     sides = [("Offense", [(n("off_eff"), rk("off_rk"), 1)] + [(n("o_" + k), rk(f"o_{k}_rk"), k != "r3a") for k, _ in ks] + [(n("o_ft"), rk("o_ft_rk"), 1)]),
              ("Defense", [(n("def_eff"), rk("def_rk"), 1)] + [(n("d_" + k), rk(f"d_{k}_rk"), k != "r3a") for k, _ in ks] + [("", None, 0)])]
+    zn, mix, did, mixavg = [], [], [], ""; pr = rows(L + "/teams/players.csv") or []
+    if num(t.get("o_rim")) is not None and pr and "rima" in pr[0]:
+        mean = lambda k: sum(num(q[k]) or 0 for q in ts.values()) / len(ts)
+        zn = [{"n": lab, "cells": [(n("o_" + a) + "%", rk(f"o_{a}_rk"), 0), (n("o_" + b) + "%", rk(f"o_{b}_rk"), 1), (n("d_" + a) + "%", rk(f"d_{a}_rk"), 0), (n("d_" + b) + "%", rk(f"d_{b}_rk"), 1)], "avg": f"{mean('o_' + a):.0f}% of shots, make {mean('o_' + b):.0f}%"}
+              for lab, a, b in (("At the rim", "rim", "rimfg"), ("Mid-range", "mid", "midfg"), ("Threes", "r3a", "fg3"))]
+        mix, did, mixavg = [(n(s + "_mix"), rk(s + "_mix_rk")) for s in "od"], [(n(s + "_efg"), f"{w} {ordinal(t[s + '_efg_rk'])}") for s, w in (("o", "shoot"), ("d", "allow"))], f"{mean('o_mix'):.1f}"
     ps = []
-    for p in rows(L + "/teams/players.csv") or []:
+    for p in pr:
         if p["team_id"] != tid: continue
         v = {k: num(p[k]) or 0 for k in ("g", "fgm", "fga", "fg3m", "fg3a", "ftm", "fta", "missed")}; f = lambda k: "-" if num(p[k]) is None else f"{num(p[k]):.1f}"
         sh = lambda m, a: f"{m:.0f}-{a:.0f}" + (f" {m / a:.3f}".replace(" 0.", " .") if a else ""); no = num(p["no"])
         ps.append({"name": p["name"], "no": "" if no is None else f"{no:.0f}", "pos": p["pos"], "missed": int(v["missed"]), "cells": [f"{v['g']:.0f}"] + [f(k) for k in ("min_g", "pts_g", "reb_g", "ast_g", "stl_g", "blk_g", "tov_g")]
-                   + [f"{num(p['share']) or 0:.0f}%", sh(v["fgm"] - v["fg3m"], v["fga"] - v["fg3a"]), sh(v["fg3m"], v["fg3a"]), sh(v["ftm"], v["fta"]), f"{100 * (v['fgm'] + .5 * v['fg3m']) / v['fga']:.1f}" if v["fga"] else "-",
+                   + [f"{num(p['share']) or 0:.0f}%"] + ([sh(num(p["rimm"]) or 0, num(p["rima"]) or 0), sh(num(p["midm"]) or 0, num(p["mida"]) or 0)] if zn else [sh(v["fgm"] - v["fg3m"], v["fga"] - v["fg3a"])]) + [sh(v["fg3m"], v["fg3a"]), sh(v["ftm"], v["fta"]), f"{100 * (v['fgm'] + .5 * v['fg3m']) / v['fga']:.1f}" if v["fga"] else "-",
                       "-" if num(p["rating"]) is None else f"{num(p['rating']) + 0.0:+.1f}"]})
     done = [g for g in gs if g["did"]]
-    return page("ratings", render_template_string(TEAM, t=t, lg=lg, tiles=tiles, ch=rank_chart(tid), heads=["Points per 100"] + [l for _, l in ks] + ["FT%"], sides=sides, nt=len(ts), gs=gs, ps=ps, through=done[-1]["date"] if done else "the preseason"))
+    return page("ratings", render_template_string(TEAM, t=t, lg=lg, tiles=tiles, ch=rank_chart(tid), heads=["Points per 100"] + [l for _, l in ks] + ["FT%"], sides=sides, nt=len(ts), zn=zn, mix=mix, did=did, mixavg=mixavg, gs=gs, ps=ps, through=done[-1]["date"] if done else "the preseason"))
 LEAGUES = """<div class="bar"><b>Leagues</b> &middot; best to worst by average team rating</div>{% if ls %}<div class="scroll"><table class="ts"><tr><th>#</th><th class="l">League</th><th>Teams</th><th>Avg rating</th><th>In our top 50</th><th class="l">Favorites to finish first</th></tr>
 {% for l in ls %}<tr><td>{{ loop.index }}</td><td class="l"><a class="tm" href="/cbb/league/{{ l.name|slug }}">{{ l.name }}</a></td><td>{{ l.n }}</td><td>{{ '%+.1f'|format(l.net) }}</td><td>{{ l.top or '-' }}</td><td class="l">{% for t in l.fav %}<a class="tm" href="/cbb/team/{{ t.team_id }}">{{ t.team }}</a> <small class="dim">{{ t.first }}</small>{{ ', ' if not loop.last else '' }}{% endfor %}</td></tr>{% endfor %}</table></div>
 <p class="note">Rating = points per 100 possessions better than an average Division I team. Finish first = at least a share of the regular-season title.</p>{% else %}<p>No league numbers yet.</p>{% endif %}"""
@@ -509,12 +519,14 @@ def r_game(gid):
             pair("Defense", lambda t: small(f(t, "def_eff"), o(t, "def_rk"))), pair("Pace", lambda t: small(f(t, "tempo"), o(t, "tempo_rk") + " fastest")), pair("Against the spread", lambda t: f"{t['ats_w']}-{t['ats_l']}" + (f"-{t['ats_p']}" if t["ats_p"] != "0" else "")),
             pair("Last 3 vs model", l3), pair("Shooting luck, pts a game", lambda t: small(f(t, "luck", "{:+.1f}"), "" if num(t.get("luck_rk")) is None else o(t, "luck_rk") + " luckiest")), ("Rest", rest(dA), rest(dH))]
     ks = [("efg", "eFG%"), ("fg2", "2P%"), ("fg3", "3P%"), ("r3a", "3s, % of shots"), ("tov", "Turnovers %"), ("orb", "Off. boards %"), ("ftr", "FT per 100 shots")]; ball = []
+    if num(A.get("o_rim")) is not None and num(H.get("o_rim")) is not None:
+        ks = [("efg", "eFG%"), ("rim", "At the rim, % of shots"), ("rimfg", "FG% at the rim"), ("mid", "Mid-range, % of shots"), ("midfg", "FG% mid-range"), ("r3a", "Threes, % of shots"), ("fg3", "3P%"), ("tov", "Turnovers %"), ("orb", "Off. boards %"), ("ftr", "FT per 100 shots")]
     for O, D in ((A, H), (H, A)):
         rs = []
         for k, lab in [("eff", "Points per 100")] + ks:
             a, b = ("off_eff", "def_eff") if k == "eff" else ("o_" + k, "d_" + k); ra, rb = ("off_rk", "def_rk") if k == "eff" else (a + "_rk", b + "_rk")
             m = [num(t[a]) for t in ts.values() if num(t.get(a)) is not None]; m = sum(m) / len(m); gap = (num(D[rb]) or 0) - (num(O[ra]) or 0)
-            rs.append({"n": lab, "o": f(O, a), "ok": O[ra], "d": f(D, b), "dk": D[rb], "e": f"{num(O[a]) + num(D[b]) - m:.1f}", "m": f"{m:.1f}", "w": "" if k == "r3a" or abs(gap) < 75 else f"{(O if gap > 0 else D)['team']} by {abs(gap):.0f}"})
+            rs.append({"n": lab, "o": f(O, a), "ok": O[ra], "d": f(D, b), "dk": D[rb], "e": f"{num(O[a]) + num(D[b]) - m:.1f}", "m": f"{m:.1f}", "w": "" if k in ("r3a", "rim", "mid") or abs(gap) < 75 else f"{(O if gap > 0 else D)['team']} by {abs(gap):.0f}"})
         ball.append({"o": O["team"], "d": D["team"], "rows": rs})
     bs = [b for b in rows(L + "/books_latest.csv") or [] if b["game_id"] == gid]; bk = []
     if bs:

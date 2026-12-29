@@ -6,7 +6,8 @@ data/live/teams/
                 beat = margin minus the model's margin; luck = points from threes and free throws above the shooters' usual rates, own minus
                 opponent's (cbb.model.luck); rest of it = beat - luck. off_* / def_* are points per 100 possessions. Blank against non-D-I teams.
   schedule.csv  every game still to come between D-I teams, at today's v1 ratings
-  stats.csv     one row per team: ratings and shooting / turnover / rebounding / free-throw numbers against an average opponent, with ranks
+  stats.csv     one row per team: ratings and shooting / turnover / rebounding / free-throw numbers against an average opponent, with ranks;
+                where the shots come from (o_ / d_ rim, mid = share of shots; rimfg, midfg; mix = eFG% an average team would get from them; cbb.predict.zones)
   leagues.csv   one row per team: league record so far, projected league record, chance of finishing first (cbb.predict.leagues)
   players.csv   one row per player: box-score averages, shooting, our player rating (cbb.model.players), games missed in a row
   meta.txt      what the files were made from; nothing is rebuilt until that changes
@@ -23,9 +24,10 @@ from scipy.stats import norm
 from cbb.build.games import build_season
 from cbb.model.luck import game_luck, league_rates
 from cbb.paths import LIVE, RAW, RAW_ESPN, ensure
+from cbb.predict import zones as Z
 from cbb.predict.leagues import league_games, standings
 
-VERSION = "3"
+VERSION = "4"
 DIR = LIVE / "teams"
 MARGIN_SD = 11.0
 # ESPN conference ids -> names, checked against the 2026-27 members
@@ -172,8 +174,8 @@ def refresh(season: int, today: dt.date, ratings, p, start, train: pd.DataFrame,
     from cbb.model.drift import days_in
     from cbb.model.ratings import predict
     s, box = schedule(season), build_season(season)
-    pbox = RAW / "espn_players" / f"player_box_{season}.csv"
-    meta = f"{VERSION} {today} games={int((s.status_type_completed == True).sum())} box={len(box)} players={pbox.stat().st_size if pbox.exists() else 0}"  # noqa: E712
+    pbox, plays = RAW / "espn_players" / f"player_box_{season}.csv", Z.download(season)
+    meta = f"{VERSION} {today} games={int((s.status_type_completed == True).sum())} box={len(box)} players={pbox.stat().st_size if pbox.exists() else 0} plays={plays.stat().st_size if plays else 0}"  # noqa: E712
     ensure(DIR)
     f = DIR / "meta.txt"
     if f.exists() and f.read_text().strip() == meta:
@@ -183,7 +185,13 @@ def refresh(season: int, today: dt.date, ratings, p, start, train: pd.DataFrame,
     luck = game_luck(played, league_rates(prev))
     rows = game_rows(s, box, luck, dk_lines()[["game_id", "close_margin"]])
     names = pd.concat([s[["home_id", "home_location"]].set_axis(["team_id", "team"], axis=1), s[["away_id", "away_location"]].set_axis(["team_id", "team"], axis=1)]).drop_duplicates("team_id")
-    stats = team_rows(ratings, names, played, rows, s, luck)
+    stats, shots = team_rows(ratings, names, played, rows, s, luck), None
+    try:                                                                                # the rest of the sheets don't need the play-by-play
+        if plays:
+            shots = Z.shots(plays)
+            stats = stats.merge(Z.team_zones(Z.per_game(shots, played), stats), on="team_id", how="left")
+    except Exception as e:  # noqa: BLE001
+        print(f"shot zones skipped: {type(e).__name__}: {e}")
     stats.to_csv(DIR / "stats.csv", index=False, float_format="%.2f")
     rows[rows.team_id.isin(d1)].to_csv(DIR / "games.csv", index=False, float_format="%.1f")
     n = s[(s.status_type_completed != True) & (s.date >= str(today)) & s.home_id.isin(d1) & s.away_id.isin(d1)].copy()  # noqa: E712
@@ -195,6 +203,9 @@ def refresh(season: int, today: dt.date, ratings, p, start, train: pd.DataFrame,
     n.sort_values(["date", "game_id"]).to_csv(DIR / "schedule.csv", index=False, float_format="%.2f")
     standings(stats, n[n.league]).to_csv(DIR / "leagues.csv", index=False, float_format="%.4f")
     pl = player_rows(season, ratings)
+    if shots is not None:
+        pl = pl.merge(Z.player_zones(shots), on=["team_id", "athlete_id"], how="left")
+        pl[Z.Z] = pl[Z.Z].fillna(0)
     pl.to_csv(DIR / "players.csv", index=False, float_format="%.1f")
     f.write_text(meta + "\n")
     return f"team sheets: {len(rows)} team-games, {len(n)} games to come, {len(pl)} players"

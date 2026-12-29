@@ -38,7 +38,7 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/player_edges.csv` | scheduled job (`cbb.model.players.refresh`, Dec 22): the model's edge with each side's missing regulars in and out | yes |
 | `data/live/play_scores.csv`, `score_log.csv`, `score_alerted.csv`, `player_adj.csv` | scheduled job (`cbb.predict.score`, Dec 23): play score of every upcoming underdog 4+ off; first time each game was 4-5 off / top group / a rule play; silent pushes sent; known absences as a home-margin number per game | yes |
 | `data/live/luck_log.csv`, `luck_today.csv` | scheduled job (`cbb.predict.luck`, Dec 29): every game with a 4+ shooting-luck gap, once, first pass after 9 am ET on game day, with its signs, DraftKings and best NY line; today's picks for grades.md | yes |
-| `data/live/teams/` | scheduled job (`cbb.predict.teams`, Dec 29), display only: `games.csv` (team-games: should / did / luck split), `schedule.csv` (projections), `stats.csv` (opponent-adjusted team stats, ranks, last 3), `leagues.csv` (standings, projected finish), `players.csv`; rebuilt only when the day, results or box scores change (`meta.txt`) | yes |
+| `data/live/teams/` | scheduled job (`cbb.predict.teams`, Dec 29), display only: `games.csv` (team-games: should / did / luck split), `schedule.csv` (projections), `stats.csv` (opponent-adjusted team stats, shot zones, ranks, last 3), `leagues.csv` (standings, projected finish), `players.csv`; rebuilt only when the day, results or box scores change (`meta.txt`) | yes |
 | `data/live/availability/`, `injuries*` | scheduled job (`cbb.fetch.availability`, `cbb.fetch.injuries`, Dec 22): conference availability reports, ESPN's injury list | yes |
 | `data/live/flagged.csv` | scheduled job (`plays.write_flagged`): every slate game that qualified as a rule play at ANY point, with flag time, line/edge/units then, alerted, DraftKings now, move since (for the dashboard) | yes |
 | `data/live/books/YYYY-MM.csv`, `books_latest.csv` | scheduled job (`cbb.fetch.odds_api`): every NY book + offshore books from The Odds API, ESPN home view, matched to ESPN game ids | yes |
@@ -147,7 +147,12 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   shooting / turnovers / boards / FT, every game should vs did (split into hot shooting and the rest), projections, players with our rating. 'Should' = that day's
   own prediction file (no hindsight); Haslametrics uses today's ratings. Table column 'Last 3 vs model' (bracket = without threes / FT luck): the raw number says
   nothing about the next game vs v1 (+0.007 / +0.014 per pt, 2012-19 / 2020-26), the bracket a little (+0.06 / +0.07, t 7.8), and nothing steady vs the close:
-  context, not a signal. Next stages: last season's sheets, shot zones from play-by-play.
+  context, not a signal. Next stage: last season's sheets.
+  Shot zones (Dec 29; `cbb.predict.zones`, needs pyarrow; this season's play-by-play, ~45 MB, refreshed daily ~7:20 am ET, fetched at most every 3 h): share of shots and FG% at the
+  rim / mid-range / three, for and against, shot quality (eFG% an average team would get from the same spots), players' rim and mid-range shooting; on team sheets and
+  matchup pages. ESPN's SHOT DISTANCE DEPENDS ON THE ARENA'S SCORER: a team's share of shots inside 4 ft correlates 0.24 between home and road (inside 3 ft 0.13), by
+  shot type (layup / dunk / tip) 0.44, threes 0.69. So zones use the shot type, plus one number per arena shared by both teams for the rim / mid-range split (held-out variation explained
+  0.40 -> 0.44; threes need none: 0.316 either way). FG% on held-out games: rim 0.19 explained (skill), mid-range and threes 0.05 (mostly noise). scripts/zone_check.py.
   Matchup page (Dec 29): `/cbb/game/<ESPN game id>` (links on cards, Table, team schedules): the card, DraftKings' moves, side by side, every book, each offense vs the
   other defense (expected = off + def - average), who's playing (box-score absences + the league's own report, matched by name), last five, common opponents. Display only.
   Leagues (Dec 29): `/cbb/leagues`, `/cbb/league/<name>` (standings, projected league record, chance of at least a share of first, schedule left, next games), from

@@ -81,12 +81,13 @@ counted openers only); see 'Conference-play rule options' in CLAUDE.md. Kyle dec
 
 - Dec 29: Leagues pages (`/cbb/leagues`, `/cbb/league/<name>`): standings, projected league records and chances of finishing first
   (`cbb.predict.leagues`; checked against 2020-26). Display only.
+- Dec 29: shot zones on team sheets and matchup pages (`cbb.predict.zones`, from this season's play-by-play; needs pyarrow, in pyproject). Display only.
 
 ## Open items (see the checklist for the live list)
 
 - January (new credits): faster evening pulls 4-10 pm ET (~70 credits/day; Kyle sleeps ~10 pm). 2023-24 history: done Dec 22.
 - Watching: luck fade (`cbb.predict.luck`; decide after ~150-200 graded picks), v1 vs v2 (grades page), t30 totals, jump vs no-jump plays, play score / top group of 4-5s.
-- Team sheets, next stages: shot zones, past seasons (Kyle's long-term project).
+- Team sheets, next stage: past seasons (Kyle's long-term project).
 - Later: stake adjustments (line movement, timing, jumps), conference-tournament rest angle (March),
   bankroll simulation before sizing up, next season's preseason prior.
 
