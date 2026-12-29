@@ -504,7 +504,7 @@ same games, and by month: November is where the market is weakest and the model 
     ~1,280 bets a season (~9 a day). NOT a bet and not in the rule: forward test live, next bullet.
   - NARROWED (Dec 29; Kyle: 9 a day, filter it down; scripts/luck_filter_rows.py -> _train.py -> _test.py -> _loso.py -> _2027.py, absences_season.py).
     Pick = gap 4+ AND at least one plain sign: v2 3+ off the line on the unlucky side; known absences cost the lucky team 0.5+ more; the lucky team's OWN
-    threes 6+ pts a game better. Vs the close 2013-19 973-758 (56.2%), 2020-26 1526-1234 (55.3%), above 50% in 14 of 14 seasons (above 52.4% in 13); no sign 50.3 /
+    threes 6+ pts a game better. Vs the close 2013-19 973-758 (56.2%), 2020-26 1526-1234 (55.3%), above 50% in 14 of 14 seasons (above 52.4% in 12); no sign 50.3 /
     52.3%; the same signs with a luck gap under 2: 51.4 / 51.2%, so the luck gap matters. Best NY line 11 am 2023-26 690-520 (57.0%), +8.8% (+-2.7), by season +8.6
     / +1.0 / +16.5; no sign +4.5%. This season, DK's first line after 9 am: 136-109 (55.5%), +0.41; vs the close 124-114. ~5 a day now, ~2-3 in league play (~400 a season).
     By sign (2013-19 / 2020-26 / NY / this season): v2 57.6 / 54.6 / 57.6 / 57.8%; absences 54.9 / 55.9 / 55.8 / 53.5; own threes 56.2 / 55.0 / 56.3 / 56.4.
