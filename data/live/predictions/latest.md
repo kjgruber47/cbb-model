@@ -14,15 +14,15 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-29 | Tue 6:00 PM | Long Island University | Florida | +36.0 | +40.5 | +38.5 | -4.5 |  |
 | 12-29 | Tue 6:30 PM | Radford | Maryland | +17.1 | +21.5 | +20.5 | -4.4 |  |
 | 12-29 | Tue 7:00 PM | Norfolk State | Tennessee | +34.7 | +30.5 | +30.5 | +4.2 |  |
+| 12-29 | Tue 2:00 PM | Texas A&M-Corpus Christi | Houston | +30.4 | +34.5 | +34.5 | -4.1 |  |
 | 12-29 | Tue 7:00 PM | Quinnipiac | Rider | -2.6 | -6.5 | -4.5 | +3.9 |  |
 | 12-29 | Tue 9:00 PM | Lamar | Boise State | +15.7 | +19.5 | +18.5 | -3.8 |  |
-| 12-29 | Tue 10:00 PM | South Dakota State | Nevada | +14.9 | +18.5 | +16.5 | -3.6 |  |
 | 12-29 | Tue 8:30 PM | Morgan State | Auburn | +40.8 | +37.5 | +39.5 | +3.3 |  |
 | 12-29 | Tue 8:00 PM | UT Rio Grande Valley | Arkansas | +19.3 | +22.5 | +24.5 | -3.2 |  |
-| 12-29 | Tue 2:00 PM | Texas A&M-Corpus Christi | Houston | +30.4 | +33.5 | +34.5 | -3.1 |  |
 | 12-29 | Tue 8:30 PM | South Dakota | Iowa | +24.5 | +21.5 | +22.5 | +3.0 |  |
 | 12-29 | Tue 8:00 PM | Pennsylvania | Michigan State | +21.7 | +24.5 | +22.5 | -2.8 |  |
 | 12-29 | Tue 7:00 PM | Fairleigh Dickinson | Villanova | +24.8 | +27.5 | +25.5 | -2.7 |  |
+| 12-29 | Tue 10:00 PM | South Dakota State | Nevada | +14.9 | +17.5 | +16.5 | -2.6 |  |
 
 ## Top 25 by rating
 
