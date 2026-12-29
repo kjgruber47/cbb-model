@@ -1,6 +1,5 @@
 game_id,date,start_utc,team,opp,spread,edge,v2x,hours_to_tip,absences,score,top_group,ny_school
-401925102,2026-12-29,2026-12-29T19:00Z,Texas A&M-Corpus Christi,Houston,34.50,4.10,0.45,3.41,-0.36,0.56,False,False
-401906778,2026-12-29,2026-12-29T23:00Z,Long Island University,Florida,40.50,4.52,0.77,7.41,-1.23,0.74,False,True
-401916302,2026-12-29,2026-12-29T23:30Z,Radford,Maryland,21.50,4.44,-0.42,7.91,-0.24,0.71,False,False
-401909758,2026-12-29,2026-12-30T00:00Z,Mississippi Valley State,Baylor,37.50,4.92,0.21,8.41,0.05,0.94,False,False
-401917594,2026-12-29,2026-12-30T03:00Z,Loyola Marymount,Pepperdine,2.50,5.01,-0.67,11.41,1.26,1.09,False,False
+401925102,2026-12-29,2026-12-29T19:00Z,Texas A&M-Corpus Christi,Houston,34.50,4.10,0.45,2.91,-0.36,0.52,False,False
+401906778,2026-12-29,2026-12-29T23:00Z,Long Island University,Florida,40.50,4.52,0.77,6.91,-1.23,0.72,False,True
+401916302,2026-12-29,2026-12-29T23:30Z,Radford,Maryland,21.50,4.44,-0.42,7.41,-0.24,0.69,False,False
+401917594,2026-12-29,2026-12-30T03:00Z,Loyola Marymount,Pepperdine,2.50,5.01,-0.67,10.91,1.26,1.08,False,False
