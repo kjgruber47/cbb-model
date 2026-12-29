@@ -105,6 +105,27 @@ Top group = underdogs 4-5 pts off that score 0.9+ (v1 and v2 agree, found early,
 | Rule plays scoring under 0.6 | 0 | - | - |
 
 
+### Watch: bet against teams on lucky shooting (games from 2026-12-29; not played)
+
+Luck = points a game from threes and free throws above the shooters' usual rates, minus the same for opponents. When two teams are 4+ points apart, take the unlucky one if at least one sign agrees: **v2** is 3+ points off the line on that side, the lucky team is **missing players** (0.5+ points more), or its **own threes** are very hot (6+ points a game). Against the closing line in 2013-26: 2499-1992 (55.6%) with a sign, 51.5% without. This season before tracking (Nov 12 - Dec 28, DraftKings' morning line): 136-109 with a sign, 230-215 without. Break-even is 52.4%. Decide after about 150-200 graded picks.
+
+No finished games yet.
+
+**Being tracked today** (not plays)
+
+| Tip (ET) | Unlucky team | DraftKings | Best NY line | Luck gap | Why |
+| --- | --- | --- | --- | --- | --- |
+| 2:00 PM | Texas A&M-Corpus Christi (away) vs Houston | +34.5 | BetRivers +34.5 (-109) | 4.9 | v2 is 4.5 pts off the line |
+| 6:00 PM | Delaware State (away) vs Rutgers | +28.5 | Bally Bet +28.5 (-108) | 5.2 | opponent is missing more (0.9 pts) |
+| 6:00 PM | South Carolina State (away) vs South Carolina | +25.5 | Bally Bet +26.5 (-118) | 7.0 | opponent is missing more (0.7 pts) |
+| 7:00 PM | Mississippi Valley State (away) vs Baylor | +36.5 | DraftKings +36.5 (-105) | 9.7 | v2 is 4.1 pts off the line |
+| 8:00 PM | UTSA (away) vs Minnesota | +21.5 | BetMGM +22.5 (-115) | 14.1 | opponent's own threes are very hot (6.8 pts a game) |
+| 8:00 PM | East Texas A&M (away) vs Texas | +36.5 | BetMGM +36.5 (-105) | 7.2 | opponent is missing more (0.5 pts) |
+| 8:00 PM | Alcorn State (away) vs Vanderbilt | +48.5 | Bally Bet +49.5 (-109) | 12.1 | opponent is missing more (0.8 pts), opponent's own threes are very hot (6.3 pts a game) |
+| 8:00 PM | Chicago State (away) vs Northwestern | +15.5 | BetMGM +15.5 (-110) | 4.0 | opponent is missing more (0.6 pts) |
+| 10:00 PM | San Diego State (away) vs UCLA | +9.5 | Bally Bet +9.5 (-110) | 4.9 | opponent is missing more (0.5 pts) |
+
+
 ### 30-day tempo totals (games from 2026-12-19; logged only, never alerted)
 
 v2's totals with faster-fading tempo: a game's weight halves every 30 days, last season counts as 2.5 games (params_t30.json). Backtest 2020-26: extra totals error vs the close 0.156 -> 0.130 pts/game; no gain in November, most from January on. Spreads are not affected.
