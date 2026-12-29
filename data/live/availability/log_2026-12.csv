@@ -1,0 +1,18 @@
+seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time,team,opponent,number,player,status,exempt
+2026-12-29T01:27:15Z,ACC,10004261,Initial,2026-12-28,20:00:00,2026-12-29,12:00:00,Virginia,Clemson,,#13 Desmond Roberts,Out,NonExempt
+2026-12-29T01:27:15Z,ACC,10004261,Initial,2026-12-28,20:00:00,2026-12-29,12:00:00,Clemson,Virginia,,#0 Dillon Hunter,Out,NonExempt
+2026-12-29T01:27:15Z,ACC,10004261,Initial,2026-12-28,20:00:00,2026-12-29,12:00:00,Clemson,Virginia,,#2 Harris Reynolds,Out,NonExempt
+2026-12-29T01:27:15Z,ACC,10004261,Initial,2026-12-28,20:00:00,2026-12-29,12:00:00,Clemson,Virginia,,#5 Zac Foster,Out,NonExempt
+2026-12-29T01:27:15Z,ACC,10004261,Initial,2026-12-28,20:00:00,2026-12-29,12:00:00,Clemson,Virginia,,#22 Carter Welling,Out,NonExempt
+2026-12-29T01:27:15Z,ACC,10004265,Initial,2026-12-28,20:00:00,2026-12-29,18:00:00,Syracuse,Florida State,,#1 Sadiq White,Questionable,NonExempt
+2026-12-29T01:27:15Z,ACC,10004265,Initial,2026-12-28,20:00:00,2026-12-29,18:00:00,Syracuse,Florida State,,#4 Gavin Doty,Out,NonExempt
+2026-12-29T01:27:15Z,ACC,10004265,Initial,2026-12-28,20:00:00,2026-12-29,18:00:00,Syracuse,Florida State,,#6 Calvin Russell,Out,NonExempt
+2026-12-29T01:27:15Z,ACC,10004265,Initial,2026-12-28,20:00:00,2026-12-29,18:00:00,Syracuse,Florida State,,#25 Aiden Tobiason,Questionable,NonExempt
+2026-12-29T01:27:15Z,ACC,10004265,Initial,2026-12-28,20:00:00,2026-12-29,18:00:00,Florida State,Syracuse,,#1 Shon Abaev,Out,NonExempt
+2026-12-29T01:27:15Z,ACC,10004265,Initial,2026-12-28,20:00:00,2026-12-29,18:00:00,Florida State,Syracuse,,#2 Anthony Robinson,Probable,NonExempt
+2026-12-29T01:27:15Z,ACC,10004265,Initial,2026-12-28,20:00:00,2026-12-29,18:00:00,Florida State,Syracuse,,#5 Collin Paul,Out,NonExempt
+2026-12-29T01:27:15Z,ACC,10004265,Initial,2026-12-28,20:00:00,2026-12-29,18:00:00,Florida State,Syracuse,,#19 AJ Swinton,Out,NonExempt
+2026-12-29T01:27:15Z,ACC,10004265,Initial,2026-12-28,20:00:00,2026-12-29,18:00:00,Florida State,Syracuse,,#22 Sebastian Rancik,Doubtful,NonExempt
+2026-12-29T01:27:15Z,ACC,10004279,Initial,2026-12-28,20:00:00,2026-12-29,20:00:00,Miami,NC State,,#4 Marcus Allen,Out,NonExempt
+2026-12-29T01:27:15Z,ACC,10004279,Initial,2026-12-28,20:00:00,2026-12-29,20:00:00,Miami,NC State,,#6 Robert Miller,Out,NonExempt
+2026-12-29T01:27:15Z,ACC,10004279,Initial,2026-12-28,20:00:00,2026-12-29,20:00:00,Miami,NC State,,#13 LJ Cason,Out,NonExempt
