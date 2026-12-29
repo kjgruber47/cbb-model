@@ -15,8 +15,8 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401909795,Kansas,LSU New Orleans,0.14,-0.11,"Tyran Stokes (27 mpg, missed 1)",0.39,-0.45,1,,,,0,2026-12-27
 401920815,Prairie View A&M,Texas A&M,1.69,2.15,,,,0,"PJ Haggerty (28 mpg, missed 2)",1.29,2.10,2,2026-12-27
 401925111,UT Rio Grande Valley,Arkansas,4.07,5.31,,,,0,"Jordan Smith Jr. (31 mpg, missed 1)",4.75,6.28,1,2026-12-27
-401919743,Northwestern,Chicago State,3.44,2.87,"Jake West (36 mpg, missed 2)",4.06,1.77,2,"Mike Price (24 mpg, missed 1), Kameron Foman (21 mpg, missed 1)",2.19,3.51,1,2026-12-27
+401919743,Northwestern,Chicago State,1.44,0.87,"Jake West (36 mpg, missed 2)",2.06,-0.23,2,"Mike Price (24 mpg, missed 1), Kameron Foman (21 mpg, missed 1)",0.19,1.51,1,2026-12-27
 401909806,Omaha,Kansas State,0.73,0.20,"Grant Stubblefield (30 mpg, missed 1)",0.93,-0.74,1,,,,0,2026-12-27
 401920731,Iowa,South Dakota,1.98,2.23,,,,0,"Josiah Dotzler (25 mpg, missed 1)",1.26,2.11,1,2026-12-27
 401925019,Lamar,Boise State,2.72,1.86,"Niccolo Moretti (29 mpg, missed 2)",2.72,1.87,2,,,,0,2026-12-27
-401922525,Bradley,Valparaiso,1.00,0.72,"Josh Ibukunoluwa (25 mpg, missed 1)",1.56,0.76,1,,,,0,2026-12-27
+401922525,Valparaiso,Bradley,0.00,0.28,,,,0,"Josh Ibukunoluwa (25 mpg, missed 1)",-0.56,0.24,1,2026-12-27

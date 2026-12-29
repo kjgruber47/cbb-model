@@ -12,17 +12,17 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-29 | Tue 2:00 PM | Texas A&M-Corpus Christi | Houston | +30.4 | +35.5 | +34.5 | -5.1 |  |
 | 12-29 | Tue 7:00 PM | Mississippi Valley State | Baylor | +32.5 | +37.5 | +37.5 | -5.0 |  |
 | 12-29 | Tue 8:00 PM | UTSA | Minnesota | +26.3 | +21.5 | +22.5 | +4.8 |  |
-| 12-29 | Tue 7:00 PM | Norfolk State | Tennessee | +34.6 | +30.5 | +30.5 | +4.1 |  |
 | 12-29 | Tue 8:00 PM | UT Rio Grande Valley | Arkansas | +19.4 | +23.5 | +24.5 | -4.1 |  |
 | 12-29 | Tue 10:00 PM | Pepperdine | Loyola Marymount | +2.5 | -1.5 | -1.5 | +4.0 |  |
 | 12-29 | Tue 10:00 PM | South Dakota State | Nevada | +14.9 | +18.5 | +16.5 | -3.6 |  |
 | 12-29 | Tue 6:30 PM | Columbia | UAlbany | -10.1 | -6.5 | -6.5 | -3.6 |  |
 | 12-28 | Mon 7:00 PM | Gardner-Webb | Kentucky | +33.0 | +29.5 | +32.5 | +3.5 |  |
-| 12-29 | Tue 8:00 PM | Chicago State | Northwestern | +16.9 | +13.5 | +13.5 | +3.4 |  |
 | 12-29 | Tue 6:30 PM | Radford | Maryland | +17.1 | +20.5 | +20.5 | -3.4 |  |
+| 12-29 | Tue 7:00 PM | Norfolk State | Tennessee | +34.6 | +31.5 | +30.5 | +3.1 |  |
 | 12-29 | Tue 7:00 PM | Quinnipiac | Rider | -2.6 | -5.5 | -4.5 | +2.9 |  |
 | 12-29 | Tue 8:00 PM | Pennsylvania | Michigan State | +21.8 | +24.5 | +22.5 | -2.7 |  |
 | 12-29 | Tue 9:00 PM | Lamar | Boise State | +15.8 | +18.5 | +18.5 | -2.7 |  |
+| 12-29 | Tue 8:00 PM | East Texas A&M | Texas | +35.1 | +37.5 | +37.5 | -2.4 |  |
 
 ## Top 25 by rating
 
