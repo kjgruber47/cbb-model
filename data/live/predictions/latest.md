@@ -14,15 +14,15 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-29 | Tue 10:00 PM | Pepperdine | Loyola Marymount | +2.5 | -2.5 | -1.5 | +5.0 |  |
 | 12-29 | Tue 8:00 PM | UTSA | Minnesota | +26.3 | +21.5 | +22.5 | +4.8 |  |
 | 12-29 | Tue 10:00 PM | South Dakota State | Nevada | +14.9 | +19.5 | +16.5 | -4.6 |  |
+| 12-29 | Tue 6:30 PM | Radford | Maryland | +17.1 | +21.5 | +20.5 | -4.4 |  |
 | 12-29 | Tue 8:00 PM | UT Rio Grande Valley | Arkansas | +19.4 | +23.5 | +24.5 | -4.1 |  |
-| 12-29 | Tue 6:30 PM | Columbia | UAlbany | -10.1 | -6.5 | -6.5 | -3.6 |  |
-| 12-29 | Tue 6:30 PM | Radford | Maryland | +17.1 | +20.5 | +20.5 | -3.4 |  |
 | 12-29 | Tue 7:00 PM | Norfolk State | Tennessee | +34.6 | +31.5 | +30.5 | +3.1 |  |
 | 12-29 | Tue 7:00 PM | Quinnipiac | Rider | -2.6 | -5.5 | -4.5 | +2.9 |  |
 | 12-29 | Tue 8:00 PM | Pennsylvania | Michigan State | +21.7 | +24.5 | +22.5 | -2.8 |  |
 | 12-29 | Tue 9:00 PM | Lamar | Boise State | +15.8 | +18.5 | +18.5 | -2.7 |  |
-| 12-29 | Tue 8:00 PM | East Texas A&M | Texas | +35.1 | +37.5 | +37.5 | -2.4 |  |
+| 12-29 | Tue 6:30 PM | Columbia | UAlbany | -10.1 | -7.5 | -6.5 | -2.6 |  |
 | 12-29 | Tue 10:00 PM | Princeton | Saint Mary's | +16.9 | +14.5 | +14.5 | +2.4 |  |
+| 12-29 | Tue 10:00 PM | Yale | San Francisco | +4.5 | +6.5 | +6.5 | -2.0 |  |
 
 ## Top 25 by rating
 
