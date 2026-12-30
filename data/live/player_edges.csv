@@ -6,7 +6,7 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401918096,North Carolina,California,0.21,-0.21,,,,0,,,,0,2026-12-28,ACC,2026-12-30T01:10:45Z,out Neo Avdalas (24 mpg),,-0.21,,
 401921892,USC,Purdue,2.51,1.43,,,,0,,,,0,2026-12-28,B10,2026-12-30T01:10:45Z,"questionable Rodney Rice (34 mpg), Alijah Arenas (32 mpg)",back Luke Ertel (21 mpg),1.43,-0.07,2.54
 401911838,Wofford,Tennessee Tech,3.49,3.47,,,,0,"Caleb Sanders (27 mpg, missed 1)",2.15,3.08,1,2026-12-28,,,,,,,
-401927338,Richmond,George Mason,1.29,2.02,,,,0,"Emmanuel Kanga (22 mpg, missed 5)",1.04,1.87,5,2026-12-28,,,,,,,
+401927338,Richmond,George Mason,2.29,3.02,,,,0,"Emmanuel Kanga (22 mpg, missed 5)",2.04,2.87,5,2026-12-28,,,,,,,
 401927336,Dayton,La Salle,1.33,1.32,"Zaide Lowery (28 mpg, missed 1), Landen Joseph (27 mpg, missed 1)",2.10,1.10,1,,,,0,2026-12-28,,,,,,,
 401927334,Davidson,Duquesne,1.61,1.60,,,,0,"Kerem Konan (30 mpg, missed 1)",0.33,1.17,1,2026-12-28,,,,,,,
 401920780,Colgate,Bucknell,2.19,1.46,"Andrew Alekseyenko (29 mpg, missed 4)",2.75,1.58,4,,,,0,2026-12-28,,,,,,,
