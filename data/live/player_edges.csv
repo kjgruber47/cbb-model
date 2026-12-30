@@ -1,5 +1,5 @@
 game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_missed,theirs_out,edge_theirs_in,edge_theirs_out,theirs_missed,box_through,report,report_utc,ours_rep,theirs_rep,edge_rep,edge_rep_lo,edge_rep_hi
-401925736,Michigan,Toledo,0.71,-0.81,"J.P. Estrella (27 mpg, missed 1), Moustapha Thiam (24 mpg, missed 3)",-0.04,-1.94,3,,,,0,2026-12-28,,,,,,,
+401925736,Toledo,Michigan,0.29,1.81,,,,0,"J.P. Estrella (27 mpg, missed 1), Moustapha Thiam (24 mpg, missed 3)",1.04,2.94,3,2026-12-28,,,,,,,
 401927750,Rice,Temple,3.02,1.67,"Jacob Dar (28 mpg, missed 4)",2.45,1.43,4,,,,0,2026-12-28,,,,,,,
 401918097,Notre Dame,Stanford,1.52,2.48,,,,0,,,,0,2026-12-28,ACC,2026-12-30T01:10:45Z,out Tommy Ahneman (12 mpg); questionable Ethan Roberts (24 mpg),doubtful Austin Maurer (23 mpg),2.48,1.59,2.74
 401921891,Oregon,Ohio State,2.81,2.35,,,,0,,,,0,2026-12-28,B10,2026-12-30T01:10:45Z,"out Jasper Johnson (23 mpg), Taylor Bol Bowen (18 mpg); back Andrew Meadow (26 mpg)",,2.35,,
@@ -10,7 +10,7 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401927336,Dayton,La Salle,1.33,1.32,"Zaide Lowery (28 mpg, missed 1), Landen Joseph (27 mpg, missed 1)",2.10,1.10,1,,,,0,2026-12-28,,,,,,,
 401927334,Davidson,Duquesne,1.61,1.60,,,,0,"Kerem Konan (30 mpg, missed 1)",0.33,1.17,1,2026-12-28,,,,,,,
 401920780,Colgate,Bucknell,2.19,1.46,"Andrew Alekseyenko (29 mpg, missed 4)",2.75,1.58,4,,,,0,2026-12-28,,,,,,,
-401919218,Wright State,Cleveland State,3.64,4.57,,,,0,"Jordan Lowery (22 mpg, missed 1)",4.35,5.12,1,2026-12-28,,,,,,,
+401919218,Wright State,Cleveland State,2.64,3.57,,,,0,"Jordan Lowery (22 mpg, missed 1)",3.35,4.12,1,2026-12-28,,,,,,,
 401919214,Green Bay,Oakland,4.69,4.60,"Orlando Lovejoy (29 mpg, missed 2)",5.98,5.10,2,,,,0,2026-12-28,,,,,,,
 401918098,Duke,Georgia Tech,2.48,0.76,,,,0,,,,0,2026-12-28,ACC,2026-12-30T01:10:45Z,out Patrick Ngongba II (25 mpg),"out Colby Garland (26 mpg), Courtland Muldrew (12 mpg)",0.76,,
 401927340,VCU,St. Bonaventure,0.94,0.45,"Brandon Jennings (23 mpg, missed 1)",0.76,-0.16,1,,,,0,2026-12-28,,,,,,,

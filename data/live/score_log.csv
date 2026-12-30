@@ -19,3 +19,4 @@ run_utc,kind,game_id,date,start_utc,team_id,team,opp,spread,edge,v2x,hours_to_ti
 2026-12-29T21:08:10Z,first,401927337,2026-12-30,2026-12-31T00:00Z,227,Rhode Island,Saint Joseph's,6.500,4.172,-1.640,26.864,-0.080,0.849,False
 2026-12-30T01:11:00Z,rule,401911835,2026-12-30,2026-12-30T23:00Z,2382,Mercer,East Tennessee State,1.500,5.694,-1.480,21.816,0.255,1.104,False
 2026-12-30T03:40:59Z,first,401919214,2026-12-30,2026-12-31T00:00Z,2739,Green Bay,Oakland,3.500,4.689,-2.180,20.317,-0.091,0.764,False
+2026-12-30T07:43:40Z,rule,401927337,2026-12-30,2026-12-31T00:00Z,227,Rhode Island,Saint Joseph's,7.500,5.169,-1.650,16.272,-0.080,0.860,False
