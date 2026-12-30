@@ -111,12 +111,6 @@ Luck = points a game from threes and free throws above the shooters' usual rates
 
 No finished games yet.
 
-**Being tracked today** (not plays)
-
-| Tip (ET) | Unlucky team | DraftKings | Best NY line | Luck gap | Why |
-| --- | --- | --- | --- | --- | --- |
-| 10:00 PM | San Diego State (away) vs UCLA | +9.5 | Bally Bet +9.5 (-110) | 4.9 | opponent is missing more (0.5 pts) |
-
 
 ### 30-day tempo totals (games from 2026-12-19; logged only, never alerted)
 
