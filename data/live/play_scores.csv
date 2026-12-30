@@ -1,5 +1,5 @@
 game_id,date,start_utc,team,opp,spread,edge,v2x,hours_to_tip,absences,score,top_group,ny_school
-401921291,2026-12-30,2026-12-30T19:00Z,Holy Cross,Army,3.50,4.62,-1.67,8.73,-0.16,0.58,False,True
-401927337,2026-12-30,2026-12-31T00:00Z,Rhode Island,Saint Joseph's,7.50,5.17,-1.65,13.73,-0.08,0.81,False,False
-401919214,2026-12-30,2026-12-31T00:00Z,Green Bay,Oakland,3.50,4.69,-2.18,13.73,-0.09,0.65,False,False
-401922245,2026-12-30,2026-12-31T01:00Z,Stetson,Little Rock,8.50,4.58,-1.31,14.73,1.12,0.97,True,False
+401921291,2026-12-30,2026-12-30T19:00Z,Holy Cross,Army,3.50,4.62,-1.67,8.23,-0.16,0.57,False,True
+401927337,2026-12-30,2026-12-31T00:00Z,Rhode Island,Saint Joseph's,7.50,5.17,-1.65,13.23,-0.08,0.80,False,False
+401919214,2026-12-30,2026-12-31T00:00Z,Green Bay,Oakland,3.50,4.69,-2.18,13.23,-0.09,0.64,False,False
+401922245,2026-12-30,2026-12-31T01:00Z,Stetson,Little Rock,8.50,4.58,-1.31,14.23,1.12,0.96,True,False
