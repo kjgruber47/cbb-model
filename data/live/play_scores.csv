@@ -1,3 +1,2 @@
 game_id,date,start_utc,team,opp,spread,edge,v2x,hours_to_tip,absences,score,top_group,ny_school
-401927337,2026-12-30,2026-12-31T00:00Z,Rhode Island,Saint Joseph's,7.50,5.25,-1.69,11.23,-0.08,0.76,False,False
-401919214,2026-12-30,2026-12-31T00:00Z,Green Bay,Oakland,3.50,4.72,-2.15,11.23,-0.09,0.61,False,False
+401927337,2026-12-30,2026-12-31T00:00Z,Rhode Island,Saint Joseph's,7.50,5.25,-1.69,10.73,-0.08,0.75,False,False

@@ -39,7 +39,7 @@ Stakes: a flat 1 unit on every play, at the DraftKings line when flagged, at -11
 |   of which: DraftKings jumped 2+ pts against our side in one step (6 h before the flag) | 10 | 5-5 (50.0%) | +1.60 | 55.4% |
 |   of which: biggest step against was 1 pt (ordinary movement) | 22 | 16-6 (72.7%) | +0.86 | 52.9% |
 |   of which: no step against | 43 | 25-18 (58.1%) | +2.23 | 57.4% |
-|   of which: our side's star missed its last game | 2 | 1-1 (50.0%) | +1.50 | 55.0% |
+|   of which: our side's star missed its last game | 3 | 1-2 (33.3%) | +3.67 | 61.7% |
 | Rule play involving a NY school (not bettable in NY) | 8 | 6-2 (75.0%) | +1.88 | 56.3% |
 | Favorite, 5+ pts, both teams 4+ games (tracked) | 34 | 15-19 (44.1%) | -0.15 | 49.5% |
 | Underdog, 5+ pts, a team with under 4 games | 62 | 30-32 (48.4%) | +0.90 | 53.0% |
@@ -87,7 +87,7 @@ Star = top player by minutes, 28+ mpg, 18%+ of team points; bet against his team
 | Games | Fades | vs DK open | vs DK close | Close moved toward the fade |
 | --- | --- | --- | --- | --- |
 | From 2026-12-23, star 27%+ of points | 0 | - | - | - |
-| From 2026-12-23, all stars | 3 | 1-2 (33.3%) | 1-2 (33.3%) | +0.33 |
+| From 2026-12-23, all stars | 11 | 3-8 (27.3%) | 3-8 (27.3%) | +0.36 |
 | Look back (before 2026-12-23), star 27%+ | 4 | 2-2 (50.0%) | 2-2 (50.0%) | +0.50 |
 | Look back (before 2026-12-23), all stars | 87 | 42-45 (48.3%) | 46-41 (52.9%) | +0.48 |
 
