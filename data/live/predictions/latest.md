@@ -19,10 +19,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-30 | Wed 7:00 PM | Rhode Island | Saint Joseph's | +2.3 | +6.5 | +6.5 | -4.2 |  |
 | 12-29 | Tue 8:00 PM | UTSA | Minnesota | +26.3 | +22.5 | +22.5 | +3.8 |  |
 | 12-29 | Tue 9:00 PM | Lamar | Boise State | +15.7 | +19.5 | +18.5 | -3.8 |  |
+| 12-29 | Tue 8:00 PM | Pennsylvania | Michigan State | +21.7 | +25.5 | +22.5 | -3.8 |  |
 | 12-30 | Wed 7:00 PM | Green Bay | Oakland | -1.2 | +2.5 | +2.5 | -3.7 |  |
 | 12-30 | Wed 7:00 PM | Wright State | Cleveland State | -14.2 | -10.5 | -10.5 | -3.7 |  |
 | 12-30 | Wed 7:30 PM | Duke | Georgia Tech | -23.0 | -19.5 | -20.5 | -3.5 |  |
-| 12-29 | Tue 9:00 PM | Southern Illinois | Arizona State | +15.2 | +18.5 | +16.5 | -3.3 |  |
 
 ## Top 25 by rating
 
