@@ -25,13 +25,13 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401921891,Oregon,Ohio State,2.81,2.35,,,,0,,,,0,2026-12-28,B10,2026-12-30T01:10:45Z,"out Jasper Johnson (23 mpg), Taylor Bol Bowen (18 mpg); back Andrew Meadow (26 mpg)",,2.35,,
 401918096,North Carolina,California,0.21,-0.20,,,,0,,,,0,2026-12-28,ACC,2026-12-30T01:10:45Z,out Neo Avdalas (24 mpg),,-0.20,,
 401921892,USC,Purdue,2.53,1.45,,,,0,,,,0,2026-12-28,B10,2026-12-30T01:10:45Z,"questionable Rodney Rice (34 mpg), Alijah Arenas (32 mpg)",back Luke Ertel (21 mpg),1.45,-0.05,2.56
-401911838,Wofford,Tennessee Tech,2.48,2.47,,,,0,"Caleb Sanders (27 mpg, missed 1)",1.14,2.08,1,2026-12-28,,,,,,,
+401911838,Wofford,Tennessee Tech,3.48,3.47,,,,0,"Caleb Sanders (27 mpg, missed 1)",2.14,3.08,1,2026-12-28,,,,,,,
 401927338,Richmond,George Mason,1.30,2.03,,,,0,"Emmanuel Kanga (22 mpg, missed 5)",1.05,1.88,5,2026-12-28,,,,,,,
 401927336,Dayton,La Salle,1.32,1.31,"Zaide Lowery (28 mpg, missed 1), Landen Joseph (27 mpg, missed 1)",2.10,1.09,1,,,,0,2026-12-28,,,,,,,
 401927334,Davidson,Duquesne,1.61,1.59,,,,0,"Kerem Konan (30 mpg, missed 1)",0.33,1.17,1,2026-12-28,,,,,,,
 401920780,Colgate,Bucknell,2.19,1.46,"Andrew Alekseyenko (29 mpg, missed 4)",2.74,1.58,4,,,,0,2026-12-28,,,,,,,
 401919218,Wright State,Cleveland State,3.65,4.58,,,,0,"Jordan Lowery (22 mpg, missed 1)",4.37,5.13,1,2026-12-28,,,,,,,
 401919214,Green Bay,Oakland,4.69,4.60,"Orlando Lovejoy (29 mpg, missed 2)",5.97,5.10,2,,,,0,2026-12-28,,,,,,,
-401918098,Duke,Georgia Tech,3.48,1.77,,,,0,,,,0,2026-12-28,ACC,2026-12-30T01:10:45Z,out Patrick Ngongba II (25 mpg),"out Colby Garland (26 mpg), Courtland Muldrew (12 mpg)",1.77,,
+401918098,Duke,Georgia Tech,2.48,0.77,,,,0,,,,0,2026-12-28,ACC,2026-12-30T01:10:45Z,out Patrick Ngongba II (25 mpg),"out Colby Garland (26 mpg), Courtland Muldrew (12 mpg)",0.77,,
 401927340,VCU,St. Bonaventure,0.93,0.44,"Brandon Jennings (23 mpg, missed 1)",0.76,-0.17,1,,,,0,2026-12-28,,,,,,,
 401918099,Virginia Tech,Louisville,0.78,0.18,,,,0,,,,0,2026-12-28,ACC,2026-12-30T01:10:45Z,,out Isaac Ellis (13 mpg); questionable Seth Trimble (27 mpg),0.18,0.05,0.33
