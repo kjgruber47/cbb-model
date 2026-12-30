@@ -1,17 +1,17 @@
 # CBB dashboard: read-only view of kjgruber47/cbb-model (shallow copy synced to /root/cbb-data). Never writes the repo.
-import csv, os, time
+import csv, gzip, os, time
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlencode
 from zoneinfo import ZoneInfo
 from flask import Flask, request, render_template_string, redirect
 from markupsafe import Markup
 import markdown as md
-R = os.environ.get("CBB_REPO", "/root/cbb-data"); L = R + "/data/live"; ET = ZoneInfo("America/New_York")
+R = os.environ.get("CBB_REPO", "/root/cbb-data"); L = R + "/data/live"; H = R + "/data/external/team_history"; ET = ZoneInfo("America/New_York")
 app = Flask(__name__)
 
 def rows(p):
     try:
-        with open(p, newline="") as f: return list(csv.DictReader(f))
+        with (gzip.open(p, "rt", newline="") if p.endswith(".gz") else open(p, newline="")) as f: return list(csv.DictReader(f))
     except FileNotFoundError:
         return None
 def num(x):
@@ -75,7 +75,7 @@ def prefill(r, h, a, e, mm, rs, kind, p, f, av):   # values for the "I bet this"
          "kind": "spread", "line": line, "price": price, "units": u or 1, "book": book, "rule_at_bet": 1 if rule else 0,
          "edge_at_bet": "" if e is None else round(e if home else -e, 2), "dk_at_bet": "" if mm is None else (-mm if home else mm)}
     return {k: ("" if x is None else x) for k, x in v.items()}
-def team_stats(): return {t["team_id"]: t for t in (rows(L + "/teams/stats.csv") or [])}
+def team_stats(y=""): return {t["team_id"]: t for t in (rows(f"{H}/{y}_stats.csv.gz" if y else L + "/teams/stats.csv") or [])}   # y = a past season
 def last3(t):   # average margin vs the model over the last 3 rated games; real = without hot threes and free throws
     b = num((t or {}).get("l3_beat"))
     return None if b is None else {"beat": b, "real": num(t.get("l3_real")), "games": t.get("l3_games", ""), "n": int(num(t.get("l3_n")) or 0)}
@@ -217,9 +217,9 @@ CARD = """<div class="card {{ 'play' if x.kind == 'PLAY' else 'close' if x.kind 
 SLATE = """<div class="bar"><b>{{ label }}</b> &middot; {{ n }} games{% if nplay %} &middot; <span class="tag p">{{ nplay }} play{{ 's' if nplay > 1 else '' }}</span>{% endif %} &middot; sort: {% for k, t in (('edge', 'edge'), ('tip', 'tip'), ('tedge', 'total edge')) %}<a href="?sort={{ k }}{{ '&emin=' ~ f.emin if f.emin != '' else '' }}{{ '&emax=' ~ f.emax if f.emax != '' else '' }}{{ '&dogs=1' if f.dogs else '' }}">{{ t }}</a>{{ ' | ' if not loop.last else '' }}{% endfor %} &middot; <a href="/cbb/table?day={{ 'tomorrow' if 'Tomorrow' in label else 'today' }}">table view</a></div>
 {% if g is none %}<p>Not posted yet.</p>{% else %}<div class="grid">{% for x in g %}
 """ + CARD + """{% endfor %}</div>{% endif %}"""
-RAT = """<div class="bar"><b>Team ratings</b> &middot; {{ f }} &middot; <form style="display:inline" method="get"><input name="q" value="{{ q }}" placeholder="filter team"><input type="hidden" name="sort" value="{{ sort }}"></form></div>
-<div class="scroll"><table><tr>{% for k, t in cols %}<th><a href="?sort={{ k }}&q={{ q }}">{{ t }}</a></th>{% endfor %}</tr>
-{% for r in rs %}<tr><td>{{ r['rank'] }}</td><td><a class="tm" href="/cbb/team/{{ r['team_id'] }}">{{ r['team'] }}</a>{% if r['ny'] %} <span class="tag ny">NY</span>{% endif %}</td><td>{{ r['off'] }}</td><td>{{ r['def'] }}</td><td>{{ r['net'] }}</td><td>{{ r['tempo'] }}</td><td>{{ r['games'] }}</td></tr>{% endfor %}</table></div>"""
+RAT = """<div class="bar"><b>Team ratings</b> &middot; {{ f }} &middot; {{ pick }} <form style="display:inline" method="get"><input name="q" value="{{ q }}" placeholder="filter team"><input type="hidden" name="sort" value="{{ sort }}">{% if y %}<input type="hidden" name="season" value="{{ y }}">{% endif %}</form></div>
+<div class="scroll"><table><tr>{% for k, t in cols %}<th><a href="?sort={{ k }}&q={{ q }}{{ '&season=' ~ y if y else '' }}">{{ t }}</a></th>{% endfor %}</tr>
+{% for r in rs %}<tr><td>{{ r['rank'] }}</td><td><a class="tm" href="/cbb/team/{{ r['team_id'] }}{{ '?season=' ~ y if y else '' }}">{{ r['team'] }}</a>{% if r['ny'] %} <span class="tag ny">NY</span>{% endif %}</td><td>{{ r['off'] }}</td><td>{{ r['def'] }}</td><td>{{ r['net'] }}</td><td>{{ r['tempo'] }}</td><td>{{ r['games'] }}</td></tr>{% endfor %}</table></div>"""
 FILTERS = """<form method="get" class="bar" style="gap:8px">
 <span>Edge &ge; <input name="emin" value="{{ f.emin }}" inputmode="decimal" style="width:48px"></span>
 <span>&le; <input name="emax" value="{{ f.emax }}" inputmode="decimal" style="width:48px"></span>
@@ -306,21 +306,22 @@ def r_table():
 @app.route("/cbb/ratings")
 def r_ratings():
     d = L + "/ratings"; fs = sorted(x for x in os.listdir(d) if x.endswith(".csv")) if os.path.isdir(d) else []
-    if not fs: return page("ratings", "<p>No ratings yet.</p>")
+    y = past()
+    if not fs and not y: return page("ratings", "<p>No ratings yet.</p>")
     ny = {x["team_id"] for x in (rows(R + "/data/external/ny_teams.csv") or [])}
-    rs = rows(d + "/" + fs[-1]); q = request.args.get("q", "").strip().lower(); s = request.args.get("sort", "rank")
+    rs = list(team_stats(y).values()) if y else rows(d + "/" + fs[-1]); q = request.args.get("q", "").strip().lower(); s = request.args.get("sort", "rank")
     mean = {k: sum(num(r[k]) or 0 for r in rs) / len(rs) for k in ("off", "def", "net")}      # show against the average team
-    for r in rs: r.update({k: f"{(num(r[k]) or 0) - mean[k]:+.2f}" for k in mean}); r["ny"] = r.get("team_id") in ny
+    for r in rs: r.update({k: f"{(num(r[k]) or 0) - mean[k]:+.2f}" for k in mean}); r["ny"] = not y and r.get("team_id") in ny
     if q: rs = [r for r in rs if q in r["team"].lower()]
     if s == "team": rs.sort(key=lambda r: r["team"])
     elif s in ("off", "def", "net", "tempo", "games"): rs.sort(key=lambda r: -(num(r[s]) or 0))
     else: rs.sort(key=lambda r: num(r["rank"]) or 0)
     cols = [("rank", "#"), ("team", "Team"), ("off", "Off"), ("def", "Def"), ("net", "Net"), ("tempo", "Tempo"), ("games", "G")]
-    return page("ratings", render_template_string(RAT, rs=rs, q=q, sort=s, cols=cols, f=fs[-1][:-4]))
-TEAM = """<div class="bar"><a href="/cbb/ratings">&larr; all teams</a> <form method="get" action="/cbb/team" style="display:inline"><input name="q" placeholder="find a team" style="width:150px"></form></div>
-<h1>{{ t.team }}</h1><div class="note">{{ t.w }}-{{ t.l }}{% if t.conf %} &middot; {% if lg %}<a class="tm" href="/cbb/league/{{ t.conf|slug }}">{{ t.conf }}</a>{% else %}{{ t.conf }}{% endif %} ({{ t.conf_w }}-{{ t.conf_l }}, {{ t.conf_rk|ord }} by our ratings){% endif %}{% if t.ny %} &middot; <span class="tag ny">NY school: not bettable in NY</span>{% endif %} &middot; numbers through {{ through }}</div>
+    return page("ratings", render_template_string(RAT, rs=rs, q=q, sort=s, cols=cols, y=y, pick=pick(y), f=yl(y) + ", final" if y else fs[-1][:-4]))
+TEAM = """<div class="bar"><a href="/cbb/ratings{{ ys }}">&larr; all teams</a> <form method="get" action="/cbb/team" style="display:inline"><input name="q" placeholder="find a team" style="width:150px"></form> {{ pick }}</div>
+<h1>{{ t.team }}{% if y %}, {{ y|yl }}{% endif %}</h1><div class="note">{{ t.w }}-{{ t.l }}{% if t.conf %} &middot; {% if lg or y %}<a class="tm" href="/cbb/league/{{ t.conf|slug }}{{ ys }}">{{ t.conf }}</a>{% else %}{{ t.conf }}{% endif %} ({{ t.conf_w }}-{{ t.conf_l }}, {{ t.conf_rk|ord }} by our ratings){% endif %}{% if t.ny %} &middot; <span class="tag ny">NY school: not bettable in NY</span>{% endif %} &middot; {% if y %}final numbers, every game in{% else %}numbers through {{ through }}{% endif %}{% if hist %} &middot; <a style="color:inherit" href="#seasons">season by season</a>{% endif %}</div>
 <div class="tiles">{% for k, v, n in tiles %}<div class="tile"><small>{{ k }}</small><b>{{ v }}</b><small>{{ n }}</small></div>{% endfor %}</div>
-{% if ch %}<h2>Our rank by day</h2><div class="chart" id="rk"><svg viewBox="0 0 {{ ch.w }} {{ ch.h }}" role="img" aria-label="Our rank by day, now {{ ch.now }}">
+{% if ch %}<h2>Our rank by {{ 'week' if y else 'day' }}</h2><div class="chart" id="rk"><svg viewBox="0 0 {{ ch.w }} {{ ch.h }}" role="img" aria-label="Our rank by {{ 'week, finished' if y else 'day, now' }} {{ ch.now }}">
 {% for y, l in ch.yt %}<line x1="{{ ch.l }}" x2="{{ ch.r }}" y1="{{ y }}" y2="{{ y }}" stroke="#262c38"/><text x="{{ ch.l - 6 }}" y="{{ y + 4 }}" text-anchor="end" font-size="11" fill="#9aa3b2">{{ l }}</text>{% endfor %}
 {% for x, l in ch.xt %}<text x="{{ x }}" y="{{ ch.h - 4 }}" text-anchor="middle" font-size="11" fill="#9aa3b2">{{ l }}</text>{% endfor %}
 <polyline points="{{ ch.pts }}" fill="none" stroke="#c9a227" stroke-width="2" stroke-linejoin="round"/><circle cx="{{ ch.ex }}" cy="{{ ch.ey }}" r="4" fill="#c9a227" stroke="#171b22" stroke-width="2"/><text x="{{ ch.ex + 8 }}" y="{{ ch.ey + 4 }}" font-size="12" fill="#e6e6e6">{{ ch.now }}</text>
@@ -336,42 +337,49 @@ function out(){t.style.display="none";h.setAttribute("visibility","hidden");d.se
 {% for z in zn %}<tr><td>{{ z.n }}</td>{% for v, r, c in z.cells %}<td>{{ v }}<br><small class="{{ 'dim' if not c else 'good' if r <= 60 else 'bad' if r > nt - 60 else 'dim' }}">{{ r|ord }}{{ '' if c else ' most' }}</small></td>{% endfor %}<td class="dim">{{ z.avg }}</td></tr>{% endfor %}
 <tr><td>Shot quality, eFG%</td>{% for v, r in mix %}<td>{{ v }}<br><small class="{{ 'good' if r <= 60 else 'bad' if r > nt - 60 else 'dim' }}">{{ r|ord }}</small></td><td>{{ did[loop.index0][0] }}<br><small class="dim">{{ did[loop.index0][1] }}</small></td>{% endfor %}<td class="dim">{{ mixavg }}</td></tr></table></div>
 <p class="note">At the rim = layups, dunks and tips; mid-range = every other two. Adjusted for opponents, and for how each arena's scorer labels shots. Shot quality = the eFG% an average team would shoot from the same spots; next to it, what they really shoot. Making shots at the rim is a skill. Mid-range and three-point percentages bounce around a lot, so trust the shares more.</p>{% endif %}
-<h2>Schedule: what the model expected, and what happened</h2><div class="scroll"><table class="ts"><tr><th>Date</th><th class="l">Opponent</th><th>Should</th><th>Did</th><th>Vs model</th><th>Hot shooting</th><th>Without it</th><th>Offense</th><th>Defense</th><th>DK close</th><th>ATS</th></tr>
-{% for g in gs %}{% if g.did %}<tr><td>{{ g.date }}</td><td class="l">{{ g.at }} {% if g.rk %}<a class="tm" href="/cbb/team/{{ g.opp_id }}">{{ g.opp }}</a> <small class="dim">{{ g.rk }}</small>{% else %}{{ g.opp }}{% endif %}</td><td>{{ g.should or '-' }}</td><td>{{ g.did }}</td>{% for v in (g.beat, g.luck, g.real, g.off, g.dfn) %}<td class="{{ '' if v is none else 'good' if v > 0 else 'bad' if v < 0 else '' }}">{{ '-' if v is none else '%+.1f'|format(v) }}</td>{% endfor %}<td>{{ g.dk }}</td><td>{{ g.ats or '-' }}</td></tr>
-{% else %}<tr class="fut"><td>{{ g.date }}</td><td class="l">{{ g.at }} {% if g.rk %}<a class="tm" href="/cbb/team/{{ g.opp_id }}">{{ g.opp }}</a> <small class="dim">{{ g.rk }}</small>{% else %}{{ g.opp }}{% endif %}</td><td><a class="tm" href="/cbb/game/{{ g.gid }}">{{ g.should }}</a></td><td colspan="8" class="l">{{ g.win }}% to win</td></tr>{% endif %}{% endfor %}</table></div>
-<p class="note">Should = the model's number that morning; games still to come use today's ratings. Vs model = points better or worse than expected. Hot shooting = points from threes and free throws above the shooters' usual rates, minus the opponent's; it mostly doesn't last. Offense and defense = points per 100 possessions better (+) or worse (-) than expected. Small numbers after names are our ranks. No model number against teams outside Division I.</p>
-<h2>Players</h2>{% if ps %}<div class="scroll"><table class="ts"><tr>{% for h in ('Player', '', 'G', 'Min', 'Pts', 'Reb', 'Ast', 'Stl', 'Blk', 'TO', '% of pts') + (('At rim', 'Mid-range') if zn else ('2P',)) + ('3P', 'FT', 'eFG', 'Our rating') %}<th>{{ h }}</th>{% endfor %}</tr>
+<h2>Schedule: what the model expected, and what happened</h2><div class="scroll"><table class="ts"><tr><th>Date</th><th class="l">Opponent</th><th>Should</th><th>Did</th><th>Vs model</th><th>Hot shooting</th><th>Without it</th><th>Offense</th><th>Defense</th><th>{{ 'Close' if y else 'DK close' }}</th><th>ATS</th></tr>
+{% for g in gs %}{% if g.did %}<tr><td>{{ g.date }}</td><td class="l">{{ g.at }} {% if g.rk %}<a class="tm" href="/cbb/team/{{ g.opp_id }}{{ ys }}">{{ g.opp }}</a> <small class="dim">{{ g.rk }}</small>{% else %}{{ g.opp }}{% endif %}</td><td>{{ g.should or '-' }}</td><td>{{ g.did }}</td>{% for v in (g.beat, g.luck, g.real, g.off, g.dfn) %}<td class="{{ '' if v is none else 'good' if v > 0 else 'bad' if v < 0 else '' }}">{{ '-' if v is none else '%+.1f'|format(v) }}</td>{% endfor %}<td>{{ g.dk }}</td><td>{{ g.ats or '-' }}</td></tr>
+{% else %}<tr class="fut"><td>{{ g.date }}</td><td class="l">{{ g.at }} {% if g.rk %}<a class="tm" href="/cbb/team/{{ g.opp_id }}{{ ys }}">{{ g.opp }}</a> <small class="dim">{{ g.rk }}</small>{% else %}{{ g.opp }}{% endif %}</td><td><a class="tm" href="/cbb/game/{{ g.gid }}">{{ g.should }}</a></td><td colspan="8" class="l">{{ g.win }}% to win</td></tr>{% endif %}{% endfor %}</table></div>
+<p class="note">Should = {% if y %}what today's model would have said that morning, knowing only the games before it. Close = the closing line{{ ' (about 70% of games have one this far back)' if y < '2019' else '' }}.{% else %}the model's number that morning; games still to come use today's ratings.{% endif %} Vs model = points better or worse than expected. Hot shooting = points from threes and free throws above the shooters' usual rates, minus the opponent's; it mostly doesn't last. Offense and defense = points per 100 possessions better (+) or worse (-) than expected. Small numbers after names are our ranks. No model number against teams outside Division I.</p>
+<h2>Players</h2>{% if ps %}<div class="scroll"><table class="ts"><tr>{% for h in ('Player', '', 'G', 'Min', 'Pts', 'Reb', 'Ast', 'Stl', 'Blk', 'TO', '% of pts') + (('At rim', 'Mid-range') if pz else ('2P',)) + ('3P', 'FT', 'eFG', 'Our rating') %}<th>{{ h }}</th>{% endfor %}</tr>
 {% for p in ps %}<tr><td>{% if p.no != '' %}<small class="dim">#{{ p.no }}</small> {% endif %}{{ p.name }}{% if p.missed %} <span class="tag" style="background:#6b3a1f">missed last {{ p.missed if p.missed > 1 else 'game' }}</span>{% endif %}</td><td class="dim">{{ p.pos }}</td>{% for v in p.cells %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</table></div>
-<p class="note">Per game, except shooting. Our rating = points per 40 minutes better than an average Division I player, from box scores and the team's rating.</p>{% else %}<p>No player numbers yet.</p>{% endif %}"""
+<p class="note">Per game, except shooting. Our rating = points per 40 minutes better than an average Division I player, from box scores and the team's rating.</p>{% else %}<p>No player numbers yet.</p>{% endif %}
+{% if hist %}<h2 id="seasons">Season by season</h2><div class="scroll"><table class="ts"><tr>{% for h in ('Season', 'Record', 'League', 'Finish', 'Before the season', 'Final rank', 'Offense', 'Defense', 'Pace', 'ATS', 'Vs model', 'Shooting luck', 'Postseason') %}<th>{{ h }}</th>{% endfor %}</tr>
+{% for q in hist %}<tr{% if q.on %} style="background:#1f2530"{% endif %}><td><a class="tm" href="/cbb/team/{{ t.team_id }}{{ '?season=' ~ q.y if q.y else '' }}">{{ q.label }}</a></td>{% for v in q.cells %}<td>{{ v }}</td>{% endfor %}{% for v in (q.beat, q.luck) %}<td class="{{ '' if v is none else 'good' if v >= 0.05 else 'bad' if v <= -0.05 else '' }}">{{ '-' if v is none else '%+.1f'|format(v) }}</td>{% endfor %}<td>{{ q.post }}</td></tr>{% endfor %}</table></div>
+<p class="note">Before the season and final = our national rank with no games played and with all of them in; offense, defense and pace are ranks too. Vs model = points a game better or worse than the model expected. ATS uses the closing line; before 2018-19 only about 70% of games have one. There was no postseason in 2020.</p>{% endif %}"""
+app.add_template_filter(lambda y: f"{int(y) - 1}-{int(y) % 100:02d}", "yl")
 @app.template_filter("ord")
 def ordinal(n):
     try: n = int(float(n))
     except (TypeError, ValueError): return "-"
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
-def rank_chart(tid):   # our rank by day since Nov 1, from the daily ratings files
+def rank_days(tid, y=""):   # (date, rank, net) by day since Nov 1 from the daily ratings files; by week for a past season
+    if y: return [(q["date"], int(q["rank"]), num(q["net"]) or 0) for q in rows(f"{H}/{y}_ranks.csv.gz") or [] if q["team_id"] == tid]
     d = L + "/ratings"; h = []
     for fn in sorted(x for x in os.listdir(d) if x.endswith(".csv") and x[5:7] != "10") if os.path.isdir(d) else []:
         rs = rows(d + "/" + fn) or []; r = next((q for q in rs if q["team_id"] == tid), None)
         if r: h.append((fn[:-4], int(num(r["rank"]) or 0), (num(r["net"]) or 0) - sum(num(q["net"]) or 0 for q in rs) / len(rs)))
+    return h
+def rank_chart(h):
     if len(h) < 5: return None
-    w, H, l, rr, t, b = 760, 200, 48, 690, 14, 168
+    w, ht, l, rr, t, b = 760, 200, 48, 690, 14, 168
     lo, hi = min(x[1] for x in h), max(x[1] for x in h); pad = max(4, (hi - lo) * .12); lo, hi = max(1, lo - pad), hi + pad
     X = lambda i: round(l + (rr - l) * i / (len(h) - 1), 1); Y = lambda v: round(t + (b - t) * (v - lo) / (hi - lo), 1)
     step = next(s for s in (5, 10, 20, 25, 50, 100, 200) if (hi - lo) / s <= 5)
     yt = [(Y(v), v) for v in range(step, int(hi) + 1, step) if v >= lo]; dt_ = [datetime.strptime(x[0], "%Y-%m-%d") for x in h]
     k = max(1, len(h) // 6); xt = [(X(i), dt_[i].strftime("%b %-d")) for i in range(0, len(h) - k // 2, k)]
-    return {"w": w, "h": H, "l": l, "r": rr, "t": t, "b": b, "yt": yt, "xt": xt, "pts": " ".join(f"{X(i)},{Y(x[1])}" for i, x in enumerate(h)), "ex": X(len(h) - 1), "ey": Y(h[-1][1]),
+    return {"w": w, "h": ht, "l": l, "r": rr, "t": t, "b": b, "yt": yt, "xt": xt, "pts": " ".join(f"{X(i)},{Y(x[1])}" for i, x in enumerate(h)), "ex": X(len(h) - 1), "ey": Y(h[-1][1]),
             "now": ordinal(h[-1][1]), "data": [[X(i), Y(x[1]), dt_[i].strftime("%b %-d"), ordinal(x[1]), f"{x[2]:+.1f}"] for i, x in enumerate(h)]}
-def team_games(tid, ts):
+def team_games(tid, ts, y=""):
     rk = lambda i: (ts.get(i) or {}).get("rank"); day = lambda d: datetime.strptime(d, "%Y-%m-%d").strftime("%a %b %-d"); out, seen = [], set()
-    for g in rows(L + "/teams/games.csv") or []:
+    for g in rows(f"{H}/{y}_games.csv.gz" if y else L + "/teams/games.csv") or []:
         if g["team_id"] != tid: continue
         seen.add(g["game_id"]); f = {k: num(g[k]) for k in ("pts", "opp_pts", "should", "opp_should", "beat", "luck", "dk", "off_should", "off_did", "def_should", "def_did")}
         d = lambda a, b: None if f[a] is None or f[b] is None else f[a] - f[b]
         out.append({"k": g["date"], "date": day(g["date"]), "at": {"H": "vs", "A": "@", "N": "vs (n)"}.get(g["site"], ""), "opp": g["opp"], "opp_id": g["opp_id"], "rk": rk(g["opp_id"]),
                     "should": None if f["should"] is None else f"{f['should']:.0f}-{f['opp_should']:.0f}", "did": f"{'W' if f['pts'] > f['opp_pts'] else 'L'} {f['pts']:.0f}-{f['opp_pts']:.0f}" + ("" if g["ot"] in ("0", "") else " OT"),
                     "beat": f["beat"], "luck": f["luck"], "real": d("beat", "luck"), "off": d("off_did", "off_should"), "dfn": d("def_should", "def_did"), "dk": "-" if f["dk"] is None else sp(f["dk"]), "ats": g["ats"]})
-    for g in rows(L + "/teams/schedule.csv") or []:
+    for g in () if y else rows(L + "/teams/schedule.csv") or []:
         if tid not in (g["home_id"], g["away_id"]) or g["game_id"] in seen: continue
         h = g["home_id"] == tid; m, t = num(g["pred_margin"]) or 0, num(g["pred_total"]) or 0; w = num(g["home_win"]) or 0; o = g["away_id"] if h else g["home_id"]
         a, b = (t + (m if h else -m)) / 2, (t - (m if h else -m)) / 2
@@ -386,21 +394,23 @@ def r_team_find():
     return redirect("/cbb/ratings?" + urlencode({"q": q}))
 @app.route("/cbb/team/<int:tid>")
 def r_team(tid):
-    tid = str(tid); ts = team_stats(); t = ts.get(tid)
-    if not t: return page("ratings", "<p>No sheet for that team yet.</p>")
-    t["ny"] = tid in {x["team_id"] for x in (rows(R + "/data/external/ny_teams.csv") or [])}
-    n = lambda k, f="{:.1f}": "-" if num(t.get(k)) is None else f.format(num(t[k])); rk = lambda k: int(num(t.get(k)) or 0) or None; l3 = last3(t); gs = team_games(tid, ts)
+    tid = str(tid); y = past(); ts = team_stats(y); t = ts.get(tid); hr = [q for q in rows(H + "/seasons.csv.gz") or [] if q["team_id"] == tid][::-1]
+    if not t: return page("ratings", Markup("<p>No sheet for that team{}. {}</p>").format(f" in {yl(y)}" if y else " yet", pick(y, [q["season"] for q in hr]) if hr else ""))
+    t["ny"] = not y and tid in {x["team_id"] for x in (rows(R + "/data/external/ny_teams.csv") or [])}
+    n = lambda k, f="{:.1f}": "-" if num(t.get(k)) is None else f.format(num(t[k])); rk = lambda k: int(num(t.get(k)) or 0) or None; l3 = None if y else last3(t); gs = team_games(tid, ts, y); rd = rank_days(tid, y)
     tiles = [("Our rating", ordinal(t["rank"]), f"{n('net', '{:+.1f}')} per 100 vs average"), ("Offense", n("off_eff"), ordinal(t["off_rk"])), ("Defense", n("def_eff"), ordinal(t["def_rk"])),
-             ("Pace", n("tempo"), ordinal(t["tempo_rk"]) + " fastest"), ("Against the spread", f"{t['ats_w']}-{t['ats_l']}" + (f"-{t['ats_p']}" if t["ats_p"] != "0" else ""), "vs DraftKings' close")]
+             ("Pace", n("tempo"), ordinal(t["tempo_rk"]) + " fastest"), ("Against the spread", ats(t), "vs the closing line" if y else "vs DraftKings' close")]
+    if y: tiles += [("Before the season", ordinal(t["pre_rk"]), f"finished {ordinal(t['rank'])}"), ("League", place(t["place"]), f"{t['conf_w']}-{t['conf_l']}" + (", won the league tournament" if t["champ"] == "1" else "")), ("Postseason", t["post"] or "-", "" if t["post"] else "cancelled in 2020" if y == "2020" else "none"),
+                    ("Vs model", n("beat", "{:+.1f}"), "points a game vs expected")]
     if l3: tiles.append((f"Last {l3['n']} vs model", f"{l3['beat']:+.1f}", "" if l3["real"] is None else f"{l3['real']:+.1f} without hot shooting"))
-    lg = next((r for r in league_rows() if r["team_id"] == tid), None)
+    lg = None if y else next((r for r in league_rows() if r["team_id"] == tid), None)
     if lg: tiles.append(("Should finish, league", lg["proj"], f"{ordinal(round(lg['place']))} place on average, {lg['first'] if lg['share'] else '0%'} to finish first"))
     if num(t.get("luck")) is not None: tiles.append(("Shooting luck", n("luck", "{:+.1f}"), f"points a game, {ordinal(t['luck_rk'])} luckiest"))
     ks = [("efg", "eFG%"), ("fg2", "2P%"), ("fg3", "3P%"), ("r3a", "3s, % of shots"), ("tov", "Turnovers %"), ("orb", "Off. boards %"), ("ftr", "FT per 100 shots")]
     sides = [("Offense", [(n("off_eff"), rk("off_rk"), 1)] + [(n("o_" + k), rk(f"o_{k}_rk"), k != "r3a") for k, _ in ks] + [(n("o_ft"), rk("o_ft_rk"), 1)]),
              ("Defense", [(n("def_eff"), rk("def_rk"), 1)] + [(n("d_" + k), rk(f"d_{k}_rk"), k != "r3a") for k, _ in ks] + [("", None, 0)])]
-    zn, mix, did, mixavg = [], [], [], ""; pr = rows(L + "/teams/players.csv") or []
-    if num(t.get("o_rim")) is not None and pr and "rima" in pr[0]:
+    zn, mix, did, mixavg = [], [], [], ""; pr = rows(f"{H}/{y}_players.csv.gz" if y else L + "/teams/players.csv") or []; pz = bool(pr) and "rima" in pr[0]
+    if num(t.get("o_rim")) is not None and (pz or y):
         mean = lambda k: sum(num(q[k]) or 0 for q in ts.values()) / len(ts)
         zn = [{"n": lab, "cells": [(n("o_" + a) + "%", rk(f"o_{a}_rk"), 0), (n("o_" + b) + "%", rk(f"o_{b}_rk"), 1), (n("d_" + a) + "%", rk(f"d_{a}_rk"), 0), (n("d_" + b) + "%", rk(f"d_{b}_rk"), 1)], "avg": f"{mean('o_' + a):.0f}% of shots, make {mean('o_' + b):.0f}%"}
               for lab, a, b in (("At the rim", "rim", "rimfg"), ("Mid-range", "mid", "midfg"), ("Threes", "r3a", "fg3"))]
@@ -408,17 +418,22 @@ def r_team(tid):
     ps = []
     for p in pr:
         if p["team_id"] != tid: continue
-        v = {k: num(p[k]) or 0 for k in ("g", "fgm", "fga", "fg3m", "fg3a", "ftm", "fta", "missed")}; f = lambda k: "-" if num(p[k]) is None else f"{num(p[k]):.1f}"
+        v = {k: num(p[k]) or 0 for k in ("g", "fgm", "fga", "fg3m", "fg3a", "ftm", "fta")} | {"missed": 0 if y else num(p["missed"]) or 0}; f = lambda k: "-" if num(p[k]) is None else f"{num(p[k]):.1f}"
         sh = lambda m, a: f"{m:.0f}-{a:.0f}" + (f" {m / a:.3f}".replace(" 0.", " .") if a else ""); no = num(p["no"])
         ps.append({"name": p["name"], "no": "" if no is None else f"{no:.0f}", "pos": p["pos"], "missed": int(v["missed"]), "cells": [f"{v['g']:.0f}"] + [f(k) for k in ("min_g", "pts_g", "reb_g", "ast_g", "stl_g", "blk_g", "tov_g")]
-                   + [f"{num(p['share']) or 0:.0f}%"] + ([sh(num(p["rimm"]) or 0, num(p["rima"]) or 0), sh(num(p["midm"]) or 0, num(p["mida"]) or 0)] if zn else [sh(v["fgm"] - v["fg3m"], v["fga"] - v["fg3a"])]) + [sh(v["fg3m"], v["fg3a"]), sh(v["ftm"], v["fta"]), f"{100 * (v['fgm'] + .5 * v['fg3m']) / v['fga']:.1f}" if v["fga"] else "-",
+                   + [f"{num(p['share']) or 0:.0f}%"] + ([sh(num(p["rimm"]) or 0, num(p["rima"]) or 0), sh(num(p["midm"]) or 0, num(p["mida"]) or 0)] if pz else [sh(v["fgm"] - v["fg3m"], v["fga"] - v["fg3a"])]) + [sh(v["fg3m"], v["fg3a"]), sh(v["ftm"], v["fta"]), f"{100 * (v['fgm'] + .5 * v['fg3m']) / v['fga']:.1f}" if v["fga"] else "-",
                       "-" if num(p["rating"]) is None else f"{num(p['rating']) + 0.0:+.1f}"]})
-    done = [g for g in gs if g["did"]]
-    return page("ratings", render_template_string(TEAM, t=t, lg=lg, tiles=tiles, ch=rank_chart(tid), heads=["Points per 100"] + [l for _, l in ks] + ["FT%"], sides=sides, nt=len(ts), zn=zn, mix=mix, did=did, mixavg=mixavg, gs=gs, ps=ps, through=done[-1]["date"] if done else "the preseason"))
+    done = [g for g in gs if g["did"]]; hist = []
+    def row(q, k, label, pre, fin, post): return {"y": k, "on": k == y, "label": label, "beat": num(q.get("beat")), "luck": num(q.get("luck")), "post": post, "cells": [f"{q['w']}-{q['l']}", f"{q['conf']} {q['conf_w']}-{q['conf_l']}", fin, pre, ordinal(q["rank"]), ordinal(q["off_rk"]), ordinal(q["def_rk"]), ordinal(q["tempo_rk"]), ats(q)]}
+    if hr:
+        c = t if not y else team_stats().get(tid); now = today(); v = [g["beat"] for g in (gs if not y else team_games(tid, {})) if g["did"] and g["beat"] is not None]; cd = rd if not y else rank_days(tid)
+        if c: hist.append(row({**c, "beat": sum(v) / len(v) if v else None}, "", yl(now.year + (now.month > 6)) + " so far", ordinal(cd[0][1]) if cd else "-", "-", "-"))
+        hist += [row(q, q["season"], yl(q["season"]), ordinal(q["pre_rk"]), place(q["place"]) + (", won tournament" if q["champ"] == "1" else ""), q["post"] or "-") for q in hr]
+    return page("ratings", render_template_string(TEAM, t=t, y=y, ys="?season=" + y if y else "", pick=pick(y, [q["season"] for q in hr]), hist=hist, pz=pz, lg=lg, tiles=tiles, ch=rank_chart(rd), heads=["Points per 100"] + [l for _, l in ks] + ["FT%"], sides=sides, nt=len(ts), zn=zn, mix=mix, did=did, mixavg=mixavg, gs=gs, ps=ps, through=done[-1]["date"] if done else "the preseason"))
 LEAGUES = """<div class="bar"><b>Leagues</b> &middot; best to worst by average team rating</div>{% if ls %}<div class="scroll"><table class="ts"><tr><th>#</th><th class="l">League</th><th>Teams</th><th>Avg rating</th><th>In our top 50</th><th class="l">Favorites to finish first</th></tr>
 {% for l in ls %}<tr><td>{{ loop.index }}</td><td class="l"><a class="tm" href="/cbb/league/{{ l.name|slug }}">{{ l.name }}</a></td><td>{{ l.n }}</td><td>{{ '%+.1f'|format(l.net) }}</td><td>{{ l.top or '-' }}</td><td class="l">{% for t in l.fav %}<a class="tm" href="/cbb/team/{{ t.team_id }}">{{ t.team }}</a> <small class="dim">{{ t.first }}</small>{{ ', ' if not loop.last else '' }}{% endfor %}</td></tr>{% endfor %}</table></div>
 <p class="note">Rating = points per 100 possessions better than an average Division I team. Finish first = at least a share of the regular-season title.</p>{% else %}<p>No league numbers yet.</p>{% endif %}"""
-LEAGUE = """<div class="bar"><a href="/cbb/leagues">&larr; all leagues</a> <select onchange="location='/cbb/league/'+this.value" aria-label="League">{% for n in names %}<option value="{{ n|slug }}"{{ ' selected' if n == name else '' }}>{{ n }}</option>{% endfor %}</select></div>
+LEAGUE = """<div class="bar"><a href="/cbb/leagues">&larr; all leagues</a> <select onchange="location='/cbb/league/'+this.value" aria-label="League">{% for n in names %}<option value="{{ n|slug }}"{{ ' selected' if n == name else '' }}>{{ n }}</option>{% endfor %}</select> {{ pick }}</div>
 <h1>{{ name }}</h1><div class="note">{{ rank|ord }} best of {{ names|length }} leagues by average rating &middot; order: {% for k, t in (('', 'standings'), ('proj', 'projected finish'), ('rating', 'our rating')) %}{% if k == sort %}<b>{{ t }}</b>{% else %}<a style="color:inherit" href="?sort={{ k }}">{{ t }}</a>{% endif %}{{ ' | ' if not loop.last else '' }}{% endfor %}</div>
 <div class="scroll"><table class="ts"><tr>{% for h in ('Team', 'League', 'All games', 'Our rating', 'Should finish', 'Likely wins', 'Finish first', 'Avg place', 'Games left', 'Schedule left', 'ATS') %}<th>{{ h }}</th>{% endfor %}</tr>
 {% for t in ts %}<tr><td><small class="dim">{{ loop.index }}</small> <a class="tm" href="/cbb/team/{{ t.team_id }}">{{ t.team }}</a></td><td><b>{{ t.w }}-{{ t.l }}</b></td><td>{{ t.all }}</td><td>{{ t.net }} <small class="dim">{{ t.rank|ord }}</small></td><td>{{ t.proj }}</td><td>{{ t.range }}</td><td class="{{ 'pos' if t.share >= 0.25 else '' }}">{{ t.first }}</td><td>{{ '%.1f'|format(t.place) }}</td><td>{{ t.left }}</td><td>{{ t.hard }}</td><td>{{ t.ats }}</td></tr>{% endfor %}</table></div>
@@ -447,6 +462,7 @@ def league_list():
 def r_leagues(): return page("leagues", render_template_string(LEAGUES, ls=league_list()))
 @app.route("/cbb/league/<name>")
 def r_league(name):
+    if past(): return past_league(name, past())
     ls = league_list(); i = next((i for i, q in enumerate(ls) if slug(q["name"]) == name), None)
     if i is None: return page("leagues", "<p>No standings for that league yet.</p>")
     q = ls[i]; s = request.args.get("sort", ""); s = s if s in ("proj", "rating") else ""; nm = {t["team_id"]: t["team"] for t in q["ts"]}
@@ -465,7 +481,32 @@ def r_league(name):
         done.append({"k": g["date"], "date": day(g["date"]), "text": f"{nm[g['team_id']]} {a:.0f}, {at} {g['opp']} {b:.0f}" + ("" if g["ot"] in ("0", "") else " (OT)"), "line": "-" if m is None else line(nm[g["team_id"]], g["opp"], m),
                      "ats": {"W": f"{nm[g['team_id']]} covered", "L": f"{g['opp']} covered", "P": "push"}.get(g["ats"], "-")})
     done.sort(key=lambda g: g["k"], reverse=True)
-    return page("leagues", render_template_string(LEAGUE, name=q["name"], names=sorted(x["name"] for x in ls), rank=i + 1, ts=ts, sort=s, gs=gs, done=done[:10]))
+    return page("leagues", render_template_string(LEAGUE, pick=pick(""), name=q["name"], names=sorted(x["name"] for x in ls), rank=i + 1, ts=ts, sort=s, gs=gs, done=done[:10]))
+PAST = """<div class="bar"><a href="/cbb/ratings?season={{ y }}">&larr; {{ yl }} ratings</a> <select onchange="location='/cbb/league/'+this.value+'?season={{ y }}'" aria-label="League">{% for n in names %}<option value="{{ n|slug }}"{{ ' selected' if n == name else '' }}>{{ n }}</option>{% endfor %}</select> {{ pick }}</div>
+<h1>{{ name }}, {{ yl }}</h1><div class="note">{% if name != 'Independent' %}{{ rank|ord }} best of {{ nl }} leagues by average rating &middot; {% endif %}final standings</div>
+<div class="scroll"><table class="ts"><tr>{% for h in ('Team', 'League', 'All games', 'Our rating', 'Before the season', 'Offense', 'Defense', 'ATS', 'Vs model', 'Postseason') %}<th>{{ h }}</th>{% endfor %}</tr>
+{% for t in ts %}<tr><td><small class="dim">{{ t.pl }}</small> <a class="tm" href="/cbb/team/{{ t.team_id }}?season={{ y }}">{{ t.team }}</a>{% if t.champ == '1' %} <span class="tag" style="background:#1f5a36">won tournament</span>{% endif %}</td><td><b>{{ t.conf_w }}-{{ t.conf_l }}</b></td><td>{{ t.w }}-{{ t.l }}</td><td>{{ t.netf }} <small class="dim">{{ t.rank|ord }}</small></td><td>{{ t.pre_rk|ord }}</td><td>{{ t.off_rk|ord }}</td><td>{{ t.def_rk|ord }}</td><td>{{ t.ats }}</td><td class="{{ '' if t.beatv is none else 'good' if t.beatv >= 0.05 else 'bad' if t.beatv <= -0.05 else '' }}">{{ '-' if t.beatv is none else '%+.1f'|format(t.beatv) }}</td><td>{{ t.post or '-' }}</td></tr>{% endfor %}</table></div>
+<p class="note">Our rating = final, tournament games included, in points per 100 possessions better than an average Division I team; small numbers are national ranks. Vs model = points a game better or worse than the model expected. ATS uses the closing line{{ ' (about 70% of games have one this far back)' if y < 2019 else '' }}.</p>"""
+def yl(y): return f"{int(y) - 1}-{int(y) % 100:02d}"      # 2026 -> 2025-26
+def past(): y = request.args.get("season", ""); return y if y.isdigit() and os.path.exists(f"{H}/{y}_stats.csv.gz") else ""
+def seasons():
+    try: return sorted({x[:4] for x in os.listdir(H) if x.endswith("_stats.csv.gz")}, reverse=True)
+    except FileNotFoundError: return []
+def pick(y, have=None):   # season picker; '' = this season
+    ys = seasons() if have is None else have; now = today(); cur = yl(now.year + (now.month > 6))
+    if not ys: return ""
+    return Markup('<select onchange="location=location.pathname+(this.value?\'?season=\'+this.value:\'\')" aria-label="Season"><option value="">{}</option>').format(cur) + Markup("").join(Markup('<option value="{}"{}>{}</option>').format(k, Markup(" selected") if k == y else "", yl(k)) for k in ys) + Markup("</select>")
+def place(p): return "-" if not p else ("T-" + ordinal(p[2:]) if p.startswith("T-") else ordinal(p))
+def ats(t): return f"{t['ats_w']}-{t['ats_l']}" + (f"-{t['ats_p']}" if t["ats_p"] != "0" else "")
+def past_league(name, y):
+    by = {}
+    for t in team_stats(y).values(): by.setdefault(t["conf"], []).append(t)
+    ls = sorted(((k, sum(num(t["net"]) or 0 for t in v) / len(v)) for k, v in by.items()), key=lambda q: (q[0] == "Independent", -q[1])); i = next((i for i, q in enumerate(ls) if slug(q[0]) == name), None)
+    if i is None: return page("leagues", Markup("<p>No league by that name in {}. {}</p>").format(yl(y), pick(y)))
+    ts = by[ls[i][0]]
+    for t in ts: t.update(pl=place(t["place"]), netf=f"{num(t['net']) or 0:+.1f}", ats=ats(t), beatv=num(t["beat"]))
+    ts.sort(key=lambda t: (int((t["place"] or "99").replace("T-", "")), int(t["rank"])))
+    return page("leagues", render_template_string(PAST, y=int(y), yl=yl(y), name=ls[i][0], names=sorted(q[0] for q in ls), nl=sum(q[0] != "Independent" for q in ls), rank=i + 1, ts=ts, pick=pick(y)))
 GAME = """{% if x %}<div class="two"><div>""" + CARD + """</div>{% if moves %}<div><h2 style="margin-top:0">DraftKings' line so far</h2><div class="scroll"><table class="ts"><tr><th>When</th><th>DraftKings</th><th>Model then</th></tr>{% for m in moves %}<tr><td>{{ m.t }}</td><td>{{ m.dk }}</td><td>{{ m.m }}</td></tr>{% endfor %}</table></div><p class="note">Checked every 30 minutes; one row per change.</p></div>{% endif %}</div>{% else %}<h1>{{ A.team }} {{ 'vs' if neutral else '@' }} {{ H.team }}</h1><p class="note">{{ date }}. No line yet. At today's ratings the model has {{ proj }}.</p>{% endif %}
 {% if luck %}<p class="note">Being tracked (not a play): {{ luck.team }}, because {{ luck.opp }} has been the luckier shooting team by {{ luck.gap }} points a game{{ luck.why }}.</p>{% endif %}
 <div class="two"><div><h2>Side by side</h2><table class="ts sbs"><tr><th></th><th><a class="tm" href="/cbb/team/{{ A.team_id }}">{{ A.team }}</a></th><th><a class="tm" href="/cbb/team/{{ H.team_id }}">{{ H.team }}</a></th></tr>

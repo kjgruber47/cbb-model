@@ -44,6 +44,7 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/books/YYYY-MM.csv`, `books_latest.csv` | scheduled job (`cbb.fetch.odds_api`): every NY book + offshore books from The Odds API, ESPN home view, matched to ESPN game ids | yes |
 | `data/live/oddsapi_status.txt` | The Odds API: last pull, credits left, unmatched games | yes |
 | `data/external/oddsapi_hist/` | manual "Odds API history backfill" (`cbb.fetch.odds_api_hist`, Dec 16): the same 10 books' spreads at 11:00/17:00/21:00/00:30 ET for 2025-26 and 2024-25, and 2023-24 without 00:30 (`plan.csv`, ~16,500 credits; `status.csv`, `progress.txt`). API team names; home/away can swap between snapshots of one event, so orient every row by its own home_team | yes |
+| `data/external/team_history/` | `cbb.build.team_history` (Dec 29), made once: past seasons for the dashboard, `seasons.csv.gz` + `{season}_{stats,games,players,ranks}.csv.gz` (8 MB) | yes |
 | `data/external/ny_teams.csv` | 22 D-I schools with NY home venues (NY law bars betting games with a NY college team) | yes |
 
 ## What runs where
@@ -147,7 +148,13 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   shooting / turnovers / boards / FT, every game should vs did (split into hot shooting and the rest), projections, players with our rating. 'Should' = that day's
   own prediction file (no hindsight); Haslametrics uses today's ratings. Table column 'Last 3 vs model' (bracket = without threes / FT luck): the raw number says
   nothing about the next game vs v1 (+0.007 / +0.014 per pt, 2012-19 / 2020-26), the bracket a little (+0.06 / +0.07, t 7.8), and nothing steady vs the close:
-  context, not a signal. Next stage: last season's sheets.
+  context, not a signal.
+  Past seasons (Dec 29; 2013-14 to 2025-26): `cbb.build.team_history` -> data/external/team_history/ (made once, ~100 s, not in the loop; needs data/processed, backtests/v1.csv.gz, player
+  boxes and each season's play-by-play in --pbp-dir as pYYYY.parquet). `?season=2026` on team sheets, `/cbb/ratings`, `/cbb/league/<name>`; 'Season by season' table on every team sheet.
+  'Should' = the v1 backtest's number that morning (no hindsight, but today's settings). Close = ESPN books' median, else the tracker; ~70% of games before 2018-19, ~99% after. Checked: all 12
+  champions, 68 NCAA teams a year, 31-32 league tournament winners (12 in 2020), known records. ESPN's 2016-17 file lacks two First Four games (added by hand, MISSING); VCU 2021 went out
+  without playing (POST). Not rated: Eastern Washington 2016-17, Maine 2020-21 (too few box scores). Players' rim / mid-range only from 2023-24 on (97%+ of games have play-by-play).
+  NEXT FALL: run it for 2027 (`--seasons 2014-2027`, after rebuilding games.csv.gz and the v1 backtest) before the new season's files replace data/live/teams.
   Shot zones (Dec 29; `cbb.predict.zones`, needs pyarrow; this season's play-by-play, ~45 MB, refreshed daily ~7:20 am ET, fetched at most every 3 h): share of shots and FG% at the
   rim / mid-range / three, for and against, shot quality (eFG% an average team would get from the same spots), players' rim and mid-range shooting; on team sheets and
   matchup pages. ESPN's SHOT DISTANCE DEPENDS ON THE ARENA'S SCORER: a team's share of shots inside 4 ft correlates 0.24 between home and road (inside 3 ft 0.13), by

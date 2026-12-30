@@ -67,9 +67,10 @@ def model_said(dates) -> pd.DataFrame:
         columns=["game_id", "p_home", "pred_margin", "pred_total", "pred_poss"])
 
 
-def game_rows(s: pd.DataFrame, box: pd.DataFrame, luck: pd.DataFrame, close: pd.DataFrame) -> pd.DataFrame:
+def game_rows(s: pd.DataFrame, box: pd.DataFrame, luck: pd.DataFrame, close: pd.DataFrame, said: pd.DataFrame | None = None) -> pd.DataFrame:
+    """said = the model's pregame numbers (default: this season's daily files; cbb.build.team_history passes the backtest's)."""
     g = s[s.status_type_completed == True].copy()  # noqa: E712
-    g = g.merge(box[["game_id", "poss", "poss_ok"]], on="game_id", how="left").merge(model_said(g.date), on="game_id", how="left").merge(close, on="game_id", how="left")
+    g = g.merge(box[["game_id", "poss", "poss_ok"]], on="game_id", how="left").merge(model_said(g.date) if said is None else said, on="game_id", how="left").merge(close, on="game_id", how="left")
     flip = np.where(g.p_home.isna() | (g.p_home == g.home_id), 1.0, np.where(g.p_home == g.away_id, -1.0, np.nan))
     m = g.pred_margin * flip
     lk = luck.assign(luck=(luck.own_t - luck.opp_t + luck.own_f - luck.opp_f) * luck.poss / 69).set_index(["game_id", "team"]).luck
@@ -115,11 +116,11 @@ def adjusted(g: pd.DataFrame, teams: np.ndarray) -> pd.DataFrame:
     return out
 
 
-def team_rows(ratings, names: pd.DataFrame, g: pd.DataFrame, rows: pd.DataFrame, s: pd.DataFrame, luck: pd.DataFrame) -> pd.DataFrame:
+def team_rows(ratings, names: pd.DataFrame, g: pd.DataFrame, rows: pd.DataFrame, s: pd.DataFrame, luck: pd.DataFrame, leagues: dict = CONF) -> pd.DataFrame:
     t = ratings.table().merge(names, on="team_id", how="left")
     x = pd.concat([s[["home_id", "home_conference_id"]].set_axis(["t", "c"], axis=1), s[["away_id", "away_conference_id"]].set_axis(["t", "c"], axis=1)]).dropna()
     conf = x.groupby("t").c.agg(lambda v: int(v.mode().iloc[0]))
-    t["conf"] = t.team_id.map(conf).map(CONF).fillna("")
+    t["conf"] = t.team_id.map(conf).map(leagues).fillna("")
     t = t[t.conf != ""].copy()                                                          # drops placeholders (TBD) and non-D-I teams
     t["rank"] = t.net.rank(ascending=False, method="first").astype(int)
     # The ratings' zero is not the average team (its net is about -6 this season; it cancels in any game), so center them for display:
@@ -145,13 +146,13 @@ def team_rows(ratings, names: pd.DataFrame, g: pd.DataFrame, rows: pd.DataFrame,
     return t.merge(adjusted(g[g.home_id.isin(t.team_id) & g.away_id.isin(t.team_id)], np.array(sorted(set(t.team_id)))), left_on="team_id", right_index=True).sort_values("rank")
 
 
-def player_rows(season: int, ratings) -> pd.DataFrame:
+def player_rows(season: int, ratings, prev: pd.DataFrame | None = None) -> pd.DataFrame:
     from cbb.model import players as P
     pg = P.load(season)
     x = pd.read_csv(RAW / "espn_players" / f"player_box_{season}.csv", low_memory=False, usecols=["athlete_id", "athlete_jersey", "athlete_position_abbreviation", "game_date"])
     x = x.dropna(subset=["athlete_id"]).sort_values("game_date").drop_duplicates("athlete_id", keep="last").set_index("athlete_id")
     t = ratings.table().set_index("team_id")
-    r = P.season_ratings(pg, P.prev_totals(season - 1), (t.net - t.net.mean()) * t.tempo / 100).set_index(["team_id", "athlete_id"]).rating
+    r = P.season_ratings(pg, P.prev_totals(season - 1) if prev is None else prev, (t.net - t.net.mean()) * t.tempo / 100).set_index(["team_id", "athlete_id"]).rating
     a = pg.groupby(["team_id", "athlete_id"]).agg(name=("name", "last"), g=("game_id", "nunique"), last=("game_id", "last"), **{c: (c, "sum") for c in ("min", *P.STATS)}).reset_index()
     a["rating"] = [r.get(k) for k in zip(a.team_id, a.athlete_id)]
     a["pos"], a["no"] = a.athlete_id.map(x.athlete_position_abbreviation), a.athlete_id.map(x.athlete_jersey)

@@ -19,7 +19,8 @@ Settings, from the environment (no values here):
   server sets its public address here.
 
 Pages: /cbb (today's cards), /cbb/tomorrow, /cbb/table (spreadsheet view, sortable), /cbb/ratings,
-/cbb/leagues (all leagues), /cbb/league/<name> (standings and projected finish), /cbb/grades, /cbb/bets, /cbb/team/<ESPN team id> (team sheet; /cbb/team?q=name finds one), /cbb/game/<ESPN game id> (matchup). Team sheets and the Table's
+/cbb/leagues (all leagues), /cbb/league/<name> (standings and projected finish), /cbb/grades, /cbb/bets, /cbb/team/<ESPN team id> (team sheet; /cbb/team?q=name finds one), /cbb/game/<ESPN game id> (matchup). Add `?season=2026` (the year a season ends, 2014 on)
+to a team sheet, /cbb/ratings or /cbb/league/<name> for a past season (`data/external/team_history/`). Team sheets and the Table's
 'Last 3 vs model' read `data/live/teams/` (made by `cbb.predict.teams`) and `data/live/ratings/`. Cards and table take filters: `emin`, `emax` (|spread edge|), `dogs=1` (model's
 side is DraftKings' underdog), `sort`, `dir`.
 
