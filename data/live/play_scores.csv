@@ -1,4 +1,4 @@
 game_id,date,start_utc,team,opp,spread,edge,v2x,hours_to_tip,absences,score,top_group,ny_school
-401911838,2026-12-30,2026-12-30T23:00Z,Wofford,Tennessee Tech,11.50,4.45,0.64,8.22,-0.02,0.92,True,False
-401927337,2026-12-30,2026-12-31T00:00Z,Rhode Island,Saint Joseph's,6.50,4.25,-1.69,9.22,-0.08,0.55,False,False
-401922245,2026-12-30,2026-12-31T01:00Z,Stetson,Little Rock,8.50,4.68,-1.38,10.22,1.12,0.87,False,False
+401911838,2026-12-30,2026-12-30T23:00Z,Wofford,Tennessee Tech,11.50,4.45,0.64,8.18,-0.02,0.92,True,False
+401927337,2026-12-30,2026-12-31T00:00Z,Rhode Island,Saint Joseph's,6.50,4.25,-1.69,9.18,-0.08,0.55,False,False
+401922245,2026-12-30,2026-12-31T01:00Z,Stetson,Little Rock,8.50,4.68,-1.38,10.18,1.12,0.87,False,False
