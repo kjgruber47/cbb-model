@@ -8,21 +8,21 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12-30 | Wed 6:00 PM | East Tennessee State | Mercer | +4.2 | -1.5 | -1.5 | +5.7 |  |
 | 12-29 | Tue 6:00 PM | Long Island University | Florida | +36.0 | +41.5 | +38.5 | -5.5 |  |
+| 12-29 | Tue 8:00 PM | UT Rio Grande Valley | Arkansas | +19.3 | +24.5 | +24.5 | -5.2 |  |
 | 12-29 | Tue 7:00 PM | Norfolk State | Tennessee | +34.7 | +29.5 | +30.5 | +5.2 |  |
 | 12-29 | Tue 10:00 PM | Pepperdine | Loyola Marymount | +2.5 | -2.5 | -1.5 | +5.0 |  |
 | 12-29 | Tue 7:00 PM | Quinnipiac | Rider | -2.6 | -7.5 | -4.5 | +4.9 |  |
 | 12-30 | Wed 2:00 PM | Army | Holy Cross | +1.1 | -3.5 | -3.5 | +4.6 |  |
 | 12-29 | Tue 6:30 PM | Radford | Maryland | +17.1 | +21.5 | +20.5 | -4.4 |  |
 | 12-30 | Wed 7:00 PM | Rhode Island | Saint Joseph's | +2.3 | +6.5 | +6.5 | -4.2 |  |
-| 12-29 | Tue 8:00 PM | UT Rio Grande Valley | Arkansas | +19.3 | +23.5 | +24.5 | -4.2 |  |
 | 12-29 | Tue 8:00 PM | UTSA | Minnesota | +26.3 | +22.5 | +22.5 | +3.8 |  |
 | 12-29 | Tue 9:00 PM | Lamar | Boise State | +15.7 | +19.5 | +18.5 | -3.8 |  |
-| 12-29 | Tue 8:00 PM | Pennsylvania | Michigan State | +21.7 | +25.5 | +22.5 | -3.8 |  |
 | 12-30 | Wed 7:00 PM | Green Bay | Oakland | -1.2 | +2.5 | +2.5 | -3.7 |  |
 | 12-30 | Wed 7:00 PM | Wright State | Cleveland State | -14.2 | -10.5 | -10.5 | -3.7 |  |
-| 12-30 | Wed 8:00 PM | Stetson | Little Rock | +3.9 | +7.5 | +7.5 | -3.6 |  |
 | 12-30 | Wed 7:30 PM | Duke | Georgia Tech | -23.0 | -19.5 | -20.5 | -3.5 |  |
+| 12-29 | Tue 9:00 PM | Southern Illinois | Arizona State | +15.2 | +18.5 | +16.5 | -3.3 |  |
 
 ## Top 25 by rating
 

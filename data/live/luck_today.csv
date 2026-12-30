@@ -1,6 +1,2 @@
 run_utc,game_id,date,start_utc,team_id,team,opp,neutral,side,spread,gap,sign_model,sign_out,sign_threes,signs,v2_edge,absences,threes,min_games,ny_school,ny_book,ny_spread,ny_price
-2026-12-29T17:05:16Z,401916312,2026-12-29,2026-12-30T01:00Z,2636,UTSA,Minnesota,False,-1.0,21.5,14.112,False,False,True,1,-1.28,0.235,6.832,11,False,BetMGM,22.5,-115.0
-2026-12-29T17:05:16Z,401906875,2026-12-29,2026-12-30T01:00Z,2837,East Texas A&M,Texas,False,-1.0,36.5,7.171,False,True,False,1,2.16,0.505,2.297,12,False,BetMGM,36.5,-105.0
-2026-12-29T17:05:16Z,401921830,2026-12-29,2026-12-30T01:00Z,2016,Alcorn State,Vanderbilt,False,-1.0,48.5,12.116,False,True,True,2,0.65,0.785,6.295,13,False,Bally Bet,49.5,-109.0
-2026-12-29T17:05:16Z,401919743,2026-12-29,2026-12-30T01:00Z,2130,Chicago State,Northwestern,False,-1.0,15.5,4.021,False,True,False,1,-1.15,0.569,0.154,13,False,BetMGM,15.5,-110.0
 2026-12-29T17:05:16Z,401926140,2026-12-29,2026-12-30T03:00Z,21,San Diego State,UCLA,False,-1.0,9.5,4.858,False,True,False,1,-0.26,0.549,2.167,12,False,Bally Bet,9.5,-110.0
