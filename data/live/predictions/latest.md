@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-29 | Tue 9:00 PM | Lamar | Boise State | +15.7 | +19.5 | +18.5 | -3.8 |  |
 | 12-29 | Tue 8:00 PM | Pennsylvania | Michigan State | +21.7 | +25.5 | +22.5 | -3.8 |  |
 | 12-30 | Wed 7:00 PM | Wright State | Cleveland State | -14.2 | -10.5 | -10.5 | -3.7 |  |
-| 12-30 | Wed 7:30 PM | Duke | Georgia Tech | -23.0 | -19.5 | -20.5 | -3.5 |  |
+| 12-30 | Wed 8:00 PM | Stetson | Little Rock | +3.9 | +7.5 | +7.5 | -3.6 |  |
 
 ## Top 25 by rating
 
