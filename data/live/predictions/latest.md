@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-30 | Wed 4:00 PM | Seton Hall | DePaul | +2.6 | +5.5 | +4.5 | -2.9 |  |
 | 12-30 | Wed 6:00 PM | Furman | VMI | -9.2 | -6.5 | -7.5 | -2.7 |  |
 | 12-30 | Wed 6:00 PM | East Tennessee State | Mercer | +4.2 | +1.5 | -1.5 | +2.7 |  |
-| 12-30 | Wed 7:00 PM | Wright State | Cleveland State | -14.1 | -11.5 | -10.5 | -2.6 |  |
 | 12-30 | Wed 6:00 PM | St. John's | Providence | -6.1 | -3.5 | -3.5 | -2.6 |  |
+| 12-30 | Wed 6:00 PM | USC | Purdue | -0.0 | +2.5 | +2.5 | -2.5 |  |
 
 ## Top 25 by rating
 
