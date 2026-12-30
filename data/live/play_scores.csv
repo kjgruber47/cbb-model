@@ -1,5 +1,4 @@
 game_id,date,start_utc,team,opp,spread,edge,v2x,hours_to_tip,absences,score,top_group,ny_school
-401927337,2026-12-30,2026-12-31T00:00Z,Rhode Island,Saint Joseph's,6.50,4.25,-1.69,2.64,-0.08,0.23,False,False
-401919214,2026-12-30,2026-12-31T00:00Z,Green Bay,Oakland,3.50,4.72,-2.15,2.64,-0.09,0.24,False,False
-401922245,2026-12-30,2026-12-31T01:00Z,Stetson,Little Rock,8.50,4.68,-1.38,3.64,1.12,0.61,False,False
-401924727,2026-12-31,2027-01-01T01:00Z,Cornell,Gonzaga,33.50,5.03,-1.38,27.64,-0.95,0.90,False,True
+401919214,2026-12-30,2026-12-31T00:00Z,Green Bay,Oakland,3.50,4.72,-2.15,2.13,-0.09,0.19,False,False
+401922245,2026-12-30,2026-12-31T01:00Z,Stetson,Little Rock,8.50,4.68,-1.38,3.13,1.12,0.57,False,False
+401924727,2026-12-31,2027-01-01T01:00Z,Cornell,Gonzaga,33.50,5.03,-1.38,27.13,-0.95,0.90,False,True

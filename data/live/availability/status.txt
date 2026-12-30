@@ -1,8 +1,8 @@
-last_run_utc: 2026-12-30T21:21:33Z
+last_run_utc: 2026-12-30T21:51:34Z
 no robots.txt (404, text/html; charset=utf-8)
 SEC: ok, 0 reports (), 0 players not fully available
 ACC: ok, 4 reports (Game Day 2, Initial 2), games 2026-12-30..2026-12-30, 14 players not fully available
 B12: ok, 0 reports (), 0 players not fully available
 B10: ok, 2 reports (Game Day 2), games 2026-12-30..2026-12-30, 4 players not fully available
 MAC: ok, 0 reports (), 0 players not fully available
-American: ok, 4 reports (Report Pending 3, Game Day 1), games 2026-12-30..2026-12-30, 7 players not fully available
+American: ok, 4 reports (Report Pending 2, Game Day 2), games 2026-12-30..2026-12-30, 9 players not fully available
