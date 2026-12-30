@@ -50,3 +50,10 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2026-12-30T01:10:45Z,B10,10004616,Initial,2026-12-29,19:00:00,2026-12-30,15:00:00,Oregon,Ohio State,2,Jasper Johnson,Out,NonExempt
 2026-12-30T01:10:45Z,B10,10004616,Initial,2026-12-29,19:00:00,2026-12-30,15:00:00,Oregon,Ohio State,7,Taylor Bol Bowen,Out,NonExempt
 2026-12-30T01:10:45Z,B10,10004616,Initial,2026-12-29,19:00:00,2026-12-30,15:00:00,Ohio State,Oregon,8,Myles Herro,Questionable,NonExempt
+2026-12-30T16:18:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,1,Deuce Drake,Questionable,NonExempt
+2026-12-30T16:18:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,11,Sir Issac Herron,Questionable,NonExempt
+2026-12-30T16:18:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,21,Olin Chamberlain,Out,NonExempt
+2026-12-30T16:18:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,24,Baboucarr Njie,Questionable,NonExempt
+2026-12-30T16:18:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,5,Jacob Dar,Out,NonExempt
+2026-12-30T16:18:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,21,Evan Cochran,Out,NonExempt
+2026-12-30T16:18:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,25,Jarne Elouna Eyenga,Questionable,NonExempt
