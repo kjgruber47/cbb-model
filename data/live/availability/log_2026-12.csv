@@ -62,3 +62,6 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2026-12-30T17:18:47Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,34,Austin Maurer,Out,NonExempt
 2026-12-30T17:18:47Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,15,Tommy Ahneman,Out,NonExempt
 2026-12-30T17:18:47Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,23,Ethan Roberts,Out,NonExempt
+2026-12-30T18:18:47Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,2,Jasper Johnson,Out,NonExempt
+2026-12-30T18:18:47Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,7,Taylor Bol Bowen,Out,NonExempt
+2026-12-30T18:18:47Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,8,Myles Herro,Questionable,NonExempt
