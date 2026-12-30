@@ -8,9 +8,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-30 | Wed 9:30 PM | East Carolina | Memphis | +22.8 | +17.5 | +19.5 | +5.3 |  |
 | 12-30 | Wed 8:00 PM | Stetson | Little Rock | +3.8 | +8.5 | +7.5 | -4.7 |  |
 | 12-30 | Wed 6:00 PM | Tennessee Tech | Wofford | -7.0 | -11.5 | -9.5 | +4.5 |  |
+| 12-30 | Wed 9:30 PM | East Carolina | Memphis | +22.8 | +18.5 | +19.5 | +4.3 |  |
 | 12-30 | Wed 7:00 PM | Rhode Island | Saint Joseph's | +2.2 | +6.5 | +6.5 | -4.3 |  |
 | 12-30 | Wed 7:00 PM | Green Bay | Oakland | -1.2 | +2.5 | +2.5 | -3.7 |  |
 | 12-30 | Wed 7:00 PM | Colgate | Bucknell | -5.8 | -2.5 | -3.5 | -3.3 |  |
