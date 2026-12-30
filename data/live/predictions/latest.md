@@ -8,7 +8,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12-30 | Wed 6:00 PM | East Tennessee State | Mercer | +4.2 | -1.5 | -1.5 | +5.7 |  |
 | 12-29 | Tue 6:00 PM | Long Island University | Florida | +36.0 | +41.5 | +38.5 | -5.5 |  |
 | 12-29 | Tue 8:00 PM | UT Rio Grande Valley | Arkansas | +19.3 | +24.5 | +24.5 | -5.2 |  |
 | 12-29 | Tue 7:00 PM | Norfolk State | Tennessee | +34.7 | +29.5 | +30.5 | +5.2 |  |
@@ -23,6 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-30 | Wed 7:00 PM | Green Bay | Oakland | -1.2 | +2.5 | +2.5 | -3.7 |  |
 | 12-30 | Wed 7:00 PM | Wright State | Cleveland State | -14.2 | -10.5 | -10.5 | -3.7 |  |
 | 12-30 | Wed 7:30 PM | Duke | Georgia Tech | -23.0 | -19.5 | -20.5 | -3.5 |  |
+| 12-29 | Tue 9:00 PM | Southern Illinois | Arizona State | +15.2 | +18.5 | +16.5 | -3.3 |  |
 
 ## Top 25 by rating
 
