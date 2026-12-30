@@ -78,3 +78,5 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2026-12-30T23:21:33Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,5,Seth Trimble,Out,NonExempt
 2026-12-30T23:21:33Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,22,Isaac Ellis,Out,NonExempt
 2026-12-30T23:21:33Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,45,Gabe Dynes,Out,NonExempt
+2026-12-30T23:51:32Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,17,Nemanja Popovic,Out,NonExempt
+2026-12-30T23:51:32Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,30,Fred Smith,Out,NonExempt

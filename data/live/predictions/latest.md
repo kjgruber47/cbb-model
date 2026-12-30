@@ -10,12 +10,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-30 | Wed 9:30 PM | East Carolina | Memphis | +22.8 | +17.5 | +19.5 | +5.3 |  |
 | 12-30 | Wed 7:00 PM | Green Bay | Oakland | -1.2 | +3.5 | +2.5 | -4.7 |  |
+| 12-30 | Wed 7:00 PM | Rhode Island | Saint Joseph's | +2.2 | +6.5 | +6.5 | -4.3 |  |
 | 12-31 | Thu 8:00 PM | Cornell | Gonzaga | +28.5 | +32.5 | +33.5 | -4.0 |  |
 | 12-31 | Thu 8:00 PM | North Texas | Wichita State | +13.2 | +9.5 | +9.5 | +3.7 |  |
 | 12-30 | Wed 8:00 PM | Stetson | Little Rock | +3.8 | +7.5 | +7.5 | -3.7 |  |
 | 12-30 | Wed 2:00 PM | Army | Holy Cross | +1.2 | -2.5 | -3.5 | +3.7 |  |
 | 12-30 | Wed 6:00 PM | St. John's | Providence | -6.1 | -2.5 | -3.5 | -3.6 |  |
-| 12-30 | Wed 7:00 PM | Rhode Island | Saint Joseph's | +2.2 | +5.5 | +6.5 | -3.3 |  |
 | 12-30 | Wed 2:00 PM | Temple | Rice | +1.6 | -1.5 | -1.5 | +3.1 |  |
 | 12-30 | Wed 7:00 PM | Saint Louis | Fordham | -7.6 | -4.5 | -5.5 | -3.1 |  |
 | 12-30 | Wed 4:00 PM | Oregon | Ohio State | +6.5 | +9.5 | +9.5 | -3.0 |  |
