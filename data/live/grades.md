@@ -115,7 +115,6 @@ No finished games yet.
 
 | Tip (ET) | Unlucky team | DraftKings | Best NY line | Luck gap | Why |
 | --- | --- | --- | --- | --- | --- |
-| 7:00 PM | Mississippi Valley State (away) vs Baylor | +36.5 | DraftKings +36.5 (-105) | 9.7 | v2 is 4.1 pts off the line |
 | 8:00 PM | UTSA (away) vs Minnesota | +21.5 | BetMGM +22.5 (-115) | 14.1 | opponent's own threes are very hot (6.8 pts a game) |
 | 8:00 PM | East Texas A&M (away) vs Texas | +36.5 | BetMGM +36.5 (-105) | 7.2 | opponent is missing more (0.5 pts) |
 | 8:00 PM | Alcorn State (away) vs Vanderbilt | +48.5 | Bally Bet +49.5 (-109) | 12.1 | opponent is missing more (0.8 pts), opponent's own threes are very hot (6.3 pts a game) |

@@ -1,5 +1,4 @@
 run_utc,game_id,date,start_utc,team_id,team,opp,neutral,side,spread,gap,sign_model,sign_out,sign_threes,signs,v2_edge,absences,threes,min_games,ny_school,ny_book,ny_spread,ny_price
-2026-12-29T17:05:16Z,401909758,2026-12-29,2026-12-30T00:00Z,2400,Mississippi Valley State,Baylor,False,-1.0,36.5,9.689,True,False,False,1,4.13,0.051,1.513,11,False,DraftKings,36.5,-105.0
 2026-12-29T17:05:16Z,401916312,2026-12-29,2026-12-30T01:00Z,2636,UTSA,Minnesota,False,-1.0,21.5,14.112,False,False,True,1,-1.28,0.235,6.832,11,False,BetMGM,22.5,-115.0
 2026-12-29T17:05:16Z,401906875,2026-12-29,2026-12-30T01:00Z,2837,East Texas A&M,Texas,False,-1.0,36.5,7.171,False,True,False,1,2.16,0.505,2.297,12,False,BetMGM,36.5,-105.0
 2026-12-29T17:05:16Z,401921830,2026-12-29,2026-12-30T01:00Z,2016,Alcorn State,Vanderbilt,False,-1.0,48.5,12.116,False,True,True,2,0.65,0.785,6.295,13,False,Bally Bet,49.5,-109.0
