@@ -1,4 +1,4 @@
-# Plays (updated Wed 5:51 PM ET)
+# Plays (updated Wed 6:21 PM ET)
 
 Rule (fixed Dec 11): model 5+ pts off DraftKings' current line, on the underdog, both teams 4+ games played. Bet at your best available NY book. **Take it down to**: the worst spread still worth betting (model edge stays 5+). Every play is 1 unit. Most plays appear 6 pm - midnight ET; the edge fades fast (about half the line value is gone 12 hours later), so bet soon after the alert. **Since open**: plays at DraftKings' opener have done best so far (+2.5 pts line value vs +1.1 once the line moved against the model), as have flags 18+ h before tip; in-sample and not yet separate from edge size. **⚠ jumped**: DraftKings moved 2+ pts against this side in one step in the 6 h before the flag, usually news (injury, suspension) the model can't see. **⚠ star out last game**: our side's top player (28+ mpg, 18%+ of its points) missed its last game; the model doesn't know (2014-26: such teams covered 47.5% vs the close). **⚠ late move**: the play appeared within 3 h of tip because DraftKings moved against this side (late lineup news). Check before betting either. One-point steps are ordinary movement and get no warning.
 
@@ -36,5 +36,4 @@ Favorite-side flags lost this season but were positive in 2020-26; listed for th
 
 ## Alerted earlier, no longer at 5+ (line moved or model changed)
 
-- Mercer +1.5 (home) vs East Tennessee State, tip Wed 6:00 PM ET: 1u, take it down to +1 (model edge 5.7)
 - Rhode Island +7.5 (away) vs Saint Joseph's, tip Wed 7:00 PM ET: 1u, take it down to +7.5 (model edge 5.2)

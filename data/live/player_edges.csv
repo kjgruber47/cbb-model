@@ -5,7 +5,7 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401921891,Oregon,Ohio State,2.95,2.49,,,,0,,,,0,2026-12-29,B10,2026-12-30T18:18:47Z,"out Jasper Johnson (23 mpg), Taylor Bol Bowen (18 mpg); back Andrew Meadow (26 mpg)",,2.49,,
 401918096,North Carolina,California,0.28,-0.14,,,,0,,,,0,2026-12-29,ACC,2026-12-30T19:18:45Z,out Neo Avdalas (24 mpg),,-0.14,,
 401921892,USC,Purdue,2.54,2.37,,,,0,,,,0,2026-12-29,B10,2026-12-30T20:21:32Z,"back Rodney Rice (34 mpg), Alijah Arenas (32 mpg)",back Luke Ertel (21 mpg),2.37,,
-401911838,Wofford,Tennessee Tech,3.45,3.44,,,,0,"Caleb Sanders (27 mpg, missed 1)",2.11,3.05,1,2026-12-29,,,,,,,
+401911838,Wofford,Tennessee Tech,2.45,2.44,,,,0,"Caleb Sanders (27 mpg, missed 1)",1.11,2.05,1,2026-12-29,,,,,,,
 401927338,Richmond,George Mason,1.36,2.09,,,,0,"Emmanuel Kanga (22 mpg, missed 5)",1.10,1.93,5,2026-12-29,,,,,,,
 401927336,Dayton,La Salle,2.40,2.39,"Zaide Lowery (28 mpg, missed 1), Landen Joseph (27 mpg, missed 1)",3.17,2.17,1,,,,0,2026-12-29,,,,,,,
 401927334,Davidson,Duquesne,0.66,0.64,,,,0,"Kerem Konan (30 mpg, missed 1)",-0.62,0.22,1,2026-12-29,,,,,,,
@@ -15,7 +15,7 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401918098,Duke,Georgia Tech,2.36,0.64,,,,0,,,,0,2026-12-29,ACC,2026-12-30T22:51:31Z,out Patrick Ngongba II (25 mpg),"out Colby Garland (26 mpg), Courtland Muldrew (12 mpg)",0.64,,
 401927748,Tulane,UAB,0.79,1.13,,,,0,,,,0,2026-12-29,American,2026-12-30T21:51:34Z,,out Justyn Fernandez (25 mpg),1.13,,
 401927340,VCU,St. Bonaventure,0.99,0.50,"Brandon Jennings (23 mpg, missed 1)",0.82,-0.10,1,,,,0,2026-12-29,,,,,,,
-401918099,Virginia Tech,Louisville,0.93,0.34,,,,0,,,,0,2026-12-29,ACC,2026-12-30T01:10:45Z,,out Isaac Ellis (13 mpg); questionable Seth Trimble (27 mpg),0.34,0.20,0.48
+401918099,Virginia Tech,Louisville,0.93,0.48,,,,0,,,,0,2026-12-29,ACC,2026-12-30T23:21:33Z,,"out Seth Trimble (27 mpg), Isaac Ellis (13 mpg)",0.48,,
 401911960,Southern Miss,Georgia State,0.03,0.10,"Isaac Taveras (26 mpg, missed 3)",1.51,-0.42,3,"Jaden Jackson (35 mpg, missed 3), Eric Parnell (20 mpg, missed 6)",-0.09,0.72,6,2026-12-29,,,,,,,
 401911957,Troy,App State,0.44,-1.50,"Donovan Oday (31 mpg, missed 3)",0.00,-2.36,3,,,,0,2026-12-29,,,,,,,
 401911961,James Madison,Arkansas State,2.37,3.42,"Adrian Myers (25 mpg, missed 1)",3.78,2.59,1,"Layne Taylor (30 mpg, missed 1), Tameron Ferguson (29 mpg, missed 1), Jordan Pyke (22 mpg, missed 1), Aaron McGee (22 mpg, missed 1)",2.00,8.27,1,2026-12-29,,,,,,,
