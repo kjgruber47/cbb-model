@@ -121,7 +121,6 @@ Luck = points a game from threes and free throws above the shooters' usual rates
 
 | Tip (ET) | Unlucky team | DraftKings | Best NY line | Luck gap | Why |
 | --- | --- | --- | --- | --- | --- |
-| 2:00 PM | New Haven (away) vs Nebraska | +38.5 | BetMGM +38.5 (-110) | 9.8 | opponent's own threes are very hot (6.9 pts a game) |
 | 7:00 PM | Northern Kentucky (home) vs IU Indianapolis | -2.5 | Bally Bet -1.5 (-125) | 5.2 | opponent is missing more (0.7 pts) |
 
 

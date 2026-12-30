@@ -3,15 +3,17 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401927750,Rice,Temple,3.12,1.59,,,,0,,,,0,2026-12-29,American,2026-12-30T16:18:45Z,out Jacob Dar (28 mpg); questionable Jarne Elouna Eyenga (12 mpg),"questionable Baboucarr Njie (17 mpg), Deuce Drake (14 mpg), Sir Issac Herron (11 mpg)",1.59,0.76,2.35
 401918097,Notre Dame,Stanford,0.39,1.61,,,,0,,,,0,2026-12-29,ACC,2026-12-30T17:18:47Z,"out Ethan Roberts (24 mpg), Tommy Ahneman (12 mpg)",out Austin Maurer (23 mpg),1.61,,
 401921891,Oregon,Ohio State,2.95,2.49,,,,0,,,,0,2026-12-29,B10,2026-12-30T18:18:47Z,"out Jasper Johnson (23 mpg), Taylor Bol Bowen (18 mpg); back Andrew Meadow (26 mpg)",,2.49,,
-401918096,North Carolina,California,0.28,-0.14,,,,0,,,,0,2026-12-29,ACC,2026-12-30T01:10:45Z,out Neo Avdalas (24 mpg),,-0.14,,
+401918096,North Carolina,California,0.28,-0.14,,,,0,,,,0,2026-12-29,ACC,2026-12-30T19:18:45Z,out Neo Avdalas (24 mpg),,-0.14,,
 401921892,USC,Purdue,2.54,1.46,,,,0,,,,0,2026-12-29,B10,2026-12-30T01:10:45Z,"questionable Rodney Rice (34 mpg), Alijah Arenas (32 mpg)",back Luke Ertel (21 mpg),1.46,-0.04,2.56
 401911838,Wofford,Tennessee Tech,3.45,3.44,,,,0,"Caleb Sanders (27 mpg, missed 1)",2.11,3.05,1,2026-12-29,,,,,,,
 401927338,Richmond,George Mason,1.36,2.09,,,,0,"Emmanuel Kanga (22 mpg, missed 5)",1.10,1.93,5,2026-12-29,,,,,,,
 401927336,Dayton,La Salle,1.40,1.39,"Zaide Lowery (28 mpg, missed 1), Landen Joseph (27 mpg, missed 1)",2.17,1.17,1,,,,0,2026-12-29,,,,,,,
 401927334,Davidson,Duquesne,1.66,1.64,,,,0,"Kerem Konan (30 mpg, missed 1)",0.38,1.22,1,2026-12-29,,,,,,,
-401920780,Colgate,Bucknell,2.27,1.54,"Andrew Alekseyenko (29 mpg, missed 4)",2.82,1.65,4,,,,0,2026-12-29,,,,,,,
+401920780,Colgate,Bucknell,3.27,2.54,"Andrew Alekseyenko (29 mpg, missed 4)",3.82,2.65,4,,,,0,2026-12-29,,,,,,,
 401919218,Wright State,Cleveland State,2.65,3.58,,,,0,"Jordan Lowery (22 mpg, missed 1)",3.36,4.12,1,2026-12-29,,,,,,,
 401919214,Green Bay,Oakland,4.72,4.63,"Orlando Lovejoy (29 mpg, missed 2)",6.01,5.13,2,,,,0,2026-12-29,,,,,,,
 401918098,Duke,Georgia Tech,2.36,0.64,,,,0,,,,0,2026-12-29,ACC,2026-12-30T01:10:45Z,out Patrick Ngongba II (25 mpg),"out Colby Garland (26 mpg), Courtland Muldrew (12 mpg)",0.64,,
 401927340,VCU,St. Bonaventure,1.99,1.50,"Brandon Jennings (23 mpg, missed 1)",1.82,0.90,1,,,,0,2026-12-29,,,,,,,
 401918099,Virginia Tech,Louisville,0.93,0.34,,,,0,,,,0,2026-12-29,ACC,2026-12-30T01:10:45Z,,out Isaac Ellis (13 mpg); questionable Seth Trimble (27 mpg),0.34,0.20,0.48
+401920582,Creighton,Marquette,0.52,0.99,,,,0,"Nigel James Jr. (26 mpg, missed 1)",-0.83,0.87,1,2026-12-29,,,,,,,
+401920583,UConn,Butler,0.65,-0.21,"Silas Demary Jr. (32 mpg, missed 1)",1.50,-1.77,1,,,,0,2026-12-29,,,,,,,
