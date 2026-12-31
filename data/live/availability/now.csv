@@ -1,303 +1,303 @@
 seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time,team,opponent,number,player,status,exempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,0,Anthony Batson,Out,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,2,Donavin Young,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,3,Tallis Toure,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,4,Aziz Olajuwon,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,5,Julius Price,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,8,Elias Obenyah,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,9,Drew Anderson,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,11,Myles Jones,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,12,Kristers Skrinda,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,13,Ethan Kitch,Out,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,21,Isaiah Rogers,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,24,Christian Bliss,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,33,Evan Stinson,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,34,Austin Maurer,Out,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,42,Nick Townsend,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,52,Aidan Cammann,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,0,Brady Stevens,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,2,Logan Imes,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,3,Braeden Smith,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,4,Bryce Dortch,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,5,Devin Brown,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,6,Brady Koehler,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,7,Yoro Diallo,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,8,Jake Burow,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,10,Jonathan Sanderson,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,11,Braeden Shrewsberry,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,12,Nick Shrewsberry,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,15,Tommy Ahneman,Out,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,22,Luke Devine,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,23,Ethan Roberts,Out,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,44,Gan-Erdene Solango,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,51,Logan Duncomb,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,1,Jovani Ruff,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,2,Jordan Ross,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,3,Semetri Carr,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,6,Jorell Clark,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,8,Dominykas Daubaris,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,10,Nicolas Mitrovic,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,12,Dhiaukuei Manyiel Dut,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,14,Amier Ali,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,15,Luke Butler,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,17,Mantas Kočanas,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,19,Dionycius Bakare,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,21,Jake Wilkins,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,23,Sammie Yeanay,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,25,Nojus Indrusaitis,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,26,BJ Fisher,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,34,Lee Dort,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,55,Michael Cooper,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,77,Gabriel Sularski,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,1,Terrence Brown,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,2,Isaiah Denis,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,3,Matt Able,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,4,Jaydon Young,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,5,Kevin Thomas,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,14,Angelo Brizzi,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,15,Jarin Stevenson,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,17,Neo Avdalas,Out,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,21,Sayon Keita,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,22,Alexandros Samodurov,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,25,Maximo Adams,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,30,Malloy Smith,Out,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,32,Evan Smith,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,35,Cade Bennerman,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,54,Cameron Fens,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,99,John Holbrook,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,1,Caleb Foster,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,2,Cayden Boozer,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,3,Deron Rippey,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,5,Sebastian Wilkins,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,7,Dame Sarr,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,8,Drew Scharnowski,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,12,Bryson Howard,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,13,John Blackwell,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,14,Cameron Williams,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,15,Maxime Meyer,Out,Out
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,21,Patrick Ngongba,Out,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,26,Jacob Theodosiou,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,30,Joaquim Boumtje Boumtje,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,55,Nick Arnold,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,0,Colby Garland,Out,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,1,Kayden Allen,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,2,Kaiden Bailey,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,3,Nasir Whitlock,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,5,Moustapha Diop,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,6,Ilja Kurucs,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,7,Jackson Fields,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,8,Cole Kirouac,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,9,Haiden Harper,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,10,Tylis Jordan,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,11,Victor Valdes,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,12,Kam Craft,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,14,Jackson McVey,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,30,Courtland Muldrew,Out,NonExempt
-2026-12-31T10:27:45Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,35,Cody Cross,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,1,Karter Knox,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,3,Jackson Shelstad,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,5,Seth Trimble,Out,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,6,Boyuan Zhang,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,7,Alvaro Folgueiras,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,11,De'Shayne Montgomery,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,14,Adrian Wooley,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,15,Obinna Ekezie,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,22,Isaac Ellis,Out,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,33,Will Hanke,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,40,Flory Bidunga,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,45,Gabe Dynes,Out,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,53,LJ Wells,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,0,Jaylen Curry,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,1,Ethan Copeland,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,2,Isaiah Elohim,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,3,Ben Hammond,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,4,Ned Hull,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,5,Sin'Cere Jones,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,6,Miles Heide,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,7,Kuol Atak,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,8,Eltayeb Eltayeb,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,10,Tyler Johnson,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,11,James Caldarella,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,13,Amani Hansberry,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,22,Solomon Davis,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,31,Musa Sagnia,Available,NonExempt
-2026-12-31T10:27:45Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,33,Efrem Johnson,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,0,Alijah Arenas,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,1,Rodney Rice,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,2,KJ Lewis,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,3,Adonis Ratliff,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,4,Isaac Bruns,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,5,Jacob Cofie,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,7,Christian Collins,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,8,Jalen Cox,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,12,Eric Reibe,Out,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,13,Darius Ratliff,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,20,Jadis Jones,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,22,Joshua Hughes,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,30,Aaron Hunkin-Claytor,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,33,Onyeka Joe Agu,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,0,C.J. Cox,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,1,Antione West,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,2,Luke Ertel,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,7,Sam King,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,8,Caden Pierce,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,9,Jack Lusk,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,11,Jacob Webber,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,12,Daniel Jacobsen,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,14,Jack Benter,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,17,Omer Mayer,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,18,Enzo Shahrvin,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,21,Rivers Knight,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,24,Gicarri Harris,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,32,Jace Rayl,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,33,Sinan Huan,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,34,Raleigh Burgess,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,0,Tajh Ariza,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,1,Jerry Easter,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,2,Jasper Johnson,Out,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,3,Dwayne Aristode,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,4,Fred Payne,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,5,Tyrone Riley,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,7,Taylor Bol Bowen,Out,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,8,Andrew Meadow,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,9,Pharaoh Compton,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,11,Seven Spurlock,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,12,Malique Ewin,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,13,Sean Stewart,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,15,Rian Gonzales,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,17,Luke Johnson,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,23,Wei Lin,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,0,John Mobley,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,1,Amare Bynum,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,2,Curtis Givens,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,3,Jimmie Williams,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,4,Andrija Jelavic,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,6,Anthony Thompson,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,7,Ivan Njegovan,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,8,Myles Herro,Questionable,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,9,Alex Smith,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,10,Justin Pippen,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,14,LJ Smith,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,17,Josh Ojianwuna,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,23,Lee Aaliya,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,55,Braylen Nash,Available,NonExempt
-2026-12-31T10:27:45Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,88,Vuk Lazarevic,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,0,Jayshayne Woodard,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,1,Cian Medley,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,2,Brycen Blaine,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,3,Daithi Quinn,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,4,Trevor Best,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,5,Ashton McCullough,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,7,Dreylan Creasy-Quirindoongo,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,10,Mason Pandov,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,11,Kaden Cooper,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,12,Jordyn Buchanan,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,13,Kaseem Watson,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,17,Maxim Klitschko,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,24,Matthew Hinton,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,33,Eli DeLaurier,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,0,Jayden Reid,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,1,Josh Holloway,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,2,Corneilous Williams,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,3,Brandin Cummings,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,4,Tylik Weeks,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,5,Julius Thedford,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,6,Parker Pounds,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,7,Jerry Deng,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,10,Luke Almodovar,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,11,Cello Jackson,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,12,William Whorton,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,15,Rihards Vavers,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,17,Nemanja Popovic,Out,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,30,Fred Smith,Out,NonExempt
-2026-12-31T10:27:45Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,77,Maxim Logue,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,0,Mike James,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,1,Zayden High,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,2,Darren Moore,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,3,Sonny Wilson,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,4,Chris Davis,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,5,Joshua Lewis,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,6,Reph Stevenson,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,7,Jayden Johnson,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,8,Josh Omojafo,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,9,Garrett Johnson,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,11,AJ Dancler,Out,Out
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,12,Richard Goods,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,18,Tiefing Diawara,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,20,Jake Feldhaus,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,29,Andrej Shoshkikj,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,33,Donovan Waleskowski,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,0,Kobi Williams,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,1,Brent Moss,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,2,Jaylen Lawal,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,3,Denton Forsythe,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,4,Myles Rigsby,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,5,Mike Williams,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,6,Kaleb Banks,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,7,Cal Conroy,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,8,Leon Sifferlin,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,9,Derelle Desiré,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,10,Jeremiah Johnson,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,13,Chris Loofe,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,15,Macon Emory,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,27,Aleksa Dimitrijevic,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,33,Carter Benton,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,0,Tyler Ringgold,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,1,Josiah Moore,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,3,Krystian Lewis,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,4,Joah Chappelle,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,5,KJ Greene,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,6,Dame Salane,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,7,Tobias Brinkley,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,8,Ryan Meltzer,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,9,Noah Mister,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,10,Jordann Dumont,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,11,Robert Moore,Questionable,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,14,Ryan Blount,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,22,Carson Schwieger,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,32,Luke Cronin,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,33,TJ Nadeau,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,0,Jeremy Elyzee,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,2,Kyeron Lindsay-Martin,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,3,Matt Mbole,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,4,Justyn Fernandez,Out,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,5,Salim London,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,7,Elijah Duval,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,8,Tim Holliday,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,10,Korie Corbett,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,12,Deuce Jones,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,13,Antallah Sandlin-El,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,21,Kaleb Davis,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,24,Aleks Alston,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,55,T.J. Caldwell,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,0,Gavin Griffiths,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,1,Deuce Drake,Questionable,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,2,Dez White,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,3,Cam Scott,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,4,Jordan Marsh,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,7,Cam Wallace,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,8,Mohamed Keita,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,11,Sir Issac Herron,Questionable,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,21,Olin Chamberlain,Out,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,22,Derrian Ford,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,23,Edwin Suarez,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,24,Baboucarr Njie,Questionable,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,32,Christian Beam,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,44,Derrick Morton-Rivera,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,55,Dallis Dillard,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,0,Dallas Hobbs,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,1,Cam Carroll,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,2,Jaxson Thompson,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,3,Zalan Flasar,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,4,Kaiden Myers,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,5,Jacob Dar,Out,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,6,Alexander Leeth,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,7,Bodey Howell,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,8,Eternity Eguagie,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,10,Cole Andrews-Heitz,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,14,Carmelo Adkins,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,21,Evan Cochran,Out,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,23,Tristan Vukotic,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,24,Jimmy Oladokun,Available,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,25,Jarne Elouna Eyenga,Questionable,NonExempt
-2026-12-31T10:27:45Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,30,Rohan Amin,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,0,Anthony Batson,Out,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,2,Donavin Young,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,3,Tallis Toure,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,4,Aziz Olajuwon,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,5,Julius Price,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,8,Elias Obenyah,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,9,Drew Anderson,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,11,Myles Jones,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,12,Kristers Skrinda,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,13,Ethan Kitch,Out,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,21,Isaiah Rogers,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,24,Christian Bliss,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,33,Evan Stinson,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,34,Austin Maurer,Out,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,42,Nick Townsend,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Stanford,Notre Dame,52,Aidan Cammann,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,0,Brady Stevens,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,2,Logan Imes,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,3,Braeden Smith,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,4,Bryce Dortch,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,5,Devin Brown,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,6,Brady Koehler,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,7,Yoro Diallo,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,8,Jake Burow,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,10,Jonathan Sanderson,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,11,Braeden Shrewsberry,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,12,Nick Shrewsberry,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,15,Tommy Ahneman,Out,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,22,Luke Devine,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,23,Ethan Roberts,Out,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,44,Gan-Erdene Solango,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004305,Game Day,2026-12-30,12:00:00,2026-12-30,14:00:00,Notre Dame,Stanford,51,Logan Duncomb,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,1,Jovani Ruff,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,2,Jordan Ross,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,3,Semetri Carr,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,6,Jorell Clark,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,8,Dominykas Daubaris,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,10,Nicolas Mitrovic,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,12,Dhiaukuei Manyiel Dut,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,14,Amier Ali,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,15,Luke Butler,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,17,Mantas Kočanas,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,19,Dionycius Bakare,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,21,Jake Wilkins,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,23,Sammie Yeanay,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,25,Nojus Indrusaitis,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,26,BJ Fisher,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,34,Lee Dort,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,55,Michael Cooper,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,California,North Carolina,77,Gabriel Sularski,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,1,Terrence Brown,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,2,Isaiah Denis,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,3,Matt Able,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,4,Jaydon Young,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,5,Kevin Thomas,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,14,Angelo Brizzi,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,15,Jarin Stevenson,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,17,Neo Avdalas,Out,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,21,Sayon Keita,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,22,Alexandros Samodurov,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,25,Maximo Adams,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,30,Malloy Smith,Out,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,32,Evan Smith,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,35,Cade Bennerman,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,54,Cameron Fens,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004311,Game Day,2026-12-30,14:00:00,2026-12-30,16:00:00,North Carolina,California,99,John Holbrook,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,1,Caleb Foster,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,2,Cayden Boozer,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,3,Deron Rippey,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,5,Sebastian Wilkins,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,7,Dame Sarr,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,8,Drew Scharnowski,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,12,Bryson Howard,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,13,John Blackwell,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,14,Cameron Williams,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,15,Maxime Meyer,Out,Out
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,21,Patrick Ngongba,Out,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,26,Jacob Theodosiou,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,30,Joaquim Boumtje Boumtje,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Duke,Georgia Tech,55,Nick Arnold,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,0,Colby Garland,Out,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,1,Kayden Allen,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,2,Kaiden Bailey,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,3,Nasir Whitlock,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,5,Moustapha Diop,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,6,Ilja Kurucs,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,7,Jackson Fields,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,8,Cole Kirouac,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,9,Haiden Harper,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,10,Tylis Jordan,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,11,Victor Valdes,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,12,Kam Craft,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,14,Jackson McVey,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,30,Courtland Muldrew,Out,NonExempt
+2026-12-31T10:57:44Z,ACC,10004343,Game Day,2026-12-30,17:30:00,2026-12-30,19:30:00,Georgia Tech,Duke,35,Cody Cross,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,1,Karter Knox,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,3,Jackson Shelstad,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,5,Seth Trimble,Out,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,6,Boyuan Zhang,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,7,Alvaro Folgueiras,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,11,De'Shayne Montgomery,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,14,Adrian Wooley,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,15,Obinna Ekezie,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,22,Isaac Ellis,Out,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,33,Will Hanke,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,40,Flory Bidunga,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,45,Gabe Dynes,Out,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,53,LJ Wells,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,0,Jaylen Curry,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,1,Ethan Copeland,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,2,Isaiah Elohim,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,3,Ben Hammond,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,4,Ned Hull,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,5,Sin'Cere Jones,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,6,Miles Heide,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,7,Kuol Atak,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,8,Eltayeb Eltayeb,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,10,Tyler Johnson,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,11,James Caldarella,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,13,Amani Hansberry,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,22,Solomon Davis,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,31,Musa Sagnia,Available,NonExempt
+2026-12-31T10:57:44Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Virginia Tech,Louisville,33,Efrem Johnson,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,0,Alijah Arenas,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,1,Rodney Rice,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,2,KJ Lewis,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,3,Adonis Ratliff,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,4,Isaac Bruns,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,5,Jacob Cofie,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,7,Christian Collins,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,8,Jalen Cox,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,12,Eric Reibe,Out,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,13,Darius Ratliff,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,20,Jadis Jones,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,22,Joshua Hughes,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,30,Aaron Hunkin-Claytor,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,USC,Purdue,33,Onyeka Joe Agu,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,0,C.J. Cox,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,1,Antione West,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,2,Luke Ertel,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,7,Sam King,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,8,Caden Pierce,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,9,Jack Lusk,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,11,Jacob Webber,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,12,Daniel Jacobsen,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,14,Jack Benter,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,17,Omer Mayer,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,18,Enzo Shahrvin,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,21,Rivers Knight,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,24,Gicarri Harris,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,32,Jace Rayl,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,33,Sinan Huan,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004316,Game Day,2026-12-30,14:00:00,2026-12-30,17:00:00,Purdue,USC,34,Raleigh Burgess,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,0,Tajh Ariza,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,1,Jerry Easter,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,2,Jasper Johnson,Out,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,3,Dwayne Aristode,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,4,Fred Payne,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,5,Tyrone Riley,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,7,Taylor Bol Bowen,Out,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,8,Andrew Meadow,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,9,Pharaoh Compton,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,11,Seven Spurlock,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,12,Malique Ewin,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,13,Sean Stewart,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,15,Rian Gonzales,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,17,Luke Johnson,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Oregon,Ohio State,23,Wei Lin,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,0,John Mobley,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,1,Amare Bynum,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,2,Curtis Givens,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,3,Jimmie Williams,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,4,Andrija Jelavic,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,6,Anthony Thompson,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,7,Ivan Njegovan,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,8,Myles Herro,Questionable,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,9,Alex Smith,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,10,Justin Pippen,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,14,LJ Smith,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,17,Josh Ojianwuna,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,23,Lee Aaliya,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,55,Braylen Nash,Available,NonExempt
+2026-12-31T10:57:44Z,B10,10004617,Game Day,2026-12-30,12:00:00,2026-12-30,15:00:00,Ohio State,Oregon,88,Vuk Lazarevic,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,0,Jayshayne Woodard,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,1,Cian Medley,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,2,Brycen Blaine,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,3,Daithi Quinn,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,4,Trevor Best,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,5,Ashton McCullough,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,7,Dreylan Creasy-Quirindoongo,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,10,Mason Pandov,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,11,Kaden Cooper,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,12,Jordyn Buchanan,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,13,Kaseem Watson,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,17,Maxim Klitschko,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,24,Matthew Hinton,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,East Carolina,Memphis,33,Eli DeLaurier,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,0,Jayden Reid,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,1,Josh Holloway,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,2,Corneilous Williams,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,3,Brandin Cummings,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,4,Tylik Weeks,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,5,Julius Thedford,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,6,Parker Pounds,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,7,Jerry Deng,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,10,Luke Almodovar,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,11,Cello Jackson,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,12,William Whorton,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,15,Rihards Vavers,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,17,Nemanja Popovic,Out,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,30,Fred Smith,Out,NonExempt
+2026-12-31T10:57:44Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,77,Maxim Logue,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,0,Mike James,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,1,Zayden High,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,2,Darren Moore,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,3,Sonny Wilson,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,4,Chris Davis,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,5,Joshua Lewis,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,6,Reph Stevenson,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,7,Jayden Johnson,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,8,Josh Omojafo,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,9,Garrett Johnson,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,11,AJ Dancler,Out,Out
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,12,Richard Goods,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,18,Tiefing Diawara,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,20,Jake Feldhaus,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,29,Andrej Shoshkikj,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,South Florida,Tulsa,33,Donovan Waleskowski,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,0,Kobi Williams,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,1,Brent Moss,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,2,Jaylen Lawal,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,3,Denton Forsythe,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,4,Myles Rigsby,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,5,Mike Williams,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,6,Kaleb Banks,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,7,Cal Conroy,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,8,Leon Sifferlin,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,9,Derelle Desiré,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,10,Jeremiah Johnson,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,13,Chris Loofe,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,15,Macon Emory,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,27,Aleksa Dimitrijevic,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004350,Game Day,2026-12-30,16:10:00,2026-12-30,19:00:00,Tulsa,South Florida,33,Carter Benton,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,0,Tyler Ringgold,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,1,Josiah Moore,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,3,Krystian Lewis,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,4,Joah Chappelle,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,5,KJ Greene,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,6,Dame Salane,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,7,Tobias Brinkley,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,8,Ryan Meltzer,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,9,Noah Mister,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,10,Jordann Dumont,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,11,Robert Moore,Questionable,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,14,Ryan Blount,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,22,Carson Schwieger,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,32,Luke Cronin,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,Tulane,UAB,33,TJ Nadeau,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,0,Jeremy Elyzee,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,2,Kyeron Lindsay-Martin,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,3,Matt Mbole,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,4,Justyn Fernandez,Out,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,5,Salim London,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,7,Elijah Duval,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,8,Tim Holliday,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,10,Korie Corbett,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,12,Deuce Jones,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,13,Antallah Sandlin-El,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,21,Kaleb Davis,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,24,Aleks Alston,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004619,Game Day,2026-12-30,15:40:00,2026-12-30,18:30:00,UAB,Tulane,55,T.J. Caldwell,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,0,Gavin Griffiths,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,1,Deuce Drake,Questionable,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,2,Dez White,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,3,Cam Scott,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,4,Jordan Marsh,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,7,Cam Wallace,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,8,Mohamed Keita,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,11,Sir Issac Herron,Questionable,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,21,Olin Chamberlain,Out,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,22,Derrian Ford,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,23,Edwin Suarez,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,24,Baboucarr Njie,Questionable,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,32,Christian Beam,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,44,Derrick Morton-Rivera,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Temple,Rice,55,Dallis Dillard,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,0,Dallas Hobbs,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,1,Cam Carroll,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,2,Jaxson Thompson,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,3,Zalan Flasar,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,4,Kaiden Myers,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,5,Jacob Dar,Out,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,6,Alexander Leeth,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,7,Bodey Howell,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,8,Eternity Eguagie,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,10,Cole Andrews-Heitz,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,14,Carmelo Adkins,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,21,Evan Cochran,Out,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,23,Tristan Vukotic,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,24,Jimmy Oladokun,Available,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,25,Jarne Elouna Eyenga,Questionable,NonExempt
+2026-12-31T10:57:44Z,American,10004620,Game Day,2026-12-30,10:10:00,2026-12-30,13:00:00,Rice,Temple,30,Rohan Amin,Available,NonExempt
