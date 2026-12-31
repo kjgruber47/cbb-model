@@ -13516,3 +13516,7 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-31T21:03:25Z,401917390,2026-12-31,Cal State Bakersfield,Utah Valley,False,6.38,151.62,6.50,151.50,5.50,154.50,DraftKings,2026-12-31T21:02:04Z
 2026-12-31T21:03:25Z,401913430,2026-12-31,Northern Arizona,Weber State,False,-2.56,155.33,-4.50,154.50,-2.50,155.50,DraftKings,2026-12-31T21:02:04Z
 2026-12-31T21:03:25Z,401913426,2026-12-31,Southern Utah,Eastern Washington,False,8.60,151.13,5.50,149.50,6.50,152.50,DraftKings,2026-12-31T21:02:04Z
+2026-12-31T21:06:33Z,401917391,2026-12-31,Cal State Northridge,Sacramento State,False,0.11,163.95,-1.50,168.50,-1.50,166.50,Draft Kings,2026-12-31T21:04:56Z
+2026-12-31T21:06:33Z,401917390,2026-12-31,Cal State Bakersfield,Utah Valley,False,6.38,151.62,6.50,150.50,5.50,154.50,Draft Kings,2026-12-31T21:04:56Z
+2026-12-31T21:06:33Z,401905604,2026-12-31,Middle Tennessee,Jacksonville State,False,0.30,141.66,1.50,139.50,-1.50,139.50,Draft Kings,2026-12-31T21:04:56Z
+2026-12-31T21:06:33Z,401917388,2026-12-31,UC Irvine,Long Beach State,False,-8.51,148.46,-9.50,144.50,-9.50,144.50,Draft Kings,2026-12-31T21:04:56Z
