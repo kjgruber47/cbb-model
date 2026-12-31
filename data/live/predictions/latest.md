@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-31 | Thu 5:00 PM | Marquette | Creighton | -0.9 | +1.5 | -1.5 | -2.4 |  |
 | 12-31 | Thu 2:00 PM | North Carolina A&T | Elon | +8.7 | +6.5 | +7.5 | +2.2 |  |
 | 12-31 | Thu 3:00 PM | Louisiana Tech | Coastal Carolina | +0.7 | -1.5 | -1.5 | +2.2 |  |
-| 12-31 | Thu 6:00 PM | Western Kentucky | Kennesaw State | -0.5 | -2.5 | -1.5 | +2.0 |  |
+| 12-31 | Thu 6:00 PM | Northern Colorado | Montana | +3.5 | +5.5 | +5.5 | -2.0 |  |
 
 ## Top 25 by rating
 
