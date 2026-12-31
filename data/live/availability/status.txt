@@ -1,4 +1,4 @@
-last_run_utc: 2026-12-31T00:54:08Z
+last_run_utc: 2026-12-31T01:24:07Z
 no robots.txt (404, text/html; charset=utf-8)
 SEC: ok, 0 reports (), 0 players not fully available
 ACC: ok, 4 reports (Game Day 4), games 2026-12-30..2026-12-30, 14 players not fully available
