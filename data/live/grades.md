@@ -121,8 +121,6 @@ Luck = points a game from threes and free throws above the shooters' usual rates
 
 | Tip (ET) | Unlucky team | DraftKings | Best NY line | Luck gap | Why |
 | --- | --- | --- | --- | --- | --- |
-| 2:00 PM | Campbell (away) vs UNC Wilmington | +8.5 | Fanatics +8.5 (-115) | 7.4 | opponent is missing more (2.9 pts) |
-| 2:00 PM | North Carolina A&T (away) vs Elon | +6.5 | Bally Bet +6.5 (-106) | 5.3 | opponent is missing more (0.7 pts) |
 | 5:00 PM | Jacksonville State (home) vs Middle Tennessee | -1.5 | BetRivers -1.5 (-103) | 4.0 | opponent is missing more (1.4 pts) |
 
 
