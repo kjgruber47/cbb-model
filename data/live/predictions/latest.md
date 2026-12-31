@@ -21,8 +21,8 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-31 | Thu 6:00 PM | Western Kentucky | Kennesaw State | -0.5 | -2.5 | -1.5 | +2.0 |  |
 | 12-31 | Thu 6:00 PM | Northern Colorado | Montana | +3.5 | +5.5 | +5.5 | -2.0 |  |
 | 12-31 | Thu 4:00 PM | South Alabama | Marshall | +10.5 | +8.5 | +8.5 | +2.0 |  |
-| 12-31 | Thu 6:00 PM | UC Irvine | Long Beach State | -8.5 | -10.5 | -9.5 | +2.0 |  |
 | 12-31 | Thu 4:30 PM | Southeast Missouri State | Eastern Illinois | -2.5 | -4.5 | -4.5 | +2.0 |  |
+| 12-31 | Thu 4:00 PM | Northern Arizona | Weber State | -2.6 | -4.5 | -2.5 | +1.9 |  |
 
 ## Top 25 by rating
 
