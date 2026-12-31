@@ -5208,3 +5208,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-31T12:00:53Z,401911438,2027-01-02,Nevada,Wyoming,False,0.06,146.12,,,,,,
 2026-12-31T12:00:53Z,401902307,2027-01-02,Auburn,Texas A&M,False,1.92,164.98,,,,,,
 2026-12-31T12:00:53Z,401917396,2027-01-02,UC San Diego,Long Beach State,False,0.93,151.42,,,,,,
+2026-12-31T12:30:51Z,401905212,2026-12-31,Monmouth,Stony Brook,False,7.27,135.74,7.50,137.50,7.50,136.50,DraftKings,2026-12-31T12:29:13Z
