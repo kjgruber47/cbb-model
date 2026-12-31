@@ -80,3 +80,5 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2026-12-30T23:21:33Z,ACC,10004348,Game Day,2026-12-30,18:00:00,2026-12-30,20:00:00,Louisville,Virginia Tech,45,Gabe Dynes,Out,NonExempt
 2026-12-30T23:51:32Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,17,Nemanja Popovic,Out,NonExempt
 2026-12-30T23:51:32Z,American,10004349,Game Day,2026-12-30,17:40:00,2026-12-30,20:30:00,Memphis,East Carolina,30,Fred Smith,Out,NonExempt
+2026-12-31T20:33:27Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,4,Liam Dayco-Green,Out,NonExempt
+2026-12-31T20:33:27Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,30,Lachlan Smith,Out,NonExempt
