@@ -10,14 +10,14 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-31 | Thu 8:00 PM | Cornell | Gonzaga | +28.4 | +32.5 | +33.5 | -4.1 |  |
 | 12-31 | Thu 8:00 PM | North Texas | Wichita State | +13.2 | +9.5 | +9.5 | +3.7 |  |
+| 12-31 | Thu 5:00 PM | Marquette | Creighton | -0.9 | +2.5 | -1.5 | -3.4 |  |
 | 12-31 | Thu 3:00 PM | West Georgia | Lipscomb | +8.9 | +5.5 | +6.5 | +3.4 |  |
-| 12-31 | Thu 2:00 PM | Arkansas State | James Madison | +5.9 | +2.5 | +2.5 | +3.4 |  |
 | 12-31 | Thu 5:00 PM | Southern Utah | Eastern Washington | +8.6 | +5.5 | +6.5 | +3.1 |  |
 | 12-31 | Thu 5:00 PM | Cal Poly | UC Riverside | -1.1 | +1.5 | +1.5 | -2.6 |  |
-| 12-31 | Thu 5:00 PM | Marquette | Creighton | -0.9 | +1.5 | -1.5 | -2.4 |  |
+| 12-31 | Thu 2:00 PM | Arkansas State | James Madison | +5.9 | +3.5 | +2.5 | +2.4 |  |
 | 12-31 | Thu 2:00 PM | North Carolina A&T | Elon | +8.7 | +6.5 | +7.5 | +2.2 |  |
-| 12-31 | Thu 5:00 PM | UC San Diego | Cal State Fullerton | +7.7 | +5.5 | +5.5 | +2.2 |  |
 | 12-31 | Thu 3:00 PM | Louisiana Tech | Coastal Carolina | +0.7 | -1.5 | -1.5 | +2.2 |  |
+| 12-31 | Thu 6:00 PM | Western Kentucky | Kennesaw State | -0.5 | -2.5 | -1.5 | +2.0 |  |
 | 12-31 | Thu 6:00 PM | Northern Colorado | Montana | +3.5 | +5.5 | +5.5 | -2.0 |  |
 | 12-31 | Thu 4:00 PM | South Alabama | Marshall | +10.5 | +8.5 | +8.5 | +2.0 |  |
 | 12-31 | Thu 6:00 PM | UC Irvine | Long Beach State | -8.5 | -10.5 | -9.5 | +2.0 |  |

@@ -1,0 +1,4 @@
+run_utc,game_id,date,start_utc,team_id,team,opp,neutral,side,spread,gap,sign_model,sign_out,sign_threes,signs,v2_edge,absences,threes,min_games,ny_school,ny_book,ny_spread,ny_price
+2026-12-31T14:00:49Z,401905215,2026-12-31,2026-12-31T19:00Z,2097,Campbell,UNC Wilmington,False,-1.0,8.5,7.448,False,True,False,1,1.78,2.872,2.239,11,False,Fanatics,8.5,-115.0
+2026-12-31T14:00:49Z,401905214,2026-12-31,2026-12-31T19:00Z,2448,North Carolina A&T,Elon,False,-1.0,6.5,5.289,False,True,False,1,-0.22,0.735,1.574,10,False,Bally Bet,6.5,-106.0
+2026-12-31T14:00:49Z,401905604,2026-12-31,2026-12-31T22:00Z,55,Jacksonville State,Middle Tennessee,False,1.0,-1.5,4.03,False,True,False,1,-0.23,1.447,3.324,11,False,BetRivers,-1.5,-103.0
