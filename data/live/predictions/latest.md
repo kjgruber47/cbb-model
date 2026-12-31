@@ -18,11 +18,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-01 | Fri 7:00 PM | Fairfield | Rider | -6.7 | -9.5 | -9.5 | +2.8 |  |
 | 12-31 | Thu 2:00 PM | North Alabama | Bellarmine | +7.2 | +4.5 | +5.5 | +2.7 |  |
 | 12-31 | Thu 5:00 PM | Cal Poly | UC Riverside | -1.1 | +1.5 | +1.5 | -2.6 |  |
+| 12-31 | Thu 4:00 PM | Cal State Northridge | Sacramento State | +0.1 | -2.5 | -1.5 | +2.6 |  |
 | 12-31 | Thu 2:00 PM | Drexel | William & Mary | +8.0 | +10.5 | +9.5 | -2.5 |  |
 | 12-31 | Thu 5:00 PM | Marquette | Creighton | -0.9 | +1.5 | -1.5 | -2.4 |  |
 | 12-31 | Thu 2:00 PM | North Carolina A&T | Elon | +8.7 | +6.5 | +7.5 | +2.2 |  |
 | 12-31 | Thu 3:00 PM | Louisiana Tech | Coastal Carolina | +0.7 | -1.5 | -1.5 | +2.2 |  |
-| 12-31 | Thu 6:00 PM | Western Kentucky | Kennesaw State | -0.5 | -2.5 | -1.5 | +2.0 |  |
 
 ## Top 25 by rating
 
