@@ -117,12 +117,6 @@ Luck = points a game from threes and free throws above the shooters' usual rates
 | Lucky team's own threes very hot | 2 | 1-1 (50.0%) | 1-1 (50.0%) | -4.1% | -0.50 |
 | No sign (for comparison) | 9 | 5-4 (55.6%) | 5-4 (55.6%) | +5.8% | +0.00 |
 
-**Being tracked today** (not plays)
-
-| Tip (ET) | Unlucky team | DraftKings | Best NY line | Luck gap | Why |
-| --- | --- | --- | --- | --- | --- |
-| 7:00 PM | Northern Kentucky (home) vs IU Indianapolis | -2.5 | Bally Bet -1.5 (-125) | 5.2 | opponent is missing more (0.7 pts) |
-
 
 ### 30-day tempo totals (games from 2026-12-19; logged only, never alerted)
 
