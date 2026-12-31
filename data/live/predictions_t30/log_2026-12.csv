@@ -5008,3 +5008,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-31T07:28:01Z,401920885,2026-12-31,Jacksonville,UT Arlington,False,5.38,149.05,3.50,151.50,5.50,153.50,Draft Kings,2026-12-31T07:26:08Z
 2026-12-31T07:28:01Z,401905603,2026-12-31,Florida International,New Mexico State,False,3.54,152.79,2.50,153.50,3.50,154.50,Draft Kings,2026-12-31T07:26:08Z
 2026-12-31T07:28:01Z,401917387,2026-12-31,UC San Diego,Cal State Fullerton,False,7.69,166.05,5.50,163.50,5.50,165.50,Draft Kings,2026-12-31T07:26:08Z
+2026-12-31T07:58:01Z,401911957,2026-12-31,Troy,App State,False,8.06,133.65,8.50,136.50,9.50,137.50,Draft Kings,2026-12-31T07:56:09Z
+2026-12-31T07:58:01Z,401905603,2026-12-31,Florida International,New Mexico State,False,3.54,152.79,2.50,152.50,3.50,154.50,Draft Kings,2026-12-31T07:56:09Z
