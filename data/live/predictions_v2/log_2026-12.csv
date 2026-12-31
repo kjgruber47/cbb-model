@@ -5462,3 +5462,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-31T08:57:59Z,401913426,2026-12-31,Southern Utah,Eastern Washington,False,9.71,151.75,5.50,150.50,6.50,152.50,Draft Kings,2026-12-31T08:56:08Z
 2026-12-31T09:58:08Z,401905212,2026-12-31,Monmouth,Stony Brook,False,7.73,135.05,7.50,137.50,7.50,136.50,Draft Kings,2026-12-31T09:56:09Z
 2026-12-31T09:58:08Z,401905606,2026-12-31,Missouri State,Sam Houston,False,13.86,142.56,15.50,143.50,14.50,143.50,Draft Kings,2026-12-31T09:56:09Z
+2026-12-31T10:27:59Z,401905605,2026-12-31,Western Kentucky,Kennesaw State,False,-0.78,159.84,-1.50,158.50,-1.50,162.50,Draft Kings,2026-12-31T10:26:09Z
