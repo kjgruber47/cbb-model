@@ -1,5 +1,5 @@
 game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_missed,theirs_out,edge_theirs_in,edge_theirs_out,theirs_missed,box_through,report,report_utc,ours_rep,theirs_rep,edge_rep,edge_rep_lo,edge_rep_hi
-401911960,Southern Miss,Georgia State,0.04,0.10,"Isaac Taveras (26 mpg, missed 3)",1.52,-0.42,3,"Jaden Jackson (35 mpg, missed 3), Eric Parnell (20 mpg, missed 6)",-0.08,0.72,6,2026-12-30,,,,,,,
+401911960,Georgia State,Southern Miss,0.96,0.90,"Jaden Jackson (35 mpg, missed 3), Eric Parnell (20 mpg, missed 6)",1.08,0.28,6,"Isaac Taveras (26 mpg, missed 3)",-0.52,1.42,3,2026-12-30,,,,,,,
 401911957,Troy,App State,0.30,-1.64,"Donovan Oday (31 mpg, missed 3)",-0.14,-2.50,3,,,,0,2026-12-30,,,,,,,
 401911961,James Madison,Arkansas State,3.38,4.43,"Adrian Myers (25 mpg, missed 1)",4.79,3.60,1,"Layne Taylor (30 mpg, missed 1), Tameron Ferguson (29 mpg, missed 1), Jordan Pyke (22 mpg, missed 1), Aaron McGee (22 mpg, missed 1)",3.01,9.28,1,2026-12-30,,,,,,,
 401905215,UNC Wilmington,Campbell,0.76,-2.11,"Tahlan Pettway (31 mpg, missed 1), Patrick Wessler (29 mpg, missed 1)",-1.04,-4.53,1,,,,0,2026-12-30,,,,,,,
