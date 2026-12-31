@@ -83,6 +83,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401921730,24,5210397,Julius Price,0.225,33.818,False,True
 401911477,24,5210397,Julius Price,0.225,33.667,False,True
 401920854,24,5210397,Julius Price,0.222,33.308,False,True
+401918097,24,5107174,Nick Townsend,0.189,33.000,False,True
 401918055,25,5101664,Nojus Indrusaitis,0.208,29.750,False,True
 401918056,25,5101664,Nojus Indrusaitis,0.226,30.000,False,True
 401918057,25,5101664,Nojus Indrusaitis,0.233,30.000,False,True
@@ -93,6 +94,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401918061,25,5101664,Nojus Indrusaitis,0.201,30.100,False,True
 401918062,25,5101664,Nojus Indrusaitis,0.208,30.273,False,True
 401918063,25,5101664,Nojus Indrusaitis,0.208,30.083,False,True
+401918096,25,5101664,Nojus Indrusaitis,0.207,30.385,False,True
 401917535,27,5458691,Tyus Parrish-Tillman,0.213,30.000,False,True
 401925917,27,5458691,Tyus Parrish-Tillman,0.199,30.600,False,True
 401926778,27,5458691,Tyus Parrish-Tillman,0.189,31.167,False,True
@@ -111,6 +113,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401921136,30,4684634,Rodney Rice,0.206,33.200,True,True
 401920883,30,4684634,Rodney Rice,0.212,33.636,False,False
 401926775,30,4684634,Rodney Rice,0.212,33.636,True,False
+401921892,30,4684634,Rodney Rice,0.212,33.636,True,True
 401921714,36,5037880,Carey Booth,0.186,29.571,False,True
 401929177,36,5037880,Carey Booth,0.183,29.625,False,True
 401909762,38,4712832,Barrington Hargress,0.264,33.000,False,True
@@ -149,6 +152,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401911214,44,5314444,Madden Collins,0.291,30.818,False,True
 401912218,44,5314444,Madden Collins,0.292,31.000,False,True
 401912219,44,5314444,Madden Collins,0.276,30.538,False,True
+401924926,44,5314444,Madden Collins,0.273,30.500,False,True
 401909516,46,4684270,Jaland Lowe,0.228,36.000,False,True
 401909517,46,4684270,Jaland Lowe,0.199,34.800,False,True
 401906869,46,4684270,Jaland Lowe,0.195,35.500,False,True
@@ -159,6 +163,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401909521,46,4684270,Jaland Lowe,0.213,35.364,False,True
 401920571,46,4684270,Jaland Lowe,0.202,35.083,False,True
 401920578,46,4684270,Jaland Lowe,0.204,35.308,False,True
+401920579,46,4684270,Jaland Lowe,0.208,35.500,False,True
 401925774,47,5176075,Cam Gillus,0.193,35.250,False,True
 401925782,47,5192142,Cedric Taylor III,0.244,33.400,False,True
 401932055,47,5192142,Cedric Taylor III,0.255,34.000,False,False
@@ -189,6 +194,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401925869,50,5325879,Antonio Baker Jr.,0.207,34.250,True,False
 401911258,50,5325879,Antonio Baker Jr.,0.207,34.250,True,False
 401906777,50,5325879,Antonio Baker Jr.,0.207,34.250,True,False
+401929422,50,5325879,Antonio Baker Jr.,0.207,34.250,True,False
 401909697,52,5144392,Sebastian Rancik,0.231,29.750,False,True
 401909698,52,5144392,Sebastian Rancik,0.227,30.400,False,True
 401909699,52,5144392,Sebastian Rancik,0.235,29.833,False,True
@@ -212,6 +218,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401919038,55,4683768,Chris Lockett Jr.,0.186,33.231,False,True
 401922244,56,5108091,Magnus Entenmann,0.201,29.000,False,True
 401917946,56,5108091,Magnus Entenmann,0.192,28.714,False,True
+401922245,56,5108091,Magnus Entenmann,0.200,29.200,False,True
 401906773,57,5080489,Thomas Haugh,0.210,30.500,False,True
 401920514,57,5080489,Thomas Haugh,0.200,31.600,False,True
 401920517,57,5080489,Thomas Haugh,0.206,32.833,False,True
@@ -231,6 +238,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401906766,58,4845365,Sonny Wilson,0.191,35.091,False,True
 401918999,58,4845365,Sonny Wilson,0.191,35.333,False,True
 401919000,58,4845365,Sonny Wilson,0.192,35.462,False,True
+401927751,58,4845365,Sonny Wilson,0.188,35.571,False,True
 401920308,59,5144115,Tylis Jordan,0.194,31.000,False,True
 401906784,59,5144115,Tylis Jordan,0.201,32.400,False,True
 401920309,59,5144115,Tylis Jordan,0.206,32.667,False,True
@@ -314,6 +322,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401919812,87,4912455,Braeden Shrewsberry,0.186,32.100,False,True
 401916321,87,4912455,Braeden Shrewsberry,0.186,31.455,False,True
 401919791,87,4912455,Braeden Shrewsberry,0.201,31.833,False,True
+401918097,87,4912455,Braeden Shrewsberry,0.203,31.462,False,True
 401906868,88,5177219,Kaden Brown,0.181,29.667,False,True
 401921107,91,5239763,Tyler Doyle,0.192,30.167,False,True
 401921030,91,5239763,Tyler Doyle,0.194,30.571,False,True
@@ -346,6 +355,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401925928,94,5313493,Noah Pagotto,0.220,28.636,False,True
 401926110,94,5313493,Noah Pagotto,0.223,29.333,False,True
 401920360,94,5313493,Noah Pagotto,0.220,29.385,False,True
+401919217,94,5313493,Noah Pagotto,0.222,29.714,False,True
 401919033,96,4848637,Milan Momcilovic,0.186,33.500,False,True
 401920430,96,4848637,Milan Momcilovic,0.183,34.286,False,True
 401921805,96,4848637,Milan Momcilovic,0.203,34.750,False,True
@@ -386,6 +396,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920198,104,5176037,Kyrone Alexander,0.264,35.400,False,True
 401923309,104,5176037,Kyrone Alexander,0.252,35.182,False,True
 401923404,104,5176037,Kyrone Alexander,0.254,34.667,False,True
+401921271,104,5176037,Kyrone Alexander,0.243,34.077,False,True
 401911309,107,5461193,Tristen Wilson,0.230,28.000,False,True
 401920237,107,5461193,Tristen Wilson,0.189,29.167,False,True
 401912210,108,5175954,Thomas Batties II,0.232,33.000,False,True
@@ -416,6 +427,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401911051,113,5093250,Jordan Clayton,0.208,33.556,False,True
 401911059,113,5093250,Jordan Clayton,0.213,33.600,False,True
 401911060,113,5093250,Jordan Clayton,0.209,33.273,False,True
+401911067,113,5093250,Jordan Clayton,0.208,32.000,False,True
 401920922,116,5101649,Redd Thompson Jr.,0.206,31.250,False,True
 401920923,116,5242638,Abdou Khadre Kebe,0.220,31.400,False,True
 401920924,116,5101649,Redd Thompson Jr.,0.262,31.667,False,True
@@ -458,6 +470,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401921887,130,5041954,Trey McKenney,0.184,30.900,False,True
 401921889,130,5041954,Trey McKenney,0.202,31.636,False,True
 401925735,130,5041954,Trey McKenney,0.204,31.667,False,True
+401925736,130,5041954,Trey McKenney,0.192,31.769,False,True
 401916307,135,5144165,Isaac Asuma,0.210,33.500,False,True
 401921418,135,5144165,Isaac Asuma,0.210,32.200,False,True
 401921420,135,5144165,Isaac Asuma,0.204,32.167,False,True
@@ -478,6 +491,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401921014,140,5176209,Jaylen Smith,0.193,29.692,False,True
 401921015,140,5176209,Jaylen Smith,0.195,30.071,False,True
 401921016,140,5176209,Jaylen Smith,0.198,30.667,False,True
+401921017,140,5176209,Jaylen Smith,0.187,30.688,False,True
 401921816,142,5142715,Jason Crowe Jr.,0.228,31.500,False,True
 401919784,142,5142715,Jason Crowe Jr.,0.208,30.800,False,True
 401921817,142,5142715,Jason Crowe Jr.,0.206,30.167,False,True
@@ -503,6 +517,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401918982,151,5107223,Brycen Blaine,0.188,30.600,False,True
 401918983,151,5107223,Brycen Blaine,0.183,31.364,False,True
 401918984,151,5107223,Brycen Blaine,0.185,30.833,False,True
+401927749,151,5107223,Brycen Blaine,0.191,31.308,False,True
 401921691,152,4873151,Paul McNeil Jr.,0.206,30.400,False,True
 401918960,152,4873151,Paul McNeil Jr.,0.189,31.833,False,True
 401918961,152,4873151,Paul McNeil Jr.,0.197,31.857,False,True
@@ -519,6 +534,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401912713,153,5177233,Terrence Brown,0.234,28.500,False,True
 401912714,153,5177233,Terrence Brown,0.237,28.909,False,True
 401913103,153,5177233,Terrence Brown,0.241,29.333,False,True
+401918096,153,5177233,Terrence Brown,0.238,29.231,False,True
 401909729,154,5314298,Kevair Kennedy,0.236,33.000,False,True
 401909730,154,5314298,Kevair Kennedy,0.246,33.400,False,True
 401929287,154,5314298,Kevair Kennedy,0.216,32.500,False,True
@@ -549,6 +565,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401921690,158,4858604,Pryce Sandfort,0.218,31.800,False,True
 401920927,158,4858604,Pryce Sandfort,0.220,32.636,False,True
 401919766,158,4858604,Pryce Sandfort,0.218,32.083,False,True
+401926066,158,4858604,Pryce Sandfort,0.210,31.615,False,True
 401919848,160,5313119,Tyler Bike,0.188,33.000,False,True
 401920889,160,5105901,Ryan Zan,0.187,28.143,False,True
 401920359,160,5105901,Ryan Zan,0.194,28.333,False,True
@@ -614,6 +631,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401916322,194,5060708,John Mobley Jr.,0.243,32.818,False,True
 401909793,194,5060708,John Mobley Jr.,0.237,32.667,False,True
 401916323,194,5060708,John Mobley Jr.,0.249,33.077,False,True
+401921891,194,5060708,John Mobley Jr.,0.240,32.643,False,True
 401928791,195,5107317,Jackson Paveletzke,0.219,33.750,False,True
 401928845,195,5107317,Jackson Paveletzke,0.227,32.400,False,True
 401911038,195,5107317,Jackson Paveletzke,0.208,32.667,False,True
@@ -653,6 +671,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920242,218,4869784,Cam Scott,0.192,28.909,False,True
 401925861,218,4869784,Cam Scott,0.190,28.583,False,True
 401924740,218,4869784,Cam Scott,0.192,29.154,False,True
+401927750,218,4869784,Cam Scott,0.189,29.286,False,True
 401921182,219,4684843,TJ Power,0.236,35.750,False,True
 401921183,219,4684843,TJ Power,0.207,34.000,False,True
 401921184,219,5108877,Michael Zanoni,0.237,34.333,False,True
@@ -689,6 +708,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401919011,227,5239711,Jonah Hinton,0.188,30.900,False,True
 401920068,227,5239711,Jonah Hinton,0.198,31.273,False,False
 401911062,227,5239711,Jonah Hinton,0.198,31.273,True,False
+401927337,227,5239711,Jonah Hinton,0.198,31.273,True,True
 401918075,228,5179085,Ace Buckner,0.234,32.750,False,True
 401918076,228,5179085,Ace Buckner,0.200,31.600,False,True
 401921711,228,5179085,Ace Buckner,0.204,31.833,False,True
@@ -717,6 +737,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401911402,235,4895746,Jayden Reid,0.254,33.000,False,True
 401906873,235,4895746,Jayden Reid,0.260,33.909,False,True
 401918990,235,4895746,Jayden Reid,0.252,33.833,False,True
+401927749,235,4895746,Jayden Reid,0.246,33.231,False,True
 401920979,236,5462746,Kobe McDowell-White,0.183,32.778,False,True
 401921826,238,5187600,Tyler Tanner,0.188,29.750,False,True
 401921757,238,5187600,Tyler Tanner,0.195,29.800,False,True
@@ -737,6 +758,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401921101,242,5111629,Jacob Dar,0.182,30.000,True,False
 401921102,242,5111629,Jacob Dar,0.182,30.000,True,False
 401921103,242,5111629,Jacob Dar,0.182,30.000,True,False
+401927750,242,5111629,Jacob Dar,0.182,30.000,True,False
 401920811,245,5106275,PJ Haggerty,0.216,28.375,False,True
 401920812,245,5106275,PJ Haggerty,0.217,28.778,False,False
 401909701,245,5106275,PJ Haggerty,0.217,28.778,True,True
@@ -791,6 +813,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401911245,257,5060688,Jamie Kaiser Jr.,0.183,30.636,False,True
 401911246,257,5060688,Jamie Kaiser Jr.,0.185,30.583,False,True
 401911247,257,5060688,Jamie Kaiser Jr.,0.188,30.538,False,True
+401927338,257,5060688,Jamie Kaiser Jr.,0.187,30.429,False,True
 401920426,258,5176232,Sam Lewis,0.192,28.800,False,True
 401920427,258,5176232,Sam Lewis,0.186,28.333,False,True
 401920429,258,5176232,Sam Lewis,0.185,28.000,False,True
@@ -807,6 +830,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920386,259,4873105,Ben Hammond,0.234,30.636,False,True
 401920407,259,4873105,Ben Hammond,0.228,30.333,False,True
 401920408,259,4873105,Ben Hammond,0.217,29.846,False,True
+401918099,259,4873105,Ben Hammond,0.215,29.857,False,True
 401911310,261,5457872,Will Davies,0.209,29.800,False,True
 401920695,261,5457872,Will Davies,0.212,30.667,False,True
 401924810,261,5457872,Will Davies,0.220,31.429,False,True
@@ -830,6 +854,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401919208,270,5459245,Amare Hereford,0.183,30.444,False,True
 401926872,270,5459245,Amare Hereford,0.189,30.583,False,True
 401921829,270,5459245,Amare Hereford,0.183,30.538,False,True
+401919215,270,5459245,Amare Hereford,0.198,31.071,False,True
 401920888,275,5345014,Owen Foxwell,0.236,29.250,False,True
 401921692,275,5345014,Owen Foxwell,0.213,30.400,False,True
 401911028,275,5345014,Owen Foxwell,0.201,29.667,False,True
@@ -996,6 +1021,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401921188,322,5459537,Cooper Kesler,0.205,30.818,False,True
 401917174,322,5459537,Cooper Kesler,0.211,30.750,False,True
 401911247,322,5459537,Cooper Kesler,0.219,30.769,False,True
+401921248,322,5459537,Cooper Kesler,0.224,30.857,False,True
 401921168,325,4683765,Rayvon Griffith,0.266,30.500,False,True
 401909544,325,4683765,Rayvon Griffith,0.237,29.200,False,True
 401921169,325,4683765,Rayvon Griffith,0.229,29.167,False,True
@@ -1084,6 +1110,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401928837,2006,4896368,Tahj Staveskie,0.207,29.444,False,False
 401911053,2006,4896368,Tahj Staveskie,0.207,29.444,True,True
 401911056,2006,4896368,Tahj Staveskie,0.219,29.900,False,True
+401911067,2006,4896368,Tahj Staveskie,0.222,30.182,False,True
 401925642,2010,4711691,James Graham III,0.338,36.750,False,True
 401920978,2010,4711691,James Graham III,0.341,36.800,False,True
 401906796,2010,4711691,James Graham III,0.307,35.500,False,True
@@ -1091,6 +1118,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401925643,2010,4711691,James Graham III,0.294,34.375,False,False
 401920768,2010,4711691,James Graham III,0.294,34.375,True,True
 401918965,2010,4711691,James Graham III,0.293,34.333,False,True
+401925644,2010,4711691,James Graham III,0.294,34.500,False,True
 401911521,2011,5106659,Paul McMillan IV,0.227,32.250,False,True
 401925664,2011,5106659,Paul McMillan IV,0.236,32.800,False,True
 401918057,2011,5106659,Paul McMillan IV,0.233,33.333,False,True
@@ -1101,6 +1129,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401922256,2011,5106659,Paul McMillan IV,0.231,30.700,False,True
 401911342,2011,5106659,Paul McMillan IV,0.232,31.091,False,False
 401925666,2011,5106659,Paul McMillan IV,0.232,31.091,True,False
+401925667,2011,5106659,Paul McMillan IV,0.232,31.091,True,False
 401921816,2016,5106699,Trey Thomas,0.278,29.000,False,True
 401920310,2016,5106699,Trey Thomas,0.276,28.000,False,True
 401925689,2016,5106699,Trey Thomas,0.295,28.286,False,True
@@ -1131,6 +1160,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401926872,2031,5313186,Jah'Likai King,0.219,33.111,False,True
 401909804,2031,5313186,Jah'Likai King,0.196,31.800,False,True
 401918990,2031,5313186,Jah'Likai King,0.191,32.000,False,True
+401922245,2031,5313186,Jah'Likai King,0.201,31.333,False,True
 401928359,2032,5239783,Layne Taylor,0.182,28.333,False,True
 401921098,2032,5239783,Layne Taylor,0.197,29.429,False,True
 401928626,2032,5239783,Layne Taylor,0.208,31.875,False,True
@@ -1190,6 +1220,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401921090,2083,5239546,Aleksander Pachucki,0.218,34.364,False,True
 401924942,2083,5239546,Aleksander Pachucki,0.214,34.500,False,True
 401924943,2083,5239546,Aleksander Pachucki,0.210,33.308,False,True
+401920780,2083,5239546,Aleksander Pachucki,0.212,33.500,False,True
 401911021,2084,4711281,Drew Steffe,0.218,33.500,False,True
 401911025,2084,4711281,Drew Steffe,0.234,33.600,False,True
 401911032,2084,4711281,Drew Steffe,0.203,32.000,False,True
@@ -1280,6 +1311,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920778,2142,5314481,Andrew Alekseyenko,0.222,29.000,True,False
 401920779,2142,5314481,Andrew Alekseyenko,0.222,29.000,True,False
 401918082,2142,5314481,Andrew Alekseyenko,0.222,29.000,True,False
+401920780,2142,5314481,Andrew Alekseyenko,0.222,29.000,True,False
 401909517,2154,5242631,Brendan Johnson,0.198,30.000,False,True
 401921777,2154,5242631,Brendan Johnson,0.194,30.714,False,True
 401925633,2154,5242631,Brendan Johnson,0.194,31.375,False,True
@@ -1299,6 +1331,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401922287,2166,5176031,Josh Scovens,0.200,33.273,False,True
 401925777,2166,5176031,Josh Scovens,0.203,33.333,False,True
 401925778,2166,5176031,Josh Scovens,0.208,33.692,False,True
+401927334,2166,5176031,Josh Scovens,0.208,33.929,False,True
 401911019,2168,5210401,Aiden Derkack,0.233,32.000,False,True
 401921419,2168,5210401,Aiden Derkack,0.222,31.400,False,True
 401920736,2168,5210401,Aiden Derkack,0.222,31.167,False,True
@@ -1355,6 +1388,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401911821,2193,5177367,BJ Ward,0.191,31.500,True,True
 401926108,2193,5177367,BJ Ward,0.186,31.556,False,True
 401911830,2193,5240285,Tyran Mason,0.185,29.357,False,True
+401911835,2193,5240285,Tyran Mason,0.190,29.667,False,True
 401911045,2199,5242937,Mohammad Habhab,0.236,29.444,False,True
 401911049,2199,5242937,Mohammad Habhab,0.240,29.800,False,True
 401918954,2199,5242937,Mohammad Habhab,0.237,30.455,False,True
@@ -1533,6 +1567,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401921270,2352,5241309,Leo Ricketts,0.229,28.900,False,True
 401919765,2352,5241309,Leo Ricketts,0.217,28.909,False,True
 401920420,2352,5241309,Leo Ricketts,0.209,28.833,False,True
+401921271,2352,5241309,Leo Ricketts,0.208,28.538,False,True
 401911198,2363,5465511,Ben Pearce,0.192,32.500,False,True
 401921723,2363,5465511,Ben Pearce,0.180,31.200,False,True
 401924779,2363,5465511,Ben Pearce,0.188,32.143,False,True
@@ -1619,6 +1654,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401906857,2413,5314330,Clayton Parker,0.244,29.417,False,True
 401920969,2413,5314330,Clayton Parker,0.242,29.077,False,True
 401920970,2413,5314330,Clayton Parker,0.242,29.214,False,True
+401911577,2413,5314330,Clayton Parker,0.229,28.533,False,True
 401920923,2415,5240664,Alfred Worrell Jr.,0.294,29.000,False,True
 401924779,2415,5240664,Alfred Worrell Jr.,0.280,28.250,False,True
 401919831,2415,5240664,Alfred Worrell Jr.,0.283,28.222,False,True
@@ -1636,6 +1672,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401911340,2426,5176091,Jordan Pennick,0.203,29.900,False,True
 401921246,2426,5176091,Jordan Pennick,0.205,30.455,False,True
 401921247,2426,5176091,Jordan Pennick,0.199,30.333,False,True
+401921248,2426,5176091,Jordan Pennick,0.218,31.000,False,True
 401920075,2428,5460715,Cristian Sanon,0.183,28.400,False,True
 401927356,2428,5460715,Cristian Sanon,0.184,28.467,False,True
 401925775,2429,5196876,Keyshuan Tillery,0.347,33.250,False,True
@@ -1658,6 +1695,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920892,2430,5175008,Cameron Grant,0.183,31.000,False,True
 401911826,2430,5144475,Dionte Neal,0.201,31.250,False,True
 401926185,2430,5175008,Cameron Grant,0.198,31.385,False,True
+401911834,2430,5175008,Cameron Grant,0.196,31.071,False,True
 401917980,2433,5177218,Dayjaun Anderson,0.199,33.250,False,True
 401911347,2433,5177218,Dayjaun Anderson,0.211,33.400,False,True
 401917981,2433,5177218,Dayjaun Anderson,0.227,33.667,False,True
@@ -1741,6 +1779,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920918,2459,5241408,Max Weisbrod,0.201,32.636,False,True
 401920919,2459,5241408,Max Weisbrod,0.202,33.000,False,True
 401909748,2459,5241408,Max Weisbrod,0.199,32.846,False,True
+401919216,2459,5241408,Max Weisbrod,0.197,32.786,False,True
 401921700,2460,5241648,Greyson Uelmen,0.213,28.000,False,True
 401921702,2460,5241648,Greyson Uelmen,0.223,28.429,False,True
 401927389,2460,5314285,Carson Vis,0.183,29.375,False,True
@@ -1788,6 +1827,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401928815,2473,5241679,Nassim Mashhour,0.219,32.909,False,True
 401928816,2473,5176752,Chris Fields Jr.,0.258,33.000,False,True
 401925759,2473,5176752,Chris Fields Jr.,0.251,33.385,False,True
+401919214,2473,5176752,Chris Fields Jr.,0.255,33.500,False,True
 401917572,2501,5240934,Jaxon Olvera,0.197,28.545,False,True
 401917576,2501,5240934,Jaxon Olvera,0.200,28.583,False,True
 401917580,2501,5240934,Jaxon Olvera,0.196,28.769,False,True
@@ -1816,6 +1856,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401928350,2506,5175672,Carl Parrish,0.196,32.071,False,True
 401921710,2507,5175952,Malik Mack,0.182,31.000,False,True
 401909538,2507,5175952,Malik Mack,0.182,32.333,False,True
+401920581,2507,5175952,Malik Mack,0.180,31.714,False,True
 401920706,2509,5144147,Daniel Jacobsen,0.256,32.000,False,True
 401926134,2509,5144147,Daniel Jacobsen,0.243,31.000,False,True
 401909505,2509,5144147,Daniel Jacobsen,0.229,29.667,False,True
@@ -1826,6 +1867,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401906856,2509,5144147,Daniel Jacobsen,0.188,28.727,False,True
 401909768,2509,5144147,Daniel Jacobsen,0.188,28.917,False,True
 401920347,2509,5144147,Daniel Jacobsen,0.190,29.462,False,True
+401921892,2509,5144147,Daniel Jacobsen,0.182,28.786,False,True
 401922230,2511,5176643,Nasir Mann,0.206,33.250,False,True
 401921811,2511,5176643,Nasir Mann,0.204,34.200,False,True
 401922231,2511,5176643,Nasir Mann,0.211,33.500,False,True
@@ -1873,6 +1915,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401911829,2535,5106247,Cooper Noard,0.212,31.909,False,True
 401911832,2535,5106247,Cooper Noard,0.218,32.250,False,True
 401906768,2535,5106247,Cooper Noard,0.214,32.385,False,True
+401926160,2535,5106247,Cooper Noard,0.220,32.286,False,True
 401921064,2539,5458442,Gustav Knudsen,0.192,33.500,False,True
 401911457,2539,5458442,Gustav Knudsen,0.201,33.000,False,True
 401917676,2539,5458442,Gustav Knudsen,0.184,33.667,False,True
@@ -1928,6 +1971,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401926147,2565,5177364,Jordan Pickett,0.187,28.400,False,True
 401926148,2565,5314331,Tyler King,0.224,28.000,False,True
 401926149,2565,5314331,Tyler King,0.218,28.600,False,True
+401911563,2565,5314331,Tyler King,0.204,28.000,False,True
 401909508,2567,5105642,Oziyah Sellers,0.194,29.333,False,True
 401918974,2567,5105642,Oziyah Sellers,0.200,29.900,False,True
 401916309,2567,5105642,Oziyah Sellers,0.196,29.455,False,True
@@ -1966,6 +2010,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401906765,2599,5075625,Keyshawn Hall,0.205,29.818,False,True
 401920466,2599,5075625,Keyshawn Hall,0.227,30.500,False,True
 401920577,2599,5075625,Keyshawn Hall,0.226,30.462,False,True
+401920581,2599,5075625,Keyshawn Hall,0.245,31.143,False,True
 401920194,2603,5239676,Khaafiq Myers,0.273,33.250,False,True
 401920195,2603,5239676,Khaafiq Myers,0.258,32.000,False,True
 401920196,2603,5239676,Khaafiq Myers,0.253,32.500,False,False
@@ -1975,6 +2020,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920199,2603,5239676,Khaafiq Myers,0.232,32.222,False,True
 401920200,2603,5239676,Khaafiq Myers,0.226,31.400,False,True
 401917179,2603,5239676,Khaafiq Myers,0.211,30.273,False,True
+401927337,2603,5239676,Khaafiq Myers,0.210,30.917,False,True
 401911252,2608,5313030,Mantas Juzenas,0.212,34.600,False,True
 401929595,2608,5313030,Mantas Juzenas,0.220,35.500,False,True
 401917547,2608,5313030,Mantas Juzenas,0.219,34.571,False,True
@@ -2025,6 +2071,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401909746,2635,5313561,Caleb Sanders,0.208,28.400,True,True
 401911825,2635,5313561,Caleb Sanders,0.200,28.636,False,True
 401911831,2635,5313561,Caleb Sanders,0.192,28.167,False,False
+401911838,2635,5313561,Caleb Sanders,0.192,28.167,True,False
 401929420,2636,5240511,KJ Tenner,0.189,31.500,False,True
 401918974,2636,5240511,KJ Tenner,0.183,32.000,False,True
 401929622,2636,5240511,KJ Tenner,0.181,32.000,False,True
@@ -2054,6 +2101,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920312,2643,5176299,Tyler Mrus,0.189,28.200,False,True
 401911825,2643,5462486,Aaron Ekwere,0.188,30.667,False,True
 401913103,2643,5462486,Aaron Ekwere,0.185,30.923,False,True
+401911834,2643,5462486,Aaron Ekwere,0.189,31.500,False,True
 401925715,2648,5316525,Jaylon Seymour,0.436,36.250,False,True
 401928804,2649,5314226,Mynor Strong,0.239,33.250,False,True
 401928826,2649,5314226,Mynor Strong,0.244,33.800,False,True
@@ -2063,6 +2111,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401911045,2649,5314226,Mynor Strong,0.213,33.778,False,True
 401911050,2649,5314226,Mynor Strong,0.221,33.900,False,True
 401928816,2649,5314226,Mynor Strong,0.218,33.455,False,True
+401925736,2649,5314226,Mynor Strong,0.214,33.833,False,True
 401920297,2653,5107298,Donovan Oday,0.212,29.250,False,True
 401928998,2653,5107298,Donovan Oday,0.213,30.200,False,True
 401925066,2653,5107298,Donovan Oday,0.219,29.333,False,True
@@ -2083,6 +2132,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401919011,2655,5313381,Krystian Lewis,0.263,34.818,False,True
 401919012,2655,5313381,Krystian Lewis,0.263,34.833,False,True
 401919013,2655,5313381,Krystian Lewis,0.261,35.077,False,True
+401927748,2655,5313381,Krystian Lewis,0.264,34.786,False,True
 401909536,2670,5243101,Blake Harper,0.212,33.500,False,True
 401921712,2670,5243101,Blake Harper,0.214,34.400,False,True
 401921713,2670,5243101,Blake Harper,0.235,34.500,False,True
@@ -2092,6 +2142,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401920206,2670,5243101,Blake Harper,0.224,30.700,False,True
 401920207,2670,5243101,Blake Harper,0.219,29.909,False,True
 401920208,2670,5243101,Blake Harper,0.233,30.333,False,True
+401927340,2670,5243101,Blake Harper,0.229,30.231,False,True
 401928998,2674,5313883,Rakim Chaney,0.213,31.000,False,True
 401928999,2674,5313883,Rakim Chaney,0.224,32.200,False,True
 401928848,2674,5313883,Rakim Chaney,0.208,31.500,False,True
@@ -2108,6 +2159,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401926204,2678,5107076,TJ Johnson,0.211,30.364,False,True
 401926205,2678,5107076,TJ Johnson,0.200,30.000,False,False
 401920408,2678,5107076,TJ Johnson,0.200,30.000,True,True
+401911836,2678,5107076,TJ Johnson,0.193,30.077,False,True
 401920194,2681,5174619,Cam Estevez,0.204,28.750,False,True
 401925952,2692,5061579,Dylan Warlick,0.183,29.167,False,True
 401906788,2698,5241000,Chas Lewless,0.189,28.800,False,True
@@ -2137,6 +2189,7 @@ game_id,team_id,athlete_id,name,share,mpg,missed_prev,played
 401926213,2747,5314612,Chace Watley,0.197,32.100,True,True
 401911829,2747,5314612,Chace Watley,0.185,30.000,False,True
 401911833,2747,5314612,Chace Watley,0.208,30.667,False,True
+401911838,2747,5314612,Chace Watley,0.218,31.308,False,True
 401921707,2751,5313752,Nasir Meyer,0.207,28.500,False,True
 401920722,2751,5313752,Nasir Meyer,0.205,29.000,False,True
 401917955,2751,5313752,Nasir Meyer,0.203,28.375,False,True

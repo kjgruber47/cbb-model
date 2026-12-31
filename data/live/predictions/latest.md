@@ -16,13 +16,13 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-31 | Thu 5:00 PM | Cal Poly | UC Riverside | -1.1 | +1.5 | +1.5 | -2.6 |  |
 | 12-31 | Thu 2:00 PM | Arkansas State | James Madison | +5.9 | +3.5 | +2.5 | +2.4 |  |
 | 12-31 | Thu 2:00 PM | North Carolina A&T | Elon | +8.7 | +6.5 | +7.5 | +2.2 |  |
+| 12-31 | Thu 5:00 PM | Middle Tennessee | Jacksonville State | +0.3 | +2.5 | -1.5 | -2.2 |  |
 | 12-31 | Thu 3:00 PM | Louisiana Tech | Coastal Carolina | +0.7 | -1.5 | -1.5 | +2.2 |  |
 | 12-31 | Thu 6:00 PM | Western Kentucky | Kennesaw State | -0.5 | -2.5 | -1.5 | +2.0 |  |
 | 12-31 | Thu 6:00 PM | Northern Colorado | Montana | +3.5 | +5.5 | +5.5 | -2.0 |  |
 | 12-31 | Thu 4:00 PM | South Alabama | Marshall | +10.5 | +8.5 | +8.5 | +2.0 |  |
 | 12-31 | Thu 6:00 PM | UC Irvine | Long Beach State | -8.5 | -10.5 | -9.5 | +2.0 |  |
 | 12-31 | Thu 4:30 PM | Southeast Missouri State | Eastern Illinois | -2.5 | -4.5 | -4.5 | +2.0 |  |
-| 12-31 | Thu 3:00 PM | Jacksonville | UT Arlington | +5.4 | +3.5 | +5.5 | +1.9 |  |
 
 ## Top 25 by rating
 
