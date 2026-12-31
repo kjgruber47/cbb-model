@@ -117,12 +117,6 @@ Luck = points a game from threes and free throws above the shooters' usual rates
 | Lucky team's own threes very hot | 3 | 1-2 (33.3%) | 1-2 (33.3%) | -36.1% | +0.00 |
 | No sign (for comparison) | 17 | 8-9 (47.1%) | 8-9 (47.1%) | -10.5% | +0.06 |
 
-**Being tracked today** (not plays)
-
-| Tip (ET) | Unlucky team | DraftKings | Best NY line | Luck gap | Why |
-| --- | --- | --- | --- | --- | --- |
-| 5:00 PM | Jacksonville State (home) vs Middle Tennessee | -1.5 | BetRivers -1.5 (-103) | 4.0 | opponent is missing more (1.4 pts) |
-
 
 ### 30-day tempo totals (games from 2026-12-19; logged only, never alerted)
 
