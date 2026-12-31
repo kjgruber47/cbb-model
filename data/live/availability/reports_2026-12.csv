@@ -37,3 +37,4 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2026-12-31T06:27:48Z,American,10004376,Report Pending,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte / Florida Atlantic,0,0
 2026-12-31T06:27:48Z,American,10004409,Report Pending,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas / Wichita State,0,0
 2026-12-31T20:33:27Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte / Florida Atlantic,29,2
+2026-12-31T22:36:30Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas / Wichita State,31,4
