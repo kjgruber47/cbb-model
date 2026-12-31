@@ -5443,3 +5443,6 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2026-12-31T05:24:46Z,401911438,2027-01-02,Nevada,Wyoming,False,-0.02,146.04,,,,,,
 2026-12-31T05:24:46Z,401902307,2027-01-02,Auburn,Texas A&M,False,2.11,165.14,,,,,,
 2026-12-31T05:24:46Z,401917396,2027-01-02,UC San Diego,Long Beach State,False,0.21,151.18,,,,,,
+2026-12-31T05:54:47Z,401911961,2026-12-31,Arkansas State,James Madison,False,4.32,162.40,2.50,161.50,2.50,161.50,Draft Kings,2026-12-31T05:53:33Z
+2026-12-31T05:54:47Z,401917390,2026-12-31,Cal State Bakersfield,Utah Valley,False,6.61,153.91,5.50,152.50,5.50,154.50,Draft Kings,2026-12-31T05:53:33Z
+2026-12-31T05:54:47Z,401917387,2026-12-31,UC San Diego,Cal State Fullerton,False,5.50,166.92,6.50,163.50,5.50,165.50,Draft Kings,2026-12-31T05:53:33Z

@@ -10,11 +10,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12-31 | Thu 8:00 PM | Cornell | Gonzaga | +28.5 | +32.5 | +33.5 | -4.0 |  |
 | 12-31 | Thu 8:00 PM | North Texas | Wichita State | +13.2 | +9.5 | +9.5 | +3.7 |  |
+| 12-31 | Thu 2:00 PM | Arkansas State | James Madison | +5.9 | +2.5 | +2.5 | +3.4 |  |
 | 12-31 | Thu 5:00 PM | Southern Utah | Eastern Washington | +8.6 | +5.5 | +6.5 | +3.1 |  |
 | 12-31 | Thu 5:00 PM | Cal Poly | UC Riverside | -1.1 | +1.5 | +1.5 | -2.6 |  |
 | 12-31 | Thu 5:00 PM | Marquette | Creighton | -1.0 | +1.5 | -1.5 | -2.5 |  |
 | 12-31 | Thu 3:00 PM | West Georgia | Lipscomb | +8.9 | +6.5 | +6.5 | +2.4 |  |
-| 12-31 | Thu 2:00 PM | Arkansas State | James Madison | +5.9 | +3.5 | +2.5 | +2.4 |  |
 | 12-31 | Thu 2:00 PM | North Carolina A&T | Elon | +8.7 | +6.5 | +7.5 | +2.2 |  |
 | 12-31 | Thu 3:00 PM | Louisiana Tech | Coastal Carolina | +0.6 | -1.5 | -1.5 | +2.1 |  |
 | 12-31 | Thu 6:00 PM | Northern Colorado | Montana | +3.5 | +5.5 | +5.5 | -2.0 |  |
