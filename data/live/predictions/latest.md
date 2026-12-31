@@ -16,13 +16,13 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 12-30 | Wed 8:00 PM | Stetson | Little Rock | +3.8 | +7.5 | +7.5 | -3.7 |  |
 | 12-30 | Wed 2:00 PM | Army | Holy Cross | +1.2 | -2.5 | -3.5 | +3.7 |  |
 | 12-30 | Wed 6:00 PM | St. John's | Providence | -6.1 | -2.5 | -3.5 | -3.6 |  |
+| 12-31 | Thu 5:00 PM | Southern Utah | Eastern Washington | +8.7 | +5.5 | +6.5 | +3.2 |  |
 | 12-30 | Wed 2:00 PM | Temple | Rice | +1.6 | -1.5 | -1.5 | +3.1 |  |
 | 12-30 | Wed 7:00 PM | Saint Louis | Fordham | -7.6 | -4.5 | -5.5 | -3.1 |  |
 | 12-30 | Wed 4:00 PM | Oregon | Ohio State | +6.5 | +9.5 | +9.5 | -3.0 |  |
 | 12-30 | Wed 4:00 PM | Seton Hall | DePaul | +2.6 | +5.5 | +4.5 | -2.9 |  |
 | 12-30 | Wed 6:00 PM | Furman | VMI | -9.2 | -6.5 | -7.5 | -2.7 |  |
 | 12-30 | Wed 6:00 PM | East Tennessee State | Mercer | +4.2 | +1.5 | -1.5 | +2.7 |  |
-| 12-30 | Wed 7:00 PM | Wright State | Cleveland State | -14.1 | -11.5 | -10.5 | -2.6 |  |
 
 ## Top 25 by rating
 
