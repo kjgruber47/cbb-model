@@ -1,7 +1,8 @@
 name: Odds API history backfill
 
-# Manual: every-book spreads at 4 times a day for 2025-26 and 2024-25 from The Odds API's
-# historical endpoint (cbb.fetch.odds_api_hist; 10 credits a snapshot, ~11,900 in all).
+# Manual: every-book spreads at 3-4 times a day for past seasons from The Odds API's historical
+# endpoint (cbb.fetch.odds_api_hist; 10 credits a snapshot). Fetches whatever plan.csv lists and
+# status.csv doesn't: 2023-24 to 2025-26 are done; 2022-23 and 2021-22 queued Jan 1, 2027 (8,780 credits).
 # Resumable: commits every round; stops itself at 5,000 credits left or if a snapshot costs
 # more than 10. Writes only data/external/oddsapi_hist/, so it can't clash with the live loop.
 on:

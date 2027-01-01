@@ -43,7 +43,7 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/flagged.csv` | scheduled job (`plays.write_flagged`): every slate game that qualified as a rule play at ANY point, with flag time, line/edge/units then, alerted, DraftKings now, move since (for the dashboard) | yes |
 | `data/live/books/YYYY-MM.csv`, `books_latest.csv` | scheduled job (`cbb.fetch.odds_api`): every NY book + offshore books from The Odds API, ESPN home view, matched to ESPN game ids | yes |
 | `data/live/oddsapi_status.txt` | The Odds API: last pull, credits left, unmatched games | yes |
-| `data/external/oddsapi_hist/` | manual "Odds API history backfill" (`cbb.fetch.odds_api_hist`, Dec 16): the same 10 books' spreads at 11:00/17:00/21:00/00:30 ET for 2025-26 and 2024-25, and 2023-24 without 00:30 (`plan.csv`, ~16,500 credits; `status.csv`, `progress.txt`). API team names; home/away can swap between snapshots of one event, so orient every row by its own home_team | yes |
+| `data/external/oddsapi_hist/` | manual "Odds API history backfill" (`cbb.fetch.odds_api_hist`, Dec 16): the same 10 books' spreads at 11:00/17:00/21:00/00:30 ET for 2025-26 and 2024-25, and 2023-24 without 00:30 (`plan.csv`, ~16,500 credits; `status.csv`, `progress.txt`). 2022-23 then 2021-22 queued Jan 1, 2027 (same three times as 2023-24, 878 snapshots, 8,780 credits; Kyle starts it; not seen yet whether every book is there that far back). API team names; home/away can swap between snapshots of one event, so orient every row by its own home_team | yes |
 | `data/external/team_history/` | `cbb.build.team_history` (Dec 29), made once: past seasons for the dashboard, `seasons.csv.gz` + `{season}_{stats,games,players,ranks}.csv.gz` (8 MB) | yes |
 | `data/external/ny_teams.csv` | 22 D-I schools with NY home venues (NY law bars betting games with a NY college team) | yes |
 
@@ -51,7 +51,12 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 - GitHub Actions has open internet; it fetches ESPN live odds, ThePredictionTracker, and the
   odds backfill. `snapshot-loop.yml` runs `scripts/snapshot_loop.sh`: an odds snapshot plus
   prediction refresh every 30 minutes, ~5.5 h per run, each run starting its successor (GitHub's
-  cron dropped most scheduled runs; a 3-hourly cron only restarts a broken chain). It is the only
+  cron dropped most scheduled runs; a 3-hourly cron only restarts a broken chain). Since Jan 1, 2027, 4-10 pm ET has two QUICK passes between
+  the full ones (every 10 min; `CBB_QUICK=1`, ~3 s of model time vs ~55): lines, every book, v1's edges, plays, alerts, play score, v2 and t30 logs. Box scores, injury
+  and availability reports, luck watch, team sheets and grades stay at 30 min. `loop_status.txt` says which kind the last pass was. +24 pulls a day = 72 credits,
+  ~2,200 a month. FORWARD TEST: from that evening plays are caught sooner, and some short-lived 5+ moments that a 30-min look missed will now count, so compare
+  line value before / after Jan 1 when judging it. `dk.biggest_jump` measures moves within STEP_MIN = 29 min, so 'jump' still means 2+ pts in one old pass
+  (checked on all 531 flags of 4+ this season: one changed, Nov 6, not a rule play). It is the only
   writer to `data/live/`. This relies on the repo being public (free Actions minutes); a private
   repo would need an external trigger instead. `daily-snapshot.yml` is manual-only.
 - Odds rows are appended only when a number changes; `data/live/predictions/log_YYYY-MM.csv`
@@ -84,8 +89,7 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
   with edge/units at the best NY line; a near play gets a "CBB play at <book>" alert when a NY book
   already has the qualifying line. The rule still triggers on DraftKings only (forward test).
   Manual "Check Odds API key" workflow: free /sports call, writes the same status file.
-  Ideas Kyle chose to hold (Dec 16): (1) faster pulls 4-10 pm ET (Kyle asleep ~10 pm), every 10 min
-  for the ESPN snapshot + model refresh + Odds API (~70 credits/day); revisit with January's credits.
+  Ideas Kyle chose to hold (Dec 16): (1) faster pulls 4-10 pm ET (Kyle asleep ~10 pm): LIVE since Jan 1, 2027 (see the loop above).
   (2) 2023-24 history as a third season for the rule at best NY line: moved up to Dec 22 (Kyle), since December's unused
   credits expire at the reset (1st, 00:00 UTC = 7 pm ET the day before) and the live loop needs only ~110 a day. Added to
   plan.csv at 11:00/17:00/21:00 ET (458 snapshots, 4,580 credits). For December only the live reserve is 200 (else 3,000) and

@@ -5,11 +5,14 @@
 #
 # Env (all optional):
 #   LOOP_MINUTES   how long to keep looping (default 330)
-#   INTERVAL_MIN   minutes between snapshots (default 30)
+#   INTERVAL_MIN   minutes between full passes (default 30)
+#   QUICK_MIN      minutes between passes from QUICK_FROM:00 to QUICK_TO:00 New York time (default 10,
+#                  16 and 22). The passes in between are quick ones (CBB_QUICK=1: lines, model edges,
+#                  plays and alerts only, see cbb.predict.daily); the rest keeps its 30 minutes.
 #   SNAP_CMD       snapshot command (default: python -m cbb.fetch.espn_live)
 #   PRED_CMD       prediction command (default: python -m cbb.predict.daily)
 #   BRANCH         branch to push to (default: main)
-#   LOOP_SECONDS / INTERVAL_SEC override the minute settings (used in tests)
+#   LOOP_SECONDS / INTERVAL_SEC / QUICK_SEC override the minute settings (used in tests)
 set -u
 
 LOOP_MINUTES=${LOOP_MINUTES:-330}
@@ -20,9 +23,19 @@ BRANCH=${BRANCH:-main}
 
 LOOP_SECONDS=${LOOP_SECONDS:-$(( LOOP_MINUTES * 60 ))}
 INTERVAL_SEC=${INTERVAL_SEC:-$(( INTERVAL_MIN * 60 ))}
+QUICK_SEC=${QUICK_SEC:-$(( ${QUICK_MIN:-10} * 60 ))}
+QUICK_FROM=${QUICK_FROM:-16}
+QUICK_TO=${QUICK_TO:-22}
 end=$(( $(date +%s) + LOOP_SECONDS ))
 ok=0
 fail=0
+full_due=0
+
+busy() {   # is it evening in New York?
+  local h
+  h=$(TZ=America/New_York date +%H)
+  [ "$((10#$h))" -ge "$QUICK_FROM" ] && [ "$((10#$h))" -lt "$QUICK_TO" ]
+}
 
 sync() {
   # Bring in anyone else's commits; on any conflict, take the remote state.
@@ -34,13 +47,19 @@ sync() {
 
 while [ "$(date +%s)" -lt "$end" ]; do
   started=$(date +%s)
+  # A full pass when one is due (30 s of slack for a quick pass that started a touch early).
+  if [ "$started" -ge $(( full_due - 30 )) ]; then
+    export CBB_QUICK=0; kind=full; full_due=$(( started + INTERVAL_SEC ))
+  else
+    export CBB_QUICK=1; kind=quick
+  fi
   sync
   if bash -c "$SNAP_CMD"; then
     if bash -c "$PRED_CMD" 2> pred_err.txt; then pred="ok"; else
       pred="FAILED: $(tail -1 pred_err.txt | cut -c1-200)"; echo "prediction step $pred"; fi
     # Heartbeat: proves the loop is alive and surfaces failures in the repo itself.
-    printf 'last_run_utc: %s\nsnapshot: ok\nprediction: %s\nloop_snapshots_ok: %s\nloop_failures: %s\n' \
-      "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$pred" "$((ok + 1))" "$fail" > data/live/loop_status.txt
+    printf 'last_run_utc: %s\nsnapshot: ok\nprediction: %s\nloop_snapshots_ok: %s\nloop_failures: %s\npass: %s\n' \
+      "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$pred" "$((ok + 1))" "$fail" "$kind" > data/live/loop_status.txt
     git add data/live
     if ! git diff --cached --quiet; then
       git commit -q -m "Odds snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
@@ -64,7 +83,8 @@ while [ "$(date +%s)" -lt "$end" ]; do
   fi
   echo "$(date -u +%H:%MZ) snapshots ok: $ok, failed: $fail"
 
-  next=$(( started + INTERVAL_SEC ))
+  next=$full_due
+  if busy && [ $(( started + QUICK_SEC )) -lt "$next" ]; then next=$(( started + QUICK_SEC )); fi
   [ "$next" -ge "$end" ] && break
   now=$(date +%s)
   [ "$next" -gt "$now" ] && sleep $(( next - now ))

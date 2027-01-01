@@ -54,7 +54,8 @@ def orient(o: pd.DataFrame, ref: pd.DataFrame) -> pd.DataFrame:
     return o[~twin].drop(columns=["_has", "_core"])
 
 
-JUMP_PTS = 2.0     # sudden-move warning: one snapshot-to-snapshot move this big against our side
+JUMP_PTS = 2.0     # sudden-move warning: a move this big against our side within STEP_MIN minutes
+STEP_MIN = 29.0    # one old 30-min pass. (Jan 1, 2027: evening passes are 10 min apart, which would split one jump into two small steps.)
 JUMP_HOURS = 6.0   # ... within this many hours before the flag
 # (Dec 19: was 1.0. A 1-pt step is ordinary DraftKings movement, often the move that creates the
 # play, and it put a warning on nearly every evening play. Live Nov 6 - Dec 18 rule plays: no step
@@ -83,8 +84,8 @@ def news_warning(cur: pd.DataFrame, game_id, side: float, flagged, start) -> tup
 
 
 def biggest_jump(cur: pd.DataFrame, game_id, side: float, until, hours: float = JUMP_HOURS):
-    """Largest single step that DraftKings' current line moved AGAINST `side` (+1 home, -1 away)
-    in the `hours` before `until`, in points, and when it happened.
+    """Largest move of DraftKings' current line AGAINST `side` (+1 home, -1 away) from one snapshot to the next, or
+    within STEP_MIN minutes if there were several, in the `hours` before `until`, in points, and when it happened.
 
     `cur`: DraftKings 'current' rows already oriented (game_id, snap, margin = home margin).
     A move against our side = the home margin moving away from it: -(change in margin) * side.
@@ -100,7 +101,10 @@ def biggest_jump(cur: pd.DataFrame, game_id, side: float, until, hours: float = 
         return 0.0, pd.NaT
     m = x.margin.to_numpy()
     t = x.snap.dt.tz_convert("UTC").dt.tz_localize(None).to_numpy()
-    against = -(m[1:] - m[:-1]) * side
+    # the line in force STEP_MIN before each move (rows are stored only when a number changes)
+    was = np.searchsorted(t, t[1:] - np.timedelta64(int(STEP_MIN * 60), "s"), side="right") - 1
+    back = np.where(was >= 0, m[np.maximum(was, 0)], m[:-1])
+    against = np.maximum(-(m[1:] - m[:-1]) * side, -(m[1:] - back) * side)
     recent = t[1:] >= (until - pd.Timedelta(hours=hours)).tz_localize(None).to_datetime64()
     if not recent.any():
         return 0.0, pd.NaT

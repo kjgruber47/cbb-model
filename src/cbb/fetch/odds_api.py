@@ -3,7 +3,7 @@
 One call to /v4/sports/basketball_ncaab/odds returns every upcoming game. Cost (The Odds
 API): with the bookmakers parameter, each group of up to 10 books counts as 1 region, and each
 region costs 1 credit per market. Exactly 10 books x spreads, moneylines, totals = 3 credits a
-pull; an 11th book would double it. Pulled once per snapshot-loop pass (every 30 min), skipped 1-8 am ET and when
+pull; an 11th book would double it. Pulled once per snapshot-loop pass (every 30 min; every 10 min 4-10 pm ET since Jan 1, 2027: ~170 credits a day), skipped 1-8 am ET and when
 no game tips in the next 48 h, and stopped entirely below RESERVE credits left.
 
 Books kept (Dec 16, 2026):

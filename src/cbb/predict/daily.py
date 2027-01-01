@@ -21,6 +21,7 @@ import argparse
 import datetime as dt
 import gzip
 import json
+import os
 import sys
 from dataclasses import replace
 from pathlib import Path
@@ -42,6 +43,10 @@ EASTERN = ZoneInfo("America/New_York")
 PARAMS_FILE = ROOT / "src" / "cbb" / "model" / "params.json"
 MARGIN_SD = 11.0      # spread of actual margins around a good prediction, points
 EARLY_GAMES = 8       # below this many games for either team, flag as early-season
+# A quick pass (Jan 1, 2027: every 10 min from 4 to 10 pm ET, scripts/snapshot_loop.sh) only does what matters at bet time: v1's numbers against the
+# new lines, edges with players in / out, plays, alerts, play score, and the shadow models' logs (they must see the same lines as v1, or comparing
+# them is unfair). Injury reports, box scores, the luck watch, team sheets and grades wait for the next full pass.
+QUICK = os.environ.get("CBB_QUICK") == "1"
 
 
 def load_params() -> Params:
@@ -72,7 +77,7 @@ def with_roster_prior(base: Prior, season: int) -> Prior:
 def ensure_espn(season: int) -> None:
     for s, refresh in ((season - 1, False), (season, True)):
         for table in ("schedule", "team_box"):
-            print(fetch_espn(s, table, refresh=refresh), flush=True)
+            print(fetch_espn(s, table, refresh=refresh and not QUICK), flush=True)
 
 
 def completed_games(season: int, d1: set) -> pd.DataFrame:
@@ -268,6 +273,15 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
     table.insert(0, "rank", range(1, len(table) + 1))
     table.to_csv(LIVE / "ratings" / f"{today.isoformat()}.csv", index=False, float_format="%.2f")
     write_markdown(out, table, today, len(train))
+    if QUICK:
+        play_steps(out, season, today)
+        for name, shadow in (("v2", lambda: shadow_v2(season, today, prev, d1, teams, start, train, games, out)),
+                             ("t30", lambda: shadow_t30(season, today, prev, teams, train, games, out))):
+            try:  # logged only, never alerted; never fail the run over it
+                shadow()
+            except Exception as e:  # noqa: BLE001
+                print(f"shadow {name} skipped: {type(e).__name__}: {e}")
+        return out
     try:  # other systems' predictions for the play list; never fail the run over it
         from cbb.fetch.prediction_tracker import fetch_current
         print(fetch_current(season))
@@ -288,24 +302,7 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
         print(refresh_stars(season))
     except Exception as e:  # noqa: BLE001
         print(f"stars skipped: {type(e).__name__}: {e}")
-    try:  # edge with missing regulars in / out (cbb.model.players), display only; never fail the run over it
-        from cbb.model.players import refresh as refresh_player_edges
-        print(refresh_player_edges(out, season))
-    except Exception as e:  # noqa: BLE001
-        for old in ("player_edges.csv", "player_adj.csv"):       # never show an old one
-            (LIVE / old).unlink(missing_ok=True)
-        print(f"player edges skipped: {type(e).__name__}: {e}")
-    try:  # play list + alerts (cbb.predict.plays); never fail the run over it
-        from cbb.predict.plays import write as write_plays
-        write_plays(out, season, today)
-    except Exception as e:  # noqa: BLE001
-        print(f"play list skipped: {e}")
-    try:  # play score, top-group log and silent pushes (cbb.predict.score), information only; never fail the run over it
-        from cbb.predict.score import refresh as refresh_scores
-        print(refresh_scores(out, season, today))
-    except Exception as e:  # noqa: BLE001
-        (LIVE / "play_scores.csv").unlink(missing_ok=True)       # never show an old one
-        print(f"play scores skipped: {type(e).__name__}: {e}")
+    play_steps(out, season, today)
     try:  # watch-only notification: a 27%+ star missed his last game (cbb.predict.watch); never fail the run over it
         from cbb.predict.watch import notify as notify_watch
         print(notify_watch(out, season))
@@ -331,6 +328,28 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
     except Exception as e:  # noqa: BLE001
         print(f"shadow t30 skipped: {type(e).__name__}: {e}")
     return out
+
+
+def play_steps(out: pd.DataFrame, season: int, today: dt.date) -> None:
+    """Edges with players in / out, the play list with its alerts, and the play score. In every pass, quick or full."""
+    try:  # edge with missing regulars in / out (cbb.model.players), display only; never fail the run over it
+        from cbb.model.players import refresh as refresh_player_edges
+        print(refresh_player_edges(out, season))
+    except Exception as e:  # noqa: BLE001
+        for old in ("player_edges.csv", "player_adj.csv"):       # never show an old one
+            (LIVE / old).unlink(missing_ok=True)
+        print(f"player edges skipped: {type(e).__name__}: {e}")
+    try:  # play list + alerts (cbb.predict.plays); never fail the run over it
+        from cbb.predict.plays import write as write_plays
+        write_plays(out, season, today)
+    except Exception as e:  # noqa: BLE001
+        print(f"play list skipped: {e}")
+    try:  # play score, top-group log and silent pushes (cbb.predict.score), information only; never fail the run over it
+        from cbb.predict.score import refresh as refresh_scores
+        print(refresh_scores(out, season, today))
+    except Exception as e:  # noqa: BLE001
+        (LIVE / "play_scores.csv").unlink(missing_ok=True)       # never show an old one
+        print(f"play scores skipped: {type(e).__name__}: {e}")
 
 
 PARAMS_V2_FILE = ROOT / "src" / "cbb" / "model" / "params_v2.json"
@@ -485,6 +504,8 @@ def main(argv: list[str] | None = None) -> int:
     out = run(today, args.days)
     priced = out.market_margin.notna().sum()
     print(f"{today}: {len(out)} games predicted, {priced} with a market line")
+    if QUICK:
+        return 0
     try:  # keep the paper-trading grades current (data/live/grades.md); never fail the run
         from cbb.evaluate.paper import main as grade
         grade(["--seasons", str(current_season(today)), "--write"])

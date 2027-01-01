@@ -8,7 +8,8 @@ credits a snapshot.
 Plan: data/external/oddsapi_hist/plan.csv (built from the ESPN schedules): for each day with
 games (and the day before), snapshots at 11:00, 17:00, 21:00 and 00:30 (next day) ET.
 2025-26 first, then 2024-25: ~1,190 snapshots, ~11,900 credits. 2023-24 (added Dec 22) at 11:00, 17:00 and
-21:00 ET only: ~460 snapshots, ~4,600 credits.
+21:00 ET only: ~460 snapshots, ~4,600 credits. 2022-23 and 2021-22 (added Jan 1, 2027) the same way: 878
+snapshots, 8,780 credits.
 
 Writes data/external/oddsapi_hist/{season}/{day}.csv.gz (the API's own team names; matched to
 ESPN ids at analysis time) and status.csv (one row per finished snapshot), committing as it
