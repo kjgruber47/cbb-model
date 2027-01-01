@@ -564,3 +564,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2027-01-01T12:12:00Z,401920587,2027-01-03,St. John's,Butler,False,-9.40,158.99,,,,,,
 2027-01-01T12:12:00Z,401927642,2027-01-03,Rice,Tulane,False,1.25,149.62,,,,,,
 2027-01-01T12:12:00Z,401921899,2027-01-03,Minnesota,Northwestern,False,-4.50,135.59,,,,,,
+2027-01-01T12:44:35Z,401924034,2027-01-01,UNC Asheville,South Carolina Upstate,False,0.47,140.39,1.50,143.50,1.50,145.50,DraftKings,2027-01-01T12:43:10Z
