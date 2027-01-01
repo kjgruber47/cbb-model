@@ -366,3 +366,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2027-01-01T06:39:18Z,401924031,2027-01-01,Charleston Southern,Longwood,False,3.68,160.17,5.50,163.50,5.50,165.50,DraftKings,2027-01-01T06:38:04Z
 2027-01-01T06:39:18Z,401924768,2027-01-01,Fairfield,Rider,False,-6.71,140.04,-9.50,139.50,-9.50,140.50,DraftKings,2027-01-01T06:38:04Z
 2027-01-01T07:41:47Z,401924865,2027-01-01,Saint Peter's,Quinnipiac,False,3.77,131.35,3.50,130.50,4.50,133.50,DraftKings,2027-01-01T07:40:57Z
+2027-01-01T08:41:47Z,401924033,2027-01-01,Presbyterian,Radford,False,3.54,145.18,1.50,138.50,1.50,139.50,DraftKings,2027-01-01T08:40:57Z
