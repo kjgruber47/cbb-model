@@ -1,61 +1,61 @@
 seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time,team,opponent,number,player,status,exempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,0,Jayden Fort,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,1,Dorian Finister,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,2,Chaze Harris,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,3,Michael Walz,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,5,Ryan Evans,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,6,Peyton Marshall,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,7,Jordi Rodriguez,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,8,Frank Oguche,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,9,Dylan Grant,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,10,Lance Barnes,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,11,Keyshuan Tillery,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,12,Arden Conyers,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,21,Miguel Allen,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,24,Tyler McKinley,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,0,Braeden Speed,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,1,Josh Harris,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,4,Liam Dayco-Green,Out,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,6,Mason Porter-Brown,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,7,Zion Sampaio,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,9,Kanaan Carlyle,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,10,Jelani Hamilton,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,11,Franck Belibi,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,12,Kieran Mullen,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,14,Felipe Quinones,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,21,David Musis,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,25,Fawaz Ifaola,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,30,Lachlan Smith,Out,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,33,Matthew Puodziukaitis,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,55,Milhan Charles,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,0,Marcus Zelee,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,1,Cash Chavis,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,2,EJ Horton,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,3,Amar Amkou,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,4,Je'Shawn Stevenson,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,5,Braylon Barnes,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,7,Filip Kalajzic,Out,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,10,Cole Franklin,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,11,Aeneas Alexander,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,13,Mitchell Holmes,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,15,Reece Robinson,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,20,Ethan Bilyeu,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,24,TJ Crumble,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,35,Ousmane Ndour,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,0,Desmeon Jones,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,1,Bryce Heard,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,2,Jaret Valencia,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,3,Kenyon Giles,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,4,TJ Williams,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,5,Jordan Frison,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,7,Pierre Couisnard,Out,Out
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,8,Dillon Battie,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,9,Michael Gray,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,10,Tyrus Rathan-Mayes,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,11,Jahari Long,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,12,Joy Ighovodja,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,20,Emmanuel Okorafor,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,21,Henry Thengvall,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,22,Noah Hill,Out,Out
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,24,Cyr Malonga,Available,NonExempt
-2027-01-01T06:39:18Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,44,Will Berg,Questionable,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,0,Jayden Fort,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,1,Dorian Finister,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,2,Chaze Harris,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,3,Michael Walz,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,5,Ryan Evans,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,6,Peyton Marshall,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,7,Jordi Rodriguez,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,8,Frank Oguche,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,9,Dylan Grant,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,10,Lance Barnes,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,11,Keyshuan Tillery,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,12,Arden Conyers,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,21,Miguel Allen,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Charlotte,Florida Atlantic,24,Tyler McKinley,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,0,Braeden Speed,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,1,Josh Harris,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,4,Liam Dayco-Green,Out,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,6,Mason Porter-Brown,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,7,Zion Sampaio,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,9,Kanaan Carlyle,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,10,Jelani Hamilton,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,11,Franck Belibi,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,12,Kieran Mullen,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,14,Felipe Quinones,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,21,David Musis,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,25,Fawaz Ifaola,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,30,Lachlan Smith,Out,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,33,Matthew Puodziukaitis,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004376,Game Day,2026-12-31,14:10:00,2026-12-31,17:00:00,Florida Atlantic,Charlotte,55,Milhan Charles,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,0,Marcus Zelee,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,1,Cash Chavis,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,2,EJ Horton,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,3,Amar Amkou,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,4,Je'Shawn Stevenson,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,5,Braylon Barnes,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,7,Filip Kalajzic,Out,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,10,Cole Franklin,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,11,Aeneas Alexander,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,13,Mitchell Holmes,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,15,Reece Robinson,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,20,Ethan Bilyeu,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,24,TJ Crumble,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,North Texas,Wichita State,35,Ousmane Ndour,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,0,Desmeon Jones,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,1,Bryce Heard,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,2,Jaret Valencia,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,3,Kenyon Giles,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,4,TJ Williams,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,5,Jordan Frison,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,7,Pierre Couisnard,Out,Out
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,8,Dillon Battie,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,9,Michael Gray,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,10,Tyrus Rathan-Mayes,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,11,Jahari Long,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,12,Joy Ighovodja,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,20,Emmanuel Okorafor,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,21,Henry Thengvall,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,22,Noah Hill,Out,Out
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,24,Cyr Malonga,Available,NonExempt
+2027-01-01T07:09:17Z,American,10004409,Game Day,2026-12-31,16:10:00,2026-12-31,19:00:00,Wichita State,North Texas,44,Will Berg,Questionable,NonExempt
