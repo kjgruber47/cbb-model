@@ -1,4 +1,5 @@
-"""Watch only (Dec 29, 2026; Kyle's yes): bet against the luckier shooting team. Not a rule play, no alerts, no stakes.
+"""Hot-shooting picks (Dec 29, 2026): bet against the luckier shooting team. Not a rule play. Watch only until Jan 1, 2027; since then (Kyle's yes)
+on the dashboard's Today page with ONE notification a morning (`notify`), 1 unit if he bets them. What is logged and graded hasn't changed.
 
 Pick = the UNLUCKY team, when the two teams' shooting luck (cbb.model.luck) is GAP+ points a game apart AND at least one plain sign agrees:
   model  v2 is V2_EDGE+ points off the line on the unlucky side
@@ -10,10 +11,15 @@ At the best NY line, 11 am on game day, 2021-22 to 2025-26 (scripts/other_bets_f
 
 Each game is logged once, on game day, the first pass after START_HOUR ET, at DraftKings' line then (and the best NY line), which is how it was tested.
   data/live/luck_log.csv    append-only: every game with a GAP+ luck gap, signs or not
-  data/live/luck_today.csv  today's not-yet-started ones with a sign, for grades.md
+  data/live/luck_today.csv  today's not-yet-started ones with a sign, for grades.md and the notification
+  data/live/luck_alerted.csv  the one notification sent per day
+How far down to take one: half a point worse than the morning's best NY number (SLACK). Same five seasons at a worse number, -110: half a point
++4.1%, a full point 0.0% (54.6 / 52.4%), before allowing for the signs having been picked on some of them.
 Graded by cbb.evaluate.paper.luck_report from LUCK_START.
 """
 from __future__ import annotations
+
+import os
 
 import numpy as np
 import pandas as pd
@@ -22,6 +28,8 @@ from cbb.model.luck import league_rates, team_luck
 from cbb.paths import LIVE
 
 GAP, V2_EDGE, OUT, THREES, START_HOUR = 4.0, 3.0, 0.5, 6.0, 9
+SLACK = 0.5          # points worse than the morning number that are still worth taking (the dashboard uses the same)
+GRADES_URL = "https://github.com/kjgruber47/cbb-model/blob/main/data/live/grades.md"
 LOG = ["run_utc", "game_id", "date", "start_utc", "team_id", "team", "opp", "neutral", "side", "spread", "gap", "sign_model", "sign_out", "sign_threes", "signs",
        "v2_edge", "absences", "threes", "min_games", "ny_school", "ny_book", "ny_spread", "ny_price"]
 
@@ -86,3 +94,33 @@ def refresh(out: pd.DataFrame, train: pd.DataFrame, prev: pd.DataFrame, today) -
     up = lg[(lg.date.astype(str).str[:10] == str(today)) & (lg.signs >= 1) & (lg.ny_school.astype(str) != "True") & (pd.to_datetime(lg.start_utc, utc=True) > now)]
     up.to_csv(today_f, index=False)
     return f"luck watch: {len(g)} games with a {GAP:g}+ luck gap still to come, {int((g.signs >= 1).sum())} with a sign, {len(new)} new in the log"
+
+
+def notify(today, seasons: list[int]) -> str:
+    """One notification a day with that morning's picks, from the first full pass that has any. Later additions only show on the Today page."""
+    from cbb.predict.plays import _line, _spread, ntfy
+    f, done_f = LIVE / "luck_today.csv", LIVE / "luck_alerted.csv"
+    up = pd.read_csv(f) if f.exists() else pd.DataFrame()
+    done = pd.read_csv(done_f) if done_f.exists() else pd.DataFrame(columns=["date", "alerted_utc", "n", "text"])
+    if not len(up) or str(today) in set(done.date.astype(str)) or not os.environ.get("CBB_NTFY_TOPIC"):
+        return "hot-shooting picks: nothing to send"
+    up = up.assign(t=pd.to_datetime(up.start_utc, utc=True)).sort_values("t")
+    lines = []
+    for r in up.itertuples():
+        num = _line(r.ny_book, r.ny_spread, r.ny_price) if not pd.isna(r.ny_spread) else f"DraftKings {_spread(r.spread)}"
+        where = f"vs {r.opp} (neutral)" if str(r.neutral) == "True" else f"{'vs' if r.side > 0 else 'at'} {r.opp}"
+        lines.append(f"{r.team} {where}: {num}, {r.t.tz_convert('America/New_York').strftime('%-I:%M %p')}")
+    body = "\n".join(lines) + f"\n\n1 unit each if you bet them, and nothing more than {'half a point' if SLACK == .5 else f'{SLACK:g} points'} worse than shown. Not rule plays: still being tested."
+    try:  # the live record, for honesty; never hold up the message over it
+        from cbb.evaluate.paper import luck_bets
+        b = luck_bets(seasons)
+        b = b[b.signs >= 1]
+        body += f" Live so far: {int((b.ny_won > 0).sum())}-{int((b.ny_won < 0).sum())} ({b.ret.sum():+.1f} units)."
+    except Exception as e:  # noqa: BLE001
+        print(f"hot-shooting record left out: {type(e).__name__}: {e}")
+    title = f"{len(up)} hot-shooting pick{'s' if len(up) > 1 else ''} today"
+    if not ntfy(title, body, priority="default", tags="fire", click=GRADES_URL):
+        return "hot-shooting picks: send failed, trying again next pass"
+    row = pd.DataFrame([{"date": str(today), "alerted_utc": pd.Timestamp.now(tz="UTC").strftime("%Y-%m-%dT%H:%M:%SZ"), "n": len(up), "text": title}])
+    pd.concat([done, row], ignore_index=True).to_csv(done_f, index=False)
+    return f"hot-shooting picks: {len(up)} sent"

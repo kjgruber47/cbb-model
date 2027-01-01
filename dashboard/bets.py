@@ -97,7 +97,7 @@ LIST = """<div class="bar"><b>Bets</b> &middot; <a href="/cbb/bets/new">+ new be
 <div class="card" style="margin-bottom:10px"><div class="kv"><span>Record</span><span>{{ t.rec }}</span><span>Units won</span><span class="{{ 'good' if t.won > 0 else 'bad' if t.won < 0 else '' }}">{{ '%+.2f'|format(t.won) }}u on {{ '%g'|format(t.risk) }}u risked ({{ '%+.1f'|format(t.roi) }}%)</span>
 <span>Beat the close</span><span>{% if t.nb %}{{ '%+.2f'|format(t.beat) }} pts avg ({{ t.nb }} pregame spread bets){% else %}-{% endif %}</span><span>Pending</span><span>{{ pend|length }} bet{{ '' if pend|length == 1 else 's' }}, {{ '%g'|format(t.prisk) }}u</span></div></div>
 {% for title, rs in (('Pending', pend), ('Settled', done)) %}{% if rs %}<h3 style="font-size:15px;margin:12px 0 6px">{{ title }}</h3><div class="scroll"><table><tr><th>Placed</th><th>Bet</th><th>Price</th><th>U</th><th>Book</th><th>Res</th><th>P/L</th><th>Close</th><th></th></tr>
-{% for b in rs %}<tr><td>{{ b.placed }}</td><td>{{ b.team }} {{ b.what }}{% if b.live %} <span class="tag">live</span>{% endif %}{% if b.rule_at_bet %} <span class="tag p">rule</span>{% endif %}<br><small class="dim">{{ b.matchup }}{% if b.final %} &middot; final {{ b.final }}{% endif %}</small></td>
+{% for b in rs %}<tr><td>{{ b.placed }}</td><td>{{ b.team }} {{ b.what }}{% if b.live %} <span class="tag">live</span>{% endif %}{% if b.rule_at_bet %} <span class="tag p">rule</span>{% endif %}{% if 'hot shooting' in (b.notes or '')|lower %} <span class="tag h">hot shooting</span>{% endif %}<br><small class="dim">{{ b.matchup }}{% if b.final %} &middot; final {{ b.final }}{% endif %}</small></td>
 <td>{{ '%+g'|format(b.price) if b.price is not none else '?' }}</td><td>{{ '%g'|format(b.units) }}</td><td>{{ b.book }}</td><td>{{ b.res or '-' }}{% if b.result %}*{% endif %}</td>
 <td class="{{ 'good' if b.pl > 0 else 'bad' if b.pl < 0 else '' }}">{{ '%+.2f'|format(b.pl) if b.res else '' }}</td><td>{% if b.close_line is not none %}{{ '%+g'|format(b.close_line) }}{% if b.beat is not none %} <small class="{{ 'good' if b.beat > 0 else 'bad' if b.beat < 0 else '' }}">({{ '%+g'|format(b.beat) }})</small>{% endif %}{% endif %}</td>
 <td><a href="/cbb/bets/{{ b.id }}/edit" style="color:#cfd6e4">edit</a></td></tr>{% endfor %}</table></div>{% endif %}{% endfor %}
@@ -126,7 +126,7 @@ def register(app, page, L):
         pend = [b for b in rs if not b["res"]]; done = [b for b in rs if b["res"]]
         t = tot(done); t["prisk"] = sum(b["units"] or 0 for b in pend)
         groups = []
-        for title, key in (("book", lambda b: b["book"] or "?"), ("rule play", lambda b: "rule play" if b["rule_at_bet"] else "not rule"), ("month", lambda b: (b["placed_et"] or "")[:7])):
+        for title, key in (("book", lambda b: b["book"] or "?"), ("type", lambda b: "rule play" if b["rule_at_bet"] else "hot shooting" if "hot shooting" in (b["notes"] or "").lower() else "other"), ("month", lambda b: (b["placed_et"] or "")[:7])):
             g = {}
             for b in done: g.setdefault(key(b), []).append(b)
             groups.append((title, sorted(((k, tot(v)) for k, v in g.items()), key=lambda x: x[0])))

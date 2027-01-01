@@ -318,6 +318,11 @@ def run(today: dt.date, days: int = 3) -> pd.DataFrame:
     except Exception as e:  # noqa: BLE001
         (LIVE / "luck_today.csv").unlink(missing_ok=True)       # never show an old one
         print(f"luck watch skipped: {type(e).__name__}: {e}")
+    try:  # one notification a morning with the hot-shooting picks (Kyle, Jan 1, 2027); never fail the run over it
+        from cbb.predict.luck import notify as notify_luck
+        print(notify_luck(today, [season]))
+    except Exception as e:  # noqa: BLE001
+        print(f"hot-shooting notification skipped: {type(e).__name__}: {e}")
     try:  # data for the dashboard's team sheets (cbb.predict.teams), display only; never fail the run over it
         from cbb.predict.teams import refresh as refresh_teams
         print(refresh_teams(season, today, ratings, p, start, train, prev, d1))

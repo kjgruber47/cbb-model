@@ -19,9 +19,9 @@ option for those.
 | Model v1 (live) | `src/cbb/model/ratings.py` + `params.json` | Tempo-free ridge ratings with a roster-based preseason prior. Drives plays and alerts. |
 | Shadow v2 | `params_v2.json`, `daily.shadow_v2` -> `data/live/predictions_v2/` | Half of 3-point shooting luck removed + back-to-back rest term; separate totals fit. Logged and graded, never alerted. Kyle decides when to switch (no fixed rule). |
 | Shadow t30 | `params_t30.json`, `daily.shadow_t30` -> `data/live/predictions_t30/` | 30-day tempo window for totals only. Logged and graded only; judge after Jan-Feb. |
-| Alerts | `cbb.predict.plays` via ntfy | Topic in repo secret `CBB_NTFY_TOPIC` (never print/commit it). Play alerts, "check other books" near-play alerts, sudden-move warnings. Manual "Test play alert" workflow. |
+| Alerts | `cbb.predict.plays` via ntfy | Topic in repo secret `CBB_NTFY_TOPIC` (never print/commit it). Play alerts, "check other books" near-play alerts, sudden-move warnings. Manual "Test play alert" workflow. Since Jan 1 also one push a morning with the hot-shooting picks (`cbb.predict.luck.notify`; not rule plays). |
 | Other books | `cbb.fetch.odds_api` | Key in secret `ODDS_API_KEY` (never print it). Exactly 10 books = 3 credits a pull (an 11th doubles it). $30 plan, 20,000 credits/month, resets on the 1st. Live use ~170 a day since Jan 1 (~5,300 a month). |
-| Dashboard | `dashboard/` (Flask) on Kyle's own server | Today/Tomorrow cards, sortable Table, Ratings, Grades, Bets. Server pulls the repo every 10 min and deploys `dashboard/` changes after an 8-page test as a limited `cbb` user (rolls back on failure). Edit it here like any code. `requirements.txt` changes are NOT auto-installed. |
+| Dashboard | `dashboard/` (Flask) on Kyle's own server | Today/Tomorrow cards (hot-shooting picks on top of Today), sortable Table, Ratings, Grades, Bets. Server pulls the repo every 10 min and deploys `dashboard/` changes after an 8-page test as a limited `cbb` user (rolls back on failure). Edit it here like any code. `requirements.txt` changes are NOT auto-installed. |
 | Bet log | Server SQLite (never in this repo) | Kyle logs every bet on the dashboard's Bets tab; auto-graded from `data/live/results.csv`. CSV export for analysis. |
 | Reminder | `dashboard/remind.py`, server cron every 10 min | One push for a play alerted 4+ h ago, still valid, not logged; overnight ones wait until 8 am ET. |
 
@@ -93,8 +93,9 @@ seasons above are really 73-65, +0.77). The two seasons nobody had looked at wen
 
 ## Open items (see the checklist for the live list)
 
-- Open question for Kyle (Jan 1): put the hot-shooting picks on the dashboard's Today page / alerts, or keep them watch-only until ~150 are graded?
-- Watching: luck fade (`cbb.predict.luck`; decide after ~150-200 graded picks), v1 vs v2 (grades page), t30 totals, jump vs no-jump plays, play score / top group of 4-5s.
+- Hot-shooting picks: on the Today page with one push a morning since Jan 1 (Kyle's yes), 1 unit if he bets them, good to half a point worse than the morning number. Separate from
+  the rule. Judge the live test after ~150-200 graded picks.
+- Watching: v1 vs v2 (grades page), t30 totals, jump vs no-jump plays, play score / top group of 4-5s.
 - Later: stake adjustments (line movement, timing, jumps), conference-tournament rest angle (March),
   bankroll simulation before sizing up, next season's preseason prior.
 

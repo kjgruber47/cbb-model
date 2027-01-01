@@ -37,7 +37,7 @@ Run modules with `PYTHONPATH=src python -m cbb.<module>` or after `pip install -
 | `data/live/predictions_t30/` | scheduled job (`daily.shadow_t30`, Dec 18): 30-day tempo totals per game + append-only log; margins there are v1's; never alerted | yes |
 | `data/live/player_edges.csv` | scheduled job (`cbb.model.players.refresh`, Dec 22): the model's edge with each side's missing regulars in and out | yes |
 | `data/live/play_scores.csv`, `score_log.csv`, `score_alerted.csv`, `player_adj.csv` | scheduled job (`cbb.predict.score`, Dec 23): play score of every upcoming underdog 4+ off; first time each game was 4-5 off / top group / a rule play; silent pushes sent; known absences as a home-margin number per game | yes |
-| `data/live/luck_log.csv`, `luck_today.csv` | scheduled job (`cbb.predict.luck`, Dec 29): every game with a 4+ shooting-luck gap, once, first pass after 9 am ET on game day, with its signs, DraftKings and best NY line; today's picks for grades.md | yes |
+| `data/live/luck_log.csv`, `luck_today.csv`, `luck_alerted.csv` | scheduled job (`cbb.predict.luck`, Dec 29; "hot-shooting picks" on the dashboard's Today page, with one notification a morning since Jan 1): every game with a 4+ shooting-luck gap, once, first pass after 9 am ET on game day, with its signs, DraftKings and best NY line; today's picks for grades.md | yes |
 | `data/live/teams/` | scheduled job (`cbb.predict.teams`, Dec 29), display only: `games.csv` (team-games: should / did / luck split), `schedule.csv` (projections), `stats.csv` (opponent-adjusted team stats, shot zones, ranks, last 3), `leagues.csv` (standings, projected finish), `players.csv`; rebuilt only when the day, results or box scores change (`meta.txt`) | yes |
 | `data/live/availability/`, `injuries*` | scheduled job (`cbb.fetch.availability`, `cbb.fetch.injuries`, Dec 22): conference availability reports, ESPN's injury list | yes |
 | `data/live/flagged.csv` | scheduled job (`plays.write_flagged`): every slate game that qualified as a rule play at ANY point, with flag time, line/edge/units then, alerted, DraftKings now, move since (for the dashboard) | yes |
@@ -551,8 +551,9 @@ same games, and by month: November is where the market is weakest and the model 
     Every spread size holds, 20+ dogs too. CAVEAT: the three signs were kept because they held in both halves, so these are partly picked on the test: expect ~54%.
   - What did NOT work: stacking. Win rates of 33 filter pairs on 2013-19 vs 2020-26 correlate -0.01; two or more signs are no better than one. One fitted number (nine
     inputs, fitted without the season judged) looked good at 1+ (1802-1431, 55.7%; NY +8.1%) and then went 92-90 this season. Don't add filters from the history.
-  - LIVE, watch only (Dec 29, Kyle's yes; `cbb.model.luck`, `cbb.predict.luck`, `paper.luck_report`, LUCK_START): table and today's list in grades.md; no alerts, no
-    stakes. Live luck matches the study exactly (2026) apart from teams new to D-I. Decide after ~150-200 graded picks.
+  - LIVE since Dec 29 (`cbb.model.luck`, `cbb.predict.luck`, `paper.luck_report`, LUCK_START): table and today's list in grades.md. Live luck matches the study exactly
+    (2026) apart from teams new to D-I. Since Jan 1 (Kyle's yes) Kyle can bet them, 1 unit: see 'Betting the hot-shooting picks' below. What is logged and graded hasn't
+    changed; judge it after ~150-200 graded picks.
   - Our plays (dogs 4+, game-day lines, 3 seasons): dog unluckier by 2+ 54-37, others 179-182; line value the same. The play score's v2 term already carries most
     of it (v2x +0.075, luck -0.023, neither clear with both in).
 - Moneylines (Dec 13): no improvement on spreads. Win prob = Phi(pred_margin / 11.51), sigma fit
@@ -598,6 +599,12 @@ same games, and by month: November is where the market is weakest and the model 
     +6.3 / +6.0 / +8.5 / +1.4 / +16.9%. DraftKings alone 1022-833, +5.1%; FanDuel +5.4%; BetMGM +4.3%. Gap 4+ without a sign 2290-1904 (54.6%), +4.3%; gap under 2 -1.7%; random sides 50.0%.
     Each sign holds in the new seasons (56.4 / 57.3 / 55.1%). A price test, not new proof that they win (these seasons were in the study, and the signs were kept with them in view):
     expect ~54%. Live 5-9 after three days.
+  - BETTING THE HOT-SHOOTING PICKS (Jan 1): a section at the top of the dashboard's Today page (`hot_picks` in dashboard/app.py, purple cards: best NY now, the morning number,
+    why, result) and ONE ntfy push a day (`cbb.predict.luck.notify`, default priority, first full pass after 9 am ET with a pick; remembered in luck_alerted.csv, never in
+    plays_alerted.csv, so remind.py doesn't nag). 'I bet this' fills the note 'hot shooting', which gives these bets their own line in the Bets tab's 'By type'.
+    Good to half a point worse than the morning's best NY number (SLACK, in luck.py and app.py): the same five-season picks at -110 and 0.5 / 1 / 2 points worse win 54.6 / 52.4 / 49.1%
+    (+4.1 / 0.0 / -6.2%). Our models leaning the other way is no reason to skip: v1 5+ against 22-19, 3-5 against 89-54. Two signs 107-73, one 1022-794: not used.
+    Worst losing stretch in each season 9-18 units; 19 months up, 6 down. Jan-Feb: about 7 on a Saturday, 1-4 on other days.
   - Star fade, 27%+ stars, first look: new seasons 48-36, +8.9%; five seasons 102-66 (60.7%), +15.6% (+-7.0). 18-27% stars -0.4%.
   - READ: the rule finds lines that move, by about the size of the vig: break-even, perhaps +1% with fast alerts and the best book. Don't raise stakes on it. The hot-shooting picks have
     the better record at real prices; their live test decides.

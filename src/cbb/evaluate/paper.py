@@ -439,43 +439,54 @@ def score_report(seasons: list[int]) -> list[str]:
                    row("Rule plays scoring under 0.6", rule[rule.score < .6])]
 
 
+def luck_bets(seasons: list[int]) -> pd.DataFrame:
+    """Finished games from the hot-shooting log, graded at the number logged that morning: DraftKings (won, clv) and best NY line (ny_won, ret)."""
+    f = LIVE / "luck_log.csv"
+    b = pd.read_csv(f) if f.exists() else pd.DataFrame()
+    if not len(b):
+        return b
+    b = b[(b.date.astype(str) >= LUCK_START) & (b.ny_school.astype(str) != "True")]
+    b = (b.merge(canonical(seasons)[["game_id", "c_home", "c_away"]], on="game_id").merge(dk_lines()[["game_id", "close_margin"]], on="game_id")
+         .merge(results(seasons), on="game_id").dropna(subset=["actual_margin", "close_margin"]))
+    b["sgn"] = np.where(b.team_id == b.c_home, 1, np.where(b.team_id == b.c_away, -1, 0))
+    b = b[b.sgn != 0].copy()
+    b["won"] = np.sign(b.sgn * b.actual_margin + b.spread)
+    b["clv"] = b.sgn * b.close_margin + b.spread
+    sp, pr = b.ny_spread.fillna(b.spread), b.ny_price.fillna(-110.0)
+    b["ny_won"] = np.sign(b.sgn * b.actual_margin + sp)
+    b["ret"] = np.where(b.ny_won > 0, np.where(pr < 0, 100 / pr.abs(), pr / 100), np.where(b.ny_won < 0, -1.0, 0.0))
+    return b
+
+
 def luck_report(seasons: list[int]) -> list[str]:
-    """Watch (not played): bet against the luckier shooting team (cbb.predict.luck), at DraftKings' line and the best NY line when logged
-    (first pass after 9 am ET on game day). No NY schools. From LUCK_START, plus today's games."""
+    """Hot-shooting picks: bet against the luckier shooting team (cbb.predict.luck), at DraftKings' line and the best NY line when logged
+    (first pass after 9 am ET on game day). No NY schools. From LUCK_START, plus today's games. Not part of the rule; on the dashboard's
+    Today page with one morning notification since Jan 1, 2027 (Kyle bets them if he likes, 1 unit)."""
     from cbb.predict.luck import GAP, OUT, THREES, V2_EDGE, why
     from cbb.predict.plays import _line, _spread
-    head = ["", f"### Watch: bet against teams on lucky shooting (games from {LUCK_START}; not played)", "",
+    head = ["", f"### Hot-shooting picks: bet against teams on lucky shooting (games from {LUCK_START})", "",
+            "Separate from the model's rule. Since Jan 1 they're on the Today page with one notification a morning; 1 unit each if you bet them, and no more than half a "
+            "point worse than the morning number (a full point worse was only break-even over five seasons). Still a live test, graded here at the morning number.", "",
             f"Luck = points a game from threes and free throws above the shooters' usual rates, minus the same for opponents. When two teams are {GAP:g}+ points "
             f"apart, take the unlucky one if at least one sign agrees: **v2** is {V2_EDGE:g}+ points off the line on that side, the lucky team is **missing players** "
             f"({OUT:g}+ points more), or its **own threes** are very hot ({THREES:g}+ points a game). Against the closing line in 2013-26: 2499-1992 (55.6%) with a sign, "
             "51.5% without. At the best NY line on game-day mornings, 2021-22 to 2025-26: 1130-870 (56.5%), +7.9% a bet, ahead in all five seasons; DraftKings alone "
             "+5.1%. The signs were picked with some of those seasons in view, so expect less: about 54%. "
             "This season before tracking (Nov 12 - Dec 28, DraftKings' morning line): 136-109 with a sign, 230-215 without. Break-even is 52.4%. "
-            "Decide after about 150-200 graded picks.", ""]
-    f, ft = LIVE / "luck_log.csv", LIVE / "luck_today.csv"
+            "Judge it after about 150-200 graded picks: even the winning seasons had losing stretches of 9 to 18 units.", ""]
+    ft = LIVE / "luck_today.csv"
     today = []
     if ft.exists():
         u = pd.read_csv(ft)
         if len(u):
-            today = ["", "**Being tracked today** (not plays)", "", "| Tip (ET) | Unlucky team | DraftKings | Best NY line | Luck gap | Why |", "| --- | --- | --- | --- | --- | --- |"]
+            today = ["", "**Today's picks**", "", "| Tip (ET) | Unlucky team | DraftKings | Best NY line | Luck gap | Why |", "| --- | --- | --- | --- | --- | --- |"]
             tip = pd.to_datetime(u.start_utc, utc=True).dt.tz_convert("America/New_York").dt.strftime("%-I:%M %p")
             for t, r in zip(tip, u.itertuples()):
                 site = " (neutral)" if str(r.neutral) == "True" else (" (home)" if r.side > 0 else " (away)")
                 today.append(f"| {t} | {r.team}{site} vs {r.opp} | {_spread(r.spread)} | {_line(r.ny_book, r.ny_spread, r.ny_price)} | {r.gap:.1f} | {why(r)} |")
-    b = pd.read_csv(f) if f.exists() else pd.DataFrame()
-    if len(b):
-        b = b[(b.date.astype(str) >= LUCK_START) & (b.ny_school.astype(str) != "True")]
-        b = (b.merge(canonical(seasons)[["game_id", "c_home", "c_away"]], on="game_id").merge(dk_lines()[["game_id", "close_margin"]], on="game_id")
-             .merge(results(seasons), on="game_id").dropna(subset=["actual_margin", "close_margin"]))
-        b["sgn"] = np.where(b.team_id == b.c_home, 1, np.where(b.team_id == b.c_away, -1, 0))
-        b = b[b.sgn != 0]
+    b = luck_bets(seasons)
     if not len(b):
         return head + ["No finished games yet."] + today
-    b["won"] = np.sign(b.sgn * b.actual_margin + b.spread)
-    b["clv"] = b.sgn * b.close_margin + b.spread
-    sp, pr = b.ny_spread.fillna(b.spread), b.ny_price.fillna(-110.0)
-    b["ny_won"] = np.sign(b.sgn * b.actual_margin + sp)
-    b["ret"] = np.where(b.ny_won > 0, np.where(pr < 0, 100 / pr.abs(), pr / 100), np.where(b.ny_won < 0, -1.0, 0.0))
 
     def row(lab, x):
         return (f"| {lab} | {len(x)} | {record(x.won.replace(0, np.nan))} | {record(x.ny_won.replace(0, np.nan))} | {100 * x.ret.mean():+.1f}% | {x.clv.mean():+.2f} |"

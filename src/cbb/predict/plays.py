@@ -476,7 +476,7 @@ def _alerted() -> pd.DataFrame:
 PLAYS_URL = "https://github.com/kjgruber47/cbb-model/blob/main/data/live/plays.md"
 
 
-def ntfy(title: str, message: str, priority: str = "high", tags: str = "basketball") -> bool:
+def ntfy(title: str, message: str, priority: str = "high", tags: str = "basketball", click: str = PLAYS_URL) -> bool:
     """Push one notification through ntfy. Channel (topic) from the CBB_NTFY_TOPIC secret;
     optional CBB_NTFY_SERVER (default https://ntfy.sh) and CBB_NTFY_TOKEN (access token).
     Returns False when not configured or when the send fails."""
@@ -486,7 +486,7 @@ def ntfy(title: str, message: str, priority: str = "high", tags: str = "basketba
         return False
     server = (os.environ.get("CBB_NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
     # Title goes as a URL parameter: HTTP headers can't carry non-ASCII (e.g. "San José State").
-    headers = {"Priority": priority, "Tags": tags, "Click": PLAYS_URL}
+    headers = {"Priority": priority, "Tags": tags, "Click": click}
     if os.environ.get("CBB_NTFY_TOKEN"):
         headers["Authorization"] = f"Bearer {os.environ['CBB_NTFY_TOKEN']}"
     try:
