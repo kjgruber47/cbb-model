@@ -22,7 +22,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-02 | Sat 1:00 PM | Clemson | NC State | +10.2 | +7.5 | +7.5 | +2.7 |  |
 | 01-02 | Sat 6:00 PM | SMU | Virginia | +11.8 | +14.5 | +14.5 | -2.7 |  |
 | 01-02 | Sat 8:30 PM | Auburn | Texas A&M | +2.0 | +4.5 | +4.5 | -2.5 |  |
-| 01-02 | Sat 4:00 PM | Utah | UCF | +14.0 | +11.5 | +12.5 | +2.5 |  |
+| 01-02 | Sat 12:00 PM | Georgia Tech | Syracuse | +18.9 | +16.5 | +15.5 | +2.4 |  |
 
 ## Top 25 by rating
 
