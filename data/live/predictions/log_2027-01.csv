@@ -373,3 +373,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2027-01-01T10:41:47Z,401924031,2027-01-01,Charleston Southern,Longwood,False,3.68,160.17,2.50,161.50,5.50,165.50,DraftKings,2027-01-01T10:40:56Z
 2027-01-01T11:11:47Z,401924783,2027-01-01,Merrimack,Manhattan,False,-3.61,134.76,-4.50,133.50,-3.50,135.50,DraftKings,2027-01-01T11:10:56Z
 2027-01-01T11:11:47Z,401924033,2027-01-01,Presbyterian,Radford,False,3.54,145.18,1.50,139.50,1.50,139.50,DraftKings,2027-01-01T11:10:56Z
+2027-01-01T11:41:47Z,401924849,2027-01-01,Niagara,Sacred Heart,False,4.95,154.67,5.50,153.50,4.50,152.50,DraftKings,2027-01-01T11:40:56Z

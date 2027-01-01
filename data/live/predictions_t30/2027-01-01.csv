@@ -1,6 +1,6 @@
 date,start_et,away,home,neutral,pred_margin,market_margin,open_margin,edge,edge_vs_open,pred_total,market_total,open_total,total_edge,pred_poss,model_home_prob,market_home_prob,home_games,away_games,early_season,provider,odds_as_of,game_id,home_id,away_id,start_utc,v1_pred_total
 2027-01-01,Fri 2:00 PM,Saint Peter's,Quinnipiac,False,3.77,3.50,4.50,0.27,-0.73,131.55,130.50,133.50,1.05,64.07,0.63,0.60,13,11,False,DraftKings,2027-01-01T07:40:57Z,401924865,2514,2612,2027-01-01T19:00Z,131.35
-2027-01-01,Fri 2:00 PM,Niagara,Sacred Heart,False,4.95,4.50,4.50,0.45,0.45,152.53,153.50,152.50,-0.97,68.29,0.67,0.63,13,12,False,DraftKings,2027-01-01T07:08:04Z,401924849,2529,315,2027-01-01T19:00Z,154.67
+2027-01-01,Fri 2:00 PM,Niagara,Sacred Heart,False,4.95,5.50,4.50,-0.55,0.45,152.53,153.50,152.50,-0.97,68.29,0.67,0.65,13,12,False,DraftKings,2027-01-01T11:40:56Z,401924849,2529,315,2027-01-01T19:00Z,154.67
 2027-01-01,Fri 2:00 PM,Merrimack,Manhattan,False,-3.61,-4.50,-3.50,0.89,-0.11,135.18,133.50,135.50,1.68,62.37,0.37,0.39,13,14,False,DraftKings,2027-01-01T11:10:56Z,401924783,2363,2771,2027-01-01T19:00Z,134.76
 2027-01-01,Fri 2:00 PM,UNC Asheville,South Carolina Upstate,False,0.04,1.50,1.50,-1.46,-1.46,139.68,144.50,145.50,-4.82,66.55,0.50,0.51,13,13,False,DraftKings,2027-01-01T09:10:56Z,401924034,2908,2427,2027-01-01T19:00Z,141.00
 2027-01-01,Fri 2:00 PM,Gardner-Webb,Winthrop,False,9.16,5.50,5.50,3.66,3.66,158.59,156.50,156.50,2.09,70.43,0.80,0.66,12,12,False,DraftKings,2027-01-01T10:10:57Z,401924032,2737,2241,2027-01-01T19:00Z,161.53
