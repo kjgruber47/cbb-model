@@ -194,3 +194,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2027-01-01T00:36:48Z,401917389,2026-12-31,UC Santa Barbara,California Baptist,False,-9.92,139.79,-9.50,140.50,-7.50,142.50,Draft Kings,2027-01-01T00:34:56Z
 2027-01-01T00:36:48Z,401913427,2026-12-31,Utah Tech,Idaho,False,5.56,153.20,6.50,155.50,6.50,155.50,Draft Kings,2027-01-01T00:34:56Z
 2027-01-01T00:36:48Z,401924865,2027-01-01,Saint Peter's,Quinnipiac,False,3.78,131.45,3.50,132.50,4.50,133.50,Draft Kings,2027-01-01T00:34:56Z
+2027-01-01T01:06:46Z,401924865,2027-01-01,Saint Peter's,Quinnipiac,False,3.78,131.45,3.50,131.50,4.50,133.50,Draft Kings,2027-01-01T01:04:56Z
