@@ -8,6 +8,8 @@ The first time the model is N+ pts off DraftKings' then-current line, bet the mo
 
 ### Forward test (games from 2026-12-12; rule fixed Dec 11)
 
+Yardstick: the same rule over five past seasons (2021-22 to 2025-26), at the best NY line but seen only three times a day, went 112-106 (51.4%), line value +0.63, return -1.7%. It takes about +0.67 to pay the vig. Seeing lines within minutes was worth about 0.2 more this season.
+
 | Bets | n | Record | Line moved our way (pts) | Fair win % if close is right |
 | --- | --- | --- | --- | --- |
 | **Rule: underdog, 5+ pts, both teams 4+ games, no NY schools** | 20 | 8-12 (40.0%) | +0.65 | 52.2% |
@@ -94,7 +96,7 @@ Star = top player by minutes, 28+ mpg, 18%+ of team points; bet against his team
 
 ### Play score: which plays are best (games from 2026-12-24; information only)
 
-Top group = underdogs 4-5 pts off that score 0.9+ (v1 and v2 agree, found early, nobody important missing). On seasons the score hadn't seen: top group 68-46 (+1.04 line value), other 4-5s 163-166 (+0.35). About 0.7 is needed to beat -110.
+Top group = underdogs 4-5 pts off that score 0.9+ (v1 and v2 agree, found early, nobody important missing). On seasons the score hadn't seen: top group 68-46 (+1.04 line value), other 4-5s 163-166 (+0.35). Checked Jan 1 on two more, 2021-22 and 2022-23: top group 10-13 (+0.16), the rest 46-49 (+0.32), so not confirmed there. About 0.7 is needed to beat -110.
 
 | Underdogs | n | Record | Line moved our way (pts) |
 | --- | --- | --- | --- |
@@ -107,7 +109,7 @@ Top group = underdogs 4-5 pts off that score 0.9+ (v1 and v2 agree, found early,
 
 ### Watch: bet against teams on lucky shooting (games from 2026-12-29; not played)
 
-Luck = points a game from threes and free throws above the shooters' usual rates, minus the same for opponents. When two teams are 4+ points apart, take the unlucky one if at least one sign agrees: **v2** is 3+ points off the line on that side, the lucky team is **missing players** (0.5+ points more), or its **own threes** are very hot (6+ points a game). Against the closing line in 2013-26: 2499-1992 (55.6%) with a sign, 51.5% without. This season before tracking (Nov 12 - Dec 28, DraftKings' morning line): 136-109 with a sign, 230-215 without. Break-even is 52.4%. Decide after about 150-200 graded picks.
+Luck = points a game from threes and free throws above the shooters' usual rates, minus the same for opponents. When two teams are 4+ points apart, take the unlucky one if at least one sign agrees: **v2** is 3+ points off the line on that side, the lucky team is **missing players** (0.5+ points more), or its **own threes** are very hot (6+ points a game). Against the closing line in 2013-26: 2499-1992 (55.6%) with a sign, 51.5% without. At the best NY line on game-day mornings, 2021-22 to 2025-26: 1130-870 (56.5%), +7.9% a bet, ahead in all five seasons; DraftKings alone +5.1%. The signs were picked with some of those seasons in view, so expect less: about 54%. This season before tracking (Nov 12 - Dec 28, DraftKings' morning line): 136-109 with a sign, 230-215 without. Break-even is 52.4%. Decide after about 150-200 graded picks.
 
 | Games | n | DraftKings line | Best NY line | Return at best NY line | Line moved our way (pts) |
 | --- | --- | --- | --- | --- | --- |
