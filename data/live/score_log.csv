@@ -31,3 +31,4 @@ run_utc,kind,game_id,date,start_utc,team_id,team,opp,spread,edge,v2x,hours_to_ti
 2027-01-01T21:47:03Z,rule,401911839,2027-01-02,2027-01-02T18:00Z,2643,The Citadel,Chattanooga,8.500,6.025,-0.820,20.216,-0.013,1.195,False
 2027-01-01T23:19:02Z,first,401905217,2027-01-02,2027-01-02T19:00Z,2275,Hofstra,Stony Brook,3.500,4.875,-0.290,19.683,-1.978,0.789,True
 2027-01-01T23:19:02Z,first,401927219,2027-01-02,2027-01-02T21:30Z,227,Rhode Island,George Mason,4.500,4.318,-2.410,22.183,0.293,0.754,False
+2027-01-01T23:29:01Z,first,401905611,2027-01-02,2027-01-02T21:00Z,2623,Missouri State,New Mexico State,10.500,4.204,-1.580,21.516,-0.239,0.774,False
