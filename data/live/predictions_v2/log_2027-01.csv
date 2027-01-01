@@ -373,3 +373,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2027-01-01T05:09:30Z,401920587,2027-01-03,St. John's,Butler,False,-9.28,159.76,,,,,,
 2027-01-01T05:09:30Z,401927642,2027-01-03,Rice,Tulane,False,1.15,149.73,,,,,,
 2027-01-01T05:09:30Z,401921899,2027-01-03,Minnesota,Northwestern,False,-4.46,135.53,,,,,,
+2027-01-01T05:39:30Z,401924849,2027-01-01,Niagara,Sacred Heart,False,5.93,153.24,4.50,154.50,4.50,152.50,DraftKings,2027-01-01T05:38:03Z
