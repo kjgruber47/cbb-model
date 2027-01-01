@@ -23,10 +23,12 @@ import time
 
 import pandas as pd
 
-from cbb.fetch.odds_api import BOOKS, SPORT
+from cbb.fetch.odds_api import BOOKS, NY_BOOKS, SPORT
 from cbb.paths import EXTERNAL, ensure
 
 URL = f"https://api.the-odds-api.com/v4/historical/sports/{SPORT}/odds/"
+# Books licensed for mobile betting in NY that are gone now; they only show up in the seasons pulled by region (before 2023-24).
+NY_BOOKS_EVER = {**NY_BOOKS, "pointsbetus": "PointsBet", "wynnbet": "WynnBET"}
 DIR = EXTERNAL / "oddsapi_hist"
 PLAN = DIR / "plan.csv"
 STATUS = DIR / "status.csv"

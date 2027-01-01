@@ -75,9 +75,11 @@ def conferences(season: int) -> dict:
 
 
 def run(games: pd.DataFrame, seasons: list[int], p: Params, verbose: bool = True,
-        roster: pd.DataFrame | None = None) -> pd.DataFrame:
+        roster: pd.DataFrame | None = None, lag: int = 0) -> pd.DataFrame:
     """Walk-forward predictions. Pass `roster` (preseason features with targets) to use
-    the roster-based preseason prior instead of last season's ratings."""
+    the roster-based preseason prior instead of last season's ratings. `lag` = days before the
+    game the number is made: 1 is what the live model says the day before (games before THAT day
+    only), the right number to hold against a line seen the night before."""
     games = d1_games(games)
     from cbb.model.drift import season_start
     starts = games.groupby("season").date.apply(season_start)
@@ -98,9 +100,10 @@ def run(games: pd.DataFrame, seasons: list[int], p: Params, verbose: bool = True
             season_prior = replace(season_prior, ret=dict(zip(rs.team_id, rs.ret_min)))
         if season in seasons:
             for d in sg.date.unique():
-                train = sg[sg.date < d]
+                asof = pd.Timestamp(d) - pd.Timedelta(days=lag)
+                train = sg[sg.date < asof]
                 today = sg[sg.date == d]
-                r = fit(train, teams, season_prior, p, as_of=d)
+                r = fit(train, teams, season_prior, p, as_of=asof)
                 out = predict(r, today, p)
                 out["season"] = season
                 out["date"] = d
@@ -197,6 +200,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--luck-rim", type=float)
     ap.add_argument("--luck-mid", type=float)
     ap.add_argument("--luck-shrink-zone", type=float, help="shrink (attempts) for rim and mid rates")
+    ap.add_argument("--lag", type=int, default=0, help="days before the game the number is made (default 0 = game day)")
     ap.add_argument("--tag", default="baseline")
     args = ap.parse_args(argv)
 
@@ -233,7 +237,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"zones: {games[zc[0]].notna().sum()} games with play-by-play")
         games[zc] = games[zc].fillna(0)
     roster = pd.read_csv(PROCESSED / "preseason_features.csv.gz") if args.prior == "roster" else None
-    preds = run(games, parse_seasons(args.seasons), p, roster=roster)
+    preds = run(games, parse_seasons(args.seasons), p, roster=roster, lag=args.lag)
     d = attach(preds, games)
     ensure(BACKTESTS)
     d.to_csv(BACKTESTS / f"{args.tag}.csv.gz", index=False)

@@ -1,4 +1,4 @@
-"""Odds API history (2023-24 at 3 snapshots a day; 2024-25, 2025-26 at 4): match to ESPN games, then
+"""Odds API history (2021-22 to 2023-24 at 3 snapshots a day; 2024-25, 2025-26 at 4): match to ESPN games, then (2023-24 on)
 A) which books post first / how soft their first lines are,
 B) the rule (5+ dog vs DraftKings, both teams 4+ games) bet at DraftKings vs best NY vs best incl. offshore,
 C) how much shopping adds."""
@@ -11,6 +11,7 @@ from scipy.stats import norm
 
 sys.path.insert(0, "src")
 from cbb.fetch.odds_api import match, NY_BOOKS, BOOKS  # noqa: E402
+from cbb.fetch.odds_api_hist import NY_BOOKS_EVER  # noqa: E402
 
 H = "data/external/oddsapi_hist"
 raw = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(f"{H}/20*/*.csv.gz"))], ignore_index=True)
@@ -20,7 +21,7 @@ print("rows", len(raw), "events", raw.event_id.nunique())
 
 # --- match events to ESPN games
 sch = []
-for s in (2024, 2025, 2026):
+for s in sorted(raw.season.unique()):
     d = pd.read_csv(f"data/raw/espn/mbb_schedule_{s}.csv", low_memory=False,
                     usecols=["id", "date", "home_id", "away_id", "home_display_name", "away_display_name"])
     sch.append(d)
@@ -55,9 +56,13 @@ print(f"broken quotes dropped: {_bad.sum()} of {len(raw)}")
 raw = raw[~_bad]
 raw["tip"] = pd.to_datetime(raw.commence_time, utc=True)
 raw = raw[raw.snap < raw.tip]                                              # pregame only
-raw["book"] = raw.book_key.map(BOOKS)
-raw["ny"] = raw.book_key.isin(NY_BOOKS)
+raw["book"] = raw.book_key.map({**BOOKS, **NY_BOOKS_EVER}).fillna(raw.book_key)
+raw["ny"] = raw.book_key.isin(NY_BOOKS_EVER)
 raw.to_csv("/home/claude/work/oa_hist_matched.csv.gz", index=False)
+if "--match-only" in sys.argv:
+    print(raw.groupby("season").agg(rows=("game_id", "size"), games=("game_id", "nunique"), books=("book_key", "nunique")).to_string())
+    sys.exit()
+raw = raw[raw.season >= 2024]                                              # the Dec 16-22 analysis below: three seasons, our ten books
 
 # --- results and model
 hist = pd.read_csv("data/backtests/v1.csv.gz", dtype={"game_id": str})
