@@ -9,7 +9,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01-02 | Sat 1:00 PM | Chattanooga | The Citadel | -2.5 | -8.5 | -8.5 | +6.0 |  |
-| 01-02 | Sat 12:00 PM | Seton Hall | Xavier | +3.2 | +8.5 | +7.5 | -5.3 |  |
+| 01-02 | Sat 12:00 PM | Seton Hall | Xavier | +3.2 | +7.5 | +7.5 | -4.3 |  |
 | 01-01 | Fri 2:00 PM | Gardner-Webb | Winthrop | +9.1 | +5.5 | +5.5 | +3.6 |  |
 | 01-02 | Sat 4:00 PM | Missouri | Arkansas | +3.9 | +7.5 | +7.5 | -3.6 |  |
 | 01-02 | Sat 10:00 PM | BYU | Arizona State | -4.8 | -1.5 | -1.5 | -3.3 |  |
