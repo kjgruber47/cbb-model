@@ -1,1 +1,1 @@
-took 776 snapshots this run; 2426 of 2528 done
+took 102 snapshots this run; 2528 of 2528 done
