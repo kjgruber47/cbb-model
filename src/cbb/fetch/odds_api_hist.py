@@ -9,7 +9,7 @@ Plan: data/external/oddsapi_hist/plan.csv (built from the ESPN schedules): for e
 games (and the day before), snapshots at 11:00, 17:00, 21:00 and 00:30 (next day) ET.
 2025-26 first, then 2024-25: ~1,190 snapshots, ~11,900 credits. 2023-24 (added Dec 22) at 11:00, 17:00 and
 21:00 ET only: ~460 snapshots, ~4,600 credits. 2022-23 and 2021-22 (added Jan 1, 2027) the same way: 878
-snapshots, 8,780 credits.
+snapshots, 8,780 credits; they ask for the whole 'us' region instead of our 10 books (see `query`).
 
 Writes data/external/oddsapi_hist/{season}/{day}.csv.gz (the API's own team names; matched to
 ESPN ids at analysis time) and status.csv (one row per finished snapshot), committing as it
@@ -34,9 +34,18 @@ STATUS = DIR / "status.csv"
 # unused credits expire, so 2023-24 was bought with the rest (Kyle, Dec 22). Back to 5,000 from January.
 FLOOR = 1500 if time.time() < 1798761600 else 5000          # 1798761600 = 2027-01-01T00:00Z
 MAX_COST = 10
+CHECK_AFTER = 6             # after this many snapshots of an older season (in one run) ...
+CHECK_SHARE = 0.30          # ... stop if fewer than this share of its games have a DraftKings line (~90% from 2023-24 on)
 
 COLS = ["date_req", "snapshot_ts", "event_id", "commence_time", "home_team", "away_team", "book_key",
         "book_update", "home_point", "home_price", "away_point", "away_price"]
+
+
+def query(season: int) -> dict:
+    """Which books to ask for. Before 2023-24 three of our ten weren't in the API yet (first seen: theScore / ESPN Bet Nov 2023,
+    Bally Bet Nov 2024, Fanatics Dec 2024), so take the whole 'us' region: the same 10 credits, and it brings any other US book
+    listed then (PointsBet and WynnBET were licensed in NY at the time)."""
+    return {"regions": "us"} if int(season) < 2024 else {"bookmakers": ",".join(BOOKS)}
 
 
 def flatten(date_req: str, body: dict) -> list[dict]:
@@ -73,6 +82,7 @@ def main(argv: list[str] | None = None) -> int:
     print(f"{len(todo)} of {len(plan)} snapshots to go")
     end = time.time() + args.minutes * 60
     n, status_rows, stop, timeup = 0, [], "", False
+    seen: dict = {}                                # season -> [snapshots, games listed, games with a DraftKings line]
     for (season, day), grp in todo.groupby(["season", "day"], sort=False):
         day_rows = []
         for d in grp.date_utc:
@@ -81,7 +91,7 @@ def main(argv: list[str] | None = None) -> int:
                 break
             for attempt in range(4):
                 try:
-                    r = requests.get(URL, params={"apiKey": key, "bookmakers": ",".join(BOOKS),
+                    r = requests.get(URL, params={"apiKey": key, **query(season),
                                                   "markets": "spreads", "oddsFormat": "american",
                                                   "dateFormat": "iso", "date": d}, timeout=60)
                 except requests.RequestException as e:
@@ -105,7 +115,12 @@ def main(argv: list[str] | None = None) -> int:
             cost = int(r.headers.get("x-requests-last") or 0)
             left = int(r.headers.get("x-requests-remaining") or 0)
             body = r.json()
-            day_rows += flatten(d, body)
+            rows = flatten(d, body)
+            day_rows += rows
+            c = seen.setdefault(season, [0, 0, 0])
+            c[0] += 1
+            c[1] += len(body.get("data", []))
+            c[2] += len({x["event_id"] for x in rows if x["book_key"] == "draftkings"})
             status_rows.append({"date_req": d, "season": season, "snapshot_ts": body.get("timestamp"),
                                 "events": len(body.get("data", [])), "cost": cost, "credits_left": left})
             n += 1
@@ -114,6 +129,9 @@ def main(argv: list[str] | None = None) -> int:
                 break
             if left < FLOOR:
                 stop = f"credits left {left} < floor {FLOOR}"
+                break
+            if int(season) < 2024 and c[0] == CHECK_AFTER and c[2] < CHECK_SHARE * max(c[1], 1):
+                stop = f"{season}: only {c[2]} of {c[1]} games in the first {c[0]} snapshots have a DraftKings line"
                 break
             time.sleep(0.3)
         if day_rows:

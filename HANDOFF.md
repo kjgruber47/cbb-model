@@ -85,7 +85,8 @@ counted openers only); see 'Conference-play rule options' in CLAUDE.md. Kyle dec
   `data/external/team_history/`). Display only. Next fall: add 2026-27 (see CLAUDE.md).
 - Dec 29: shot zones on team sheets and matchup pages (`cbb.predict.zones`, from this season's play-by-play; needs pyarrow, in pyproject). Display only.
 
-- Jan 1: evening passes every 10 min; the line history for 2022-23 and 2021-22 is queued (8,780 credits). Forward test that morning: 20 graded, 8-12, +0.65
+- Jan 1: evening passes every 10 min; the line history for 2022-23 and 2021-22 is queued (8,780 credits; asks for every US book, since some of ours
+  weren't in the archive yet). Forward test that morning: 20 graded, 8-12, +0.65
   line value, -4.7 units.
 
 ## Open items (see the checklist for the live list)
