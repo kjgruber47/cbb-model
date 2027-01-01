@@ -9,6 +9,7 @@ It changes nothing about the rule or the stakes. What it does:
   - `add` puts score on candidates (plays.csv, plays.md, alerts, dashboard)
   - TOP GROUP: underdogs 4-5 points off that score TOP+ and were not already rule plays. Tested on seasons the score had not
     seen: 68-46, +1.04 line value, vs 163-166, +0.35 for the other 4-5s. The cut was picked on those games, so it needs a live test.
+    Jan 1, 2027, two more seasons (2021-22, 2022-23; scripts/rule_five_seasons.py): 10-13, +0.16 vs 46-49, +0.32: not confirmed.
   - `refresh` writes data/live/play_scores.csv (every upcoming underdog 4+ off), appends data/live/score_log.csv (first time each
     game was 4-5 off, first time in the top group, first time a rule play) and sends one silent push per top-group game.
     Pushes are remembered in data/live/score_alerted.csv, not plays_alerted.csv (dashboard/remind.py reads that one).
@@ -88,7 +89,8 @@ def section(g: pd.DataFrame) -> list[str]:
     lines = ["## Top group, 4-5 points off (tracked, not rule plays)", "",
              f"Underdogs 4-5 pts off DraftKings with a play score of {TOP:g}+: both model versions like them, they're found early, and "
              "nobody important is known to be missing. The score is how many points the line should move our way (a typical rule play: 1.0). On "
-             "seasons it hadn't seen: 68-46, +1.0 line value, vs 163-166 for the other 4-5s. Being tested live.", ""]
+             "seasons it hadn't seen: 68-46, +1.0 line value, vs 163-166 for the other 4-5s. On two more, checked Jan 1: 10-13, no better "
+             "than the rest. Being tested live.", ""]
     if not len(t):
         return lines + ["_None right now._", ""]
     lines += ["| Tip (ET) | Team | DraftKings now | Model edge | v2 edge | Score |", "| --- | --- | --- | --- | --- | --- |"]

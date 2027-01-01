@@ -578,6 +578,29 @@ same games, and by month: November is where the market is weakest and the model 
   - Travel under-priced ~0.4 pts per 1,000 miles (t~4); altitude +0.5 (t~1.8): small.
   - Candidates for after the forward test: a rest/back-to-back term in the model (matters most in
     March), and a conference-tournament rest angle tracked live in March 2027.
+- FIVE SEASONS OF BOOK LINES (Jan 1, 2027; replaces the three-season numbers below where they differ). 2021-22 and 2022-23 bought (878 looks, 8,780 credits).
+  scripts/rule_five_seasons.py (its plan was committed before the new lines were read), other_bets_five_seasons.py, looks_vs_live.py.
+  - Data: 22 US books, 96% / 99.5% of D-I games (DraftKings 85% / 94%); the books' last look sits 0.22 pts from the ESPN close. DraftKings' first line came later then:
+    median 9 h before tip in 2021-22, 19 h in 2022-23, 21-23 h since.
+  - No hindsight: `evaluate.backtest --lag N` = the number N days before the game, from games before THAT day, as live. Night-before looks use lag 1. Made no real difference.
+  - TWO FAKE PLAYS, both counted as wins: an in-game line (Iowa State - Kentucky, March 22, 2026; the API's tip time was hours late) and a first DraftKings line with the
+    wrong team favored (Montana State, Jan 13, 2023). analysis_oddsapi_hist.py now uses the earlier of the API's and ESPN's tip (44 games had looks in between) and drops
+    mirrored quotes on lines of 5+ (4 quotes). The three seasons become 73-65, +0.77, +1.2% (were 74-65, +0.89, +1.8%).
+  - THE RULE at 11 am / 5 pm / 9 pm ET, best NY line, no NY schools: 221 plays, 112-106 (51.4%), line value +0.63 (t 8.4), return -1.7% (+-6.4). Needs about +0.67 (52.4%) to pay
+    the vig; the close says 52.2%. New seasons 82 plays, 39-41, +0.39 (t 3.9), -6.6%. Line value by season +0.28 / +0.60 / +0.37 / +0.73 / +0.96. At DraftKings' own line 110-110, +0.45.
+  - Cuts after the fact: gap 5-6 65-67, +0.55; 6-7 32-26, +0.86; 7-8 8-4, +0.48; 8+ 7-9, +0.59; first look at 6+ 50-45, +0.72: no size is clearly better. Favorites 5+ 82-61, +0.60 (new
+    seasons 40-19, +0.33): same line value as underdogs, so 'underdogs only' rests on this season alone; either side 194-167, +0.62, +2.5% (+-5). v2's rule plays 136-126, +0.75.
+    Waiting one look costs 0.16.
+  - Live vs three looks, this season's own log: 97 plays, +1.52 vs 62 plays, +1.29; same plays +1.47 vs +1.29; the 35 that only the live log sees +1.60. So add ~0.2 for live alerts.
+  - Play score: the top group of 4-5s is NOT confirmed: new seasons 10-13, +0.16 vs 46-49, +0.32 for the rest (five seasons 67-47, +0.63 vs 178-177, +0.42).
+  - 'Our dog has been unluckier by 2+' (54-37 on Dec 29): new seasons 15-20. Noise: don't filter the rule by luck.
+  - HOT-SHOOTING PICKS (luck gap 4+ and a sign) at the best NY line, 11 am on game day: new seasons 441-353 (55.5%), +6.2%; five seasons 1130-870 (56.5%), +7.9% (+-2.3, by day); by season
+    +6.3 / +6.0 / +8.5 / +1.4 / +16.9%. DraftKings alone 1022-833, +5.1%; FanDuel +5.4%; BetMGM +4.3%. Gap 4+ without a sign 2290-1904 (54.6%), +4.3%; gap under 2 -1.7%; random sides 50.0%.
+    Each sign holds in the new seasons (56.4 / 57.3 / 55.1%). A price test, not new proof that they win (these seasons were in the study, and the signs were kept with them in view):
+    expect ~54%. Live 5-9 after three days.
+  - Star fade, 27%+ stars, first look: new seasons 48-36, +8.9%; five seasons 102-66 (60.7%), +15.6% (+-7.0). 18-27% stars -0.4%.
+  - READ: the rule finds lines that move, by about the size of the vig: break-even, perhaps +1% with fast alerts and the best book. Don't raise stakes on it. The hot-shooting picks have
+    the better record at real prices; their live test decides.
 - Multi-book history (Dec 16, corrected Dec 22; Odds API snapshots 4x/day for 2024-25 + 2025-26, 3x/day for 2023-24; script scripts/analysis_oddsapi_hist.py). Coarse timing: flags only at 11/17/21/00:30 ET and
   the "close" = median of books at the last pregame snapshot, so line value here understates live.
   - CORRECTED Dec 22 (2023-24 added; 17,204 of 17,374 events matched). BUG until then: The Odds API swaps home/away between

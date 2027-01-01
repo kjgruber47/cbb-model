@@ -412,7 +412,8 @@ def score_report(seasons: list[int]) -> list[str]:
     from cbb.predict.score import TOP
     head = ["", f"### Play score: which plays are best (games from {SCORE_START}; information only)", "",
             f"Top group = underdogs 4-5 pts off that score {TOP:g}+ (v1 and v2 agree, found early, nobody important missing). On seasons the "
-            "score hadn't seen: top group 68-46 (+1.04 line value), other 4-5s 163-166 (+0.35). About 0.7 is needed to beat -110.", ""]
+            "score hadn't seen: top group 68-46 (+1.04 line value), other 4-5s 163-166 (+0.35). Checked Jan 1 on two more, 2021-22 and 2022-23: top group "
+            "10-13 (+0.16), the rest 46-49 (+0.32), so not confirmed there. About 0.7 is needed to beat -110.", ""]
     f = LIVE / "score_log.csv"
     if not f.exists():
         return head + ["No finished games yet."]
@@ -447,7 +448,9 @@ def luck_report(seasons: list[int]) -> list[str]:
             f"Luck = points a game from threes and free throws above the shooters' usual rates, minus the same for opponents. When two teams are {GAP:g}+ points "
             f"apart, take the unlucky one if at least one sign agrees: **v2** is {V2_EDGE:g}+ points off the line on that side, the lucky team is **missing players** "
             f"({OUT:g}+ points more), or its **own threes** are very hot ({THREES:g}+ points a game). Against the closing line in 2013-26: 2499-1992 (55.6%) with a sign, "
-            "51.5% without. This season before tracking (Nov 12 - Dec 28, DraftKings' morning line): 136-109 with a sign, 230-215 without. Break-even is 52.4%. "
+            "51.5% without. At the best NY line on game-day mornings, 2021-22 to 2025-26: 1130-870 (56.5%), +7.9% a bet, ahead in all five seasons; DraftKings alone "
+            "+5.1%. The signs were picked with some of those seasons in view, so expect less: about 54%. "
+            "This season before tracking (Nov 12 - Dec 28, DraftKings' morning line): 136-109 with a sign, 230-215 without. Break-even is 52.4%. "
             "Decide after about 150-200 graded picks.", ""]
     f, ft = LIVE / "luck_log.csv", LIVE / "luck_today.csv"
     today = []
@@ -581,7 +584,9 @@ def main(argv: list[str] | None = None) -> int:
             "edge, far less noisy than the record. This season lines drift ~0.35 pts toward underdogs "
             "on their own from first posting to close (none in 2020-26), so the favorite/underdog "
             "split matters.", "",
-            f"### Forward test (games from {FORWARD_START}; rule fixed Dec 11)", ""]
+            f"### Forward test (games from {FORWARD_START}; rule fixed Dec 11)", "",
+            "Yardstick: the same rule over five past seasons (2021-22 to 2025-26), at the best NY line but seen only three times a day, went 112-106 "
+            "(51.4%), line value +0.63, return -1.7%. It takes about +0.67 to pay the vig. Seeing lines within minutes was worth about 0.2 more this season.", ""]
     def both(since, until=None):
         return (flagged_bets(seasons, since=since, until=until),
                 flagged_bets(seasons, since=since, until=until, pts=RULE_PTS),

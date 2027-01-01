@@ -6,6 +6,7 @@ Pick = the UNLUCKY team, when the two teams' shooting luck (cbb.model.luck) is G
   threes the lucky team's OWN hot threes are worth THREES+ points a game more than the unlucky team's
 Study (scripts/luck_filter_*.py) vs the closing line, 2012-13 to 2025-26: with a sign 2499-1992 (55.6%), above 50% in all 14 seasons; without one 51.5%;
 the same signs without a luck gap 51.3%. The signs were chosen partly on these seasons, so expect less. Stacking more filters did not carry over.
+At the best NY line, 11 am on game day, 2021-22 to 2025-26 (scripts/other_bets_five_seasons.py, Jan 1, 2027): 1130-870 (56.5%), +7.9% (+-2.3).
 
 Each game is logged once, on game day, the first pass after START_HOUR ET, at DraftKings' line then (and the best NY line), which is how it was tested.
   data/live/luck_log.csv    append-only: every game with a GAP+ luck gap, signs or not

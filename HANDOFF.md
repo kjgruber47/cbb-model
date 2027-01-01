@@ -42,6 +42,8 @@ Where it stands (Dec 18): in-sample Nov 6 - Dec 11: 83 plays 52-31, +1.8 pts lin
 Dec 22, three past seasons at lines you could bet (corrected for a home/away swap bug in the history): 74-65, +0.9 line value,
 +1.8% return; 2023-24 alone 14-14, +0.4. A thin edge: judge the forward test against about +1, not +1.8. Dec 22: forward test 11 graded, 4-7, +0.09. League play (January on): expect ~20+ rule plays a season, not ~5 (that
 counted openers only); see 'Conference-play rule options' in CLAUDE.md. Kyle decided Dec 22: same rule in league play, favorites tracked only.
+**Jan 1, 2027, the number to use now: five past seasons, 112-106 (51.4%), +0.63 line value, -1.7% a bet: break-even at three looks a day** (two fake wins removed; the three
+seasons above are really 73-65, +0.77). The two seasons nobody had looked at went 39-41, +0.39. Live alerts add ~0.2. Forward test that morning: 20 graded, 8-12, +0.65, -4.7 units.
 
 ## Recent work (Dec 11-18)
 
@@ -85,13 +87,13 @@ counted openers only); see 'Conference-play rule options' in CLAUDE.md. Kyle dec
   `data/external/team_history/`). Display only. Next fall: add 2026-27 (see CLAUDE.md).
 - Dec 29: shot zones on team sheets and matchup pages (`cbb.predict.zones`, from this season's play-by-play; needs pyarrow, in pyproject). Display only.
 
-- Jan 1: evening passes every 10 min; the line history for 2022-23 and 2021-22 is queued (8,780 credits; asks for every US book, since some of ours
-  weren't in the archive yet). Forward test that morning: 20 graded, 8-12, +0.65
-  line value, -4.7 units.
+- Jan 1: evening passes every 10 min. Line history for 2021-22 and 2022-23 bought (8,780 credits) and the rule tested on five seasons: break-even (see above). At real NY
+  prices over the same five seasons the hot-shooting picks went 1130-870, +7.9%, ahead in every season (DraftKings alone +5.1%); expect less, ~54%, and live they started 5-9.
+  The play score's top group of 4-5s was not confirmed (10-13). Details: 'Five seasons of book lines' in CLAUDE.md.
 
 ## Open items (see the checklist for the live list)
 
-- History: Kyle runs the "Odds API history backfill" workflow once (resumable), then test the rule on five seasons (`scripts/rule_three_seasons.py`).
+- Open question for Kyle (Jan 1): put the hot-shooting picks on the dashboard's Today page / alerts, or keep them watch-only until ~150 are graded?
 - Watching: luck fade (`cbb.predict.luck`; decide after ~150-200 graded picks), v1 vs v2 (grades page), t30 totals, jump vs no-jump plays, play score / top group of 4-5s.
 - Later: stake adjustments (line movement, timing, jumps), conference-tournament rest angle (March),
   bankroll simulation before sizing up, next season's preseason prior.

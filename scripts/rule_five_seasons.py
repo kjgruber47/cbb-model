@@ -61,8 +61,12 @@ def load():
     b["pr"] = pd.Series(np.where(b.side > 0, b.home_price, b.away_price)).fillna(-110).to_numpy()
     b["sc"] = b.sp + np.where(b.pr < 0, b.pr + 110, b.pr - 90) / 20
     x = x.merge(b.sort_values("sc").groupby(["game_id", "snap"]).last()[["sp", "pr", "book_key"]].reset_index(), on=["game_id", "snap"])
+    # All books' median at the last look: stands in where the ESPN close is missing (two sources disagreed on the favorite; the books settle
+    # it) or 5+ points away from it (added Jan 1 after the first run, with the two line filters in analysis_oddsapi_hist.py).
     last = raw[raw.snap == raw.groupby("game_id").snap.transform("max")].groupby("game_id").home_spread.median()
-    x["oa_close"] = -x.game_id.map(last)                             # all books' median at the last look: a check on the ESPN close
+    x["oa_close"] = -x.game_id.map(last)
+    x["espn_close"] = x.close_margin
+    x["close_margin"] = x.close_margin.where((x.close_margin - x.oa_close).abs() < 5, x.oa_close)
     return x
 
 
@@ -118,8 +122,7 @@ if __name__ == "__main__":
     x["score"] = value(x.edge, x.v2x, x.hrs, x.absent)
     r = first(x, 5, 99)
     both(r, "1. THE RULE: v1 5+ off DraftKings, underdog, best NY line")
-    print("  no ESPN close (two sources disagreed):", int(r.close_margin.isna().sum()), "| close differs 5+ from the books' last look:",
-          int(((r.close_margin - r.oa_close).abs() >= 5).sum()))
+    print("  close taken from the books' last look:", int((r.close_margin != r.espn_close).sum()))
     show(r[r.lag == 0], "game-day lines only, all")
     show(r[r.lag > 0], "seen the day before or earlier, all")
     if (x.season == 2022).any():

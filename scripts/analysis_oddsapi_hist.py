@@ -54,8 +54,19 @@ _n = raw.groupby(["game_id", "snap"]).home_spread.transform("size")
 _bad = (_n >= 3) & ((raw.home_spread - _med).abs() >= 5)
 print(f"broken quotes dropped: {_bad.sum()} of {len(raw)}")
 raw = raw[~_bad]
-raw["tip"] = pd.to_datetime(raw.commence_time, utc=True)
-raw = raw[raw.snap < raw.tip]                                              # pregame only
+# Pregame only, by BOTH clocks: the API's tip time is now and then hours late, and its "line" is then an in-game one (Iowa State -
+# Kentucky, March 22, 2026: +11.5 on a 5.5-point favorite, counted as a rule win until Jan 1, 2027).
+_es = pd.to_datetime(raw.game_id.map(sch.drop_duplicates("game_id").set_index("game_id").start_utc), utc=True)
+raw["tip"] = pd.concat([pd.to_datetime(raw.commence_time, utc=True), _es], axis=1).min(axis=1)
+_late = raw.snap >= raw.tip
+print(f"looks after tip dropped: {_late.sum()} rows in {raw[_late].game_id.nunique()} games")
+raw = raw[~_late].copy()
+# Wrong team favored: a quote that mirrors the game's usual line (Montana State +7 at DraftKings' first look, -8 everywhere after). Only on
+# lines of 5+, where that can't be ordinary movement.
+_m = raw.groupby("game_id").home_spread.transform("median")
+_mir = ((raw.home_spread + _m).abs() <= 2) & (_m.abs() >= 5)
+print(f"wrong-side quotes dropped: {_mir.sum()} in {raw[_mir].game_id.nunique()} games")
+raw = raw[~_mir]
 raw["book"] = raw.book_key.map({**BOOKS, **NY_BOOKS_EVER}).fillna(raw.book_key)
 raw["ny"] = raw.book_key.isin(NY_BOOKS_EVER)
 raw.to_csv("/home/claude/work/oa_hist_matched.csv.gz", index=False)
