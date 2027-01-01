@@ -9,6 +9,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01-01 | Fri 2:00 PM | Gardner-Webb | Winthrop | +9.1 | +5.5 | +5.5 | +3.6 |  |
+| 01-02 | Sat 4:00 PM | Missouri | Arkansas | +3.9 | +7.5 | +7.5 | -3.6 |  |
 | 01-01 | Fri 5:00 PM | UIC | Belmont | +1.5 | -1.5 | -1.5 | +3.0 |  |
 | 01-01 | Fri 7:00 PM | Fairfield | Rider | -6.7 | -9.5 | -9.5 | +2.8 |  |
 | 01-02 | Sat 1:30 PM | West Virginia | Kansas | +5.7 | +8.5 | +8.5 | -2.8 |  |
@@ -16,13 +17,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-01 | Fri 4:00 PM | Drake | Murray State | +17.6 | +15.5 | +15.5 | +2.1 |  |
 | 01-01 | Fri 4:00 PM | Presbyterian | Radford | +3.5 | +1.5 | +1.5 | +2.0 |  |
 | 01-02 | Sat 1:00 PM | Georgia | Ole Miss | +10.4 | +8.5 | +8.5 | +1.9 |  |
+| 01-02 | Sat 4:00 PM | Utah | UCF | +14.0 | +12.5 | +12.5 | +1.5 |  |
 | 01-02 | Sat 12:00 PM | Texas Tech | Cincinnati | +0.0 | +1.5 | +1.5 | -1.5 |  |
 | 01-01 | Fri 2:00 PM | UNC Asheville | South Carolina Upstate | -0.0 | -1.5 | +1.5 | +1.5 |  |
+| 01-02 | Sat 2:15 PM | California | Duke | +17.9 | +16.5 | +16.5 | +1.4 |  |
 | 01-02 | Sat 6:00 PM | Florida | Texas | +1.1 | +2.5 | +1.5 | -1.4 |  |
-| 01-02 | Sat 8:00 PM | Vanderbilt | Tennessee | -1.4 | -2.5 | -1.5 | +1.1 |  |
-| 01-02 | Sat 3:30 PM | South Carolina | LSU | +11.5 | +12.5 | +12.5 | -1.0 |  |
-| 01-02 | Sat 3:45 PM | Michigan State | Nebraska | +4.5 | +3.5 | +2.5 | +1.0 |  |
-| 01-02 | Sat 2:00 PM | USC | Indiana | +5.5 | +6.5 | +6.5 | -1.0 |  |
+| 01-02 | Sat 6:00 PM | Alabama | Mississippi State | -0.3 | -1.5 | -1.5 | +1.2 |  |
 
 ## Top 25 by rating
 
