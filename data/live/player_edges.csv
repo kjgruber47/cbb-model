@@ -4,7 +4,7 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401922770,BYU,Arizona State,3.34,2.90,"Collin Chandler (28 mpg, missed 5)",3.70,2.41,5,,,,0,2026-12-31,,,,,,,
 401917392,Cal State Bakersfield,Sacramento State,1.69,1.91,"Kjay Bradley (30 mpg, missed 1)",2.44,1.06,1,"Mikey Williams (30 mpg, missed 1), Larry Hughes II (29 mpg, missed 1)",0.67,3.93,1,2026-12-31,,,,,,,
 401922774,Texas Tech,Cincinnati,1.46,0.71,"Cruz Davis (34 mpg, missed 1)",1.37,-0.59,1,,,,0,2026-12-31,,,,,,,
-401927217,VCU,Duquesne,2.75,2.15,,,,0,"Kerem Konan (30 mpg, missed 2)",0.65,1.51,2,2026-12-31,,,,,,,
+401927217,VCU,Duquesne,1.75,1.15,,,,0,"Kerem Konan (30 mpg, missed 2)",-0.35,0.51,2,2026-12-31,,,,,,,
 401921895,Michigan,Washington,0.76,0.31,"J.P. Estrella (27 mpg, missed 2)",1.10,0.16,2,,,,0,2026-12-31,,,,,,,
 401918100,Duke,California,1.42,-0.32,"Patrick Ngongba II (25 mpg, missed 3)",1.21,-1.09,3,,,,0,2026-12-31,,,,,,,
 401918101,Louisville,Stanford,1.52,2.19,,,,0,"Austin Maurer (23 mpg, missed 4)",1.48,2.52,4,2026-12-31,,,,,,,
