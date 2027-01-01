@@ -15,6 +15,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-01 | Fri 4:00 PM | Presbyterian | Radford | +3.5 | +1.5 | +1.5 | +2.0 |  |
 | 01-02 | Sat 1:00 PM | Georgia | Ole Miss | +10.4 | +8.5 | +8.5 | +1.9 |  |
 | 01-01 | Fri 7:00 PM | Fairfield | Rider | -6.7 | -8.5 | -9.5 | +1.8 |  |
+| 01-01 | Fri 2:00 PM | Niagara | Sacred Heart | +4.9 | +6.5 | +4.5 | -1.6 |  |
 | 01-02 | Sat 12:00 PM | Texas Tech | Cincinnati | +0.0 | +1.5 | +1.5 | -1.5 |  |
 | 01-01 | Fri 2:00 PM | UNC Asheville | South Carolina Upstate | -0.0 | -1.5 | +1.5 | +1.5 |  |
 | 01-02 | Sat 6:00 PM | Florida | Texas | +1.1 | +2.5 | +1.5 | -1.4 |  |
@@ -22,7 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-02 | Sat 8:00 PM | Vanderbilt | Tennessee | -1.4 | -2.5 | -1.5 | +1.1 |  |
 | 01-02 | Sat 3:30 PM | South Carolina | LSU | +11.5 | +12.5 | +12.5 | -1.0 |  |
 | 01-02 | Sat 3:45 PM | Michigan State | Nebraska | +4.5 | +3.5 | +2.5 | +1.0 |  |
-| 01-02 | Sat 2:00 PM | USC | Indiana | +5.5 | +6.5 | +6.5 | -1.0 |  |
 
 ## Top 25 by rating
 
