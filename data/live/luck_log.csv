@@ -44,3 +44,4 @@ run_utc,game_id,date,start_utc,team_id,team,opp,neutral,side,spread,gap,sign_mod
 2026-12-31T14:00:49Z,401927752,2026-12-31,2026-12-31T23:00Z,2226,Florida Atlantic,Charlotte,False,1.000,2.500,5.227,False,False,False,0,1.790,-0.551,3.304,11,False,Bally Bet,1.500,110.000
 2026-12-31T14:00:49Z,401924727,2026-12-31,2027-01-01T01:00Z,2250,Gonzaga,Cornell,False,1.000,-32.500,4.346,False,True,False,1,-2.700,0.955,0.350,11,True,FanDuel,-32.500,-110.000
 2026-12-31T14:00:49Z,401917389,2026-12-31,2027-01-01T02:00Z,2856,California Baptist,UC Santa Barbara,False,1.000,8.500,11.202,False,False,False,0,1.030,-0.313,4.520,10,False,FanDuel,8.500,-110.000
+2027-01-01T14:14:40Z,401924849,2027-01-01,2027-01-01T19:00Z,2529,Sacred Heart,Niagara,False,1.000,-5.500,4.757,False,False,False,0,0.430,-0.443,3.539,12,True,DraftKings,-5.500,-106.000
