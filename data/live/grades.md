@@ -107,9 +107,11 @@ Top group = underdogs 4-5 pts off that score 0.9+ (v1 and v2 agree, found early,
 | Rule plays scoring under 0.6 | 0 | - | - |
 
 
-### Watch: bet against teams on lucky shooting (games from 2026-12-29; not played)
+### Hot-shooting picks: bet against teams on lucky shooting (games from 2026-12-29)
 
-Luck = points a game from threes and free throws above the shooters' usual rates, minus the same for opponents. When two teams are 4+ points apart, take the unlucky one if at least one sign agrees: **v2** is 3+ points off the line on that side, the lucky team is **missing players** (0.5+ points more), or its **own threes** are very hot (6+ points a game). Against the closing line in 2013-26: 2499-1992 (55.6%) with a sign, 51.5% without. At the best NY line on game-day mornings, 2021-22 to 2025-26: 1130-870 (56.5%), +7.9% a bet, ahead in all five seasons; DraftKings alone +5.1%. The signs were picked with some of those seasons in view, so expect less: about 54%. This season before tracking (Nov 12 - Dec 28, DraftKings' morning line): 136-109 with a sign, 230-215 without. Break-even is 52.4%. Decide after about 150-200 graded picks.
+Separate from the model's rule. Since Jan 1 they're on the Today page with one notification a morning; 1 unit each if you bet them, and no more than half a point worse than the morning number (a full point worse was only break-even over five seasons). Still a live test, graded here at the morning number.
+
+Luck = points a game from threes and free throws above the shooters' usual rates, minus the same for opponents. When two teams are 4+ points apart, take the unlucky one if at least one sign agrees: **v2** is 3+ points off the line on that side, the lucky team is **missing players** (0.5+ points more), or its **own threes** are very hot (6+ points a game). Against the closing line in 2013-26: 2499-1992 (55.6%) with a sign, 51.5% without. At the best NY line on game-day mornings, 2021-22 to 2025-26: 1130-870 (56.5%), +7.9% a bet, ahead in all five seasons; DraftKings alone +5.1%. The signs were picked with some of those seasons in view, so expect less: about 54%. This season before tracking (Nov 12 - Dec 28, DraftKings' morning line): 136-109 with a sign, 230-215 without. Break-even is 52.4%. Judge it after about 150-200 graded picks: even the winning seasons had losing stretches of 9 to 18 units.
 
 | Games | n | DraftKings line | Best NY line | Return at best NY line | Line moved our way (pts) |
 | --- | --- | --- | --- | --- | --- |
