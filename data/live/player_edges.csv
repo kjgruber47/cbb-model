@@ -1,3 +1,3 @@
 game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_missed,theirs_out,edge_theirs_in,edge_theirs_out,theirs_missed,box_through,report,report_utc,ours_rep,theirs_rep,edge_rep,edge_rep_lo,edge_rep_hi
-401924865,Quinnipiac,Saint Peter's,0.28,0.78,,,,0,"Xavier Thomas (30 mpg, missed 1)",0.36,1.37,1,2026-12-30,,,,,,,
-401924033,Radford,Presbyterian,2.03,2.02,"Frederik Erichsen (26 mpg, missed 5)",3.09,1.95,5,,,,0,2026-12-30,,,,,,,
+401924865,Quinnipiac,Saint Peter's,0.28,0.78,,,,0,"Xavier Thomas (30 mpg, missed 1)",0.36,1.37,1,2026-12-31,,,,,,,
+401924033,Radford,Presbyterian,2.03,2.02,"Frederik Erichsen (26 mpg, missed 5)",3.09,1.95,5,,,,0,2026-12-31,,,,,,,
