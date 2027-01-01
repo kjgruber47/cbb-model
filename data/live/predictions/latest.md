@@ -10,16 +10,18 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01-01 | Fri 2:00 PM | Gardner-Webb | Winthrop | +9.1 | +5.5 | +5.5 | +3.6 |  |
 | 01-01 | Fri 5:00 PM | UIC | Belmont | +1.5 | -1.5 | -1.5 | +3.0 |  |
-| 01-01 | Fri 7:00 PM | Fairfield | Rider | -6.7 | -9.5 | -9.5 | +2.8 |  |
 | 01-01 | Fri 4:00 PM | Drake | Murray State | +17.6 | +15.5 | +15.5 | +2.1 |  |
 | 01-01 | Fri 4:00 PM | Presbyterian | Radford | +3.5 | +1.5 | +1.5 | +2.0 |  |
+| 01-01 | Fri 7:00 PM | Fairfield | Rider | -6.7 | -8.5 | -9.5 | +1.8 |  |
 | 01-01 | Fri 2:00 PM | UNC Asheville | South Carolina Upstate | -0.0 | +1.5 | +1.5 | -1.5 |  |
-| 01-01 | Fri 5:00 PM | Charleston Southern | Longwood | +3.6 | +2.5 | +5.5 | +1.1 |  |
 | 01-01 | Fri 2:00 PM | Merrimack | Manhattan | -3.6 | -4.5 | -3.5 | +0.9 |  |
 | 01-01 | Fri 2:00 PM | Niagara | Sacred Heart | +4.9 | +5.5 | +4.5 | -0.6 |  |
+| 01-02 | Sat 6:00 PM | Florida | Texas | +1.1 | +1.5 | +1.5 | -0.4 |  |
 | 01-01 | Fri 2:00 PM | Saint Peter's | Quinnipiac | +3.8 | +3.5 | +4.5 | +0.3 |  |
 | 01-01 | Fri 3:00 PM | Iona | Siena | +8.3 | +8.5 | +8.5 | -0.2 |  |
 | 01-01 | Fri 2:00 PM | Canisius | Marist | +12.7 | +12.5 | +12.5 | +0.2 |  |
+| 01-02 | Sat 8:00 PM | Vanderbilt | Tennessee | -1.4 | -1.5 | -1.5 | +0.1 |  |
+| 01-01 | Fri 5:00 PM | Charleston Southern | Longwood | +3.6 | +3.5 | +5.5 | +0.1 |  |
 
 ## Top 25 by rating
 
