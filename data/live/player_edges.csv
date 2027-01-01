@@ -13,6 +13,7 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401905217,Hofstra,Stony Brook,4.88,2.90,"Justin Moore (31 mpg, missed 2)",3.11,1.58,2,,,,0,2026-12-31,,,,,,,
 401918100,Duke,California,1.42,-0.32,"Patrick Ngongba II (25 mpg, missed 3)",1.21,-1.09,3,,,,0,2026-12-31,,,,,,,
 401911074,Central Michigan,Toledo,0.72,0.51,"Conrad Luczynski (20 mpg, missed 6)",1.69,0.63,6,,,,0,2026-12-31,,,,,,,
-401927219,Rhode Island,George Mason,4.32,4.61,,,,0,"Emmanuel Kanga (22 mpg, missed 6)",3.04,3.84,6,2026-12-31,,,,,,,
+401927219,Rhode Island,George Mason,3.32,3.61,,,,0,"Emmanuel Kanga (22 mpg, missed 6)",2.04,2.84,6,2026-12-31,,,,,,,
 401918101,Louisville,Stanford,1.52,2.19,,,,0,"Austin Maurer (23 mpg, missed 4)",1.48,2.52,4,2026-12-31,,,,,,,
 401902305,Mississippi State,Alabama,1.16,2.61,,,,0,"Amari Allen (31 mpg, missed 1)",1.20,3.96,1,2026-12-31,,,,,,,
+401924917,UNLV,North Dakota,1.61,0.45,"Tyrin Jones (32 mpg, missed 3), Dontrez Williams (20 mpg, missed 1)",2.19,-0.24,3,,,,0,2026-12-31,,,,,,,

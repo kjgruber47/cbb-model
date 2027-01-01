@@ -11,7 +11,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-02 | Sat 3:30 PM | Florida International | Sam Houston | +7.7 | +2.5 | +2.5 | +5.2 |  |
 | 01-02 | Sat 1:00 PM | Chattanooga | The Citadel | -2.5 | -7.5 | -8.5 | +5.0 |  |
 | 01-02 | Sat 2:00 PM | Stony Brook | Hofstra | +1.4 | -3.5 | -3.5 | +4.9 |  |
-| 01-02 | Sat 4:30 PM | George Mason | Rhode Island | -0.2 | -4.5 | -4.5 | +4.3 |  |
 | 01-02 | Sat 12:00 PM | Seton Hall | Xavier | +3.2 | +7.5 | +7.5 | -4.3 |  |
 | 01-02 | Sat 4:00 PM | Missouri State | New Mexico State | +6.3 | +10.5 | +9.5 | -4.2 |  |
 | 01-02 | Sat 6:00 PM | UCLA | Maryland | -8.5 | -4.5 | -5.5 | -4.0 |  |
@@ -19,6 +18,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-02 | Sat 4:00 PM | Missouri | Arkansas | +3.9 | +7.5 | +7.5 | -3.6 |  |
 | 01-02 | Sat 4:00 PM | Utah | UCF | +14.0 | +10.5 | +12.5 | +3.5 |  |
 | 01-02 | Sat 10:00 PM | BYU | Arizona State | -4.8 | -1.5 | -1.5 | -3.3 |  |
+| 01-02 | Sat 4:30 PM | George Mason | Rhode Island | -0.2 | -3.5 | -4.5 | +3.3 |  |
 | 01-01 | Fri 5:00 PM | UIC | Belmont | +1.5 | -1.5 | -1.5 | +3.0 |  |
 | 01-02 | Sat 2:00 PM | UTSA | Temple | +14.5 | +11.5 | +11.5 | +3.0 |  |
 | 01-02 | Sat 8:00 PM | Illinois | Wisconsin | -16.4 | -13.5 | -13.5 | -2.9 |  |
