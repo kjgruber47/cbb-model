@@ -8,20 +8,20 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01-02 | Sat 1:00 PM | Chattanooga | The Citadel | -2.5 | -8.5 | -8.5 | +6.0 |  |
 | 01-02 | Sat 12:00 PM | Seton Hall | Xavier | +3.2 | +8.5 | +7.5 | -5.3 |  |
-| 01-02 | Sat 2:00 PM | Providence | DePaul | +2.9 | -1.5 | -1.5 | +4.4 |  |
 | 01-01 | Fri 2:00 PM | Gardner-Webb | Winthrop | +9.1 | +5.5 | +5.5 | +3.6 |  |
 | 01-02 | Sat 4:00 PM | Missouri | Arkansas | +3.9 | +7.5 | +7.5 | -3.6 |  |
 | 01-02 | Sat 10:00 PM | BYU | Arizona State | -4.8 | -1.5 | -1.5 | -3.3 |  |
 | 01-01 | Fri 5:00 PM | UIC | Belmont | +1.5 | -1.5 | -1.5 | +3.0 |  |
 | 01-02 | Sat 6:00 PM | UCLA | Maryland | -8.5 | -5.5 | -5.5 | -3.0 |  |
 | 01-02 | Sat 8:00 PM | Illinois | Wisconsin | -16.4 | -13.5 | -13.5 | -2.9 |  |
+| 01-02 | Sat 10:00 PM | San Diego | Saint Mary's | +13.3 | +10.5 | +11.5 | +2.8 |  |
 | 01-01 | Fri 7:00 PM | Fairfield | Rider | -6.7 | -9.5 | -9.5 | +2.8 |  |
-| 01-02 | Sat 1:30 PM | West Virginia | Kansas | +5.7 | +8.5 | +8.5 | -2.8 |  |
+| 01-02 | Sat 12:30 PM | Duquesne | VCU | +16.2 | +13.5 | +14.5 | +2.7 |  |
 | 01-02 | Sat 1:00 PM | Clemson | NC State | +10.2 | +7.5 | +7.5 | +2.7 |  |
 | 01-02 | Sat 6:00 PM | SMU | Virginia | +11.8 | +14.5 | +14.5 | -2.7 |  |
 | 01-02 | Sat 8:30 PM | Auburn | Texas A&M | +2.0 | +4.5 | +4.5 | -2.5 |  |
-| 01-02 | Sat 2:00 PM | Miami | Pittsburgh | -8.0 | -5.5 | -6.5 | -2.5 |  |
 | 01-02 | Sat 4:00 PM | Utah | UCF | +14.0 | +11.5 | +12.5 | +2.5 |  |
 
 ## Top 25 by rating
