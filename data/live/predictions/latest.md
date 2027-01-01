@@ -8,10 +8,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01-02 | Sat 1:00 PM | Chattanooga | The Citadel | -2.5 | -8.5 | -8.5 | +6.0 |  |
+| 01-02 | Sat 1:00 PM | Chattanooga | The Citadel | -2.5 | -7.5 | -8.5 | +5.0 |  |
 | 01-02 | Sat 12:00 PM | Seton Hall | Xavier | +3.2 | +7.5 | +7.5 | -4.3 |  |
 | 01-01 | Fri 2:00 PM | Gardner-Webb | Winthrop | +9.1 | +5.5 | +5.5 | +3.6 |  |
 | 01-02 | Sat 4:00 PM | Missouri | Arkansas | +3.9 | +7.5 | +7.5 | -3.6 |  |
+| 01-02 | Sat 4:00 PM | Utah | UCF | +14.0 | +10.5 | +12.5 | +3.5 |  |
 | 01-02 | Sat 10:00 PM | BYU | Arizona State | -4.8 | -1.5 | -1.5 | -3.3 |  |
 | 01-01 | Fri 5:00 PM | UIC | Belmont | +1.5 | -1.5 | -1.5 | +3.0 |  |
 | 01-02 | Sat 6:00 PM | UCLA | Maryland | -8.5 | -5.5 | -5.5 | -3.0 |  |
@@ -22,7 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-02 | Sat 1:00 PM | Clemson | NC State | +10.2 | +7.5 | +7.5 | +2.7 |  |
 | 01-02 | Sat 6:00 PM | SMU | Virginia | +11.8 | +14.5 | +14.5 | -2.7 |  |
 | 01-02 | Sat 8:30 PM | Auburn | Texas A&M | +2.0 | +4.5 | +4.5 | -2.5 |  |
-| 01-02 | Sat 12:00 PM | Georgia Tech | Syracuse | +18.9 | +16.5 | +15.5 | +2.4 |  |
 
 ## Top 25 by rating
 
