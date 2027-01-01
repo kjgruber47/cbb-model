@@ -15,11 +15,11 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-01 | Fri 2:00 PM | UNC Asheville | South Carolina Upstate | +0.0 | +1.5 | +1.5 | -1.5 |  |
 | 01-01 | Fri 4:00 PM | Drake | Murray State | +17.8 | +16.5 | +15.5 | +1.3 |  |
 | 01-01 | Fri 5:00 PM | Charleston Southern | Longwood | +3.7 | +2.5 | +5.5 | +1.2 |  |
+| 01-01 | Fri 2:00 PM | Merrimack | Manhattan | -3.6 | -4.5 | -3.5 | +0.9 |  |
 | 01-01 | Fri 2:00 PM | Niagara | Sacred Heart | +5.0 | +4.5 | +4.5 | +0.5 |  |
 | 01-01 | Fri 2:00 PM | Saint Peter's | Quinnipiac | +3.8 | +3.5 | +4.5 | +0.3 |  |
 | 01-01 | Fri 3:00 PM | Iona | Siena | +8.3 | +8.5 | +8.5 | -0.2 |  |
 | 01-01 | Fri 2:00 PM | Canisius | Marist | +12.6 | +12.5 | +12.5 | +0.1 |  |
-| 01-01 | Fri 2:00 PM | Merrimack | Manhattan | -3.6 | -3.5 | -3.5 | -0.1 |  |
 
 ## Top 25 by rating
 

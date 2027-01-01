@@ -387,3 +387,5 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2027-01-01T10:12:01Z,401924032,2027-01-01,Gardner-Webb,Winthrop,False,8.89,159.55,5.50,156.50,5.50,156.50,DraftKings,2027-01-01T10:10:57Z
 2027-01-01T10:12:01Z,401924031,2027-01-01,Charleston Southern,Longwood,False,4.35,160.22,2.50,162.50,5.50,165.50,DraftKings,2027-01-01T10:10:57Z
 2027-01-01T10:42:00Z,401924031,2027-01-01,Charleston Southern,Longwood,False,4.35,160.22,2.50,161.50,5.50,165.50,DraftKings,2027-01-01T10:40:56Z
+2027-01-01T11:11:59Z,401924783,2027-01-01,Merrimack,Manhattan,False,-3.01,134.89,-4.50,133.50,-3.50,135.50,DraftKings,2027-01-01T11:10:56Z
+2027-01-01T11:11:59Z,401924033,2027-01-01,Presbyterian,Radford,False,4.36,143.44,1.50,139.50,1.50,139.50,DraftKings,2027-01-01T11:10:56Z
