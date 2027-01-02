@@ -1,8 +1,8 @@
-last_run_utc: 2027-01-01T06:09:16Z
+last_run_utc: 2027-01-02T02:39:00Z
 no robots.txt (404, text/html; charset=utf-8)
-SEC: ok, 8 reports (Report Pending 8), games 2027-01-02..2027-01-02, 0 players not fully available | archive empty
-ACC: ok, 8 reports (Report Pending 8), games 2027-01-02..2027-01-02, 0 players not fully available | archive 2027: 31 rows 2026-12-29..2026-12-30
-B12: ok, 8 reports (Report Pending 8), games 2027-01-02..2027-01-02, 0 players not fully available | archive empty
-B10: ok, 8 reports (Report Pending 8), games 2027-01-02..2027-01-02, 0 players not fully available | archive 2027: 72 rows 2026-12-01..2026-12-30
+SEC: ok, 8 reports (Initial 8), games 2027-01-02..2027-01-02, 77 players not fully available | archive empty
+ACC: ok, 8 reports (Initial 8), games 2027-01-02..2027-01-02, 29 players not fully available | archive 2027: 31 rows 2026-12-29..2026-12-30
+B12: ok, 8 reports (Initial 8), games 2027-01-02..2027-01-02, 26 players not fully available | archive empty
+B10: ok, 8 reports (Initial 8), games 2027-01-02..2027-01-02, 29 players not fully available | archive 2027: 72 rows 2026-12-01..2026-12-30
 MAC: ok, 0 reports (), 0 players not fully available | archive empty
-American: ok, 2 reports (Game Day 2), games 2026-12-31..2026-12-31, 6 players not fully available | archive 2027: 12 rows 2026-12-30..2026-12-30
+American: ok, 0 reports (), 0 players not fully available | archive 2027: 18 rows 2026-12-30..2026-12-31
