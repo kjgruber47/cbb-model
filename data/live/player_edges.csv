@@ -11,9 +11,9 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401920781,Colgate,Lafayette,0.71,-0.56,"Andrew Alekseyenko (29 mpg, missed 5)",0.35,-0.85,5,,,,0,2027-01-01,,,,,,,
 401918104,NC State,Clemson,2.68,1.86,,,,0,,,,0,2027-01-01,ACC,2027-01-02T16:17:34Z,,out Harris Reynolds (14 mpg),1.86,,
 401911967,Georgia State,Louisiana,1.36,1.78,"Eric Parnell (20 mpg, missed 7)",1.67,2.53,7,,,,0,2027-01-01,,,,,,,
-401922776,West Virginia,Kansas,2.74,2.61,,,,0,,,,0,2027-01-01,B12,2027-01-02T17:17:32Z,"out Finley Bizjack (27 mpg), Brenen Lorient (25 mpg), Javan Buchanan (21 mpg)",out Dennis Parker Jr. (13 mpg); back Melvin Council Jr. (22 mpg),2.61,,
+401922776,West Virginia,Kansas,3.74,3.61,,,,0,,,,0,2027-01-01,B12,2027-01-02T17:17:32Z,"out Finley Bizjack (27 mpg), Brenen Lorient (25 mpg), Javan Buchanan (21 mpg)",out Dennis Parker Jr. (13 mpg); back Melvin Council Jr. (22 mpg),3.61,,
 401921782,USC,Indiana,0.98,1.76,,,,0,,,,0,2027-01-01,B10,2027-01-02T16:17:34Z,,questionable Jaeden Mustaf (26 mpg),1.76,1.65,1.85
-401918103,Miami,Pittsburgh,2.55,3.24,,,,0,,,,0,2027-01-01,ACC,2027-01-02T17:17:32Z,out Robert Miller III (15 mpg),,3.24,,
+401918103,Miami,Pittsburgh,3.55,4.24,,,,0,,,,0,2027-01-01,ACC,2027-01-02T17:17:32Z,out Robert Miller III (15 mpg),,4.24,,
 401927637,UAB,East Carolina,0.28,0.68,,,,0,,,,0,2027-01-01,American,2027-01-02T16:17:34Z,out Justyn Fernandez (25 mpg),,0.68,,
 401921897,Oregon,Penn State,0.89,0.18,,,,0,,,,0,2027-01-01,B10,2027-01-02T16:17:34Z,"out Jasper Johnson (23 mpg), Taylor Bol Bowen (18 mpg)",back Ivan Juric (27 mpg),0.18,,
 401921895,Washington,Michigan,2.25,2.55,,,,0,,,,0,2027-01-01,B10,2027-01-02T16:17:34Z,out Wesley Yates III (22 mpg); questionable Nikola Dzepina (28 mpg),"out Joseph Hartman (10 mpg); questionable J.P. Estrella (27 mpg), Moustapha Thiam (24 mpg)",2.55,1.22,4.01
@@ -28,7 +28,7 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401925668,Alabama State,Mississippi Valley State,0.94,1.13,"Paul McMillan IV (31 mpg, missed 3), Trey Miller (25 mpg, missed 1)",2.30,0.86,3,"Tymias Williams (34 mpg, missed 1)",0.82,1.94,1,2027-01-01,,,,,,,
 401911074,Central Michigan,Toledo,1.72,1.50,"Conrad Luczynski (20 mpg, missed 6)",2.69,1.62,6,,,,0,2027-01-01,,,,,,,
 401902304,South Carolina,LSU,0.03,1.06,,,,0,,,,0,2027-01-01,SEC,2027-01-02T01:38:58Z,,questionable Donovan Dent (34 mpg),1.06,-0.64,3.10
-401925719,Bethune-Cookman,Florida A&M,1.03,2.26,,,,0,"Antonio Baker Jr. (34 mpg, missed 6), Ben Ndour (23 mpg, missed 2)",0.20,2.74,6,2027-01-01,,,,,,,
+401925719,Bethune-Cookman,Florida A&M,0.03,1.26,,,,0,"Antonio Baker Jr. (34 mpg, missed 6), Ben Ndour (23 mpg, missed 2)",-0.80,1.74,6,2027-01-01,,,,,,,
 401921896,Nebraska,Michigan State,1.02,0.95,,,,0,,,,0,2027-01-01,B10,2027-01-02T17:47:33Z,questionable Jacob Lanier (14 mpg),,0.95,0.81,1.10
 401902306,Oklahoma,Kentucky,0.78,0.58,,,,0,,,,0,2027-01-01,SEC,2027-01-02T01:38:58Z,out Duke Brennan (19 mpg),,0.58,,
 401922775,UCF,Utah,3.49,2.18,,,,0,,,,0,2027-01-01,B12,2027-01-02T01:09:00Z,out Isaiah Malone (20 mpg); questionable Arturo Dean (24 mpg),,2.18,1.48,2.80
