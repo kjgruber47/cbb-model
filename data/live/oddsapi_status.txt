@@ -1,9 +1,9 @@
-last pull: 2027-01-02T13:47:28Z
+last pull: 2027-01-02T14:17:29Z
 status: OK
-credits remaining: 10992
-credits used: 9008
+credits remaining: 10989
+credits used: 9011
 cost of last pull: 3
-events: 137, matched to ESPN: 136, book rows: 1247, changed: 71
+events: 137, matched to ESPN: 136, book rows: 1249, changed: 558
 books seen: Bally Bet, BetMGM, BetOnline, BetRivers, Caesars, DraftKings, FanDuel, Fanatics, MyBookie, theScore Bet
 unmatched (1):
   Virginia Tech Hokies at Wake Forest Demon Deacons (2027-01-02T20:30:00Z)

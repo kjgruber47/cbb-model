@@ -1,2 +1,2 @@
-last_fetch_utc: 2027-01-02T13:47:33Z
+last_fetch_utc: 2027-01-02T14:17:33Z
 injuries: 0 players on 0 teams (); changes: none; no player id: 0; newest report: -

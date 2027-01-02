@@ -121,6 +121,21 @@ Luck = points a game from threes and free throws above the shooters' usual rates
 | Lucky team's own threes very hot | 3 | 1-2 (33.3%) | 1-2 (33.3%) | -36.1% | +0.00 |
 | No sign (for comparison) | 27 | 16-11 (59.3%) | 16-11 (59.3%) | +14.0% | +0.04 |
 
+**Today's picks**
+
+| Tip (ET) | Unlucky team | DraftKings | Best NY line | Luck gap | Why |
+| --- | --- | --- | --- | --- | --- |
+| 12:00 PM | Ohio State (away) vs Iowa | +3.5 | FanDuel +3.5 (-110) | 4.4 | opponent is missing more (0.5 pts) |
+| 1:00 PM | Clemson (away) vs NC State | +7.5 | Caesars +8 (-110) | 5.6 | opponent is missing more (0.6 pts) |
+| 2:15 PM | California (away) vs Duke | +16.5 | Bally Bet +17.5 (-107) | 4.9 | opponent is missing more (1.7 pts) |
+| 4:00 PM | UC Riverside (home) vs UC Santa Barbara | +7.5 | Fanatics +8 (-110) | 14.2 | opponent's own threes are very hot (7.6 pts a game) |
+| 4:30 PM | Lindenwood (home) vs UT Martin | +6.5 | FanDuel +6.5 (-110) | 6.6 | opponent is missing more (0.8 pts) |
+| 4:30 PM | Eastern Illinois (home) vs Tennessee State | +13.5 | DraftKings +13.5 (-118) | 8.8 | v2 is 3.5 pts off the line |
+| 5:00 PM | Arkansas-Pine Bluff (away) vs Alabama A&M | +12.5 | theScore Bet +12.5 (-110) | 7.1 | opponent is missing more (3.0 pts) |
+| 8:00 PM | Wisconsin (home) vs Illinois | +13.5 | Bally Bet +14.5 (-118) | 9.5 | opponent is missing more (0.6 pts), opponent's own threes are very hot (6.1 pts a game) |
+| 8:00 PM | North Dakota (away) vs UNLV | +16.5 | FanDuel +16.5 (-110) | 4.7 | opponent is missing more (1.2 pts) |
+| 8:00 PM | Pepperdine (away) vs Portland | -5.5 | DraftKings -5.5 (-117) | 5.9 | opponent is missing more (0.8 pts) |
+
 
 ### 30-day tempo totals (games from 2026-12-19; logged only, never alerted)
 
