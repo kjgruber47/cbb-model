@@ -605,9 +605,17 @@ same games, and by month: November is where the market is weakest and the model 
     Good to half a point worse than the morning's best NY number (SLACK, in luck.py and app.py): the same five-season picks at -110 and 0.5 / 1 / 2 points worse win 54.6 / 52.4 / 49.1%
     (+4.1 / 0.0 / -6.2%). Our models leaning the other way is no reason to skip: v1 5+ against 22-19, 3-5 against 89-54. Two signs 107-73, one 1022-794: not used.
     Worst losing stretch in each season 9-18 units; 19 months up, 6 down. Jan-Feb: about 7 on a Saturday, 1-4 on other days.
+    First live morning Jan 2: 10 picks, sent 9:17 am ET, every number checked against the books. The absence sign is the box-score guess (who missed the last games), so it can look at odds with the
+    league report printed under it (Clemson - NC State that day); cards now say 'recent absences hurt it more', not 'is missing more players'.
   - Star fade, 27%+ stars, first look: new seasons 48-36, +8.9%; five seasons 102-66 (60.7%), +15.6% (+-7.0). 18-27% stars -0.4%.
   - READ: the rule finds lines that move, by about the size of the vig: break-even, perhaps +1% with fast alerts and the best book. Don't raise stakes on it. The hot-shooting picks have
     the better record at real prices; their live test decides.
+- THE GAP ACROSS ZERO (Jan 2, 2027). DraftKings, FanDuel, BetMGM, BetRivers, Bally and theScore post (next to) nothing between -1.5 and +1.5 (Caesars, Fanatics, BetOnline and MyBookie do),
+  so a near pick'em flips between the two: 3 points on paper, but only wins and losses by 1 lie in between (6.2% of games with a close within 1.5 in 2013-19, 5.8% in 2020-26, against 3.6%
+  for an ordinary point), so it is worth about 1.6. `dk.even_scale` (ZERO_GAP 1.5) now measures moves in the jump warning (23 of this season's 465 flags of 4+ had carried a false 'check news
+  first', the last one Chicago State +1.5 on Jan 2) and line value in paper.py. Forward test +0.65 -> +0.57, in-sample +1.75 -> +1.59, five seasons +0.63 -> +0.55 (DraftKings' own line
+  +0.45 -> +0.38, new seasons +0.39 -> +0.30). Older line-value figures in this file are on the raw scale, about 0.1 too high. THE RULE STILL USES RAW POINTS (fixed for the test): a +1.5 dog that
+  is 5.0-5.7 off is really under 5 (five seasons 2-7, this season 3-2). Whatever replaces the rule should measure the edge on even_scale.
 - Multi-book history (Dec 16, corrected Dec 22; Odds API snapshots 4x/day for 2024-25 + 2025-26, 3x/day for 2023-24; script scripts/analysis_oddsapi_hist.py). Coarse timing: flags only at 11/17/21/00:30 ET and
   the "close" = median of books at the last pregame snapshot, so line value here understates live.
   - CORRECTED Dec 22 (2023-24 added; 17,204 of 17,374 events matched). BUG until then: The Odds API swaps home/away between

@@ -42,7 +42,7 @@ Where it stands (Dec 18): in-sample Nov 6 - Dec 11: 83 plays 52-31, +1.8 pts lin
 Dec 22, three past seasons at lines you could bet (corrected for a home/away swap bug in the history): 74-65, +0.9 line value,
 +1.8% return; 2023-24 alone 14-14, +0.4. A thin edge: judge the forward test against about +1, not +1.8. Dec 22: forward test 11 graded, 4-7, +0.09. League play (January on): expect ~20+ rule plays a season, not ~5 (that
 counted openers only); see 'Conference-play rule options' in CLAUDE.md. Kyle decided Dec 22: same rule in league play, favorites tracked only.
-**Jan 1, 2027, the number to use now: five past seasons, 112-106 (51.4%), +0.63 line value, -1.7% a bet: break-even at three looks a day** (two fake wins removed; the three
+**Jan 1, 2027, the number to use now: five past seasons, 112-106 (51.4%), +0.55 line value (+0.63 before a flip from -1.5 to +1.5 was counted at its real worth, Jan 2), -1.7% a bet: break-even at three looks a day** (two fake wins removed; the three
 seasons above are really 73-65, +0.77). The two seasons nobody had looked at went 39-41, +0.39. Live alerts add ~0.2. Forward test that morning: 20 graded, 8-12, +0.65, -4.7 units.
 
 ## Recent work (Dec 11-18)

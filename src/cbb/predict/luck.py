@@ -66,12 +66,13 @@ def picks(out: pd.DataFrame, luck: pd.DataFrame, today) -> pd.DataFrame:
 
 
 def why(r) -> str:
-    """Plain reasons, e.g. 'our model 3.4 off · opponent missing players (0.8)'."""
+    """Plain reasons, e.g. 'v2 is 3.4 pts off the line, recent absences hurt the opponent more (0.8 pts)'. Absences = who missed the last games (box
+    scores), not the league's report for this one."""
     w = []
     if r.sign_model:
         w.append(f"v2 is {r.v2_edge:.1f} pts off the line")
     if r.sign_out:
-        w.append(f"opponent is missing more ({r.absences:.1f} pts)")
+        w.append(f"recent absences hurt the opponent more ({r.absences:.1f} pts)")
     if r.sign_threes:
         w.append(f"opponent's own threes are very hot ({r.threes:.1f} pts a game)")
     return ", ".join(w)

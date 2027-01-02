@@ -96,7 +96,7 @@ def hot_picks(d, allg):   # today's hot-shooting picks: the morning number, what
         dk = None if not x or x["mm"] is None else (-x["mm"] if home else x["mm"]); res = None
         if st == "STATUS_FINAL" and num(s.get("home_score")) is not None:
             m = (num(s["home_score"]) - num(s["away_score"])) * (1 if s["home_id"] == t else -1) + pts; res = "won" if m > 0 else "lost" if m < 0 else "push"
-        why = f"{q['opp']} has been luckier by {num(q['gap']) or 0:.1f} points a game" + (", mostly on its own threes" if q["sign_threes"] == "True" else "") + (", and is missing more players" if q["sign_out"] == "True" else "") + (f". v2 is {num(q['v2_edge']) or 0:.1f} points off the line on this side" if q["sign_model"] == "True" else "")
+        why = f"{q['opp']} has been luckier by {num(q['gap']) or 0:.1f} points a game" + (", mostly on its own threes" if q["sign_threes"] == "True" else "") + (", and recent absences hurt it more" if q["sign_out"] == "True" else "") + (f". v2 is {num(q['v2_edge']) or 0:.1f} points off the line on this side" if q["sign_model"] == "True" else "")
         play = x["bet"] if x and x["kind"] in ("PLAY", "PLAYED") else None; same = play and play["team"] == q["team"]
         b = now or (pts, pr if pr is not None else -110, bk)
         bet = dict(play, notes="hot shooting") if same else {"game_id": q["game_id"], "game_date": q["date"][:10], "matchup": f"{q['opp']} @ {q['team']}" if home else f"{q['team']} @ {q['opp']}", "team": q["team"], "side": "home" if home else "away",
@@ -626,7 +626,7 @@ def r_game(gid):
             (a, ia), (h, ih) = cell(b, False), cell(b, True); bk.append({"book": b["book"], "ny": b["ny"] == "True", "a": a, "h": h, "ba": ia, "bh": ih, "t": "-" if num(b.get("total")) is None else f"{num(b['total']):g}"})
     lk = next((q for q in rows(L + "/luck_log.csv") or [] if q["game_id"] == gid and (num(q["signs"]) or 0) >= 1 and q["ny_school"] != "True"), None)
     if lk:
-        w = [t for c, t in (("sign_model", "v2 is 3+ points off the line on that side"), ("sign_out", f"{lk['opp']} is missing more players"), ("sign_threes", f"{lk['opp']}'s own threes are very hot")) if lk[c] == "True"]
+        w = [t for c, t in (("sign_model", "v2 is 3+ points off the line on that side"), ("sign_out", f"recent absences hurt {lk['opp']} more"), ("sign_threes", f"{lk['opp']}'s own threes are very hot")) if lk[c] == "True"]
         lk = {"team": lk["team"], "opp": lk["opp"], "gap": f"{num(lk['gap']):.1f}", "why": ", and " + " and ".join(w) if w else ""}
     ho = {q["opp_id"]: q for q in dH}; common = [{"opp": q["opp"], "a": q, "h": ho[q["opp_id"]]} for q in dA if q["opp_id"] in ho]
     m = None if x else num(g["pred_margin"]); tt = None if x else num(g["pred_total"])

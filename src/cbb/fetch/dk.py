@@ -54,6 +54,19 @@ def orient(o: pd.DataFrame, ref: pd.DataFrame) -> pd.DataFrame:
     return o[~twin].drop(columns=["_has", "_core"])
 
 
+# The gap across zero. DraftKings and most other books post nothing between -1.5 and +1.5, so a game near pick'em flips between the two: 3 points on
+# paper, but only wins and losses by exactly 1 lie in between (no ties). D-I games with a close within 1.5: 6.2% ended there in 2013-19 and 5.8% in
+# 2020-26, against 3.6% for an ordinary point, so the gap is worth about 1.5-1.7 points.
+ZERO_GAP = 1.5
+
+
+def even_scale(m):
+    """A home margin (or a spread) on a scale where moves can be added up: as is outside +-1.5, the gap across zero shrunk from 3 points to ZERO_GAP."""
+    m = np.asarray(m, dtype=float)
+    a = np.abs(m)
+    return np.sign(m) * np.where(a >= 1.5, a - 1.5 + ZERO_GAP / 2, a * ZERO_GAP / 3)
+
+
 JUMP_PTS = 2.0     # sudden-move warning: a move this big against our side within STEP_MIN minutes
 STEP_MIN = 29.0    # one old 30-min pass. (Jan 1, 2027: evening passes are 10 min apart, which would split one jump into two small steps.)
 JUMP_HOURS = 6.0   # ... within this many hours before the flag
@@ -88,7 +101,8 @@ def biggest_jump(cur: pd.DataFrame, game_id, side: float, until, hours: float = 
     within STEP_MIN minutes if there were several, in the `hours` before `until`, in points, and when it happened.
 
     `cur`: DraftKings 'current' rows already oriented (game_id, snap, margin = home margin).
-    A move against our side = the home margin moving away from it: -(change in margin) * side.
+    A move against our side = the home margin moving away from it: -(change in margin) * side. Crossing from -1.5 to +1.5 counts as 1.5 points
+    (even_scale; until Jan 2, 2027 as 3, which put a false 'check news' on Chicago State +1.5 that morning).
     Live Nov 6 - Dec 16, 2026: rule plays with no such step of 1+ pt had +2.42 pts line value
     (n=43); with one, +0.88 to +1.00 (n=46): usually news the model can't see (Troy, Dec 16)."""
     if pd.isna(until) or not len(cur):
@@ -99,7 +113,7 @@ def biggest_jump(cur: pd.DataFrame, game_id, side: float, until, hours: float = 
     x = x.dropna(subset=["margin"])
     if len(x) < 2:
         return 0.0, pd.NaT
-    m = x.margin.to_numpy()
+    m = even_scale(x.margin)
     t = x.snap.dt.tz_convert("UTC").dt.tz_localize(None).to_numpy()
     # the line in force STEP_MIN before each move (rows are stored only when a number changes)
     was = np.searchsorted(t, t[1:] - np.timedelta64(int(STEP_MIN * 60), "s"), side="right") - 1

@@ -26,6 +26,7 @@ import sys
 import numpy as np
 import pandas as pd
 
+from cbb.fetch.dk import even_scale
 from cbb.paths import LIVE, RAW_ESPN
 
 BUCKETS = [(0, 2), (2, 4), (4, 6), (6, 99)]
@@ -256,7 +257,7 @@ def flagged_bets(seasons: list[int], since: str | None = None, until: str | None
     b["on_dog"] = (b.side * np.sign(b.market_margin)) < 0
     b["edge"] = (b.pred_margin - b.market_margin).abs()
     b["won"] = np.sign(b.actual_margin - b.market_margin) * b.side
-    b["clv"] = b.side * (b.close_margin - b.market_margin)        # + = close moved our way
+    b["clv"] = b.side * (even_scale(b.close_margin) - even_scale(b.market_margin))   # + = close moved our way
     resid = (lines.merge(res, on="game_id").pipe(lambda d: d.actual_margin - d.close_margin)).dropna()
     sd = resid.std() if len(resid) > 200 else 11.5
     b["implied"] = norm.cdf(b.clv / sd)                           # win prob if the close is right
@@ -391,7 +392,7 @@ def star_report(seasons: list[int]) -> list[str]:
         return f"{w}-{l} ({100 * w / max(w + l, 1):.1f}%)" if w + l else "-"
 
     def row(lab, x):
-        lv = (-x.sgn * (x.close_margin - x.open_margin)).mean()
+        lv = (-x.sgn * (even_scale(x.close_margin) - even_scale(x.open_margin))).mean()
         return (f"| {lab} | {len(x)} | {rec(x, 'open_margin')} | {rec(x, 'close_margin')} | "
                 f"{lv:+.2f} |" if len(x) else f"| {lab} | 0 | - | - | - |")
     big = g[g.share >= FADE_SHARE]
@@ -426,7 +427,7 @@ def score_report(seasons: list[int]) -> list[str]:
     if not len(b):
         return head + ["No finished games yet."]
     b["won"] = np.sign(b.sgn * b.actual_margin + b.spread)
-    b["clv"] = b.sgn * b.close_margin + b.spread
+    b["clv"] = b.sgn * even_scale(b.close_margin) + even_scale(b.spread)
     top = b[b.kind == "top"]
     rest = b[(b.kind == "first") & ~b.game_id.isin(top.game_id)]
     rule = b[b.kind == "rule"]
@@ -451,7 +452,7 @@ def luck_bets(seasons: list[int]) -> pd.DataFrame:
     b["sgn"] = np.where(b.team_id == b.c_home, 1, np.where(b.team_id == b.c_away, -1, 0))
     b = b[b.sgn != 0].copy()
     b["won"] = np.sign(b.sgn * b.actual_margin + b.spread)
-    b["clv"] = b.sgn * b.close_margin + b.spread
+    b["clv"] = b.sgn * even_scale(b.close_margin) + even_scale(b.spread)
     sp, pr = b.ny_spread.fillna(b.spread), b.ny_price.fillna(-110.0)
     b["ny_won"] = np.sign(b.sgn * b.actual_margin + sp)
     b["ret"] = np.where(b.ny_won > 0, np.where(pr < 0, 100 / pr.abs(), pr / 100), np.where(b.ny_won < 0, -1.0, 0.0))
@@ -559,7 +560,7 @@ def flagged_report(b4: pd.DataFrame, b5: pd.DataFrame, b45: pd.DataFrame | None 
            row(f"**Rule: underdog, {RULE_PTS:g}+ pts, both teams {RULE_MIN_GAMES}+ games, no NY schools**", rule),
            row("  of which: DraftKings jumped 2+ pts against our side in one step (6 h before the flag)",
                rule[rule.jump >= 2.0] if "jump" in rule else rule.iloc[:0]),
-           row("  of which: biggest step against was 1 pt (ordinary movement)",
+           row("  of which: biggest step against was 1-1.5 pts (ordinary movement)",
                rule[(rule.jump >= 1.0) & (rule.jump < 2.0)] if "jump" in rule else rule.iloc[:0]),
            row("  of which: no step against", rule[rule.jump < 1.0] if "jump" in rule else rule.iloc[:0]),
            row("  of which: our side's star missed its last game", rule[rule.star_out.astype(bool)] if "star_out" in rule else rule.iloc[:0]),
@@ -594,10 +595,11 @@ def main(argv: list[str] | None = None) -> int:
             "at that line. \"Line moved our way\" is closing-line value: the best early sign of a real "
             "edge, far less noisy than the record. This season lines drift ~0.35 pts toward underdogs "
             "on their own from first posting to close (none in 2020-26), so the favorite/underdog "
-            "split matters.", "",
+            "split matters. DraftKings posts nothing between -1.5 and +1.5, and few games end there, so a flip "
+            "between the two counts as 1.5 points, not 3 (since Jan 2).", "",
             f"### Forward test (games from {FORWARD_START}; rule fixed Dec 11)", "",
             "Yardstick: the same rule over five past seasons (2021-22 to 2025-26), at the best NY line but seen only three times a day, went 112-106 "
-            "(51.4%), line value +0.63, return -1.7%. It takes about +0.67 to pay the vig. Seeing lines within minutes was worth about 0.2 more this season.", ""]
+            "(51.4%), line value +0.55, return -1.7%. It takes about +0.67 to pay the vig. Seeing lines within minutes was worth about 0.2 more this season.", ""]
     def both(since, until=None):
         return (flagged_bets(seasons, since=since, until=until),
                 flagged_bets(seasons, since=since, until=until, pts=RULE_PTS),
