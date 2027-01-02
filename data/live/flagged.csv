@@ -1,3 +1,4 @@
 game_id,date,start_utc,team,opp,flagged_utc,flagged_spread,flagged_edge,flagged_units,alerted,ny_school,spread_now,move_since_flag,qualifies_now,jump_before_flag,jump_utc,warn_before_flag,star_out_before_flag
 401920585,2027-01-02,2027-01-02T17:00Z,Seton Hall,Xavier,2027-01-01T21:36:49Z,8.50,5.27,1.00,True,False,7.50,-1.00,False,1.00,2027-01-01 21:35:35+00:00,,
 401911839,2027-01-02,2027-01-02T18:00Z,The Citadel,Chattanooga,2027-01-01T21:46:50Z,8.50,6.02,1.00,True,False,6.50,-2.00,False,0.00,,,
+401913272,2027-01-02,2027-01-02T19:00Z,Binghamton,Vermont,2027-01-02T02:48:58Z,9.50,5.42,1.00,False,True,9.50,0.00,True,0.00,,,
