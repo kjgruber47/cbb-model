@@ -205,3 +205,15 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2027-01-02T16:17:34Z,B10,10004460,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Michigan,Washington,52,Moustapha Thiam,Questionable,NonExempt
 2027-01-02T16:17:34Z,American,10004461,Game Day,2027-01-02,10:10:00,2027-01-02,13:00:00,Temple,UTSA,21,Olin Chamberlain,Out,NonExempt
 2027-01-02T16:17:34Z,American,10004767,Game Day,2027-01-02,10:10:00,2027-01-02,13:00:00,UAB,East Carolina,4,Justyn Fernandez,Out,NonExempt
+2027-01-02T17:17:32Z,ACC,10004470,Game Day,2027-01-02,12:15:00,2027-01-02,14:15:00,California,Duke,3,Semetri Carr,Game Time Decision,NonExempt
+2027-01-02T17:17:32Z,ACC,10004470,Game Day,2027-01-02,12:15:00,2027-01-02,14:15:00,Duke,California,15,Maxime Meyer,Out,Out
+2027-01-02T17:17:32Z,ACC,10004470,Game Day,2027-01-02,12:15:00,2027-01-02,14:15:00,Duke,California,21,Patrick Ngongba,Out,NonExempt
+2027-01-02T17:17:32Z,ACC,10004766,Game Day,2027-01-02,12:00:00,2027-01-02,14:00:00,Miami,Pittsburgh,4,Marcus Allen,Out,NonExempt
+2027-01-02T17:17:32Z,ACC,10004766,Game Day,2027-01-02,12:00:00,2027-01-02,14:00:00,Miami,Pittsburgh,6,Robert Miller,Out,NonExempt
+2027-01-02T17:17:32Z,ACC,10004766,Game Day,2027-01-02,12:00:00,2027-01-02,14:00:00,Miami,Pittsburgh,13,LJ Cason,Out,NonExempt
+2027-01-02T17:17:32Z,ACC,10004766,Game Day,2027-01-02,12:00:00,2027-01-02,14:00:00,Pittsburgh,Miami,44,Jajuan Nelson,Out,NonExempt
+2027-01-02T17:17:32Z,B12,10004451,Game Day,2027-01-02,11:00:00,2027-01-02,12:30:00,West Virginia,Kansas,0,Brenen Lorient,Out,NonExempt
+2027-01-02T17:17:32Z,B12,10004451,Game Day,2027-01-02,11:00:00,2027-01-02,12:30:00,West Virginia,Kansas,11,Finley Bizjack,Out,NonExempt
+2027-01-02T17:17:32Z,B12,10004451,Game Day,2027-01-02,11:00:00,2027-01-02,12:30:00,West Virginia,Kansas,22,Javan Buchanan,Out,NonExempt
+2027-01-02T17:17:32Z,B12,10004451,Game Day,2027-01-02,11:00:00,2027-01-02,12:30:00,Kansas,West Virginia,5,Grant Mordini,Out,Out
+2027-01-02T17:17:32Z,B12,10004451,Game Day,2027-01-02,11:00:00,2027-01-02,12:30:00,Kansas,West Virginia,11,Dennis Parker,Out,Out

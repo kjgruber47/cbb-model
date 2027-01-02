@@ -1,5 +1,4 @@
 run_utc,game_id,date,start_utc,team_id,team,opp,neutral,side,spread,gap,sign_model,sign_out,sign_threes,signs,v2_edge,absences,threes,min_games,ny_school,ny_book,ny_spread,ny_price
-2027-01-02T14:17:50Z,401921893,2027-01-02,2027-01-02T17:00Z,194,Ohio State,Iowa,False,-1.0,3.5,4.44,False,True,False,1,-0.7,0.501,2.249,14,False,FanDuel,3.5,-110.0
 2027-01-02T14:17:50Z,401918104,2027-01-02,2027-01-02T18:00Z,228,Clemson,NC State,False,-1.0,7.5,5.579,False,True,False,1,-2.22,0.619,2.88,15,False,Caesars,8.0,-110.0
 2027-01-02T14:17:50Z,401918100,2027-01-02,2027-01-02T19:15Z,25,California,Duke,False,-1.0,16.5,4.881,False,True,False,1,-0.3,1.739,1.425,14,False,Bally Bet,17.5,-107.0
 2027-01-02T14:17:50Z,401917395,2027-01-02,2027-01-02T21:00Z,27,UC Riverside,UC Santa Barbara,False,1.0,7.5,14.187,False,False,True,1,0.39,-1.857,7.582,11,False,Fanatics,8.0,-110.0

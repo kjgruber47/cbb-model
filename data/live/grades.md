@@ -125,7 +125,6 @@ Luck = points a game from threes and free throws above the shooters' usual rates
 
 | Tip (ET) | Unlucky team | DraftKings | Best NY line | Luck gap | Why |
 | --- | --- | --- | --- | --- | --- |
-| 12:00 PM | Ohio State (away) vs Iowa | +3.5 | FanDuel +3.5 (-110) | 4.4 | recent absences hurt the opponent more (0.5 pts) |
 | 1:00 PM | Clemson (away) vs NC State | +7.5 | Caesars +8 (-110) | 5.6 | recent absences hurt the opponent more (0.6 pts) |
 | 2:15 PM | California (away) vs Duke | +16.5 | Bally Bet +17.5 (-107) | 4.9 | recent absences hurt the opponent more (1.7 pts) |
 | 4:00 PM | UC Riverside (home) vs UC Santa Barbara | +7.5 | Fanatics +8 (-110) | 14.2 | opponent's own threes are very hot (7.6 pts a game) |
