@@ -1,5 +1,5 @@
 game_id,date,start_utc,team,opp,spread,edge,v2x,hours_to_tip,absences,score,top_group,ny_school
-401925845,2027-01-02,2027-01-02T21:00Z,Maryland Eastern Shore,Morgan State,8.50,4.29,-1.70,1.15,-0.29,0.05,False,False
-401905611,2027-01-02,2027-01-02T21:00Z,Missouri State,New Mexico State,10.50,4.15,-1.58,1.15,-0.24,0.05,False,False
-401927219,2027-01-02,2027-01-02T21:30Z,Rhode Island,George Mason,5.50,5.29,-2.41,1.65,0.29,0.25,False,False
-401917598,2027-01-02,2027-01-03T01:00Z,Portland,Pepperdine,6.50,6.69,-1.61,5.15,-0.82,0.68,False,False
+401925845,2027-01-02,2027-01-02T21:00Z,Maryland Eastern Shore,Morgan State,8.50,4.29,-1.70,0.66,-0.29,-0.03,False,False
+401905611,2027-01-02,2027-01-02T21:00Z,Missouri State,New Mexico State,10.50,4.15,-1.58,0.66,-0.24,-0.03,False,False
+401927219,2027-01-02,2027-01-02T21:30Z,Rhode Island,George Mason,5.50,5.29,-2.41,1.16,0.29,0.19,False,False
+401917598,2027-01-02,2027-01-03T01:00Z,Portland,Pepperdine,6.50,6.69,-1.61,4.66,-0.82,0.65,False,False

@@ -254,3 +254,5 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2027-01-02T19:50:06Z,B12,10004771,Game Day,2027-01-02,13:30:00,2027-01-02,15:00:00,UCF,Utah,4,Ladarius Givan,Out,Out
 2027-01-02T19:50:06Z,B12,10004771,Game Day,2027-01-02,13:30:00,2027-01-02,15:00:00,UCF,Utah,11,Dylan Mann,Out,NonExempt
 2027-01-02T19:50:06Z,B12,10004771,Game Day,2027-01-02,13:30:00,2027-01-02,15:00:00,UCF,Utah,32,Isaiah Malone,Out,Out
+2027-01-02T20:20:07Z,B10,10004518,Game Day,2027-01-02,14:00:00,2027-01-02,17:00:00,UCLA,Maryland,8,Eric Freeny,Out,NonExempt
+2027-01-02T20:20:07Z,B10,10004518,Game Day,2027-01-02,14:00:00,2027-01-02,17:00:00,UCLA,Maryland,38,Filip Jovic,Out,NonExempt
