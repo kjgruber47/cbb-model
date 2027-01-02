@@ -162,3 +162,4 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2027-01-02T01:38:58Z,SEC,10004547,Initial,2027-01-01,19:10:00,2027-01-02,19:30:00,Texas A&M,Auburn,24,Lukas Walls,Exempt,Exempt
 2027-01-02T14:17:33Z,B10,10004433,Game Day,2027-01-02,8:00:00,2027-01-02,11:00:00,Ohio State,Iowa,8,Myles Herro,Questionable,NonExempt
 2027-01-02T14:17:33Z,B10,10004433,Game Day,2027-01-02,8:00:00,2027-01-02,11:00:00,Iowa,Ohio State,45,Andrew McKeever,Out,NonExempt
+2027-01-02T14:47:32Z,B10,10004431,Game Day,2027-01-02,8:00:00,2027-01-02,11:00:00,Rutgers,Purdue,22,Dorin Buca,Out,NonExempt
