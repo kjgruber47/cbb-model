@@ -21,6 +21,6 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401918101,Louisville,Stanford,0.52,1.19,,,,0,"Austin Maurer (23 mpg, missed 4)",0.48,1.52,4,2026-12-31,,,,,,,
 401905607,Delaware,Liberty,3.83,4.65,,,,0,"Zander Carter (31 mpg, missed 1)",4.49,5.36,1,2026-12-31,,,,,,,
 401902305,Mississippi State,Alabama,1.16,2.61,,,,0,"Amari Allen (31 mpg, missed 1)",1.20,3.96,1,2026-12-31,,,,,,,
-401924917,UNLV,North Dakota,1.61,0.45,"Tyrin Jones (32 mpg, missed 3), Dontrez Williams (20 mpg, missed 1)",2.19,-0.24,3,,,,0,2026-12-31,,,,,,,
+401924917,UNLV,North Dakota,2.61,1.45,"Tyrin Jones (32 mpg, missed 3), Dontrez Williams (20 mpg, missed 1)",3.19,0.76,3,,,,0,2026-12-31,,,,,,,
 401911403,Grand Canyon,UC Davis,3.11,2.92,"Dylan Darling (28 mpg, missed 1), Makaih Williams (23 mpg, missed 6)",3.88,2.76,6,,,,0,2026-12-31,,,,,,,
 401917396,Long Beach State,UC San Diego,1.45,2.71,,,,0,"Rahmir Barno (28 mpg, missed 6), Treysen Eaglestaff (25 mpg, missed 4)",0.85,3.15,6,2026-12-31,,,,,,,
