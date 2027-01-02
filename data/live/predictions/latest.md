@@ -19,10 +19,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-01 | Fri 2:00 PM | Gardner-Webb | Winthrop | +9.1 | +5.5 | +5.5 | +3.6 |  |
 | 01-02 | Sat 4:00 PM | Missouri | Arkansas | +3.9 | +7.5 | +7.5 | -3.6 |  |
 | 01-02 | Sat 4:00 PM | Utah | UCF | +14.0 | +10.5 | +12.5 | +3.5 |  |
+| 01-02 | Sat 4:00 PM | Arkansas State | Marshall | +1.9 | -1.5 | -1.5 | +3.4 |  |
 | 01-02 | Sat 10:00 PM | BYU | Arizona State | -4.8 | -1.5 | -1.5 | -3.3 |  |
 | 01-02 | Sat 4:30 PM | George Mason | Rhode Island | -0.2 | -3.5 | -4.5 | +3.3 |  |
-| 01-01 | Fri 5:00 PM | UIC | Belmont | +1.5 | -1.5 | -1.5 | +3.0 |  |
-| 01-02 | Sat 2:00 PM | UTSA | Temple | +14.5 | +11.5 | +11.5 | +3.0 |  |
+| 01-02 | Sat 8:00 PM | Grand Canyon | UC Davis | -15.6 | -12.5 | -12.5 | -3.1 |  |
 
 ## Top 25 by rating
 
