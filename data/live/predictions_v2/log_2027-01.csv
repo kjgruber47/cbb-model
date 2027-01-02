@@ -1486,3 +1486,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2027-01-02T13:45:09Z,401913433,2027-01-02,Northern Arizona,Idaho State,False,-2.47,141.26,-2.50,143.50,-1.50,144.50,DraftKings,2027-01-02T13:43:48Z
 2027-01-02T13:45:09Z,401921836,2027-01-02,Illinois,Wisconsin,False,-14.87,167.15,-13.50,166.50,-13.50,167.50,DraftKings,2027-01-02T13:43:48Z
 2027-01-02T13:45:09Z,401917598,2027-01-02,Pepperdine,Portland,False,-1.42,149.50,-5.50,152.50,-4.50,153.50,DraftKings,2027-01-02T13:43:48Z
+2027-01-02T13:47:50Z,401917392,2027-01-02,Cal State Bakersfield,Sacramento State,False,2.08,155.87,1.50,151.50,2.50,153.50,DraftKings,2027-01-02T13:46:15Z
