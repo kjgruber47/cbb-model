@@ -1,4 +1,4 @@
-# Predictions for Friday, January 1, 2027
+# Predictions for Saturday, January 2, 2027
 
 Ratings fit on 2395 D-I games played this season before today. Margins are from the home team's view. Edge = model minus market.
 
@@ -9,15 +9,15 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01-02 | Sat 4:00 PM | Maryland Eastern Shore | Morgan State | +4.2 | +9.5 | +7.5 | -5.3 |  |
-| 01-02 | Sat 3:30 PM | Florida International | Sam Houston | +7.7 | +2.5 | +2.5 | +5.2 |  |
+| 01-02 | Sat 3:30 PM | Florida International | Sam Houston | +7.6 | +2.5 | +2.5 | +5.1 |  |
 | 01-02 | Sat 2:00 PM | Stony Brook | Hofstra | +1.4 | -3.5 | -3.5 | +4.9 |  |
 | 01-02 | Sat 8:00 PM | Pepperdine | Portland | +0.2 | -4.5 | -4.5 | +4.7 |  |
 | 01-02 | Sat 4:30 PM | George Mason | Rhode Island | -0.2 | -4.5 | -4.5 | +4.3 |  |
 | 01-02 | Sat 12:00 PM | Seton Hall | Xavier | +3.2 | +7.5 | +7.5 | -4.3 |  |
-| 01-02 | Sat 1:00 PM | Mercyhurst | New Haven | -1.2 | -5.5 | -5.5 | +4.3 |  |
+| 01-02 | Sat 1:00 PM | Mercyhurst | New Haven | -1.3 | -5.5 | -5.5 | +4.2 |  |
 | 01-02 | Sat 4:00 PM | Missouri State | New Mexico State | +6.3 | +10.5 | +9.5 | -4.2 |  |
-| 01-02 | Sat 5:00 PM | Arkansas-Pine Bluff | Alabama A&M | +16.5 | +12.5 | +14.5 | +4.0 |  |
 | 01-02 | Sat 1:00 PM | Chattanooga | The Citadel | -2.5 | -6.5 | -8.5 | +4.0 |  |
+| 01-02 | Sat 5:00 PM | Arkansas-Pine Bluff | Alabama A&M | +16.5 | +12.5 | +14.5 | +4.0 |  |
 | 01-02 | Sat 8:00 PM | Florida Gulf Coast | Little Rock | -1.3 | +2.5 | +3.5 | -3.8 |  |
 | 01-02 | Sat 6:00 PM | Delaware | Liberty | +6.7 | +10.5 | +11.5 | -3.8 |  |
 | 01-02 | Sat 6:00 PM | Loyola Chicago | Richmond | +2.3 | -1.5 | +1.5 | +3.8 |  |
@@ -38,7 +38,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 8 | Texas Tech | +27.0 | +10.4 | +16.6 | 65.2 | 13 |
 | 9 | Iowa State | +26.8 | +8.9 | +17.8 | 67.9 | 14 |
 | 10 | Nebraska | +26.6 | +16.7 | +10.0 | 67.7 | 14 |
-| 11 | UConn | +26.5 | +14.8 | +11.7 | 65.5 | 14 |
+| 11 | UConn | +26.5 | +14.8 | +11.6 | 65.5 | 14 |
 | 12 | Arizona | +26.2 | +16.3 | +10.0 | 71.1 | 14 |
 | 13 | UCLA | +26.2 | +15.2 | +11.0 | 67.7 | 14 |
 | 14 | Gonzaga | +26.1 | +14.6 | +11.5 | 69.5 | 12 |
@@ -49,7 +49,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 19 | Ole Miss | +24.0 | +10.9 | +13.2 | 67.8 | 14 |
 | 20 | Indiana | +23.7 | +16.2 | +7.5 | 67.6 | 14 |
 | 21 | West Virginia | +23.5 | +14.2 | +9.3 | 64.3 | 14 |
-| 22 | BYU | +23.2 | +13.8 | +9.4 | 70.2 | 14 |
+| 22 | BYU | +23.2 | +13.8 | +9.5 | 70.2 | 14 |
 | 23 | St. John's | +22.9 | +12.1 | +10.9 | 70.7 | 15 |
 | 24 | Marquette | +22.5 | +10.6 | +11.9 | 66.7 | 15 |
-| 25 | Cincinnati | +22.2 | +10.9 | +11.4 | 68.3 | 14 |
+| 25 | Cincinnati | +22.3 | +10.9 | +11.4 | 68.3 | 14 |
