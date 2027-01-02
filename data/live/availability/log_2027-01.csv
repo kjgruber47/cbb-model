@@ -83,3 +83,80 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2027-01-02T01:09:00Z,B10,10004541,Initial,2027-01-01,19:00:00,2027-01-02,19:00:00,Wisconsin,Illinois,3,LaTrevion Fenderson,Out,Out
 2027-01-02T01:09:00Z,B10,10004541,Initial,2027-01-01,19:00:00,2027-01-02,19:00:00,Wisconsin,Illinois,5,Jack Janicki,Out,Out
 2027-01-02T01:09:00Z,B10,10004541,Initial,2027-01-01,19:00:00,2027-01-02,19:00:00,Wisconsin,Illinois,9,Jackson Ball,Out,Out
+2027-01-02T01:38:58Z,SEC,10004428,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Kentucky,Oklahoma,0,Zyon Hawthorne,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004428,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Kentucky,Oklahoma,1,Jerone Morton,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004428,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Kentucky,Oklahoma,9,Trent Noah,Probable,NonExempt
+2027-01-02T01:38:58Z,SEC,10004428,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Kentucky,Oklahoma,33,Reece Potter,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004428,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Oklahoma,Kentucky,0,Ben Moser,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004428,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Oklahoma,Kentucky,6,Finley Keeffe,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004428,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Oklahoma,Kentucky,9,Yaak Yaak,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004428,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Oklahoma,Kentucky,32,Duke Brennan,Out,Out
+2027-01-02T01:38:58Z,SEC,10004445,Initial,2027-01-01,19:10:00,2027-01-02,12:00:00,Georgia,Ole Miss,7,Hakeem Weems,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004445,Initial,2027-01-01,19:10:00,2027-01-02,12:00:00,Georgia,Ole Miss,12,Markel Jennings,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004445,Initial,2027-01-01,19:10:00,2027-01-02,12:00:00,Georgia,Ole Miss,30,Brandon Klatsky,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004445,Initial,2027-01-01,19:10:00,2027-01-02,12:00:00,Georgia,Ole Miss,55,Kemauri Millender,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004445,Initial,2027-01-01,19:10:00,2027-01-02,12:00:00,Ole Miss,Georgia,2,Micah Handlogten,Out,NonExempt
+2027-01-02T01:38:58Z,SEC,10004445,Initial,2027-01-01,19:10:00,2027-01-02,12:00:00,Ole Miss,Georgia,5,Jaron Saulsberry,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004445,Initial,2027-01-01,19:10:00,2027-01-02,12:00:00,Ole Miss,Georgia,14,Stefan Cicic,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004445,Initial,2027-01-01,19:10:00,2027-01-02,12:00:00,Ole Miss,Georgia,22,Daniel Patton,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004455,Initial,2027-01-01,19:10:00,2027-01-02,19:00:00,Vanderbilt,Tennessee,1,Gabe Nesmith,Out,NonExempt
+2027-01-02T01:38:58Z,SEC,10004455,Initial,2027-01-01,19:10:00,2027-01-02,19:00:00,Vanderbilt,Tennessee,2,Ethan Mgbako,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004455,Initial,2027-01-01,19:10:00,2027-01-02,19:00:00,Vanderbilt,Tennessee,11,Mavrick Hawkins,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004455,Initial,2027-01-01,19:10:00,2027-01-02,19:00:00,Vanderbilt,Tennessee,12,Chase Byington,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004455,Initial,2027-01-01,19:10:00,2027-01-02,19:00:00,Vanderbilt,Tennessee,24,Baylor Allen,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004455,Initial,2027-01-01,19:10:00,2027-01-02,19:00:00,Tennessee,Vanderbilt,11,Gavin Paull,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004455,Initial,2027-01-01,19:10:00,2027-01-02,19:00:00,Tennessee,Vanderbilt,13,Ralph Scott,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004455,Initial,2027-01-01,19:10:00,2027-01-02,19:00:00,Tennessee,Vanderbilt,21,Campbell Duncan,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004483,Initial,2027-01-01,19:10:00,2027-01-02,14:30:00,South Carolina,LSU,12,Nasir Hines,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004483,Initial,2027-01-01,19:10:00,2027-01-02,14:30:00,South Carolina,LSU,15,Ford Wilder,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004483,Initial,2027-01-01,19:10:00,2027-01-02,14:30:00,South Carolina,LSU,17,Mathias Alessanco,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004483,Initial,2027-01-01,19:10:00,2027-01-02,14:30:00,South Carolina,LSU,19,Hugo Lopez,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004483,Initial,2027-01-01,19:10:00,2027-01-02,14:30:00,South Carolina,LSU,20,Hayden Assemian,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004483,Initial,2027-01-01,19:10:00,2027-01-02,14:30:00,LSU,South Carolina,0,Luke Stansbury,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004483,Initial,2027-01-01,19:10:00,2027-01-02,14:30:00,LSU,South Carolina,3,Donovan Dent,Questionable,NonExempt
+2027-01-02T01:38:58Z,SEC,10004483,Initial,2027-01-01,19:10:00,2027-01-02,14:30:00,LSU,South Carolina,4,Bradley Fife,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004483,Initial,2027-01-01,19:10:00,2027-01-02,14:30:00,LSU,South Carolina,5,Jordan Bender,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004483,Initial,2027-01-01,19:10:00,2027-01-02,14:30:00,LSU,South Carolina,22,Strake Pearson,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004487,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Missouri,Arkansas,6,Annor Boateng,Out,Out
+2027-01-02T01:38:58Z,SEC,10004487,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Missouri,Arkansas,8,Jordan Crawford,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004487,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Missouri,Arkansas,10,Aidan Chronister,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004487,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Missouri,Arkansas,23,Jaylen Carey,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004487,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Missouri,Arkansas,24,Nicholas Randall,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004487,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Missouri,Arkansas,45,Luke Northweather,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004487,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Arkansas,Missouri,2,Amere Brown,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004487,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Arkansas,Missouri,4,Ayden Kelley,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004487,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Arkansas,Missouri,14,Ilia Frolov,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004487,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Arkansas,Missouri,30,Isaiah Sealy,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004487,Initial,2027-01-01,19:10:00,2027-01-02,15:00:00,Arkansas,Missouri,99,Paulo Semedo,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004511,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Alabama,Mississippi State,3,Preston Murphy,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004511,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Alabama,Mississippi State,4,Tarris Bouie,Out,NonExempt
+2027-01-02T01:38:58Z,SEC,10004511,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Alabama,Mississippi State,21,TJ St. Louis,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004511,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Mississippi State,Alabama,0,Jalyn Collingwood,Out,NonExempt
+2027-01-02T01:38:58Z,SEC,10004511,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Mississippi State,Alabama,1,King Grace,Probable,NonExempt
+2027-01-02T01:38:58Z,SEC,10004511,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Mississippi State,Alabama,3,Tee Bartlett,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004511,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Mississippi State,Alabama,8,Cameren Paul,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004511,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Mississippi State,Alabama,9,Trevor Reed,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004511,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Mississippi State,Alabama,24,Ashton Magee,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004511,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Mississippi State,Alabama,34,Gai Chol,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004513,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Florida,Texas,3,AJ Brown,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004513,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Florida,Texas,12,Viktor Mikic,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004513,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Florida,Texas,19,Domen Petrovic,Out,NonExempt
+2027-01-02T01:38:58Z,SEC,10004513,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Florida,Texas,25,Arturas Butajevas,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004513,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Texas,Florida,0,Mikey Lewis,Doubtful,NonExempt
+2027-01-02T01:38:58Z,SEC,10004513,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Texas,Florida,4,Coleman Elkins,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004513,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Texas,Florida,9,John Clark,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004513,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Texas,Florida,14,Lewis Obiorah,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004513,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Texas,Florida,25,Mantas Laurencikas,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004513,Initial,2027-01-01,19:10:00,2027-01-02,17:00:00,Texas,Florida,33,Anthon McDermott,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004547,Initial,2027-01-01,19:10:00,2027-01-02,19:30:00,Auburn,Texas A&M,1,Kevin Overton,Questionable,NonExempt
+2027-01-02T01:38:58Z,SEC,10004547,Initial,2027-01-01,19:10:00,2027-01-02,19:30:00,Auburn,Texas A&M,2,Caleb Williams,Questionable,NonExempt
+2027-01-02T01:38:58Z,SEC,10004547,Initial,2027-01-01,19:10:00,2027-01-02,19:30:00,Auburn,Texas A&M,7,Drake Cardwell,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004547,Initial,2027-01-01,19:10:00,2027-01-02,19:30:00,Auburn,Texas A&M,10,Simon Walker,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004547,Initial,2027-01-01,19:10:00,2027-01-02,19:30:00,Auburn,Texas A&M,13,Bradley Pearson,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004547,Initial,2027-01-01,19:10:00,2027-01-02,19:30:00,Auburn,Texas A&M,14,Joah Shay,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004547,Initial,2027-01-01,19:10:00,2027-01-02,19:30:00,Auburn,Texas A&M,20,Jeremiah Bowman,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004547,Initial,2027-01-01,19:10:00,2027-01-02,19:30:00,Texas A&M,Auburn,6,Preston Clark,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004547,Initial,2027-01-01,19:10:00,2027-01-02,19:30:00,Texas A&M,Auburn,10,Jeremiah Green,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004547,Initial,2027-01-01,19:10:00,2027-01-02,19:30:00,Texas A&M,Auburn,14,Chris McDermott,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004547,Initial,2027-01-01,19:10:00,2027-01-02,19:30:00,Texas A&M,Auburn,15,Kyle Moran,Exempt,Exempt
+2027-01-02T01:38:58Z,SEC,10004547,Initial,2027-01-01,19:10:00,2027-01-02,19:30:00,Texas A&M,Auburn,24,Lukas Walls,Exempt,Exempt

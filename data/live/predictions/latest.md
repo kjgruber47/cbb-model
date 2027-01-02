@@ -14,6 +14,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-02 | Sat 5:00 PM | East Tennessee State | Samford | +3.0 | -1.5 | -1.5 | +4.5 |  |
 | 01-02 | Sat 4:30 PM | George Mason | Rhode Island | -0.2 | -4.5 | -4.5 | +4.3 |  |
 | 01-02 | Sat 12:00 PM | Seton Hall | Xavier | +3.2 | +7.5 | +7.5 | -4.3 |  |
+| 01-02 | Sat 4:00 PM | Missouri State | New Mexico State | +6.3 | +10.5 | +9.5 | -4.2 |  |
 | 01-02 | Sat 1:00 PM | Chattanooga | The Citadel | -2.5 | -6.5 | -8.5 | +4.0 |  |
 | 01-02 | Sat 6:00 PM | UCLA | Maryland | -8.5 | -4.5 | -5.5 | -4.0 |  |
 | 01-02 | Sat 6:00 PM | Delaware | Liberty | +6.7 | +10.5 | +11.5 | -3.8 |  |
@@ -22,7 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-01 | Fri 2:00 PM | Gardner-Webb | Winthrop | +9.1 | +5.5 | +5.5 | +3.6 |  |
 | 01-02 | Sat 4:00 PM | Missouri | Arkansas | +3.9 | +7.5 | +7.5 | -3.6 |  |
 | 01-02 | Sat 4:00 PM | Utah | UCF | +14.0 | +10.5 | +12.5 | +3.5 |  |
-| 01-02 | Sat 4:00 PM | Arkansas State | Marshall | +1.9 | -1.5 | -1.5 | +3.4 |  |
 
 ## Top 25 by rating
 
