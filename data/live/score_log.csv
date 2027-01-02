@@ -45,3 +45,4 @@ run_utc,kind,game_id,date,start_utc,team_id,team,opp,spread,edge,v2x,hours_to_ti
 2027-01-02T06:42:29Z,rule,401917598,2027-01-02,2027-01-03T01:00Z,2501,Portland,Pepperdine,5.500,5.675,-1.630,18.292,-0.823,0.863,False
 2027-01-02T10:15:07Z,rule,401919596,2027-01-02,2027-01-02T19:00Z,2130,Chicago State,Central Connecticut,1.500,5.104,0.650,8.748,-1.043,0.883,False
 2027-01-02T14:17:50Z,rule,401927219,2027-01-02,2027-01-02T21:30Z,227,Rhode Island,George Mason,5.500,5.291,-2.410,7.203,0.293,0.592,False
+2027-01-02T18:47:48Z,rule,401905217,2027-01-02,2027-01-02T19:00Z,2275,Hofstra,Stony Brook,4.500,5.866,-0.330,0.203,-1.978,0.075,True

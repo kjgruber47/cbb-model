@@ -20,14 +20,14 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401919793,Long Island University,Le Moyne,3.73,2.44,"Daquan Davis (32 mpg, missed 3), Vasean Allette (27 mpg, missed 2), Justin Johnson (21 mpg, missed 2)",3.74,1.08,3,,,,0,2027-01-01,,,,,,,
 401919596,Chicago State,Central Connecticut,5.04,3.99,"Mike Price (24 mpg, missed 2), Malek Robinson (24 mpg, missed 1), Kameron Foman (21 mpg, missed 2)",5.18,2.34,2,,,,0,2027-01-01,,,,,,,
 401913272,Binghamton,Vermont,4.32,4.38,"Demetrius Lilley (29 mpg, missed 1)",5.13,4.16,1,,,,0,2027-01-01,,,,,,,
-401911073,Ohio,Bowling Green,1.09,0.69,"Javan Simmons (29 mpg, missed 1)",1.10,-0.44,1,"Tristan Beckford (27 mpg, missed 2), Preston Squire (25 mpg, missed 2)",0.26,1.23,2,2027-01-01,,,,,,,
+401911073,Bowling Green,Ohio,1.91,2.31,"Tristan Beckford (27 mpg, missed 2), Preston Squire (25 mpg, missed 2)",2.74,1.77,2,"Javan Simmons (29 mpg, missed 1)",1.90,3.44,1,2027-01-01,,,,,,,
 401905610,Kennesaw State,Middle Tennessee,1.22,0.94,"Amir Taylor (22 mpg, missed 1)",2.22,1.36,1,,,,0,2027-01-01,,,,,,,
 401905218,Drexel,Hampton,0.56,-0.04,"LaDricus Pittman (29 mpg, missed 3)",0.73,-0.28,3,,,,0,2027-01-01,,,,,,,
-401905217,Hofstra,Stony Brook,4.87,2.89,"Justin Moore (31 mpg, missed 2)",3.10,1.57,2,,,,0,2027-01-01,,,,,,,
+401905217,Hofstra,Stony Brook,5.87,3.89,"Justin Moore (31 mpg, missed 2)",4.10,2.57,2,,,,0,2027-01-01,,,,,,,
 401918100,Duke,California,0.41,-2.31,,,,0,,,,0,2027-01-01,ACC,2027-01-02T17:17:32Z,out Patrick Ngongba II (25 mpg),game time decision Semetri Carr (20 mpg),-2.31,-2.45,-2.15
 401925668,Alabama State,Mississippi Valley State,0.94,1.13,"Paul McMillan IV (31 mpg, missed 3), Trey Miller (25 mpg, missed 1)",2.30,0.86,3,"Tymias Williams (34 mpg, missed 1)",0.82,1.94,1,2027-01-01,,,,,,,
 401911074,Central Michigan,Toledo,1.72,1.50,"Conrad Luczynski (20 mpg, missed 6)",2.69,1.62,6,,,,0,2027-01-01,,,,,,,
-401902304,South Carolina,LSU,0.03,1.06,,,,0,,,,0,2027-01-01,SEC,2027-01-02T01:38:58Z,,questionable Donovan Dent (34 mpg),1.06,-0.64,3.10
+401902304,South Carolina,LSU,0.03,1.06,,,,0,,,,0,2027-01-01,SEC,2027-01-02T18:47:32Z,,game time decision Donovan Dent (34 mpg),1.06,-0.64,3.10
 401925719,Bethune-Cookman,Florida A&M,0.03,1.26,,,,0,"Antonio Baker Jr. (34 mpg, missed 6), Ben Ndour (23 mpg, missed 2)",-0.80,1.74,6,2027-01-01,,,,,,,
 401921896,Nebraska,Michigan State,1.02,0.95,,,,0,,,,0,2027-01-01,B10,2027-01-02T17:47:33Z,questionable Jacob Lanier (14 mpg),,0.95,0.81,1.10
 401902306,Oklahoma,Kentucky,0.78,0.58,,,,0,,,,0,2027-01-01,SEC,2027-01-02T01:38:58Z,out Duke Brennan (19 mpg),,0.58,,

@@ -218,3 +218,13 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2027-01-02T17:17:32Z,B12,10004451,Game Day,2027-01-02,11:00:00,2027-01-02,12:30:00,Kansas,West Virginia,5,Grant Mordini,Out,Out
 2027-01-02T17:17:32Z,B12,10004451,Game Day,2027-01-02,11:00:00,2027-01-02,12:30:00,Kansas,West Virginia,11,Dennis Parker,Out,Out
 2027-01-02T17:47:33Z,B10,10004486,Game Day,2027-01-02,11:45:00,2027-01-02,14:45:00,Nebraska,Michigan State,13,Jacob Lanier,Questionable,NonExempt
+2027-01-02T18:47:32Z,SEC,10004484,Game Day,2027-01-02,12:30:00,2027-01-02,14:30:00,South Carolina,LSU,12,Nasir Hines,Exempt,Exempt
+2027-01-02T18:47:32Z,SEC,10004484,Game Day,2027-01-02,12:30:00,2027-01-02,14:30:00,South Carolina,LSU,15,Ford Wilder,Exempt,Exempt
+2027-01-02T18:47:32Z,SEC,10004484,Game Day,2027-01-02,12:30:00,2027-01-02,14:30:00,South Carolina,LSU,17,Mathias Alessanco,Exempt,Exempt
+2027-01-02T18:47:32Z,SEC,10004484,Game Day,2027-01-02,12:30:00,2027-01-02,14:30:00,South Carolina,LSU,19,Hugo Lopez,Exempt,Exempt
+2027-01-02T18:47:32Z,SEC,10004484,Game Day,2027-01-02,12:30:00,2027-01-02,14:30:00,South Carolina,LSU,20,Hayden Assemian,Exempt,Exempt
+2027-01-02T18:47:32Z,SEC,10004484,Game Day,2027-01-02,12:30:00,2027-01-02,14:30:00,LSU,South Carolina,0,Luke Stansbury,Exempt,Exempt
+2027-01-02T18:47:32Z,SEC,10004484,Game Day,2027-01-02,12:30:00,2027-01-02,14:30:00,LSU,South Carolina,3,Donovan Dent,Game Time Decision,NonExempt
+2027-01-02T18:47:32Z,SEC,10004484,Game Day,2027-01-02,12:30:00,2027-01-02,14:30:00,LSU,South Carolina,4,Bradley Fife,Exempt,Exempt
+2027-01-02T18:47:32Z,SEC,10004484,Game Day,2027-01-02,12:30:00,2027-01-02,14:30:00,LSU,South Carolina,5,Jordan Bender,Exempt,Exempt
+2027-01-02T18:47:32Z,SEC,10004484,Game Day,2027-01-02,12:30:00,2027-01-02,14:30:00,LSU,South Carolina,22,Strake Pearson,Exempt,Exempt
