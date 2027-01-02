@@ -1,10 +1,10 @@
 game_id,date,start_utc,team,opp,spread,edge,v2x,hours_to_tip,absences,score,top_group,ny_school
-401920585,2027-01-02,2027-01-02T17:00Z,Seton Hall,Xavier,7.50,4.27,-1.59,11.29,0.13,0.66,False,False
-401919835,2027-01-02,2027-01-02T18:00Z,New Haven,Mercyhurst,5.50,4.25,0.58,12.29,-0.26,0.95,True,False
-401911839,2027-01-02,2027-01-02T18:00Z,The Citadel,Chattanooga,6.50,4.03,-0.82,12.29,-0.01,0.74,False,False
-401913272,2027-01-02,2027-01-02T19:00Z,Binghamton,Vermont,8.50,4.42,-1.72,13.29,0.06,0.69,False,True
-401905217,2027-01-02,2027-01-02T19:00Z,Hofstra,Stony Brook,3.50,4.87,-0.28,13.29,-1.98,0.68,False,True
-401925845,2027-01-02,2027-01-02T21:00Z,Maryland Eastern Shore,Morgan State,9.50,5.26,-1.67,15.29,-0.29,0.82,False,False
-401905611,2027-01-02,2027-01-02T21:00Z,Missouri State,New Mexico State,10.50,4.19,-1.58,15.29,-0.24,0.67,False,False
-401927219,2027-01-02,2027-01-02T21:30Z,Rhode Island,George Mason,4.50,4.31,-2.40,15.79,0.29,0.66,False,False
-401917598,2027-01-02,2027-01-03T01:00Z,Portland,Pepperdine,4.50,4.68,-1.63,19.29,-0.82,0.72,False,False
+401920585,2027-01-02,2027-01-02T17:00Z,Seton Hall,Xavier,7.50,4.27,-1.59,10.79,0.13,0.64,False,False
+401919835,2027-01-02,2027-01-02T18:00Z,New Haven,Mercyhurst,5.50,4.25,0.58,11.79,-0.26,0.94,True,False
+401911839,2027-01-02,2027-01-02T18:00Z,The Citadel,Chattanooga,6.50,4.03,-0.82,11.79,-0.01,0.73,False,False
+401913272,2027-01-02,2027-01-02T19:00Z,Binghamton,Vermont,8.50,4.42,-1.72,12.79,0.06,0.68,False,True
+401905217,2027-01-02,2027-01-02T19:00Z,Hofstra,Stony Brook,3.50,4.87,-0.28,12.79,-1.98,0.67,False,True
+401925845,2027-01-02,2027-01-02T21:00Z,Maryland Eastern Shore,Morgan State,9.50,5.26,-1.67,14.79,-0.29,0.81,False,False
+401905611,2027-01-02,2027-01-02T21:00Z,Missouri State,New Mexico State,10.50,4.19,-1.58,14.79,-0.24,0.66,False,False
+401927219,2027-01-02,2027-01-02T21:30Z,Rhode Island,George Mason,4.50,4.31,-2.40,15.29,0.29,0.65,False,False
+401917598,2027-01-02,2027-01-03T01:00Z,Portland,Pepperdine,4.50,4.68,-1.63,18.79,-0.82,0.71,False,False
