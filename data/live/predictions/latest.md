@@ -17,12 +17,12 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-02 | Sat 2:00 PM | UTSA | Temple | +14.5 | +9.5 | +11.5 | +5.0 |  |
 | 01-02 | Sat 2:00 PM | West Georgia | Bellarmine | +7.1 | +2.5 | +3.5 | +4.6 |  |
 | 01-02 | Sat 2:00 PM | Vermont | Binghamton | -4.2 | -8.5 | -8.5 | +4.3 |  |
+| 01-02 | Sat 4:00 PM | Maryland Eastern Shore | Morgan State | +4.2 | +8.5 | +7.5 | -4.3 |  |
 | 01-02 | Sat 4:00 PM | Missouri State | New Mexico State | +6.4 | +10.5 | +9.5 | -4.1 |  |
 | 01-02 | Sat 1:00 PM | Chattanooga | The Citadel | -2.5 | -6.5 | -8.5 | +4.0 |  |
 | 01-02 | Sat 5:00 PM | Arkansas-Pine Bluff | Alabama A&M | +16.5 | +12.5 | +14.5 | +4.0 |  |
 | 01-02 | Sat 8:00 PM | Florida Gulf Coast | Little Rock | -1.3 | +2.5 | +3.5 | -3.8 |  |
 | 01-02 | Sat 4:00 PM | Saint Joseph's | George Washington | +11.3 | +7.5 | +8.5 | +3.8 |  |
-| 01-02 | Sat 6:00 PM | Loyola Chicago | Richmond | +2.3 | -1.5 | +1.5 | +3.8 |  |
 
 ## Top 25 by rating
 

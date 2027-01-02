@@ -87,3 +87,4 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2027-01-02T19:20:06Z,SEC,10004429,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Kentucky / Oklahoma,29,7
 2027-01-02T19:20:06Z,SEC,10004488,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Missouri / Arkansas,31,11
 2027-01-02T19:20:06Z,ACC,10004490,Game Day,2027-01-02,14:00:00,2027-01-02,16:00:00,North Carolina / Boston College,31,3
+2027-01-02T19:50:06Z,B12,10004771,Game Day,2027-01-02,13:30:00,2027-01-02,15:00:00,Utah / UCF,32,5

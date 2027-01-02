@@ -31,8 +31,8 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401925719,Bethune-Cookman,Florida A&M,0.03,1.26,,,,0,"Antonio Baker Jr. (34 mpg, missed 6), Ben Ndour (23 mpg, missed 2)",-0.80,1.74,6,2027-01-01,,,,,,,
 401921896,Nebraska,Michigan State,1.02,0.95,,,,0,,,,0,2027-01-01,B10,2027-01-02T17:47:33Z,questionable Jacob Lanier (14 mpg),,0.95,0.81,1.10
 401902306,Oklahoma,Kentucky,0.78,0.58,,,,0,,,,0,2027-01-01,SEC,2027-01-02T19:20:06Z,out Duke Brennan (19 mpg),,0.58,,
-401922775,UCF,Utah,3.49,2.18,,,,0,,,,0,2027-01-01,B12,2027-01-02T01:09:00Z,out Isaiah Malone (20 mpg); questionable Arturo Dean (24 mpg),,2.18,1.48,2.80
-401921042,Alcorn State,Jackson State,1.33,2.01,,,,0,"Daeshun Ruffin (26 mpg, missed 1)",1.27,2.46,1,2027-01-01,,,,,,,
+401922775,UCF,Utah,3.49,2.18,,,,0,,,,0,2027-01-01,B12,2027-01-02T19:50:06Z,out Isaiah Malone (20 mpg); game time decision Arturo Dean (24 mpg),,2.18,1.48,2.80
+401921042,Alcorn State,Jackson State,0.33,1.01,,,,0,"Daeshun Ruffin (26 mpg, missed 1)",0.27,1.46,1,2027-01-01,,,,,,,
 401918107,North Carolina,Boston College,3.69,3.50,,,,0,,,,0,2027-01-01,ACC,2027-01-02T19:20:06Z,out Neo Avdalas (24 mpg); game time decision Sayon Keita (21 mpg),,3.50,3.21,3.76
 401917395,UC Santa Barbara,UC Riverside,2.33,4.18,,,,0,"Tyus Parrish-Tillman (27 mpg, missed 2), Aidan Rice (26 mpg, missed 1)",2.52,5.84,2,2027-01-01,,,,,,,
 401911841,Furman,Tennessee Tech,1.55,1.96,,,,0,"Caleb Sanders (27 mpg, missed 2)",0.92,1.93,2,2027-01-01,,,,,,,

@@ -249,3 +249,8 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2027-01-02T19:20:06Z,ACC,10004490,Game Day,2027-01-02,14:00:00,2027-01-02,16:00:00,North Carolina,Boston College,17,Neo Avdalas,Out,NonExempt
 2027-01-02T19:20:06Z,ACC,10004490,Game Day,2027-01-02,14:00:00,2027-01-02,16:00:00,North Carolina,Boston College,21,Sayon Keita,Game Time Decision,NonExempt
 2027-01-02T19:20:06Z,ACC,10004490,Game Day,2027-01-02,14:00:00,2027-01-02,16:00:00,North Carolina,Boston College,30,Malloy Smith,Out,NonExempt
+2027-01-02T19:50:06Z,B12,10004771,Game Day,2027-01-02,13:30:00,2027-01-02,15:00:00,Utah,UCF,7,David Kotoa,Out,NonExempt
+2027-01-02T19:50:06Z,B12,10004771,Game Day,2027-01-02,13:30:00,2027-01-02,15:00:00,UCF,Utah,2,Arturo Dean,Game Time Decision,NonExempt
+2027-01-02T19:50:06Z,B12,10004771,Game Day,2027-01-02,13:30:00,2027-01-02,15:00:00,UCF,Utah,4,Ladarius Givan,Out,Out
+2027-01-02T19:50:06Z,B12,10004771,Game Day,2027-01-02,13:30:00,2027-01-02,15:00:00,UCF,Utah,11,Dylan Mann,Out,NonExempt
+2027-01-02T19:50:06Z,B12,10004771,Game Day,2027-01-02,13:30:00,2027-01-02,15:00:00,UCF,Utah,32,Isaiah Malone,Out,Out
