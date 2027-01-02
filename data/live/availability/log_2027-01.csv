@@ -1,0 +1,85 @@
+seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time,team,opponent,number,player,status,exempt
+2027-01-02T01:09:00Z,ACC,10004439,Initial,2027-01-01,20:00:00,2027-01-02,12:00:00,Georgia Tech,Syracuse,0,Colby Garland,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004439,Initial,2027-01-01,20:00:00,2027-01-02,12:00:00,Georgia Tech,Syracuse,30,Courtland Muldrew,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004439,Initial,2027-01-01,20:00:00,2027-01-02,12:00:00,Syracuse,Georgia Tech,4,Gavin Doty,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004439,Initial,2027-01-01,20:00:00,2027-01-02,12:00:00,Syracuse,Georgia Tech,6,Calvin Russell,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004443,Initial,2027-01-01,20:00:00,2027-01-02,13:00:00,Clemson,NC State,0,Dillon Hunter,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004443,Initial,2027-01-01,20:00:00,2027-01-02,13:00:00,Clemson,NC State,2,Harris Reynolds,Doubtful,NonExempt
+2027-01-02T01:09:00Z,ACC,10004443,Initial,2027-01-01,20:00:00,2027-01-02,13:00:00,Clemson,NC State,4,Blake Davidson,Questionable,NonExempt
+2027-01-02T01:09:00Z,ACC,10004443,Initial,2027-01-01,20:00:00,2027-01-02,13:00:00,Clemson,NC State,5,Zac Foster,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004443,Initial,2027-01-01,20:00:00,2027-01-02,13:00:00,Clemson,NC State,22,Carter Welling,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004443,Initial,2027-01-01,20:00:00,2027-01-02,13:00:00,NC State,Clemson,3,Eemeli Yalaho,Probable,NonExempt
+2027-01-02T01:09:00Z,ACC,10004443,Initial,2027-01-01,20:00:00,2027-01-02,13:00:00,NC State,Clemson,13,Robert Jurkovic,Probable,NonExempt
+2027-01-02T01:09:00Z,ACC,10004469,Initial,2027-01-01,20:00:00,2027-01-02,14:15:00,California,Duke,3,Semetri Carr,Questionable,NonExempt
+2027-01-02T01:09:00Z,ACC,10004469,Initial,2027-01-01,20:00:00,2027-01-02,14:15:00,Duke,California,15,Maxime Meyer,Out,Out
+2027-01-02T01:09:00Z,ACC,10004469,Initial,2027-01-01,20:00:00,2027-01-02,14:15:00,Duke,California,21,Patrick Ngongba,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004481,Initial,2027-01-01,20:00:00,2027-01-02,15:30:00,Wake Forest,Virginia Tech,25,Will Underwood,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004489,Initial,2027-01-01,20:00:00,2027-01-02,16:00:00,North Carolina,Boston College,17,Neo Avdalas,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004489,Initial,2027-01-01,20:00:00,2027-01-02,16:00:00,North Carolina,Boston College,30,Malloy Smith,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004515,Initial,2027-01-01,20:00:00,2027-01-02,18:00:00,SMU,Virginia,3,Jaylin Stewart,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004515,Initial,2027-01-01,20:00:00,2027-01-02,18:00:00,Virginia,SMU,13,Desmond Roberts,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004519,Initial,2027-01-01,20:00:00,2027-01-02,18:00:00,Stanford,Louisville,0,Anthony Batson,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004519,Initial,2027-01-01,20:00:00,2027-01-02,18:00:00,Stanford,Louisville,13,Ethan Kitch,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004519,Initial,2027-01-01,20:00:00,2027-01-02,18:00:00,Stanford,Louisville,34,Austin Maurer,Doubtful,NonExempt
+2027-01-02T01:09:00Z,ACC,10004519,Initial,2027-01-01,20:00:00,2027-01-02,18:00:00,Louisville,Stanford,5,Seth Trimble,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004519,Initial,2027-01-01,20:00:00,2027-01-02,18:00:00,Louisville,Stanford,22,Isaac Ellis,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004519,Initial,2027-01-01,20:00:00,2027-01-02,18:00:00,Louisville,Stanford,45,Gabe Dynes,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004765,Initial,2027-01-01,20:00:00,2027-01-02,14:00:00,Miami,Pittsburgh,4,Marcus Allen,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004765,Initial,2027-01-01,20:00:00,2027-01-02,14:00:00,Miami,Pittsburgh,6,Robert Miller,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004765,Initial,2027-01-01,20:00:00,2027-01-02,14:00:00,Miami,Pittsburgh,13,LJ Cason,Out,NonExempt
+2027-01-02T01:09:00Z,ACC,10004765,Initial,2027-01-01,20:00:00,2027-01-02,14:00:00,Pittsburgh,Miami,44,Jajuan Nelson,Out,NonExempt
+2027-01-02T01:09:00Z,B12,10004434,Initial,2027-01-01,19:00:00,2027-01-02,11:00:00,Kansas State,Baylor,13,Matt Gilhool,Out,NonExempt
+2027-01-02T01:09:00Z,B12,10004436,Initial,2027-01-01,19:00:00,2027-01-02,11:00:00,Arizona,Iowa State,0,RJ Godfrey,Out,NonExempt
+2027-01-02T01:09:00Z,B12,10004436,Initial,2027-01-01,19:00:00,2027-01-02,11:00:00,Iowa State,Arizona,22,Christian Wiggins,Out,Out
+2027-01-02T01:09:00Z,B12,10004441,Initial,2027-01-01,19:00:00,2027-01-02,11:00:00,Texas Tech,Cincinnati,15,JT Toppin,Out,NonExempt
+2027-01-02T01:09:00Z,B12,10004441,Initial,2027-01-01,19:00:00,2027-01-02,11:00:00,Cincinnati,Texas Tech,2,MJ Collins,Probable,NonExempt
+2027-01-02T01:09:00Z,B12,10004441,Initial,2027-01-01,19:00:00,2027-01-02,11:00:00,Cincinnati,Texas Tech,5,Akai Fleming,Probable,NonExempt
+2027-01-02T01:09:00Z,B12,10004441,Initial,2027-01-01,19:00:00,2027-01-02,11:00:00,Cincinnati,Texas Tech,13,Grant Darbyshire,Out,NonExempt
+2027-01-02T01:09:00Z,B12,10004450,Initial,2027-01-01,19:00:00,2027-01-02,12:30:00,West Virginia,Kansas,0,Brenen Lorient,Questionable,NonExempt
+2027-01-02T01:09:00Z,B12,10004450,Initial,2027-01-01,19:00:00,2027-01-02,12:30:00,West Virginia,Kansas,2,Amir Jenkins,Probable,NonExempt
+2027-01-02T01:09:00Z,B12,10004450,Initial,2027-01-01,19:00:00,2027-01-02,12:30:00,West Virginia,Kansas,11,Finley Bizjack,Doubtful,NonExempt
+2027-01-02T01:09:00Z,B12,10004450,Initial,2027-01-01,19:00:00,2027-01-02,12:30:00,West Virginia,Kansas,22,Javan Buchanan,Questionable,NonExempt
+2027-01-02T01:09:00Z,B12,10004450,Initial,2027-01-01,19:00:00,2027-01-02,12:30:00,Kansas,West Virginia,5,Grant Mordini,Out,Out
+2027-01-02T01:09:00Z,B12,10004450,Initial,2027-01-01,19:00:00,2027-01-02,12:30:00,Kansas,West Virginia,11,Dennis Parker,Out,Out
+2027-01-02T01:09:00Z,B12,10004450,Initial,2027-01-01,19:00:00,2027-01-02,12:30:00,Kansas,West Virginia,14,Melvin Council,Probable,NonExempt
+2027-01-02T01:09:00Z,B12,10004535,Initial,2027-01-01,19:00:00,2027-01-02,19:00:00,TCU,Houston,8,Ricards Aizpurs,Doubtful,NonExempt
+2027-01-02T01:09:00Z,B12,10004537,Initial,2027-01-01,19:00:00,2027-01-02,19:00:00,Colorado,Oklahoma State,41,Nick Randall,Out,NonExempt
+2027-01-02T01:09:00Z,B12,10004537,Initial,2027-01-01,19:00:00,2027-01-02,19:00:00,Oklahoma State,Colorado,13,Mekhi Ragland,Out,NonExempt
+2027-01-02T01:09:00Z,B12,10004537,Initial,2027-01-01,19:00:00,2027-01-02,19:00:00,Oklahoma State,Colorado,22,Parsa Fallah,Out,NonExempt
+2027-01-02T01:09:00Z,B12,10004537,Initial,2027-01-01,19:00:00,2027-01-02,19:00:00,Oklahoma State,Colorado,99,Jordan Burks,Out,NonExempt
+2027-01-02T01:09:00Z,B12,10004770,Initial,2027-01-01,19:00:00,2027-01-02,15:00:00,Utah,UCF,7,David Kotoa,Out,NonExempt
+2027-01-02T01:09:00Z,B12,10004770,Initial,2027-01-01,19:00:00,2027-01-02,15:00:00,UCF,Utah,2,Arturo Dean,Questionable,NonExempt
+2027-01-02T01:09:00Z,B12,10004770,Initial,2027-01-01,19:00:00,2027-01-02,15:00:00,UCF,Utah,4,Ladarius Givan,Out,Out
+2027-01-02T01:09:00Z,B12,10004770,Initial,2027-01-01,19:00:00,2027-01-02,15:00:00,UCF,Utah,11,Dylan Mann,Out,NonExempt
+2027-01-02T01:09:00Z,B12,10004770,Initial,2027-01-01,19:00:00,2027-01-02,15:00:00,UCF,Utah,32,Isaiah Malone,Out,Out
+2027-01-02T01:09:00Z,B12,10004780,Initial,2027-01-01,19:00:00,2027-01-02,21:00:00,BYU,Arizona State,5,Collin Chandler,Doubtful,NonExempt
+2027-01-02T01:09:00Z,B12,10004780,Initial,2027-01-01,19:00:00,2027-01-02,21:00:00,BYU,Arizona State,10,Jake Wahlin,Questionable,NonExempt
+2027-01-02T01:09:00Z,B10,10004430,Initial,2027-01-01,19:00:00,2027-01-02,11:00:00,Rutgers,Purdue,22,Dorin Buca,Questionable,NonExempt
+2027-01-02T01:09:00Z,B10,10004432,Initial,2027-01-01,19:00:00,2027-01-02,11:00:00,Ohio State,Iowa,8,Myles Herro,Questionable,NonExempt
+2027-01-02T01:09:00Z,B10,10004432,Initial,2027-01-01,19:00:00,2027-01-02,11:00:00,Iowa,Ohio State,45,Andrew McKeever,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004452,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,USC,Indiana,12,Eric Reibe,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004452,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Indiana,USC,3,Jaeden Mustaf,Questionable,NonExempt
+2027-01-02T01:09:00Z,B10,10004452,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Indiana,USC,8,Prince-Alexander Moody,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004452,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Indiana,USC,24,Vaughn Karvala,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004457,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Oregon,Penn State,2,Jasper Johnson,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004457,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Oregon,Penn State,7,Taylor Bol Bowen,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004457,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Penn State,Oregon,7,Andy Gemao,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004457,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Penn State,Oregon,77,Aleksandar Zečević,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004459,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Washington,Michigan,6,Tristan Devers,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004459,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Washington,Michigan,9,Wesley Yates,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004459,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Washington,Michigan,14,Mady Traore,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004459,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Washington,Michigan,33,Nikola Dzepina,Questionable,NonExempt
+2027-01-02T01:09:00Z,B10,10004459,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Michigan,Washington,4,Brandon McCoy,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004459,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Michigan,Washington,5,Lincoln Cosby,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004459,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Michigan,Washington,10,Joseph Hartman,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004459,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Michigan,Washington,13,JP Estrella,Questionable,NonExempt
+2027-01-02T01:09:00Z,B10,10004459,Initial,2027-01-01,19:00:00,2027-01-02,13:00:00,Michigan,Washington,52,Moustapha Thiam,Questionable,NonExempt
+2027-01-02T01:09:00Z,B10,10004485,Initial,2027-01-01,19:00:00,2027-01-02,14:45:00,Michigan State,Nebraska,10,Ethan Taylor,Questionable,NonExempt
+2027-01-02T01:09:00Z,B10,10004485,Initial,2027-01-01,19:00:00,2027-01-02,14:45:00,Nebraska,Michigan State,13,Jacob Lanier,Questionable,NonExempt
+2027-01-02T01:09:00Z,B10,10004517,Initial,2027-01-01,19:00:00,2027-01-02,17:00:00,UCLA,Maryland,8,Eric Freeny,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004517,Initial,2027-01-01,19:00:00,2027-01-02,17:00:00,UCLA,Maryland,38,Filip Jovic,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004541,Initial,2027-01-01,19:00:00,2027-01-02,19:00:00,Illinois,Wisconsin,15,Jake Davis,Out,NonExempt
+2027-01-02T01:09:00Z,B10,10004541,Initial,2027-01-01,19:00:00,2027-01-02,19:00:00,Wisconsin,Illinois,2,Josh Manchester,Out,Out
+2027-01-02T01:09:00Z,B10,10004541,Initial,2027-01-01,19:00:00,2027-01-02,19:00:00,Wisconsin,Illinois,3,LaTrevion Fenderson,Out,Out
+2027-01-02T01:09:00Z,B10,10004541,Initial,2027-01-01,19:00:00,2027-01-02,19:00:00,Wisconsin,Illinois,5,Jack Janicki,Out,Out
+2027-01-02T01:09:00Z,B10,10004541,Initial,2027-01-01,19:00:00,2027-01-02,19:00:00,Wisconsin,Illinois,9,Jackson Ball,Out,Out
