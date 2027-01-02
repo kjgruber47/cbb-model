@@ -10,6 +10,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01-02 | Sat 8:00 PM | Pepperdine | Portland | +0.2 | -5.5 | -4.5 | +5.7 |  |
 | 01-02 | Sat 3:30 PM | Florida International | Sam Houston | +7.6 | +2.5 | +2.5 | +5.1 |  |
+| 01-02 | Sat 2:00 PM | Central Connecticut | Chicago State | +3.6 | -1.5 | +1.5 | +5.1 |  |
 | 01-02 | Sat 2:00 PM | Stony Brook | Hofstra | +1.4 | -3.5 | -3.5 | +4.9 |  |
 | 01-02 | Sat 2:00 PM | Vermont | Binghamton | -4.1 | -8.5 | -8.5 | +4.4 |  |
 | 01-02 | Sat 4:30 PM | George Mason | Rhode Island | -0.2 | -4.5 | -4.5 | +4.3 |  |
@@ -22,7 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-02 | Sat 6:00 PM | Delaware | Liberty | +6.7 | +10.5 | +11.5 | -3.8 |  |
 | 01-02 | Sat 6:00 PM | Loyola Chicago | Richmond | +2.3 | -1.5 | +1.5 | +3.8 |  |
 | 01-02 | Sat 2:00 PM | Le Moyne | Long Island University | +5.2 | +1.5 | +1.5 | +3.7 |  |
-| 01-02 | Sat 4:00 PM | North Carolina | Boston College | -2.2 | +1.5 | -1.5 | -3.7 |  |
 
 ## Top 25 by rating
 

@@ -2,5 +2,6 @@ game_id,date,start_utc,team,opp,flagged_utc,flagged_spread,flagged_edge,flagged_
 401920585,2027-01-02,2027-01-02T17:00Z,Seton Hall,Xavier,2027-01-01T21:36:49Z,8.50,5.27,1.00,True,False,7.50,-1.00,False,1.00,2027-01-01 21:35:35+00:00,,
 401911839,2027-01-02,2027-01-02T18:00Z,The Citadel,Chattanooga,2027-01-01T21:46:50Z,8.50,6.02,1.00,True,False,6.50,-2.00,False,0.00,,,
 401913272,2027-01-02,2027-01-02T19:00Z,Binghamton,Vermont,2027-01-02T02:48:58Z,9.50,5.42,1.00,False,True,8.50,-1.00,False,0.00,,,
+401919596,2027-01-02,2027-01-02T19:00Z,Chicago State,Central Connecticut,2027-01-02T10:14:46Z,1.50,5.10,1.00,True,False,1.50,0.00,True,3.00,2027-01-02 10:13:47+00:00,jump,
 401925845,2027-01-02,2027-01-02T21:00Z,Maryland Eastern Shore,Morgan State,2027-01-02T04:42:06Z,9.50,5.27,1.00,True,False,7.50,-2.00,False,2.00,2027-01-02 04:40:44+00:00,jump,
 401917598,2027-01-02,2027-01-03T01:00Z,Portland,Pepperdine,2027-01-02T06:42:06Z,5.50,5.68,1.00,True,False,5.50,0.00,True,1.00,2027-01-02 06:40:44+00:00,,
