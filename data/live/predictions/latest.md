@@ -20,9 +20,9 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-02 | Sat 12:00 PM | New Hampshire | UMass Lowell | +8.5 | +4.5 | +10.5 | +4.0 |  |
 | 01-02 | Sat 5:00 PM | Arkansas-Pine Bluff | Alabama A&M | +16.5 | +12.5 | +14.5 | +4.0 |  |
 | 01-02 | Sat 8:00 PM | Florida Gulf Coast | Little Rock | -1.3 | +2.5 | +3.5 | -3.8 |  |
-| 01-02 | Sat 6:00 PM | Delaware | Liberty | +6.7 | +10.5 | +11.5 | -3.8 |  |
 | 01-02 | Sat 6:00 PM | Loyola Chicago | Richmond | +2.3 | -1.5 | +1.5 | +3.8 |  |
 | 01-02 | Sat 2:00 PM | Le Moyne | Long Island University | +5.2 | +1.5 | +1.5 | +3.7 |  |
+| 01-02 | Sat 4:00 PM | North Carolina | Boston College | -2.2 | +1.5 | -1.5 | -3.7 |  |
 
 ## Top 25 by rating
 
