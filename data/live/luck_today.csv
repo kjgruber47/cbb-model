@@ -1,5 +1,4 @@
 run_utc,game_id,date,start_utc,team_id,team,opp,neutral,side,spread,gap,sign_model,sign_out,sign_threes,signs,v2_edge,absences,threes,min_games,ny_school,ny_book,ny_spread,ny_price
-2027-01-02T14:17:50Z,401918100,2027-01-02,2027-01-02T19:15Z,25,California,Duke,False,-1.0,16.5,4.881,False,True,False,1,-0.3,1.739,1.425,14,False,Bally Bet,17.5,-107.0
 2027-01-02T14:17:50Z,401917395,2027-01-02,2027-01-02T21:00Z,27,UC Riverside,UC Santa Barbara,False,1.0,7.5,14.187,False,False,True,1,0.39,-1.857,7.582,11,False,Fanatics,8.0,-110.0
 2027-01-02T14:17:50Z,401911564,2027-01-02,2027-01-02T21:30Z,2815,Lindenwood,UT Martin,False,1.0,6.5,6.607,False,True,False,1,1.3,0.783,5.737,11,False,FanDuel,6.5,-110.0
 2027-01-02T14:17:50Z,401911548,2027-01-02,2027-01-02T21:30Z,2197,Eastern Illinois,Tennessee State,False,1.0,13.5,8.818,True,False,False,1,3.46,-0.487,-0.409,9,False,DraftKings,13.5,-118.0

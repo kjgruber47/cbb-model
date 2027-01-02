@@ -228,3 +228,24 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2027-01-02T18:47:32Z,SEC,10004484,Game Day,2027-01-02,12:30:00,2027-01-02,14:30:00,LSU,South Carolina,4,Bradley Fife,Exempt,Exempt
 2027-01-02T18:47:32Z,SEC,10004484,Game Day,2027-01-02,12:30:00,2027-01-02,14:30:00,LSU,South Carolina,5,Jordan Bender,Exempt,Exempt
 2027-01-02T18:47:32Z,SEC,10004484,Game Day,2027-01-02,12:30:00,2027-01-02,14:30:00,LSU,South Carolina,22,Strake Pearson,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004429,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Kentucky,Oklahoma,0,Zyon Hawthorne,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004429,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Kentucky,Oklahoma,1,Jerone Morton,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004429,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Kentucky,Oklahoma,33,Reece Potter,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004429,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Oklahoma,Kentucky,0,Ben Moser,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004429,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Oklahoma,Kentucky,6,Finley Keeffe,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004429,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Oklahoma,Kentucky,9,Yaak Yaak,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004429,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Oklahoma,Kentucky,32,Duke Brennan,Out,Out
+2027-01-02T19:20:06Z,SEC,10004488,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Missouri,Arkansas,6,Annor Boateng,Out,Out
+2027-01-02T19:20:06Z,SEC,10004488,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Missouri,Arkansas,8,Jordan Crawford,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004488,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Missouri,Arkansas,10,Aidan Chronister,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004488,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Missouri,Arkansas,23,Jaylen Carey,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004488,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Missouri,Arkansas,24,Nicholas Randall,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004488,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Missouri,Arkansas,45,Luke Northweather,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004488,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Arkansas,Missouri,2,Amere Brown,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004488,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Arkansas,Missouri,4,Ayden Kelley,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004488,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Arkansas,Missouri,14,Ilia Frolov,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004488,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Arkansas,Missouri,30,Isaiah Sealy,Exempt,Exempt
+2027-01-02T19:20:06Z,SEC,10004488,Game Day,2027-01-02,13:00:00,2027-01-02,15:00:00,Arkansas,Missouri,99,Paulo Semedo,Exempt,Exempt
+2027-01-02T19:20:06Z,ACC,10004490,Game Day,2027-01-02,14:00:00,2027-01-02,16:00:00,North Carolina,Boston College,17,Neo Avdalas,Out,NonExempt
+2027-01-02T19:20:06Z,ACC,10004490,Game Day,2027-01-02,14:00:00,2027-01-02,16:00:00,North Carolina,Boston College,21,Sayon Keita,Game Time Decision,NonExempt
+2027-01-02T19:20:06Z,ACC,10004490,Game Day,2027-01-02,14:00:00,2027-01-02,16:00:00,North Carolina,Boston College,30,Malloy Smith,Out,NonExempt

@@ -1,7 +1,4 @@
 game_id,date,start_utc,team,opp,spread,edge,v2x,hours_to_tip,absences,score,top_group,ny_school
-401919596,2027-01-02,2027-01-02T19:00Z,Chicago State,Central Connecticut,1.50,5.04,0.69,0.16,-1.04,0.23,False,False
-401913272,2027-01-02,2027-01-02T19:00Z,Binghamton,Vermont,8.50,4.32,-1.61,0.16,0.06,-0.07,False,True
-401905217,2027-01-02,2027-01-02T19:00Z,Hofstra,Stony Brook,4.50,5.87,-0.33,0.16,-1.98,0.06,False,True
-401905611,2027-01-02,2027-01-02T21:00Z,Missouri State,New Mexico State,10.50,4.15,-1.58,2.16,-0.24,0.17,False,False
-401927219,2027-01-02,2027-01-02T21:30Z,Rhode Island,George Mason,5.50,5.29,-2.41,2.66,0.29,0.35,False,False
-401917598,2027-01-02,2027-01-03T01:00Z,Portland,Pepperdine,6.50,6.69,-1.61,6.16,-0.82,0.72,False,False
+401905611,2027-01-02,2027-01-02T21:00Z,Missouri State,New Mexico State,10.50,4.15,-1.58,1.66,-0.24,0.12,False,False
+401927219,2027-01-02,2027-01-02T21:30Z,Rhode Island,George Mason,5.50,5.29,-2.41,2.16,0.29,0.30,False,False
+401917598,2027-01-02,2027-01-03T01:00Z,Portland,Pepperdine,6.50,6.69,-1.61,5.66,-0.82,0.70,False,False
