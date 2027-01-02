@@ -1,9 +1,7 @@
 game_id,date,start_utc,team,opp,spread,edge,v2x,hours_to_tip,absences,score,top_group,ny_school
-401920585,2027-01-02,2027-01-02T17:00Z,Seton Hall,Xavier,7.50,4.27,-1.59,13.29,0.13,0.70,False,False
-401919835,2027-01-02,2027-01-02T18:00Z,New Haven,Mercyhurst,5.50,4.25,0.58,14.29,-0.26,0.99,True,False
-401911839,2027-01-02,2027-01-02T18:00Z,The Citadel,Chattanooga,7.50,5.02,-0.82,14.29,-0.01,0.94,False,False
-401913272,2027-01-02,2027-01-02T19:00Z,Binghamton,Vermont,9.50,5.42,-1.72,15.29,0.06,0.89,False,True
-401905217,2027-01-02,2027-01-02T19:00Z,Hofstra,Stony Brook,3.50,4.88,-0.29,15.29,-1.98,0.72,False,True
-401927219,2027-01-02,2027-01-02T21:30Z,Rhode Island,George Mason,4.50,4.32,-2.41,17.79,0.29,0.69,False,False
-401922217,2027-01-02,2027-01-03T01:00Z,Florida Gulf Coast,Little Rock,3.50,4.84,-1.09,21.29,0.93,1.12,True,False
-401917598,2027-01-02,2027-01-03T01:00Z,Portland,Pepperdine,4.50,4.67,-1.62,21.29,-0.82,0.75,False,False
+401920585,2027-01-02,2027-01-02T17:00Z,Seton Hall,Xavier,7.50,4.27,-1.59,12.79,0.13,0.69,False,False
+401911839,2027-01-02,2027-01-02T18:00Z,The Citadel,Chattanooga,7.50,5.02,-0.82,13.79,-0.01,0.93,False,False
+401913272,2027-01-02,2027-01-02T19:00Z,Binghamton,Vermont,9.50,5.42,-1.72,14.79,0.06,0.88,False,True
+401905217,2027-01-02,2027-01-02T19:00Z,Hofstra,Stony Brook,3.50,4.88,-0.29,14.79,-1.98,0.71,False,True
+401927219,2027-01-02,2027-01-02T21:30Z,Rhode Island,George Mason,4.50,4.32,-2.41,17.29,0.29,0.68,False,False
+401917598,2027-01-02,2027-01-03T01:00Z,Portland,Pepperdine,4.50,4.67,-1.62,20.79,-0.82,0.74,False,False
