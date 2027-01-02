@@ -8,7 +8,7 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 
 | Date | Time (ET) | Away | Home | Model | Market | Open | Edge | Early |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01-02 | Sat 8:00 PM | Pepperdine | Portland | +0.2 | -5.5 | -4.5 | +5.7 |  |
+| 01-02 | Sat 8:00 PM | Pepperdine | Portland | +0.2 | -6.5 | -4.5 | +6.7 |  |
 | 01-02 | Sat 4:30 PM | George Mason | Rhode Island | -0.2 | -5.5 | -4.5 | +5.3 |  |
 | 01-02 | Sat 3:30 PM | Florida International | Sam Houston | +7.6 | +2.5 | +2.5 | +5.1 |  |
 | 01-02 | Sat 2:00 PM | Stony Brook | Hofstra | +1.4 | -3.5 | -3.5 | +4.9 |  |

@@ -163,3 +163,7 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2027-01-02T14:17:33Z,B10,10004433,Game Day,2027-01-02,8:00:00,2027-01-02,11:00:00,Ohio State,Iowa,8,Myles Herro,Questionable,NonExempt
 2027-01-02T14:17:33Z,B10,10004433,Game Day,2027-01-02,8:00:00,2027-01-02,11:00:00,Iowa,Ohio State,45,Andrew McKeever,Out,NonExempt
 2027-01-02T14:47:32Z,B10,10004431,Game Day,2027-01-02,8:00:00,2027-01-02,11:00:00,Rutgers,Purdue,22,Dorin Buca,Out,NonExempt
+2027-01-02T15:17:32Z,ACC,10004440,Game Day,2027-01-02,10:00:00,2027-01-02,12:00:00,Georgia Tech,Syracuse,0,Colby Garland,Out,NonExempt
+2027-01-02T15:17:32Z,ACC,10004440,Game Day,2027-01-02,10:00:00,2027-01-02,12:00:00,Georgia Tech,Syracuse,30,Courtland Muldrew,Out,NonExempt
+2027-01-02T15:17:32Z,ACC,10004440,Game Day,2027-01-02,10:00:00,2027-01-02,12:00:00,Syracuse,Georgia Tech,4,Gavin Doty,Out,NonExempt
+2027-01-02T15:17:32Z,ACC,10004440,Game Day,2027-01-02,10:00:00,2027-01-02,12:00:00,Syracuse,Georgia Tech,6,Calvin Russell,Out,NonExempt
