@@ -47,7 +47,7 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401918101,Louisville,Stanford,0.53,1.53,,,,0,,,,0,2026-12-31,ACC,2027-01-02T01:09:00Z,"out Seth Trimble (27 mpg), Isaac Ellis (13 mpg)",doubtful Austin Maurer (23 mpg),1.53,0.70,1.63
 401905607,Delaware,Liberty,3.83,4.65,,,,0,"Zander Carter (31 mpg, missed 1)",4.49,5.36,1,2026-12-31,,,,,,,
 401902305,Mississippi State,Alabama,1.16,2.48,,,,0,,,,0,2026-12-31,SEC,2027-01-02T01:38:58Z,out Jalyn Collingwood (11 mpg); probable King Grace (20 mpg),out Tarris Bouie (14 mpg); back Amari Allen (31 mpg),2.48,1.77,3.47
-401921836,Illinois,Wisconsin,2.90,2.02,,,,0,,,,0,2026-12-31,B10,2027-01-02T01:09:00Z,,out Jack Janicki (18 mpg),2.02,,
+401921836,Illinois,Wisconsin,1.90,1.02,,,,0,,,,0,2026-12-31,B10,2027-01-02T01:09:00Z,,out Jack Janicki (18 mpg),1.02,,
 401925020,McNeese,Lamar,0.31,1.30,,,,0,"Niccolo Moretti (29 mpg, missed 3), Dominic Eason (24 mpg, missed 1)",0.65,1.47,3,2026-12-31,,,,,,,
 401924917,UNLV,North Dakota,1.61,0.45,"Tyrin Jones (32 mpg, missed 3), Dontrez Williams (20 mpg, missed 1)",2.19,-0.24,3,,,,0,2026-12-31,,,,,,,
 401922771,Colorado,Oklahoma State,0.54,0.13,,,,0,,,,0,2026-12-31,B12,2027-01-02T01:09:00Z,,out Jordan Burks (23 mpg),0.13,,
