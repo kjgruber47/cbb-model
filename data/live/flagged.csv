@@ -4,6 +4,7 @@ game_id,date,start_utc,team,opp,flagged_utc,flagged_spread,flagged_edge,flagged_
 401905217,2027-01-02,2027-01-02T19:00Z,Hofstra,Stony Brook,2027-01-02T18:47:32Z,4.50,5.87,1.00,False,True,4.50,0.00,True,1.00,2027-01-02 18:46:15+00:00,late,Justin Moore
 401913272,2027-01-02,2027-01-02T19:00Z,Binghamton,Vermont,2027-01-02T02:48:58Z,9.50,5.42,1.00,False,True,8.50,-1.00,False,0.00,,,
 401919596,2027-01-02,2027-01-02T19:00Z,Chicago State,Central Connecticut,2027-01-02T10:14:46Z,1.50,5.10,1.00,True,False,1.50,0.00,True,1.50,2027-01-02 10:13:47+00:00,,
+401905611,2027-01-02,2027-01-02T21:00Z,Missouri State,New Mexico State,2027-01-02T20:50:07Z,11.50,5.15,1.00,True,False,11.50,0.00,True,1.00,2027-01-02 20:49:13+00:00,late,
 401925845,2027-01-02,2027-01-02T21:00Z,Maryland Eastern Shore,Morgan State,2027-01-02T04:42:06Z,9.50,5.27,1.00,True,False,8.50,-1.00,False,2.00,2027-01-02 04:40:44+00:00,jump,
 401927219,2027-01-02,2027-01-02T21:30Z,Rhode Island,George Mason,2027-01-02T14:17:33Z,5.50,5.29,1.00,True,False,5.50,0.00,True,1.00,2027-01-02 14:16:15+00:00,,
 401917598,2027-01-02,2027-01-03T01:00Z,Portland,Pepperdine,2027-01-02T06:42:06Z,5.50,5.68,1.00,True,False,6.50,1.00,True,1.00,2027-01-02 06:40:44+00:00,,
