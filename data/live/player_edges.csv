@@ -53,4 +53,4 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401922771,Colorado,Oklahoma State,0.54,0.13,,,,0,,,,0,2026-12-31,B12,2027-01-02T01:09:00Z,,out Jordan Burks (23 mpg),0.13,,
 401911403,Grand Canyon,UC Davis,2.10,1.91,"Dylan Darling (28 mpg, missed 1), Makaih Williams (23 mpg, missed 6)",2.88,1.75,6,,,,0,2026-12-31,,,,,,,
 401902307,Auburn,Texas A&M,2.55,2.38,,,,0,,,,0,2026-12-31,SEC,2027-01-02T01:38:58Z,"questionable Kevin Overton (21 mpg), Caleb Williams (18 mpg)",,2.38,0.52,4.43
-401917396,Long Beach State,UC San Diego,1.44,2.70,,,,0,"Rahmir Barno (28 mpg, missed 6), Treysen Eaglestaff (25 mpg, missed 4)",0.84,3.14,6,2026-12-31,,,,,,,
+401917396,Long Beach State,UC San Diego,2.44,3.70,,,,0,"Rahmir Barno (28 mpg, missed 6), Treysen Eaglestaff (25 mpg, missed 4)",1.84,4.14,6,2026-12-31,,,,,,,
