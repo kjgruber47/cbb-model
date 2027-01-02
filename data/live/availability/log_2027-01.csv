@@ -173,3 +173,35 @@ seen_utc,conf,report_id,report_type,publish_date,posted_time,game_date,game_time
 2027-01-02T15:47:32Z,B12,10004442,Game Day,2027-01-02,9:30:00,2027-01-02,11:00:00,Texas Tech,Cincinnati,3,Cruz Davis,Game Time Decision,NonExempt
 2027-01-02T15:47:32Z,B12,10004442,Game Day,2027-01-02,9:30:00,2027-01-02,11:00:00,Texas Tech,Cincinnati,15,JT Toppin,Out,NonExempt
 2027-01-02T15:47:32Z,B12,10004442,Game Day,2027-01-02,9:30:00,2027-01-02,11:00:00,Cincinnati,Texas Tech,13,Grant Darbyshire,Out,NonExempt
+2027-01-02T16:17:34Z,SEC,10004446,Game Day,2027-01-02,10:00:00,2027-01-02,12:00:00,Georgia,Ole Miss,7,Hakeem Weems,Exempt,Exempt
+2027-01-02T16:17:34Z,SEC,10004446,Game Day,2027-01-02,10:00:00,2027-01-02,12:00:00,Georgia,Ole Miss,12,Markel Jennings,Exempt,Exempt
+2027-01-02T16:17:34Z,SEC,10004446,Game Day,2027-01-02,10:00:00,2027-01-02,12:00:00,Georgia,Ole Miss,30,Brandon Klatsky,Exempt,Exempt
+2027-01-02T16:17:34Z,SEC,10004446,Game Day,2027-01-02,10:00:00,2027-01-02,12:00:00,Georgia,Ole Miss,55,Kemauri Millender,Exempt,Exempt
+2027-01-02T16:17:34Z,SEC,10004446,Game Day,2027-01-02,10:00:00,2027-01-02,12:00:00,Ole Miss,Georgia,2,Micah Handlogten,Out,NonExempt
+2027-01-02T16:17:34Z,SEC,10004446,Game Day,2027-01-02,10:00:00,2027-01-02,12:00:00,Ole Miss,Georgia,5,Jaron Saulsberry,Exempt,Exempt
+2027-01-02T16:17:34Z,SEC,10004446,Game Day,2027-01-02,10:00:00,2027-01-02,12:00:00,Ole Miss,Georgia,14,Stefan Cicic,Exempt,Exempt
+2027-01-02T16:17:34Z,SEC,10004446,Game Day,2027-01-02,10:00:00,2027-01-02,12:00:00,Ole Miss,Georgia,22,Daniel Patton,Exempt,Exempt
+2027-01-02T16:17:34Z,ACC,10004444,Game Day,2027-01-02,11:00:00,2027-01-02,13:00:00,Clemson,NC State,0,Dillon Hunter,Out,NonExempt
+2027-01-02T16:17:34Z,ACC,10004444,Game Day,2027-01-02,11:00:00,2027-01-02,13:00:00,Clemson,NC State,2,Harris Reynolds,Out,NonExempt
+2027-01-02T16:17:34Z,ACC,10004444,Game Day,2027-01-02,11:00:00,2027-01-02,13:00:00,Clemson,NC State,4,Blake Davidson,Game Time Decision,NonExempt
+2027-01-02T16:17:34Z,ACC,10004444,Game Day,2027-01-02,11:00:00,2027-01-02,13:00:00,Clemson,NC State,5,Zac Foster,Out,NonExempt
+2027-01-02T16:17:34Z,ACC,10004444,Game Day,2027-01-02,11:00:00,2027-01-02,13:00:00,Clemson,NC State,22,Carter Welling,Out,NonExempt
+2027-01-02T16:17:34Z,B10,10004453,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,USC,Indiana,12,Eric Reibe,Out,NonExempt
+2027-01-02T16:17:34Z,B10,10004453,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Indiana,USC,3,Jaeden Mustaf,Questionable,NonExempt
+2027-01-02T16:17:34Z,B10,10004453,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Indiana,USC,8,Prince-Alexander Moody,Out,NonExempt
+2027-01-02T16:17:34Z,B10,10004453,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Indiana,USC,24,Vaughn Karvala,Out,NonExempt
+2027-01-02T16:17:34Z,B10,10004458,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Oregon,Penn State,2,Jasper Johnson,Out,NonExempt
+2027-01-02T16:17:34Z,B10,10004458,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Oregon,Penn State,7,Taylor Bol Bowen,Out,NonExempt
+2027-01-02T16:17:34Z,B10,10004458,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Penn State,Oregon,7,Andy Gemao,Out,NonExempt
+2027-01-02T16:17:34Z,B10,10004458,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Penn State,Oregon,77,Aleksandar Zečević,Out,NonExempt
+2027-01-02T16:17:34Z,B10,10004460,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Washington,Michigan,6,Tristan Devers,Out,NonExempt
+2027-01-02T16:17:34Z,B10,10004460,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Washington,Michigan,9,Wesley Yates,Out,NonExempt
+2027-01-02T16:17:34Z,B10,10004460,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Washington,Michigan,14,Mady Traore,Out,NonExempt
+2027-01-02T16:17:34Z,B10,10004460,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Washington,Michigan,33,Nikola Dzepina,Questionable,NonExempt
+2027-01-02T16:17:34Z,B10,10004460,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Michigan,Washington,4,Brandon McCoy,Out,NonExempt
+2027-01-02T16:17:34Z,B10,10004460,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Michigan,Washington,5,Lincoln Cosby,Out,NonExempt
+2027-01-02T16:17:34Z,B10,10004460,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Michigan,Washington,10,Joseph Hartman,Out,NonExempt
+2027-01-02T16:17:34Z,B10,10004460,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Michigan,Washington,13,JP Estrella,Questionable,NonExempt
+2027-01-02T16:17:34Z,B10,10004460,Game Day,2027-01-02,10:00:00,2027-01-02,13:00:00,Michigan,Washington,52,Moustapha Thiam,Questionable,NonExempt
+2027-01-02T16:17:34Z,American,10004461,Game Day,2027-01-02,10:10:00,2027-01-02,13:00:00,Temple,UTSA,21,Olin Chamberlain,Out,NonExempt
+2027-01-02T16:17:34Z,American,10004767,Game Day,2027-01-02,10:10:00,2027-01-02,13:00:00,UAB,East Carolina,4,Justyn Fernandez,Out,NonExempt

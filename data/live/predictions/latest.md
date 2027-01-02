@@ -11,8 +11,10 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-02 | Sat 8:00 PM | Pepperdine | Portland | +0.2 | -6.5 | -4.5 | +6.7 |  |
 | 01-02 | Sat 4:30 PM | George Mason | Rhode Island | -0.2 | -5.5 | -4.5 | +5.3 |  |
 | 01-02 | Sat 3:30 PM | Florida International | Sam Houston | +7.6 | +2.5 | +2.5 | +5.1 |  |
+| 01-02 | Sat 2:00 PM | Central Connecticut | Chicago State | +3.5 | -1.5 | +1.5 | +5.0 |  |
 | 01-02 | Sat 2:00 PM | UTSA | Temple | +14.5 | +9.5 | +11.5 | +5.0 |  |
 | 01-02 | Sat 2:00 PM | Stony Brook | Hofstra | +1.4 | -3.5 | -3.5 | +4.9 |  |
+| 01-02 | Sat 2:00 PM | West Georgia | Bellarmine | +7.1 | +2.5 | +3.5 | +4.6 |  |
 | 01-02 | Sat 2:00 PM | Vermont | Binghamton | -4.2 | -8.5 | -8.5 | +4.3 |  |
 | 01-02 | Sat 12:00 PM | Seton Hall | Xavier | +3.2 | +7.5 | +7.5 | -4.3 |  |
 | 01-02 | Sat 4:00 PM | Missouri State | New Mexico State | +6.4 | +10.5 | +9.5 | -4.1 |  |
@@ -21,8 +23,6 @@ Early-season numbers (either team under 8 games) lean on the preseason ratings (
 | 01-02 | Sat 8:00 PM | Florida Gulf Coast | Little Rock | -1.3 | +2.5 | +3.5 | -3.8 |  |
 | 01-02 | Sat 4:00 PM | Saint Joseph's | George Washington | +11.3 | +7.5 | +8.5 | +3.8 |  |
 | 01-02 | Sat 6:00 PM | Loyola Chicago | Richmond | +2.3 | -1.5 | +1.5 | +3.8 |  |
-| 01-02 | Sat 4:00 PM | St. Bonaventure | Saint Louis | +13.2 | +9.5 | +9.5 | +3.7 |  |
-| 01-02 | Sat 4:00 PM | North Carolina | Boston College | -2.2 | +1.5 | -1.5 | -3.7 |  |
 
 ## Top 25 by rating
 

@@ -2,22 +2,23 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401922770,BYU,Arizona State,3.34,3.03,,,,0,,,,0,2027-01-01,B12,2027-01-02T01:09:00Z,doubtful Collin Chandler (28 mpg); questionable Jake Wahlin (21 mpg),,3.03,3.29,3.70
 401917392,Cal State Bakersfield,Sacramento State,0.70,0.91,"Kjay Bradley (30 mpg, missed 1)",1.44,0.06,1,"Mikey Williams (30 mpg, missed 1), Larry Hughes II (29 mpg, missed 1)",-0.32,2.94,1,2027-01-01,,,,,,,
 401922769,Iowa State,Arizona,0.26,0.32,,,,0,,,,0,2027-01-01,B12,2027-01-02T15:47:32Z,back Ryan Prather Jr. (30 mpg),,0.32,,
-401922774,Texas Tech,Cincinnati,1.41,0.30,,,,0,,,,0,2027-01-01,B12,2027-01-02T15:47:32Z,game time decision Cruz Davis (34 mpg),,0.30,-0.64,1.12
+401922774,Cincinnati,Texas Tech,1.59,2.70,,,,0,,,,0,2027-01-01,B12,2027-01-02T15:47:32Z,,game time decision Cruz Davis (34 mpg),2.70,1.88,3.64
 401922772,Baylor,Kansas State,1.83,1.54,,,,0,,,,0,2027-01-01,B12,2027-01-02T15:47:32Z,,out Matt Gilhool (16 mpg),1.54,,
 401918105,Syracuse,Georgia Tech,2.34,2.63,,,,0,,,,0,2027-01-01,ACC,2027-01-02T15:17:32Z,out Gavin Doty (27 mpg),"out Colby Garland (26 mpg), Courtland Muldrew (12 mpg)",2.63,,
 401913273,UMass Lowell,New Hampshire,2.09,1.71,"Victor Okojie (31 mpg, missed 1), Jayden Harris (24 mpg, missed 3)",2.29,1.14,3,,,,0,2027-01-01,,,,,,,
 401927217,VCU,Duquesne,1.82,1.22,,,,0,"Kerem Konan (30 mpg, missed 2)",-0.27,0.59,2,2027-01-01,,,,,,,
-401902308,Ole Miss,Georgia,1.94,1.84,,,,0,,,,0,2027-01-01,SEC,2027-01-02T01:38:58Z,out Micah Handlogten (18 mpg),,1.84,,
-401920781,Colgate,Lafayette,1.71,0.44,"Andrew Alekseyenko (29 mpg, missed 5)",1.35,0.15,5,,,,0,2027-01-01,,,,,,,
-401918104,NC State,Clemson,2.68,2.12,,,,0,,,,0,2027-01-01,ACC,2027-01-02T01:09:00Z,probable Eemeli Yalaho (15 mpg),doubtful Harris Reynolds (14 mpg),2.12,1.65,4.74
+401902308,Ole Miss,Georgia,1.94,1.84,,,,0,,,,0,2027-01-01,SEC,2027-01-02T16:17:34Z,out Micah Handlogten (18 mpg),,1.84,,
+401920781,Colgate,Lafayette,0.71,-0.56,"Andrew Alekseyenko (29 mpg, missed 5)",0.35,-0.85,5,,,,0,2027-01-01,,,,,,,
+401918104,NC State,Clemson,2.68,1.86,,,,0,,,,0,2027-01-01,ACC,2027-01-02T16:17:34Z,,out Harris Reynolds (14 mpg),1.86,,
 401911967,Georgia State,Louisiana,0.36,0.78,"Eric Parnell (20 mpg, missed 7)",0.67,1.53,7,,,,0,2027-01-01,,,,,,,
 401922776,West Virginia,Kansas,2.74,2.55,,,,0,,,,0,2027-01-01,B12,2027-01-02T01:09:00Z,"doubtful Finley Bizjack (27 mpg); questionable Brenen Lorient (25 mpg), Javan Buchanan (21 mpg)",out Dennis Parker Jr. (13 mpg); probable Melvin Council Jr. (22 mpg),2.55,2.06,2.63
-401921782,USC,Indiana,0.98,1.76,,,,0,,,,0,2027-01-01,B10,2027-01-02T01:09:00Z,,questionable Jaeden Mustaf (26 mpg),1.76,1.65,1.85
+401921782,USC,Indiana,0.98,1.76,,,,0,,,,0,2027-01-01,B10,2027-01-02T16:17:34Z,,questionable Jaeden Mustaf (26 mpg),1.76,1.65,1.85
 401918103,Miami,Pittsburgh,2.55,3.24,,,,0,,,,0,2027-01-01,ACC,2027-01-02T01:09:00Z,out Robert Miller III (15 mpg),,3.24,,
-401921897,Penn State,Oregon,0.11,0.82,,,,0,,,,0,2027-01-01,B10,2027-01-02T01:09:00Z,back Ivan Juric (27 mpg),"out Jasper Johnson (23 mpg), Taylor Bol Bowen (18 mpg)",0.82,,
-401921895,Washington,Michigan,1.25,1.55,,,,0,,,,0,2027-01-01,B10,2027-01-02T01:09:00Z,out Wesley Yates III (22 mpg); questionable Nikola Dzepina (28 mpg),"out Joseph Hartman (10 mpg); questionable J.P. Estrella (27 mpg), Moustapha Thiam (24 mpg)",1.55,0.22,3.01
+401927637,UAB,East Carolina,0.28,0.68,,,,0,,,,0,2027-01-01,American,2027-01-02T16:17:34Z,out Justyn Fernandez (25 mpg),,0.68,,
+401921897,Penn State,Oregon,0.11,0.82,,,,0,,,,0,2027-01-01,B10,2027-01-02T16:17:34Z,back Ivan Juric (27 mpg),"out Jasper Johnson (23 mpg), Taylor Bol Bowen (18 mpg)",0.82,,
+401921895,Washington,Michigan,2.25,2.55,,,,0,,,,0,2027-01-01,B10,2027-01-02T16:17:34Z,out Wesley Yates III (22 mpg); questionable Nikola Dzepina (28 mpg),"out Joseph Hartman (10 mpg); questionable J.P. Estrella (27 mpg), Moustapha Thiam (24 mpg)",2.55,1.22,4.01
 401919793,Long Island University,Le Moyne,2.73,1.44,"Daquan Davis (32 mpg, missed 3), Vasean Allette (27 mpg, missed 2), Justin Johnson (21 mpg, missed 2)",2.74,0.08,3,,,,0,2027-01-01,,,,,,,
-401919596,Chicago State,Central Connecticut,2.04,0.99,"Mike Price (24 mpg, missed 2), Malek Robinson (24 mpg, missed 1), Kameron Foman (21 mpg, missed 2)",2.18,-0.66,2,,,,0,2027-01-01,,,,,,,
+401919596,Chicago State,Central Connecticut,5.04,3.99,"Mike Price (24 mpg, missed 2), Malek Robinson (24 mpg, missed 1), Kameron Foman (21 mpg, missed 2)",5.18,2.34,2,,,,0,2027-01-01,,,,,,,
 401913272,Binghamton,Vermont,4.32,4.38,"Demetrius Lilley (29 mpg, missed 1)",5.13,4.16,1,,,,0,2027-01-01,,,,,,,
 401911073,Ohio,Bowling Green,1.09,0.69,"Javan Simmons (29 mpg, missed 1)",1.10,-0.44,1,"Tristan Beckford (27 mpg, missed 2), Preston Squire (25 mpg, missed 2)",0.26,1.23,2,2027-01-01,,,,,,,
 401905610,Kennesaw State,Middle Tennessee,2.22,1.94,"Amir Taylor (22 mpg, missed 1)",3.22,2.36,1,,,,0,2027-01-01,,,,,,,
