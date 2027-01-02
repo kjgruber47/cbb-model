@@ -1244,3 +1244,4 @@ run_utc,game_id,date,away,home,neutral,pred_margin,pred_total,market_margin,mark
 2027-01-02T09:14:47Z,401925103,2027-01-02,Texas A&M-Corpus Christi,UT Rio Grande Valley,False,2.64,140.83,2.50,139.50,2.50,143.50,DraftKings,2027-01-02T09:13:48Z
 2027-01-02T09:14:47Z,401911537,2027-01-02,New Mexico,UTEP,False,-8.80,147.51,-11.50,146.50,-11.50,146.50,DraftKings,2027-01-02T09:13:48Z
 2027-01-02T09:14:47Z,401917396,2027-01-02,UC San Diego,Long Beach State,False,-0.06,152.97,-2.50,146.50,-2.50,143.50,DraftKings,2027-01-02T09:13:48Z
+2027-01-02T09:44:45Z,401925845,2027-01-02,Maryland Eastern Shore,Morgan State,False,4.24,132.36,7.50,136.50,7.50,137.50,DraftKings,2027-01-02T09:43:48Z
