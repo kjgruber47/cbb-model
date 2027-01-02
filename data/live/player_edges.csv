@@ -7,7 +7,7 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401922774,Texas Tech,Cincinnati,1.46,1.00,,,,0,,,,0,2026-12-31,B12,2027-01-02T01:09:00Z,back Cruz Davis (34 mpg),"probable MJ Collins Jr. (28 mpg), Akai Fleming (14 mpg)",1.00,0.85,1.02
 401922772,Baylor,Kansas State,0.83,0.54,,,,0,,,,0,2026-12-31,B12,2027-01-02T01:09:00Z,,out Matt Gilhool (16 mpg),0.54,,
 401918105,Syracuse,Georgia Tech,2.35,2.64,,,,0,,,,0,2026-12-31,ACC,2027-01-02T01:09:00Z,out Gavin Doty (27 mpg),"out Colby Garland (26 mpg), Courtland Muldrew (12 mpg)",2.64,,
-401913273,New Hampshire,UMass Lowell,1.98,2.35,,,,0,"Victor Okojie (31 mpg, missed 1), Jayden Harris (24 mpg, missed 3)",1.77,2.92,3,2026-12-31,,,,,,,
+401913273,New Hampshire,UMass Lowell,0.98,1.35,,,,0,"Victor Okojie (31 mpg, missed 1), Jayden Harris (24 mpg, missed 3)",0.77,1.92,3,2026-12-31,,,,,,,
 401927217,VCU,Duquesne,1.75,1.15,,,,0,"Kerem Konan (30 mpg, missed 2)",-0.35,0.51,2,2026-12-31,,,,,,,
 401902308,Ole Miss,Georgia,0.92,0.81,,,,0,,,,0,2026-12-31,SEC,2027-01-02T01:38:58Z,out Micah Handlogten (18 mpg),,0.81,,
 401920781,Colgate,Lafayette,0.64,-0.62,"Andrew Alekseyenko (29 mpg, missed 5)",0.28,-0.91,5,,,,0,2026-12-31,,,,,,,
@@ -29,17 +29,21 @@ game_id,team,opp,edge,edge_expected,ours_out,edge_ours_in,edge_ours_out,ours_mis
 401925668,Mississippi Valley State,Alabama State,0.06,-0.13,"Tymias Williams (34 mpg, missed 1)",0.17,-0.94,1,"Paul McMillan IV (31 mpg, missed 3), Trey Miller (25 mpg, missed 1)",-1.30,0.14,3,2026-12-31,,,,,,,
 401911074,Central Michigan,Toledo,0.72,0.51,"Conrad Luczynski (20 mpg, missed 6)",1.69,0.63,6,,,,0,2026-12-31,,,,,,,
 401902304,South Carolina,LSU,1.04,2.06,,,,0,,,,0,2026-12-31,SEC,2027-01-02T01:38:58Z,,questionable Donovan Dent (34 mpg),2.06,0.36,4.10
-401925719,Bethune-Cookman,Florida A&M,0.04,1.27,,,,0,"Antonio Baker Jr. (34 mpg, missed 6), Ben Ndour (23 mpg, missed 2)",-0.78,1.76,6,2026-12-31,,,,,,,
+401925719,Bethune-Cookman,Florida A&M,1.04,2.27,,,,0,"Antonio Baker Jr. (34 mpg, missed 6), Ben Ndour (23 mpg, missed 2)",0.22,2.76,6,2026-12-31,,,,,,,
 401921896,Nebraska,Michigan State,1.02,0.95,,,,0,,,,0,2026-12-31,B10,2027-01-02T01:09:00Z,questionable Jacob Lanier (14 mpg),questionable Ethan Taylor (13 mpg),0.95,0.71,1.19
 401902306,Oklahoma,Kentucky,0.80,0.60,,,,0,,,,0,2026-12-31,SEC,2027-01-02T01:38:58Z,out Duke Brennan (19 mpg),,0.60,,
 401922775,UCF,Utah,3.48,2.18,,,,0,,,,0,2026-12-31,B12,2027-01-02T01:09:00Z,out Isaiah Malone (20 mpg); questionable Arturo Dean (24 mpg),,2.18,1.47,2.80
+401921042,Alcorn State,Jackson State,1.34,2.02,,,,0,"Daeshun Ruffin (26 mpg, missed 1)",1.29,2.47,1,2026-12-31,,,,,,,
 401918107,North Carolina,Boston College,0.70,0.77,,,,0,,,,0,2026-12-31,ACC,2027-01-02T01:09:00Z,out Neo Avdalas (24 mpg),,0.77,,
 401917395,UC Santa Barbara,UC Riverside,2.33,4.18,,,,0,"Tyus Parrish-Tillman (27 mpg, missed 2), Aidan Rice (26 mpg, missed 1)",2.52,5.84,2,2026-12-31,,,,,,,
 401911841,Furman,Tennessee Tech,1.48,1.89,,,,0,"Caleb Sanders (27 mpg, missed 2)",0.85,1.86,2,2026-12-31,,,,,,,
 401902303,Missouri,Arkansas,3.59,3.89,,,,0,,,,0,2026-12-31,SEC,2027-01-02T01:38:58Z,back Mark Mitchell Jr. (23 mpg),,3.89,,
 401927219,Rhode Island,George Mason,4.32,4.61,,,,0,"Emmanuel Kanga (22 mpg, missed 6)",3.04,3.84,6,2026-12-31,,,,,,,
+401925645,Alabama A&M,Arkansas-Pine Bluff,2.03,-0.97,"Sami Pissis (31 mpg, missed 3), Bilal Abdur-Rahman (22 mpg, missed 5)",0.97,-2.09,5,"Creed Williamson (28 mpg, missed 3), Jai'chaunn Hayes (23 mpg, missed 2), Harrison Pickett (23 mpg, missed 8)",-0.28,-2.13,8,2026-12-31,,,,,,,
+401922229,Tarleton State,North Florida,1.26,1.45,"Adrian Shackleton (23 mpg, missed 2), Brett Freeman (21 mpg, missed 4)",1.28,2.14,4,,,,0,2026-12-31,,,,,,,
 401913431,Eastern Washington,Utah Tech,0.18,-0.28,"Alton Hamilton IV (27 mpg, missed 2)",0.62,-0.55,2,,,,0,2026-12-31,,,,,,,
 401911840,Samford,East Tennessee State,1.46,-0.24,"Cade Norris (31 mpg, missed 1), Will Shaver (24 mpg, missed 1)",0.85,-2.07,1,,,,0,2026-12-31,,,,,,,
+401920824,Stephen F. Austin,SE Louisiana,0.19,0.92,,,,0,"Tyler Rolison (31 mpg, missed 1), Garrett Shoemaker (23 mpg, missed 1)",-0.56,2.29,1,2026-12-31,,,,,,,
 401918102,SMU,Virginia,1.68,0.82,,,,0,,,,0,2026-12-31,ACC,2027-01-02T01:09:00Z,out Jaylin Stewart (16 mpg),,0.82,,
 401921894,UCLA,Maryland,2.98,3.99,,,,0,,,,0,2026-12-31,B10,2027-01-02T01:09:00Z,out Filip Jovic (13 mpg),,3.99,,
 401918101,Louisville,Stanford,0.52,1.52,,,,0,,,,0,2026-12-31,ACC,2027-01-02T01:09:00Z,"out Seth Trimble (27 mpg), Isaac Ellis (13 mpg)",doubtful Austin Maurer (23 mpg),1.52,0.69,1.62
